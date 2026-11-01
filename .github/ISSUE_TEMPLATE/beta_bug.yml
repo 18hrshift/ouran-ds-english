@@ -1,0 +1,58 @@
+name: English beta bug report
+description: Report a translation, progression, subtitle or patching problem.
+title: "[Beta] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Please include the build version and reproducible steps. Attach screenshots if helpful. Do not upload a ROM, BIOS or save state."
+  - type: input
+    id: build
+    attributes:
+      label: Build version
+      placeholder: ouran-english-beta1-20261029-r5
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Browser, emulator or hardware
+      description: Include version and operating system where relevant.
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Route, chapter, day, location or movie timestamp
+  - type: dropdown
+    id: save
+    attributes:
+      label: How did you start?
+      options:
+        - Fresh New Game
+        - Existing battery save (copy)
+        - Patching issue before gameplay
+        - Other
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Exact line, suggested correction and Japanese explanation
+      description: Optional; useful for translation reports.
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or short capture
+      description: Never attach a ROM or BIOS.
