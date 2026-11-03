@@ -1,0 +1,47 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.53,0:00:03.87,Default,,0,0,0,,Still not satisfied,\Neven after all this?
+Dialogue: 0,0:00:04.47,0:00:05.67,Default,,0,0,0,,You two are a nuisance!
+Dialogue: 0,0:00:05.67,0:00:06.47,Default,,0,0,0,,A nuisance?
+Dialogue: 0,0:00:06.81,0:00:07.87,Default,,0,0,0,,Us, a nuisance?!
+Dialogue: 0,0:00:08.41,0:00:09.08,Default,,0,0,0,,Give me a break!
+Dialogue: 0,0:00:09.28,0:00:11.01,Default,,0,0,0,,He's the one bothering me!
+Dialogue: 0,0:00:11.41,0:00:13.15,Default,,0,0,0,,Having the same face as Kaoru...
+Dialogue: 0,0:00:13.95,0:00:16.35,Default,,0,0,0,,I'm sick of being mistaken for you!
+Dialogue: 0,0:00:16.35,0:00:19.02,Default,,0,0,0,,The truth is, I hate you!
+Dialogue: 0,0:00:20.62,0:00:22.29,Default,,0,0,0,,That's my line!
+Dialogue: 0,0:00:22.29,0:00:26.76,Default,,0,0,0,,Look! I bought this Beelzenef\Ncurse doll from Nekozawa-senpai!
+Dialogue: 0,0:00:27.69,0:00:31.70,Default,,0,0,0,,I'll write Hikaru's name\Non the back of this doll.
+Dialogue: 0,0:00:32.63,0:00:37.44,Default,,0,0,0,,From now on, your life will be\Nfull of misery and sorrow!
+Dialogue: 0,0:00:40.64,0:00:41.64,Default,,0,0,0,,That's enough!
+Dialogue: 0,0:00:42.98,0:00:46.11,Default,,0,0,0,,Don't bring something like this\Ninto a petty fight!
+Dialogue: 0,0:00:46.51,0:00:48.31,Default,,0,0,0,,You're both at fault here.
+Dialogue: 0,0:00:48.31,0:00:50.92,Default,,0,0,0,,And dragging everyone else into it\Nis even worse!
+Dialogue: 0,0:00:52.85,0:00:54.05,Default,,0,0,0,,Make up properly!
+Dialogue: 0,0:00:54.39,0:00:55.99,Default,,0,0,0,,If you don't make up right now,
+Dialogue: 0,0:00:55.99,0:00:58.66,Default,,0,0,0,,I'll never let you\Ncome over to my house!
+Dialogue: 0,0:01:09.67,0:01:11.54,Default,,0,0,0,,So if we make up...
+Dialogue: 0,0:01:11.54,0:01:14.67,Default,,0,0,0,,...we can come over\Nto your house, Haruhi?
+Dialogue: 0,0:01:30.76,0:01:32.09,Default,,0,0,0,,I'm sorry, Kaoru.
+Dialogue: 0,0:01:32.09,0:01:35.63,Default,,0,0,0,,Even if it was in the script,\Nsaying such awful things...
+Dialogue: 0,0:01:36.36,0:01:37.76,Default,,0,0,0,,I'm a failure as a big brother.
+Dialogue: 0,0:01:39.37,0:01:40.10,Default,,0,0,0,,Don't say that!
+Dialogue: 0,0:01:40.10,0:01:45.17,Default,,0,0,0,,I was so worried\NI might actually hurt you, Hikaru!
+Dialogue: 0,0:01:45.17,0:01:47.51,Default,,0,0,0,,Kaoru! I'll never let you go!
+Dialogue: 0,0:01:47.77,0:01:50.31,Default,,0,0,0,,Hikaru!
+Dialogue: 0,0:01:52.31,0:01:57.52,Default,,0,0,0,,We were just bored!
+Dialogue: 0,0:02:05.26,0:02:07.46,Default,,0,0,0,,Th-they got me...
+Dialogue: 0,0:02:08.80,0:02:13.53,Default,,0,0,0,,B-bored twins...
+Dialogue: 0,0:02:15.07,0:02:16.27,Default,,0,0,0,,...are devils.

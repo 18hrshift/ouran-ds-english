@@ -1,0 +1,18 @@
+{
+  "movie": "06",
+  "title": "Black Honey Appears",
+  "status": "draft_translation_and_timing_needs_listening_review",
+  "fps": "125703291/8388608",
+  "frame_count": 327,
+  "source_sha256": "22540114da6fe28b90f6033c302e93fc83d97a594f413ff0e87743d6332c5d2c",
+  "provenance": "Local small and medium Whisper Japanese passes, with contextual spelling/name corrections and English translation. Neither ASR agreement nor these corrections replace listening review.",
+  "cues": [
+    {"start_frame": 30, "end_frame": 63, "speaker": "Honey", "japanese": "もう逃げられないよ。", "english": "You can't escape now."},
+    {"start_frame": 113, "end_frame": 170, "speaker": "Honey", "japanese": "僕に逆らうとどうなるか、よく覚えておくんだね。", "english": "Remember what happens\nwhen you defy me."},
+    {"start_frame": 171, "end_frame": 191, "speaker": "Mori", "japanese": "よせ、光邦。", "english": "Stop, Mitsukuni.", "note": "ASR homophones corrected contextually; confirm the initial command by listening."},
+    {"start_frame": 191, "end_frame": 211, "speaker": "Mori", "japanese": "人を傷つけるたび、", "english": "When you hurt someone..."},
+    {"start_frame": 211, "end_frame": 263, "speaker": "Mori", "japanese": "傷つき苦しむのは、結局お前自身だ。", "english": "...you only end up\nhurting yourself.", "note": "Same sentence as preceding cue; English follows the complete sentence rather than literal phrase order."},
+    {"start_frame": 264, "end_frame": 293, "speaker": "Honey", "japanese": "僕に意見するな、崇。", "english": "Don't question me, Takashi.", "note": "The spoken name is Takashi; ASR's city/name homophone corrected to the character."},
+    {"start_frame": 293, "end_frame": 322, "speaker": "Honey", "japanese": "またお仕置きされたいのか。", "english": "Want to be punished again?", "note": "ASR homophone 押し置き corrected to お仕置き."}
+  ]
+}

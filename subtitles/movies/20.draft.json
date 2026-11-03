@@ -1,0 +1,98 @@
+{
+  "movie": "20",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 672,
+  "source_sha256": "a1100bfec6659c0cf28e1016ca18e76d303590fd3c07df9a6b2d5c53a7d50f86",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 22,
+      "end_frame": 58,
+      "speaker": "",
+      "japanese": "今回ご紹介するのはこちら",
+      "english": "Allow me to introduce...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 58,
+      "end_frame": 99,
+      "speaker": "",
+      "japanese": " ラブリーアイテムみつくにくんである",
+      "english": "...our adorable accessory,\nMitsukuni!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 128,
+      "end_frame": 189,
+      "speaker": "",
+      "japanese": "確かに森先輩は一見目つきが悪く冷たい印象かもし",
+      "english": "At first glance, Mori-senpai\nmay seem cold and intimidating.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 189,
+      "end_frame": 248,
+      "speaker": "",
+      "japanese": "れん ところがこのみつくに君を肩に乗せればどうだ",
+      "english": "But put this Mitsukuni\non his shoulder, and look!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 248,
+      "end_frame": 319,
+      "speaker": "",
+      "japanese": "まるで小動物に好かれる森のクマさん状態 さら",
+      "english": "He's like a friendly forest bear\nthat little animals flock to!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 319,
+      "end_frame": 389,
+      "speaker": "",
+      "japanese": "にこのアイテムは森先輩の無口キャラをもフォローしてしまう",
+      "english": "This accessory even makes up\nfor Mori-senpai's lack of words.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 389,
+      "end_frame": 435,
+      "speaker": "",
+      "japanese": "何を語らずのハニー先輩を配置するだけ",
+      "english": "Just put Honey-senpai beside him,\nwithout saying a word,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 435,
+      "end_frame": 484,
+      "speaker": "",
+      "japanese": "で人は勝手に 森先輩に包容力を見出し",
+      "english": "and people will see Mori-senpai\nas someone warm and accepting.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 484,
+      "end_frame": 554,
+      "speaker": "",
+      "japanese": "科目な高青年とポジティブ解釈させてしまうという寸法なのだ",
+      "english": "They'll interpret him positively,\nas a fine, quiet young man!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 554,
+      "end_frame": 614,
+      "speaker": "",
+      "japanese": " ハニー先輩がいて初めて森",
+      "english": "It would be no exaggeration to say\nthat Honey-senpai is what brings out",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 614,
+      "end_frame": 667,
+      "speaker": "",
+      "japanese": "先輩の魅力が確立するといっても過言ではないだろう",
+      "english": "Mori-senpai's appeal!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

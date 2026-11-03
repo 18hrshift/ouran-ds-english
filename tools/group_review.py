@@ -58,6 +58,11 @@ def build_groups(pointers):
     cur = []
     for idx, p in enumerate(pointers):
         if not is_translatable(p):
+            # Control/visual commands delimit displays, even when the
+            # preceding Japanese fragment has no sentence punctuation.
+            if cur:
+                groups.append(cur)
+                cur = []
             continue
         if p.get("Type") != "Dialog" or is_title_card(p):
             if cur:
@@ -131,40 +136,6 @@ def split_into_boxes(en, n):
     if n == 1:
         return [wrapped]
     return [wrapped] + [""] * (n - 1)
-    words = en.split(" ")
-    total = sum(len(w) + 1 for w in words)
-    # initial proportional cut points, then adjust to satisfy line limits
-    boxes, start = [], 0
-    for k in range(n):
-        if k == n - 1:
-            chunk = words[start:]
-        else:
-            target = total * (k + 1) // n
-            acc, cut = 0, start
-            for i in range(start, len(words) - (n - 1 - k)):
-                acc += len(words[i]) + 1
-                cut = i + 1
-                run = sum(len(w) + 1 for w in words[:cut])
-                if run >= target:
-                    break
-            chunk = words[start:cut]
-            start = cut
-        boxes.append(chunk)
-    # rebalance forward if any box overflows MAX_LINES
-    def wrap_chunk(chunk):
-        return textwrap.wrap(" ".join(chunk), WIDTH, break_long_words=False,
-                             break_on_hyphens=False) or [""]
-    for _ in range(200):
-        ok = True
-        for k in range(n - 1):
-            while len(wrap_chunk(boxes[k])) > MAX_LINES and len(boxes[k]) > 1:
-                boxes[k + 1].insert(0, boxes[k].pop())
-                ok = False
-        if ok:
-            break
-    if len(wrap_chunk(boxes[-1])) > MAX_LINES:
-        raise ValueError(f"overflow after rebalance ({n} boxes): {en!r}")
-    return ["\n".join(wrap_chunk(c)) for c in boxes]
 
 
 def merge(json_path, reviewed_path, note=None):

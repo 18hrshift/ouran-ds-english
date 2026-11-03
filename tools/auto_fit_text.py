@@ -31,8 +31,8 @@ WIDTH = 32
 MAX_LINES = 3
 TRANSLATABLE_TYPES = {"Dialog"}
 FORBIDDEN_RE = re.compile(
-    r"\b(Kyouya|Kyooya|Nekoze|Nekuzawa|Catzawa|Nezumizawa|Ring senpai|"
-    r"Morino-senpai|Haruhi Fujio|Suou Tamaki)\b",
+    r"\b(Kyouya|Kyooya|Nekoze|Nekuzawa|Catzawa|Catagiri|Nezumizawa|Ring senpai|"
+    r"Morino-senpai|Haruhi Fujio|Suou|Ootori|Hunny|Hitachin)\b",
     re.I,
 )
 
@@ -112,7 +112,7 @@ def chat(api_url: str, model: str, prompt: str, timeout: int) -> str:
                     "Keep names and honorifics. Keep meaning. Use plain ASCII punctuation. "
                     "The answer must fit in at most 3 lines of 32 monospaced characters. "
                     "Use these exact names: Tamaki, Kyoya, Hikaru, Kaoru, Honey, Mori, "
-                    "Haruhi, Sayuri, Kurakano, Kamikamo, Nekozawa, Ootori."
+                    "Haruhi, Sayuri, Kurakano, Kamikamo, Nekozawa, Otori, Suoh."
                 ),
             },
             {"role": "user", "content": prompt},

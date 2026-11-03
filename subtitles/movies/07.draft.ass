@@ -1,0 +1,24 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.07,Default,,0,0,0,,No one's ever really been able\Nto tell us apart, you know.
+Dialogue: 0,0:00:04.07,0:00:06.67,Default,,0,0,0,,What a stupid game.
+Dialogue: 0,0:00:06.67,0:00:09.01,Default,,0,0,0,,Huh? Something bothering you?
+Dialogue: 0,0:00:10.28,0:00:14.28,Default,,0,0,0,,I just don't really get\Nwhy you two are so popular.
+Dialogue: 0,0:00:14.28,0:00:17.08,Default,,0,0,0,,You don't hold back, do you?
+Dialogue: 0,0:00:17.55,0:00:22.09,Default,,0,0,0,,Haruhi doesn't seem to understand\Nthe appeal of twins in a host club.
+Dialogue: 0,0:00:22.09,0:00:25.09,Default,,0,0,0,,Listen. Two handsome guys\Nin a gay romance
+Dialogue: 0,0:00:25.09,0:00:27.49,Default,,0,0,0,,already score plenty of points.
+Dialogue: 0,0:00:27.49,0:00:31.97,Default,,0,0,0,,The tension between friendship\Nand romance is appealing, too.
+Dialogue: 0,0:00:31.97,0:00:36.64,Default,,0,0,0,,But we have the ultimate taboo\Non our side: being twins.

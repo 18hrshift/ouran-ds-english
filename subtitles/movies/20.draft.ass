@@ -1,0 +1,25 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.47,0:00:03.87,Default,,0,0,0,,Allow me to introduce...
+Dialogue: 0,0:00:03.87,0:00:06.61,Default,,0,0,0,,...our adorable accessory,\NMitsukuni!
+Dialogue: 0,0:00:08.54,0:00:12.61,Default,,0,0,0,,At first glance, Mori-senpai\Nmay seem cold and intimidating.
+Dialogue: 0,0:00:12.61,0:00:16.55,Default,,0,0,0,,But put this Mitsukuni\Non his shoulder, and look!
+Dialogue: 0,0:00:16.55,0:00:21.29,Default,,0,0,0,,He's like a friendly forest bear\Nthat little animals flock to!
+Dialogue: 0,0:00:21.29,0:00:25.96,Default,,0,0,0,,This accessory even makes up\Nfor Mori-senpai's lack of words.
+Dialogue: 0,0:00:25.96,0:00:29.03,Default,,0,0,0,,Just put Honey-senpai beside him,\Nwithout saying a word,
+Dialogue: 0,0:00:29.03,0:00:32.30,Default,,0,0,0,,and people will see Mori-senpai\Nas someone warm and accepting.
+Dialogue: 0,0:00:32.30,0:00:36.97,Default,,0,0,0,,They'll interpret him positively,\Nas a fine, quiet young man!
+Dialogue: 0,0:00:36.97,0:00:40.97,Default,,0,0,0,,It would be no exaggeration to say\Nthat Honey-senpai is what brings out
+Dialogue: 0,0:00:40.97,0:00:44.51,Default,,0,0,0,,Mori-senpai's appeal!

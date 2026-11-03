@@ -1,0 +1,82 @@
+{
+  "movie": "12",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 976,
+  "source_sha256": "94077ebe775bc4ea61d7dc165c7946cba29bcde9eb782a9c13959fa79cae88ec",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 271,
+      "end_frame": 309,
+      "speaker": "",
+      "japanese": "ガァーっ!俺のクマちゃんがー!",
+      "english": "My teddy bear!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 313,
+      "end_frame": 345,
+      "speaker": "",
+      "japanese": "次は僕らの番だー!",
+      "english": "We're next!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 346,
+      "end_frame": 388,
+      "speaker": "",
+      "japanese": "ガァーッ!うさちゃんが発見されたー!",
+      "english": "Usa-chan's been found!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 531,
+      "end_frame": 587,
+      "speaker": "",
+      "japanese": "僕のうさちゃん、誰が汚したの?",
+      "english": "Who got my Usa-chan dirty?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 645,
+      "end_frame": 700,
+      "speaker": "",
+      "japanese": "た、た、助けて!森先輩!",
+      "english": "H-help me, Mori-senpai!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 708,
+      "end_frame": 766,
+      "speaker": "",
+      "japanese": "うさちゃんが、どうしてもお茶を飲みたいって",
+      "english": "Usa-chan said he really wanted\nsome tea!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 826,
+      "end_frame": 878,
+      "speaker": "",
+      "japanese": "そっか!だからお顔が汚れちゃったんだ",
+      "english": "Oh, I see! That's why\nhis face got dirty!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 878,
+      "end_frame": 916,
+      "speaker": "",
+      "japanese": "ね!あ、ケーキも食べた!食べるかなぁ?",
+      "english": "Maybe he'd like some cake, too.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    }
+  ]
+}

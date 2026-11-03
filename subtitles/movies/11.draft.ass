@@ -1,0 +1,19 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.33,0:00:04.74,Default,,0,0,0,,Today, pink is Kaoru\Nand blue is Hikaru.
+Dialogue: 0,0:00:05.07,0:00:07.01,Default,,0,0,0,,So you switched colors.
+Dialogue: 0,0:00:38.44,0:00:39.91,Default,,0,0,0,,Have you noticed, Hikaru?
+Dialogue: 0,0:00:40.71,0:00:45.25,Default,,0,0,0,,Until now, our world had only\Ntwo sides: us and everyone else.
+Dialogue: 0,0:00:46.31,0:00:48.78,Default,,0,0,0,,For the first time,\Na real intruder has appeared.

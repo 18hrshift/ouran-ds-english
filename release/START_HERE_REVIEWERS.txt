@@ -1,3 +1,7 @@
+REVISION 5 REVIEW PACKET ? refreshed November 2, 2026
+144 source scripts verified against the released candidate manifest.
+22,330 dialogue, choice and chapter-name rows.
+
 Ouran Translation Review - Start Here
 
 You do not need programming tools to review this translation.

@@ -1,0 +1,25 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.67,Default,,0,0,0,,Kyoya! I've had a brilliant idea!
+Dialogue: 0,0:00:02.67,0:00:04.27,Default,,0,0,0,,Let's start a club!
+Dialogue: 0,0:00:04.87,0:00:07.61,Default,,0,0,0,,We'll get started as soon as\Nwe enter high school!
+Dialogue: 0,0:00:08.48,0:00:11.95,Default,,0,0,0,,We'll put our good looks to use!\NWe'll call it the Host Club!
+Dialogue: 0,0:00:12.61,0:00:13.88,Default,,0,0,0,,Dream on.
+Dialogue: 0,0:00:19.55,0:00:21.82,Default,,0,0,0,,I've thought of\Nthe other members, too!
+Dialogue: 0,0:00:22.36,0:00:25.63,Default,,0,0,0,,Haninozuka-senpai and\NMorinozuka-senpai from high school,
+Dialogue: 0,0:00:25.63,0:00:27.56,Default,,0,0,0,,and those second-year twins!
+Dialogue: 0,0:00:27.96,0:00:32.43,Default,,0,0,0,,The more I heard,\Nthe more ridiculous his plan sounded.
+Dialogue: 0,0:00:32.90,0:00:36.37,Default,,0,0,0,,But I felt that if I shared\Nin his world,
+Dialogue: 0,0:00:36.37,0:00:41.04,Default,,0,0,0,,I might see something\NI'd never seen before.

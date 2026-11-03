@@ -1,0 +1,31 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.80,Default,,0,0,0,,Can we come over to your place\Non our next day off?
+Dialogue: 0,0:00:04.54,0:00:06.41,Default,,0,0,0,,Huh? Why all of a sudden?
+Dialogue: 0,0:00:07.01,0:00:08.48,Default,,0,0,0,,We're really curious.
+Dialogue: 0,0:00:08.48,0:00:09.41,Default,,0,0,0,,No.
+Dialogue: 0,0:00:09.41,0:00:10.41,Default,,0,0,0,,Not even if we insist?
+Dialogue: 0,0:00:10.74,0:00:12.75,Default,,0,0,0,,No. You'd just make fun of it.
+Dialogue: 0,0:00:12.75,0:00:14.21,Default,,0,0,0,,No matter how much we beg?
+Dialogue: 0,0:00:14.75,0:00:15.22,Default,,0,0,0,,No.
+Dialogue: 0,0:00:15.22,0:00:18.02,Default,,0,0,0,,I was thinking that I, too,
+Dialogue: 0,0:00:18.02,0:00:20.55,Default,,0,0,0,,should pay my respects\Nto Haruhi's family soon.
+Dialogue: 0,0:00:20.55,0:00:21.89,Default,,0,0,0,,Absolutely not.
+Dialogue: 0,0:00:21.89,0:00:25.83,Default,,0,0,0,,Then let's play\N"Which One Is Hikaru?"
+Dialogue: 0,0:00:25.83,0:00:29.50,Default,,0,0,0,,If you get it wrong, your penalty\Nis letting us come over.
+Dialogue: 0,0:00:34.57,0:00:37.04,Default,,0,0,0,,Okay! Which one is Hikaru?
+Dialogue: 0,0:00:37.04,0:00:39.37,Default,,0,0,0,,That's Kaoru, and that's Hikaru.
+Dialogue: 0,0:00:39.37,0:00:42.04,Default,,0,0,0,,Bzzzt! Wrong!
+Dialogue: 0,0:00:43.04,0:00:46.65,Default,,0,0,0,,I'm not wrong. You look alike,\Nbut you're still different.

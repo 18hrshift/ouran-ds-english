@@ -1,0 +1,23 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.87,Default,,0,0,0,,So, you're not the chairman's son\Nby his lawful wife.
+Dialogue: 0,0:00:04.67,0:00:07.67,Default,,0,0,0,,Sorry. We did a little digging.
+Dialogue: 0,0:00:07.67,0:00:10.68,Default,,0,0,0,,You've had a pretty sad life, huh?
+Dialogue: 0,0:00:10.68,0:00:14.35,Default,,0,0,0,,You wouldn't want us spreading\Nthat around school, would you?
+Dialogue: 0,0:00:14.35,0:00:18.02,Default,,0,0,0,,And your real mother's\Nstill missing, too.
+Dialogue: 0,0:00:19.49,0:00:22.96,Default,,0,0,0,,You're just lonely\Nbecause you're all alone, right?
+Dialogue: 0,0:00:22.96,0:00:26.16,Default,,0,0,0,,But don't go deciding\Nwe're your friends.
+Dialogue: 0,0:00:27.23,0:00:31.90,Default,,0,0,0,,At least we have each other.\NThat's better than being alone.
+Dialogue: 0,0:00:33.57,0:00:35.57,Default,,0,0,0,,Let's go, Hikaru.

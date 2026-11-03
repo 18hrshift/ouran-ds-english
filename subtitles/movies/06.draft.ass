@@ -1,0 +1,21 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:04.20,Default,Honey,0,0,0,,You can't escape now.
+Dialogue: 0,0:00:07.54,0:00:11.34,Default,Honey,0,0,0,,Remember what happens\Nwhen you defy me.
+Dialogue: 0,0:00:11.41,0:00:12.75,Default,Mori,0,0,0,,Stop, Mitsukuni.
+Dialogue: 0,0:00:12.75,0:00:14.08,Default,Mori,0,0,0,,When you hurt someone...
+Dialogue: 0,0:00:14.08,0:00:17.55,Default,Mori,0,0,0,,...you only end up\Nhurting yourself.
+Dialogue: 0,0:00:17.62,0:00:19.55,Default,Honey,0,0,0,,Don't question me, Takashi.
+Dialogue: 0,0:00:19.55,0:00:21.49,Default,Honey,0,0,0,,Want to be punished again?

@@ -1,0 +1,98 @@
+{
+  "movie": "22",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 700,
+  "source_sha256": "46e2234704fccbd7654df2283b40814248a8af56f759d2e50da4f8bbfa0ddcf9",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 0,
+      "end_frame": 40,
+      "speaker": "",
+      "japanese": "京谷、すごいこと思いついたぞ!",
+      "english": "Kyoya! I've had a brilliant idea!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 40,
+      "end_frame": 64,
+      "speaker": "",
+      "japanese": " 部を立ち上げよう!",
+      "english": "Let's start a club!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 73,
+      "end_frame": 114,
+      "speaker": "",
+      "japanese": "高等部に入ったら、すぐに活動開始だ!",
+      "english": "We'll get started as soon as\nwe enter high school!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 127,
+      "end_frame": 179,
+      "speaker": "",
+      "japanese": "我々の美貌を生かした! その名もホスト部!",
+      "english": "We'll put our good looks to use!\nWe'll call it the Host Club!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 189,
+      "end_frame": 208,
+      "speaker": "",
+      "japanese": "寝言は寝ていけ!",
+      "english": "Dream on.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 293,
+      "end_frame": 327,
+      "speaker": "",
+      "japanese": "他のメンバーも考えてある!",
+      "english": "I've thought of\nthe other members, too!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 335,
+      "end_frame": 384,
+      "speaker": "",
+      "japanese": "高等部のハニノズカ先輩に、森ノズカ先輩、",
+      "english": "Haninozuka-senpai and\nMorinozuka-senpai from high school,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 384,
+      "end_frame": 413,
+      "speaker": "",
+      "japanese": "それと2年の双子な!",
+      "english": "and those second-year twins!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 419,
+      "end_frame": 486,
+      "speaker": "",
+      "japanese": "聞けば聞くほど、それらはくだらない計画だった。",
+      "english": "The more I heard,\nthe more ridiculous his plan sounded.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 493,
+      "end_frame": 545,
+      "speaker": "",
+      "japanese": "けれど、こいつの世界を共有したら、何か",
+      "english": "But I felt that if I shared\nin his world,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 545,
+      "end_frame": 615,
+      "speaker": "",
+      "japanese": "これまでとは違う風景が、俺にも見えてくるような気がした。",
+      "english": "I might see something\nI'd never seen before.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

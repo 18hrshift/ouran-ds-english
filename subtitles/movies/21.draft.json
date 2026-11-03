@@ -1,0 +1,74 @@
+{
+  "movie": "21",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 558,
+  "source_sha256": "2127982ea6d8ab79dc898e8a2c2ee871a80027bef90b7637d3d8a435471cfb9e",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 15,
+      "end_frame": 49,
+      "speaker": "",
+      "japanese": "どうした何か不満でも",
+      "english": "What's wrong?\nIs something bothering you?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 49,
+      "end_frame": 97,
+      "speaker": "",
+      "japanese": "いつも不思議に思ってたんですけど そ",
+      "english": "I've always wondered...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 97,
+      "end_frame": 190,
+      "speaker": "",
+      "japanese": "もそもこのホスト部って玉木先輩と京谷先輩の2人で立ち上げたんですよね",
+      "english": "You and Kyoya-senpai started\nthis Host Club together, right?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 190,
+      "end_frame": 212,
+      "speaker": "",
+      "japanese": "そうだが",
+      "english": "That's right.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 212,
+      "end_frame": 277,
+      "speaker": "",
+      "japanese": "クールな京谷先輩がどうしてこんなホスト部なんて 突撃しも",
+      "english": "But Kyoya-senpai is so coolheaded.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 277,
+      "end_frame": 315,
+      "speaker": "",
+      "japanese": "ない話に乗ったんですか",
+      "english": "Why did he agree to something\nas outlandish as a host club?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 315,
+      "end_frame": 327,
+      "speaker": "",
+      "japanese": "ん",
+      "english": "Hmm...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 492,
+      "end_frame": 520,
+      "speaker": "",
+      "japanese": " 突撃しもないからさ",
+      "english": "Because it was outlandish.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

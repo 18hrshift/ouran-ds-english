@@ -1,0 +1,756 @@
+{
+    "Code Address": 120,
+    "Text Address": 2594,
+    "Original Text Block Size": 759,
+    "pointers": [
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 0,
+            "Text Position": 2594,
+            "Pointer Position": 188,
+            "Original Text": "bg52",
+            "New Text": ""
+        },
+        {
+            "Type": 26113,
+            "Size": 6,
+            "Offset": 4,
+            "Text Position": 2598,
+            "Pointer Position": 228,
+            "Original Text": "kyouya",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 10,
+            "Text Position": 2604,
+            "Pointer Position": 304,
+            "Original Text": "im07",
+            "New Text": ""
+        },
+        {
+            "Type": 6144,
+            "Size": 11,
+            "Offset": 14,
+            "Text Position": 2608,
+            "Pointer Position": 340,
+            "Original Text": "b-kyouya_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 12288,
+            "Size": 11,
+            "Offset": 25,
+            "Text Position": 2619,
+            "Pointer Position": 352,
+            "Original Text": "b-kyouya_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 12,
+            "Offset": 36,
+            "Text Position": 2630,
+            "Pointer Position": 360,
+            "Original Text": "b-kyouya_a32",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 5,
+            "Offset": 48,
+            "Text Position": 2642,
+            "Pointer Position": 368,
+            "Original Text": "warai",
+            "New Text": ""
+        },
+        {
+            "Type": 12800,
+            "Size": 11,
+            "Offset": 53,
+            "Text Position": 2647,
+            "Pointer Position": 404,
+            "Original Text": "b-kyouya_a3",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 5,
+            "Offset": 64,
+            "Text Position": 2658,
+            "Pointer Position": 462,
+            "Original Text": "鏡夜",
+            "New Text": "Kyoya",
+            "MT Text": "Kyoya",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 43,
+            "Offset": 69,
+            "Text Position": 2663,
+            "Pointer Position": 474,
+            "Original Text": "「ひとーつ、光を放つその容姿」",
+            "New Text": "First off, her appearance that\nemits light.",
+            "MT Text": "First off, her appearance that emits light.",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 13312,
+            "Size": 11,
+            "Offset": 112,
+            "Text Position": 2706,
+            "Pointer Position": 500,
+            "Original Text": "b-kyouya_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 123,
+            "Text Position": 2717,
+            "Pointer Position": 558,
+            "Original Text": "bg52",
+            "New Text": ""
+        },
+        {
+            "Type": 26113,
+            "Size": 6,
+            "Offset": 127,
+            "Text Position": 2721,
+            "Pointer Position": 598,
+            "Original Text": "hikaru",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 133,
+            "Text Position": 2727,
+            "Pointer Position": 654,
+            "Original Text": "im08",
+            "New Text": ""
+        },
+        {
+            "Type": 6144,
+            "Size": 11,
+            "Offset": 137,
+            "Text Position": 2731,
+            "Pointer Position": 690,
+            "Original Text": "b-hikaru_a1",
+            "New Text": ""
+        },
+        {
+            "Type": 12288,
+            "Size": 11,
+            "Offset": 148,
+            "Text Position": 2742,
+            "Pointer Position": 702,
+            "Original Text": "b-hikaru_a1",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 12,
+            "Offset": 159,
+            "Text Position": 2753,
+            "Pointer Position": 710,
+            "Original Text": "b-hikaru_a12",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 5,
+            "Offset": 171,
+            "Text Position": 2765,
+            "Pointer Position": 718,
+            "Original Text": "warai",
+            "New Text": ""
+        },
+        {
+            "Type": 12800,
+            "Size": 11,
+            "Offset": 176,
+            "Text Position": 2770,
+            "Pointer Position": 754,
+            "Original Text": "b-hikaru_a1",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 6,
+            "Offset": 187,
+            "Text Position": 2781,
+            "Pointer Position": 822,
+            "Original Text": "光",
+            "New Text": "Hikaru",
+            "MT Text": "Hikaru",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 31,
+            "Offset": 193,
+            "Text Position": 2787,
+            "Pointer Position": 834,
+            "Original Text": "「ふたーつ、不滅の富を持ち」",
+            "New Text": "Two, possessing immortal wealth",
+            "MT Text": "Two, possessing immortal wealth",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 13312,
+            "Size": 11,
+            "Offset": 224,
+            "Text Position": 2818,
+            "Pointer Position": 860,
+            "Original Text": "b-hikaru_a1",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 235,
+            "Text Position": 2829,
+            "Pointer Position": 918,
+            "Original Text": "bg52",
+            "New Text": ""
+        },
+        {
+            "Type": 26113,
+            "Size": 5,
+            "Offset": 239,
+            "Text Position": 2833,
+            "Pointer Position": 958,
+            "Original Text": "kaoru",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 244,
+            "Text Position": 2838,
+            "Pointer Position": 1014,
+            "Original Text": "im09",
+            "New Text": ""
+        },
+        {
+            "Type": 6144,
+            "Size": 10,
+            "Offset": 248,
+            "Text Position": 2842,
+            "Pointer Position": 1050,
+            "Original Text": "b-kaoru_a2",
+            "New Text": ""
+        },
+        {
+            "Type": 12288,
+            "Size": 10,
+            "Offset": 258,
+            "Text Position": 2852,
+            "Pointer Position": 1062,
+            "Original Text": "b-kaoru_a2",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 11,
+            "Offset": 268,
+            "Text Position": 2862,
+            "Pointer Position": 1070,
+            "Original Text": "b-kaoru_a22",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 5,
+            "Offset": 279,
+            "Text Position": 2873,
+            "Pointer Position": 1078,
+            "Original Text": "warai",
+            "New Text": ""
+        },
+        {
+            "Type": 12800,
+            "Size": 10,
+            "Offset": 284,
+            "Text Position": 2878,
+            "Pointer Position": 1114,
+            "Original Text": "b-kaoru_a2",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 5,
+            "Offset": 294,
+            "Text Position": 2888,
+            "Pointer Position": 1182,
+            "Original Text": "馨",
+            "New Text": "Kaoru",
+            "MT Text": "Kaoru",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 45,
+            "Offset": 299,
+            "Text Position": 2893,
+            "Pointer Position": 1194,
+            "Original Text": "「不正を許さぬ誠の心」",
+            "New Text": "a sincere heart that won't\ntolerate injustice",
+            "MT Text": "a sincere heart that won't tolerate injustice",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 13312,
+            "Size": 10,
+            "Offset": 344,
+            "Text Position": 2938,
+            "Pointer Position": 1220,
+            "Original Text": "b-kaoru_a2",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 354,
+            "Text Position": 2948,
+            "Pointer Position": 1278,
+            "Original Text": "bg52",
+            "New Text": ""
+        },
+        {
+            "Type": 26113,
+            "Size": 7,
+            "Offset": 358,
+            "Text Position": 2952,
+            "Pointer Position": 1318,
+            "Original Text": "takashi",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 365,
+            "Text Position": 2959,
+            "Pointer Position": 1374,
+            "Original Text": "im11",
+            "New Text": ""
+        },
+        {
+            "Type": 6144,
+            "Size": 12,
+            "Offset": 369,
+            "Text Position": 2963,
+            "Pointer Position": 1410,
+            "Original Text": "b-takashi_a2",
+            "New Text": ""
+        },
+        {
+            "Type": 12288,
+            "Size": 12,
+            "Offset": 381,
+            "Text Position": 2975,
+            "Pointer Position": 1422,
+            "Original Text": "b-takashi_a2",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 13,
+            "Offset": 393,
+            "Text Position": 2987,
+            "Pointer Position": 1430,
+            "Original Text": "b-takashi_a26",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 6,
+            "Offset": 406,
+            "Text Position": 3000,
+            "Pointer Position": 1438,
+            "Original Text": "majime",
+            "New Text": ""
+        },
+        {
+            "Type": 12800,
+            "Size": 12,
+            "Offset": 412,
+            "Text Position": 3006,
+            "Pointer Position": 1474,
+            "Original Text": "b-takashi_a2",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 4,
+            "Offset": 424,
+            "Text Position": 3018,
+            "Pointer Position": 1542,
+            "Original Text": "崇",
+            "New Text": "Mori",
+            "MT Text": "Mori",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 33,
+            "Offset": 428,
+            "Text Position": 3022,
+            "Pointer Position": 1554,
+            "Original Text": "「みっつ、醜きこの世の闇を」",
+            "New Text": "Three, this ugly world's\ndarkness",
+            "MT Text": "Three, this ugly world's darkness",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 13312,
+            "Size": 12,
+            "Offset": 461,
+            "Text Position": 3055,
+            "Pointer Position": 1580,
+            "Original Text": "b-takashi_a2",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 473,
+            "Text Position": 3067,
+            "Pointer Position": 1638,
+            "Original Text": "bg52",
+            "New Text": ""
+        },
+        {
+            "Type": 26113,
+            "Size": 8,
+            "Offset": 477,
+            "Text Position": 3071,
+            "Pointer Position": 1678,
+            "Original Text": "mitukuni",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 485,
+            "Text Position": 3079,
+            "Pointer Position": 1734,
+            "Original Text": "im10",
+            "New Text": ""
+        },
+        {
+            "Type": 6144,
+            "Size": 13,
+            "Offset": 489,
+            "Text Position": 3083,
+            "Pointer Position": 1770,
+            "Original Text": "b-mitukuni_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 12288,
+            "Size": 13,
+            "Offset": 502,
+            "Text Position": 3096,
+            "Pointer Position": 1782,
+            "Original Text": "b-mitukuni_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 14,
+            "Offset": 515,
+            "Text Position": 3109,
+            "Pointer Position": 1790,
+            "Original Text": "b-mitukuni_a34",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 5,
+            "Offset": 529,
+            "Text Position": 3123,
+            "Pointer Position": 1798,
+            "Original Text": "ikari",
+            "New Text": ""
+        },
+        {
+            "Type": 12800,
+            "Size": 13,
+            "Offset": 534,
+            "Text Position": 3128,
+            "Pointer Position": 1834,
+            "Original Text": "b-mitukuni_a3",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 5,
+            "Offset": 547,
+            "Text Position": 3141,
+            "Pointer Position": 1902,
+            "Original Text": "光邦",
+            "New Text": "Honey",
+            "MT Text": "Honey",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 42,
+            "Offset": 552,
+            "Text Position": 3146,
+            "Pointer Position": 1914,
+            "Original Text": "「見据えて戦う正義の使者」",
+            "New Text": "Justice fighter who faces his\nfoes head-on",
+            "MT Text": "Justice fighter who faces his foes head-on",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 13312,
+            "Size": 13,
+            "Offset": 594,
+            "Text Position": 3188,
+            "Pointer Position": 1940,
+            "Original Text": "b-mitukuni_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 607,
+            "Text Position": 3201,
+            "Pointer Position": 1998,
+            "Original Text": "bg52",
+            "New Text": ""
+        },
+        {
+            "Type": 26113,
+            "Size": 6,
+            "Offset": 611,
+            "Text Position": 3205,
+            "Pointer Position": 2038,
+            "Original Text": "tamaki",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 4,
+            "Offset": 617,
+            "Text Position": 3211,
+            "Pointer Position": 2094,
+            "Original Text": "im06",
+            "New Text": ""
+        },
+        {
+            "Type": 6144,
+            "Size": 11,
+            "Offset": 621,
+            "Text Position": 3215,
+            "Pointer Position": 2130,
+            "Original Text": "b-tamaki_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 12288,
+            "Size": 11,
+            "Offset": 632,
+            "Text Position": 3226,
+            "Pointer Position": 2142,
+            "Original Text": "b-tamaki_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 12,
+            "Offset": 643,
+            "Text Position": 3237,
+            "Pointer Position": 2150,
+            "Original Text": "b-tamaki_a34",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 5,
+            "Offset": 655,
+            "Text Position": 3249,
+            "Pointer Position": 2158,
+            "Original Text": "ikari",
+            "New Text": ""
+        },
+        {
+            "Type": 12800,
+            "Size": 11,
+            "Offset": 660,
+            "Text Position": 3254,
+            "Pointer Position": 2194,
+            "Original Text": "b-tamaki_a3",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 6,
+            "Offset": 671,
+            "Text Position": 3265,
+            "Pointer Position": 2262,
+            "Original Text": "環",
+            "New Text": "Tamaki",
+            "MT Text": "Tamaki",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 31,
+            "Offset": 677,
+            "Text Position": 3271,
+            "Pointer Position": 2274,
+            "Original Text": "「我ら、桜蘭ホスト部――」",
+            "New Text": "We are the Sakuraou Host Club--",
+            "MT Text": "We are the Sakuraou Host Club--",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 13312,
+            "Size": 11,
+            "Offset": 708,
+            "Text Position": 3302,
+            "Pointer Position": 2300,
+            "Original Text": "b-tamaki_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 7,
+            "Offset": 719,
+            "Text Position": 3313,
+            "Pointer Position": 2336,
+            "Original Text": "bara_f3",
+            "New Text": ""
+        },
+        {
+            "Type": 19968,
+            "Size": 6,
+            "Offset": 726,
+            "Text Position": 3320,
+            "Pointer Position": 2376,
+            "Original Text": "ev7060",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 8,
+            "Offset": 732,
+            "Text Position": 3326,
+            "Pointer Position": 2442,
+            "Original Text": "みんな",
+            "New Text": "Everyone",
+            "MT Text": "Everyone",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 25,
+            "Offset": 740,
+            "Text Position": 3334,
+            "Pointer Position": 2454,
+            "Original Text": "「ただいま見参！！」",
+            "New Text": "I'm here to see you now!!",
+            "MT Text": "I'm here to see you now!!",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 33281,
+            "Size": 14,
+            "Offset": 765,
+            "Text Position": 3359,
+            "Pointer Position": 2470,
+            "Original Text": "ヒーローもの？",
+            "New Text": "",
+            "MT Text": "Hero stuff?",
+            "Status": "untranslated",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b",
+            "Note": "restored internal identifier"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 24,
+            "Offset": 779,
+            "Text Position": 3373,
+            "Pointer Position": 2486,
+            "Original Text": "……どうしてこんな登場を。",
+            "New Text": "...Why such an entrance?",
+            "MT Text": "...Why such an entrance?",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Speaker",
+            "Size": 6,
+            "Offset": 803,
+            "Text Position": 3397,
+            "Pointer Position": 2518,
+            "Original Text": "環",
+            "New Text": "Tamaki",
+            "MT Text": "Tamaki",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 35,
+            "Offset": 809,
+            "Text Position": 3403,
+            "Pointer Position": 2530,
+            "Original Text": "「この勝負、正式に受けて立とう！」",
+            "New Text": "I officially accept this challenge!",
+            "MT Text": "I officially accept this challenge!",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 8195,
+            "Size": 5,
+            "Offset": 844,
+            "Text Position": 3438,
+            "Pointer Position": 2580,
+            "Original Text": "sure1",
+            "New Text": ""
+        }
+    ],
+    "New Text Block Size": 849
+}

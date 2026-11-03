@@ -1,0 +1,58 @@
+{
+  "movie": "19",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 431,
+  "source_sha256": "3621adc57538aef600cbfc7313e3af11c41df976d568f53b5deceac74d4505b6",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 28,
+      "end_frame": 84,
+      "speaker": "",
+      "japanese": "僕らは常に受け入れてくれる誰かを求めて",
+      "english": "We're always looking for someone\nwho will accept us.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 125,
+      "end_frame": 186,
+      "speaker": "",
+      "japanese": "だけど、こんなひねくれた僕らを受け入れてくれる人なんて",
+      "english": "But we're so twisted,\nthere couldn't possibly be anyone...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 200,
+      "end_frame": 222,
+      "speaker": "",
+      "japanese": "いるはずないから",
+      "english": "...who would accept us.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 269,
+      "end_frame": 308,
+      "speaker": "",
+      "japanese": "ずっと二人きりの世界の中で",
+      "english": "So we stay in our world of two.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 308,
+      "end_frame": 336,
+      "speaker": "",
+      "japanese": "傷つかないで済むように",
+      "english": "To keep ourselves from getting hurt,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 347,
+      "end_frame": 385,
+      "speaker": "",
+      "japanese": "とてもとても頑丈な鍵をかけている",
+      "english": "we've locked it up tight.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "movie": "13",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 551,
+  "source_sha256": "c6c8e80a629ee02e4f3ef119136f83312fd8294cefe3a9156df127a6b256c3e3",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 0,
+      "end_frame": 28,
+      "speaker": "",
+      "japanese": "はい、分かりました",
+      "english": "Yes. Understood.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 82,
+      "end_frame": 143,
+      "speaker": "",
+      "japanese": "ハニー先輩は、虫歯が治るまで甘いものは禁止",
+      "english": "Honey-senpai is forbidden sweets\nuntil his cavity is healed.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 162,
+      "end_frame": 208,
+      "speaker": "",
+      "japanese": "なお、部全体での協力体制としてしばら",
+      "english": "And as a show of support\nfrom the whole club,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 208,
+      "end_frame": 255,
+      "speaker": "",
+      "japanese": "く、部内でのおやつは自粛とします",
+      "english": "we'll all refrain from having\nsnacks here for a while.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 520,
+      "end_frame": 533,
+      "speaker": "",
+      "japanese": "禁止だ",
+      "english": "Forbidden.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

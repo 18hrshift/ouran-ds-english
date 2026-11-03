@@ -1,0 +1,58 @@
+{
+  "movie": "14",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 412,
+  "source_sha256": "2c44b7d7b705050187597faa5cf8b8acde6e7fa0bceac318b064129075af32a1",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 41,
+      "end_frame": 73,
+      "speaker": "",
+      "japanese": "僕、虹は治ったみたい",
+      "english": "I think my cavity's all better.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 94,
+      "end_frame": 106,
+      "speaker": "",
+      "japanese": "そうか",
+      "english": "I see.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 117,
+      "end_frame": 146,
+      "speaker": "",
+      "japanese": "晴れもひいたし",
+      "english": "And the swelling's gone down.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 159,
+      "end_frame": 175,
+      "speaker": "",
+      "japanese": "そうか",
+      "english": "I see.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 208,
+      "end_frame": 220,
+      "speaker": "",
+      "japanese": "ケーキ",
+      "english": "Cake!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 377,
+      "end_frame": 404,
+      "speaker": "",
+      "japanese": "感知は逃走だな",
+      "english": "A full recovery is still\na long way off.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

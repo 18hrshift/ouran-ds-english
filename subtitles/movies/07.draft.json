@@ -1,0 +1,90 @@
+{
+  "movie": "07",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 555,
+  "source_sha256": "2e97284c4ab73e38d5556c7e3eefcca5e69756f416b2bc0d3d87641a68f1d9e7",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 0,
+      "end_frame": 61,
+      "speaker": "",
+      "japanese": "今まで本当に見抜いた子は一人もいないからね",
+      "english": "No one's ever really been able\nto tell us apart, you know.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 61,
+      "end_frame": 100,
+      "speaker": "",
+      "japanese": "なんてくだらないゲームだ",
+      "english": "What a stupid game.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 100,
+      "end_frame": 135,
+      "speaker": "",
+      "japanese": "あれ、なんか気に入らない?",
+      "english": "Huh? Something bothering you?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 154,
+      "end_frame": 214,
+      "speaker": "",
+      "japanese": "っていうか、二人の人気がいまいち理解できない",
+      "english": "I just don't really get\nwhy you two are so popular.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 214,
+      "end_frame": 256,
+      "speaker": "",
+      "japanese": "言ってくれるね、どうも春日は",
+      "english": "You don't hold back, do you?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 263,
+      "end_frame": 331,
+      "speaker": "",
+      "japanese": "バスタブにおける双子のメリットを理解していないようだね",
+      "english": "Haruhi doesn't seem to understand\nthe appeal of twins in a host club.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 331,
+      "end_frame": 376,
+      "speaker": "",
+      "japanese": "いいか、美系同士のホモという",
+      "english": "Listen. Two handsome guys\nin a gay romance",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 376,
+      "end_frame": 412,
+      "speaker": "",
+      "japanese": "だけでも十分ポイントは高い",
+      "english": "already score plenty of points.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 412,
+      "end_frame": 479,
+      "speaker": "",
+      "japanese": "そして、友情との狭間で揺れる演出も好ましいが",
+      "english": "The tension between friendship\nand romance is appealing, too.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 479,
+      "end_frame": 549,
+      "speaker": "",
+      "japanese": "僕らの場合、双子というこの上ない多分を武器にしているわけ",
+      "english": "But we have the ultimate taboo\non our side: being twins.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

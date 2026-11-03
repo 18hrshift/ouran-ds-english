@@ -1,0 +1,91 @@
+{
+  "movie": "18",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 674,
+  "source_sha256": "8c02ff0c9328d1884b8df787976bc04801e7d6d71c0ac61382729d74afdfa5c8",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 0,
+      "end_frame": 58,
+      "speaker": "",
+      "japanese": "あんたって、理事長の本災の子じゃないんだってね",
+      "english": "So, you're not the chairman's son\nby his lawful wife.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 70,
+      "end_frame": 115,
+      "speaker": "",
+      "japanese": "ごめんね、ちょっと調べちゃってさ",
+      "english": "Sorry. We did a little digging.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 115,
+      "end_frame": 160,
+      "speaker": "",
+      "japanese": "いや、結構かわいそうな追い立ちなんだね",
+      "english": "You've had a pretty sad life, huh?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 160,
+      "end_frame": 215,
+      "speaker": "",
+      "japanese": "このこと、学校の奴らに言いふらされたくないっしょ",
+      "english": "You wouldn't want us spreading\nthat around school, would you?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 215,
+      "end_frame": 270,
+      "speaker": "",
+      "japanese": "しかも、実の母親は今も行方不明",
+      "english": "And your real mother's\nstill missing, too.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 292,
+      "end_frame": 344,
+      "speaker": "",
+      "japanese": "あんたは結局、一人で寂しいだけなんだろ",
+      "english": "You're just lonely\nbecause you're all alone, right?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 344,
+      "end_frame": 392,
+      "speaker": "",
+      "japanese": "だからって、勝手に僕らを仲間にしないでくれる?",
+      "english": "But don't go deciding\nwe're your friends.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 408,
+      "end_frame": 478,
+      "speaker": "",
+      "japanese": "一人のあんたより、二人の僕らの方が、まだマシさ",
+      "english": "At least we have each other.\nThat's better than being alone.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 503,
+      "end_frame": 533,
+      "speaker": "",
+      "japanese": "行こう、ヒカル",
+      "english": "Let's go, Hikaru.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    }
+  ]
+}

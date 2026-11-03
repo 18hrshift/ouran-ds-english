@@ -9,8 +9,8 @@
 
   "characters": [
     { "jp": "ハルヒ",   "en": "Haruhi",    "full": "Haruhi Fujioka",            "confirmed": true,  "count": 2962 },
-    { "jp": "環",       "en": "Tamaki",    "full": "Tamaki Suoh",              "confirmed": true,  "count": 953 },
-    { "jp": "鏡夜",     "en": "Kyoya",     "full": "Kyoya Ootori",             "confirmed": true,  "count": 917 },
+    { "jp": "環",       "en": "Tamaki",    "full": "Tamaki Suoh",              "confirmed": true,  "count": 953, "note": "Suoh, not Suou (VIZ Media)." },
+    { "jp": "鏡夜",     "en": "Kyoya",     "full": "Kyoya Otori",              "confirmed": true,  "count": 917, "note": "Otori, not Ootori: VIZ, Chuang Yi and Funimation all romanize 鳳 as Otori." },
     { "jp": "光",       "en": "Hikaru",    "full": "Hikaru Hitachiin",         "confirmed": true,  "count": 674 },
     { "jp": "光邦",     "en": "Honey",     "full": "Mitsukuni 'Honey' Haninozuka", "confirmed": true, "count": 622, "note": "Given name is Mitsukuni; the official English release calls him 'Honey'. Switch en to 'Mitsukuni' if you prefer the literal speaker label." },
     { "jp": "馨",       "en": "Kaoru",     "full": "Kaoru Hitachiin",          "confirmed": true,  "count": 563 },

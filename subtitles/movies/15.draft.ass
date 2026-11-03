@@ -1,0 +1,39 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:01.67,Default,,0,0,0,,You're being disgraceful.
+Dialogue: 0,0:00:36.30,0:00:39.11,Default,,0,0,0,,Mori-senpai... Are you okay?
+Dialogue: 0,0:00:51.05,0:00:53.65,Default,,0,0,0,,That really hit Mori-senpai hard.
+Dialogue: 0,0:00:53.65,0:00:56.92,Default,,0,0,0,,But he had it coming.\NHe did it to himself.
+Dialogue: 0,0:00:56.92,0:00:59.33,Default,,0,0,0,,If it upsets him that much,
+Dialogue: 0,0:00:59.33,0:01:02.33,Default,,0,0,0,,he shouldn't keep doing things\Nthat make Honey-senpai hate him.
+Dialogue: 0,0:01:03.33,0:01:04.20,Default,,0,0,0,,On purpose...
+Dialogue: 0,0:01:05.67,0:01:08.13,Default,,0,0,0,,Mori-senpai, could it be...
+Dialogue: 0,0:01:08.13,0:01:11.40,Default,,0,0,0,,...you were trying to make\NHoney-senpai hate you?
+Dialogue: 0,0:01:13.27,0:01:14.54,Default,,0,0,0,,No way.
+Dialogue: 0,0:01:14.54,0:01:17.48,Default,,0,0,0,,For Mori-senpai,\Nbeing hated by Honey-senpai
+Dialogue: 0,0:01:17.48,0:01:20.35,Default,,0,0,0,,would be like the end of the world.
+Dialogue: 0,0:01:20.35,0:01:21.61,Default,,0,0,0,,Why would he do that on purpose?
+Dialogue: 0,0:01:22.88,0:01:25.69,Default,,0,0,0,,That's why. To hurt himself.
+Dialogue: 0,0:01:28.56,0:01:29.36,Default,,0,0,0,,Am I wrong?
+Dialogue: 0,0:01:32.69,0:01:34.49,Default,,0,0,0,,Because it's my fault.
+Dialogue: 0,0:01:37.30,0:01:41.50,Default,,0,0,0,,Mitsukuni got that cavity\Nbecause I was careless.
+Dialogue: 0,0:01:45.11,0:01:49.58,Default,,0,0,0,,Twice, I forgot to make him\Nbrush his teeth before his nap.
+Dialogue: 0,0:01:50.78,0:01:54.38,Default,,0,0,0,,Surely that isn't\Nyour responsibility, Mori-senpai.
+Dialogue: 0,0:01:55.38,0:01:57.78,Default,,0,0,0,,If Mitsukuni ends up\Nwith a mouthful of dentures...
+Dialogue: 0,0:01:58.25,0:02:00.19,Default,,0,0,0,,I... I...
+Dialogue: 0,0:02:01.05,0:02:03.06,Default,,0,0,0,,No! That won't happen!
+Dialogue: 0,0:02:03.06,0:02:05.06,Default,,0,0,0,,You're surprisingly pessimistic.
+Dialogue: 0,0:02:05.39,0:02:07.79,Default,,0,0,0,,Unless Mitsukuni\Nthrows me across the room...
+Dialogue: 0,0:02:08.40,0:02:09.73,Default,,0,0,0,,...I can't forgive myself.

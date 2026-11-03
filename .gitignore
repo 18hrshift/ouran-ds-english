@@ -1,0 +1,14 @@
+art_work/
+Game Files/
+build/
+work/
+.venv/
+__pycache__/
+*.pyc
+*.nds
+*.srl
+*.sav
+*.dsv
+*.state
+*.NCGR
+*.NFTR

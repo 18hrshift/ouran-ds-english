@@ -8,6 +8,15 @@ Most scripts assume they are run from the project root:
 cd /media/joe/m.2/amanda
 ```
 
+## Current candidate and regression checks
+
+- `build_candidate.py`: stage both script sets, build the slim-font candidate, independently verify scripts/header, and create a hash-recorded patch.
+- `apply_verified_patch.py`: reject a mismatched input/patch and verify output before writing it.
+- `build_review_packet.py`: regenerate current main and event reviewer files in the candidate folder.
+- `.venv/bin/python -m unittest discover -s tests -v`: regression suite.
+
+The review editor treats a saved empty field as intentionally blank; nonempty edits clear an existing `_force_empty` marker. Atomic writes and locks coordinate editor requests. Avoid editing the same source simultaneously through unrelated CLI tools.
+
 ## Reviewer Packet
 
 ### `make_reviewer_packet.py`
@@ -88,6 +97,15 @@ Common flow:
 
 Automates the repeatable parts of the group retranslation workflow: draft, local machine translation, merge, QA, and rebuild helpers. This is a maintainer convenience tool, not a reviewer tool.
 
+Use `--legacy-splits-only` with `draft`, `auto`, or `batch` to force a fresh
+whole-sentence translation only for multi-pointer Dialog groups that do not
+already have grouped-retranslation provenance. The todo JSONL retains `cur`
+beside the joined `jp` for old-versus-new comparison.
+
+```bash
+.venv/bin/python tools/retranslate_next.py auto FILE.json --legacy-splits-only
+```
+
 ### `ai_review.py`
 
 Exports compact JSONL records for an external AI or another review pass, then merges corrected English back into a JSON file. It does not call any AI service by itself.
@@ -104,7 +122,7 @@ Then open `http://127.0.0.1:5000`.
 
 ### `translate.py`
 
-Original offline first-pass translation tool using Argos JA-to-EN. This is mostly historical now; the current script set is already translated and reviewed further.
+Offline first-pass translation tool using the local Sugoi-14B model (served via Ollama, `--backend sugoi-api`). The current script set is already translated and reviewed further; this is mainly used now for newly-extracted files that haven't gone through the pass yet.
 
 ### `translation_progress.py`
 

@@ -1,0 +1,30 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.07,0:00:04.00,Default,,0,0,0,,Kiss, kiss, fall in love!
+Dialogue: 0,0:00:09.01,0:00:15.28,Default,,0,0,0,,Before I know it,\Nyou're always by my side.
+Dialogue: 0,0:00:15.28,0:00:18.02,Default,,0,0,0,,Do I hate you? Do I love you?
+Dialogue: 0,0:00:18.02,0:00:20.89,Default,,0,0,0,,Is it all in my head?
+Dialogue: 0,0:00:20.89,0:00:26.89,Default,,0,0,0,,If I could see\Nmy own feelings clearly,
+Dialogue: 0,0:00:26.89,0:00:32.37,Default,,0,0,0,,I wouldn't care\Nif you're a lady or a host.
+Dialogue: 0,0:00:32.90,0:00:37.24,Default,,0,0,0,,We all have different reasons...
+Dialogue: 0,0:00:37.24,0:00:41.78,Default,,0,0,0,,...for falling in love, but...
+Dialogue: 0,0:00:42.11,0:00:44.11,Default,,0,0,0,,Maybe you're my love.
+Dialogue: 0,0:00:44.11,0:00:49.72,Default,,0,0,0,,I want to see you now,\Nmy gentle love.
+Dialogue: 0,0:00:49.72,0:00:53.99,Default,,0,0,0,,Sakura kiss!\NWhen my heart starts fluttering,
+Dialogue: 0,0:00:53.99,0:00:55.99,Default,,0,0,0,,let's fall in love!
+Dialogue: 0,0:00:55.99,0:01:01.53,Default,,0,0,0,,This moment matters\Nmore than the future.
+Dialogue: 0,0:01:01.59,0:01:05.20,Default,,0,0,0,,Love blossoms in the spring...
+Dialogue: 0,0:01:05.20,0:01:10.47,Default,,0,0,0,,...a maiden's grace in bloom.
+Dialogue: 0,0:01:13.61,0:01:16.01,Default,,0,0,0,,Maybe you're my love.

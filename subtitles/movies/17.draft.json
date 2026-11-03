@@ -1,0 +1,162 @@
+{
+  "movie": "17",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 1449,
+  "source_sha256": "610fcb2d2b631dbac4d17c2695e5127739c62ac1d8d218538ebafe8c08eb8ed5",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 11,
+      "end_frame": 53,
+      "speaker": "",
+      "japanese": "こんにちは、ハニノスカさんはい。",
+      "english": "Hello, Haninozuka-senpai.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 85,
+      "end_frame": 138,
+      "speaker": "",
+      "japanese": "突然ですが、僕と一緒に武を立ち上げてみませんか?",
+      "english": "This is sudden, but would you\nlike to start a club with me?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 166,
+      "end_frame": 217,
+      "speaker": "",
+      "japanese": "スオ君、だよね。中東部",
+      "english": "You're Suoh, right?\nFrom the middle school division?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 217,
+      "end_frame": 255,
+      "speaker": "",
+      "japanese": "の、武って何の?",
+      "english": "What sort of club?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 277,
+      "end_frame": 321,
+      "speaker": "",
+      "japanese": "よくぞ聞いてくれました、ハニノスカ先輩!",
+      "english": "I'm so glad you asked,\nHaninozuka-senpai!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 346,
+      "end_frame": 419,
+      "speaker": "",
+      "japanese": "あなたはご自分のその用紙を、もっと有効に活かしたいとは思いませんか?",
+      "english": "Wouldn't you like to make\nbetter use of your appearance?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 431,
+      "end_frame": 514,
+      "speaker": "",
+      "japanese": "暇を持て余す乙女たちを、その愛らしさで慰めて差し上げたいとは思いませんか?",
+      "english": "To use your charm to comfort\nyoung ladies with time to spare?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 523,
+      "end_frame": 589,
+      "speaker": "",
+      "japanese": "かわいらしい小者たちや、甘ーいケーキに",
+      "english": "To surround yourself\nwith cute things and sweet cakes,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 589,
+      "end_frame": 650,
+      "speaker": "",
+      "japanese": "囲まれて、僕らと楽しく過ごしてはみませんか?",
+      "english": "and enjoy spending time with us?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 697,
+      "end_frame": 740,
+      "speaker": "",
+      "japanese": "じゃない、お、俺はケーキなど好きではない。",
+      "english": "N-no! I don't like cake!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 754,
+      "end_frame": 785,
+      "speaker": "",
+      "japanese": "かわいいものにも興味なんて。",
+      "english": "And I have no interest\nin cute things...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 808,
+      "end_frame": 863,
+      "speaker": "",
+      "japanese": "ぜ、全然、かわいいものなんて。",
+      "english": "N-none at all! Cute things...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 899,
+      "end_frame": 958,
+      "speaker": "",
+      "japanese": "俺は、武道には詳しくないですが、",
+      "english": "I don't know much\nabout martial arts, but...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 958,
+      "end_frame": 1025,
+      "speaker": "",
+      "japanese": "強さとは、真の強さとは、一体何なのですか?",
+      "english": "...what is strength?\nWhat does true strength mean?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1049,
+      "end_frame": 1137,
+      "speaker": "",
+      "japanese": "失礼ですが、本当の自分を隠し、見栄を張ることは、俺には逃げに思えます。",
+      "english": "Hiding yourself behind a proud front\nseems like running away to me.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1149,
+      "end_frame": 1220,
+      "speaker": "",
+      "japanese": "本当に自分が好きなものを知り、それを認めること、",
+      "english": "Knowing what you truly love\nand accepting it...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1220,
+      "end_frame": 1277,
+      "speaker": "",
+      "japanese": "楽しもうとする前向きな力、それこそ",
+      "english": "...having the will\nto enjoy those things...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1277,
+      "end_frame": 1320,
+      "speaker": "",
+      "japanese": "が、本当の強さではないんですか?",
+      "english": "...isn't that true strength?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1350,
+      "end_frame": 1405,
+      "speaker": "",
+      "japanese": "またお伺いします。ゆっくり考えてみてください。",
+      "english": "I'll visit again.\nTake your time and think it over.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

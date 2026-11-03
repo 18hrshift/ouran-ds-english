@@ -1,0 +1,172 @@
+{
+  "movie": "04",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 897,
+  "source_sha256": "75757a606e57c43ab4023a0e44678ee3a173f1550b049f9d2c818066b31dd652",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 1,
+      "end_frame": 52,
+      "speaker": "",
+      "japanese": "ハルヒー、今学期の選択強化決めたか?",
+      "english": "Haruhi, picked your electives\nfor this term yet?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 58,
+      "end_frame": 78,
+      "speaker": "",
+      "japanese": "フランス語会話なんてどう?",
+      "english": "How about French conversation?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 87,
+      "end_frame": 108,
+      "speaker": "",
+      "japanese": "うーん、そうだな",
+      "english": "Hmm, let me think.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 108,
+      "end_frame": 142,
+      "speaker": "",
+      "japanese": "どうせなら一緒の取ろうぜ",
+      "english": "We might as well\ntake the same ones.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 142,
+      "end_frame": 200,
+      "speaker": "",
+      "japanese": "だってほら、俺たち同じクラスだし",
+      "english": "After all, we're\nin the same class.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 253,
+      "end_frame": 278,
+      "speaker": "",
+      "japanese": "なあ、母さんや",
+      "english": "Say, Mother dear...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 295,
+      "end_frame": 327,
+      "speaker": "",
+      "japanese": "何かな、父さんや",
+      "english": "What is it, Father dear?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 333,
+      "end_frame": 387,
+      "speaker": "",
+      "japanese": "これはあくまでも",
+      "english": "This is purely hypothetical...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 392,
+      "end_frame": 431,
+      "speaker": "",
+      "japanese": "部活の時だけ一緒にいる俺より",
+      "english": "I only see Haruhi\nduring club activities.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 431,
+      "end_frame": 499,
+      "speaker": "",
+      "japanese": "同じクラスにいるヒカルとカオルの方がハルヒと過ごす時間が長くて",
+      "english": "Hikaru and Kaoru share her class,\nso they spend more time with her.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 499,
+      "end_frame": 558,
+      "speaker": "",
+      "japanese": "しかも、より仲良くなるチャンスが多いなんてことは",
+      "english": "Surely that doesn't mean they have\nmore chances to get close to her...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 558,
+      "end_frame": 593,
+      "speaker": "",
+      "japanese": "なんだ、今頃気づいたのか",
+      "english": "You only just realized that?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 616,
+      "end_frame": 678,
+      "speaker": "",
+      "japanese": "1日のうち在庫中の約9時間をあの3人は",
+      "english": "Those three spend about\nnine hours a day together",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 678,
+      "end_frame": 707,
+      "speaker": "",
+      "japanese": "共にしているが",
+      "english": "while they're at school.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 707,
+      "end_frame": 765,
+      "speaker": "",
+      "japanese": "お前とハルヒの接触はたかが部活の1、2時間",
+      "english": "You only see Haruhi\nfor an hour or two at the club.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 765,
+      "end_frame": 825,
+      "speaker": "",
+      "japanese": "言い換えればお前がハルヒの人生に関われるのは",
+      "english": "In other words, your part\nin Haruhi's life amounts to...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 825,
+      "end_frame": 854,
+      "speaker": "",
+      "japanese": "たったの3%ポッチという",
+      "english": "...a mere three percent.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 854,
+      "end_frame": 890,
+      "speaker": "",
+      "japanese": "ああ、聞きたくない、聞きたくなーい",
+      "english": "I don't want to hear it!\nI don't want to hear it!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "movie": "02",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 1075,
+  "source_sha256": "21d1a70fbaea397e00a91af89c476b95acd49046b88b5e70dfee175dff2760c0",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 170,
+      "end_frame": 240,
+      "speaker": "",
+      "japanese": "ああああああ 校内オークションの目玉予定だったルネの花瓶が",
+      "english": "The René vase!\nOur school auction's main attraction!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 240,
+      "end_frame": 278,
+      "speaker": "",
+      "japanese": "困ったねーこれ800万",
+      "english": "Well, this is a problem.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 278,
+      "end_frame": 326,
+      "speaker": "",
+      "japanese": "円からふっかけようと思ってたんだよねー",
+      "english": "We were going to start the bidding\nat eight million yen.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 357,
+      "end_frame": 400,
+      "speaker": "",
+      "japanese": "何千円だっけ800万円って何千円",
+      "english": "How many thousand yen\nis eight million yen again?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 400,
+      "end_frame": 423,
+      "speaker": "",
+      "japanese": " えっと",
+      "english": "Um... I can pay you back...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 430,
+      "end_frame": 488,
+      "speaker": "",
+      "japanese": "あの弁償 できんの指定の",
+      "english": "Can you? You can't even afford\nthe school uniform.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 488,
+      "end_frame": 558,
+      "speaker": "",
+      "japanese": "制服も変えない人がだいたい何なのそのダサい格好",
+      "english": "And what's with\nthat awful outfit, anyway?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 575,
+      "end_frame": 596,
+      "speaker": "",
+      "japanese": "どうするたま",
+      "english": "What do we do, Tamaki?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 596,
+      "end_frame": 669,
+      "speaker": "",
+      "japanese": "き こういうこと技をご存知かな藤岡くん",
+      "english": "Do you know this saying,\nFujioka?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 669,
+      "end_frame": 713,
+      "speaker": "",
+      "japanese": "号に行っては号に従い",
+      "english": "When in Rome,\ndo as the Romans do.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 713,
+      "end_frame": 772,
+      "speaker": "",
+      "japanese": " 金がなければ体で払え",
+      "english": "If you have no money,\nyou'll pay with your body.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 772,
+      "end_frame": 829,
+      "speaker": "",
+      "japanese": "今日から君は ホスト部の犬だ",
+      "english": "Starting today, you're\nthe Host Club's dog!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 893,
+      "end_frame": 929,
+      "speaker": "",
+      "japanese": "お母さん 自分",
+      "english": "Mom...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 929,
+      "end_frame": 998,
+      "speaker": "",
+      "japanese": "はホスト部とか言うわけのわからん連中に捕まってしまいました",
+      "english": "I've been captured by some weirdos\nwho call themselves the Host Club.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    }
+  ]
+}

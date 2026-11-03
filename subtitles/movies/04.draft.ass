@@ -1,0 +1,32 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.07,0:00:03.47,Default,,0,0,0,,Haruhi, picked your electives\Nfor this term yet?
+Dialogue: 0,0:00:03.87,0:00:05.21,Default,,0,0,0,,How about French conversation?
+Dialogue: 0,0:00:05.81,0:00:07.21,Default,,0,0,0,,Hmm, let me think.
+Dialogue: 0,0:00:07.21,0:00:09.48,Default,,0,0,0,,We might as well\Ntake the same ones.
+Dialogue: 0,0:00:09.48,0:00:13.35,Default,,0,0,0,,After all, we're\Nin the same class.
+Dialogue: 0,0:00:16.88,0:00:18.55,Default,,0,0,0,,Say, Mother dear...
+Dialogue: 0,0:00:19.69,0:00:21.82,Default,,0,0,0,,What is it, Father dear?
+Dialogue: 0,0:00:22.22,0:00:25.83,Default,,0,0,0,,This is purely hypothetical...
+Dialogue: 0,0:00:26.16,0:00:28.76,Default,,0,0,0,,I only see Haruhi\Nduring club activities.
+Dialogue: 0,0:00:28.76,0:00:33.30,Default,,0,0,0,,Hikaru and Kaoru share her class,\Nso they spend more time with her.
+Dialogue: 0,0:00:33.30,0:00:37.24,Default,,0,0,0,,Surely that doesn't mean they have\Nmore chances to get close to her...
+Dialogue: 0,0:00:37.24,0:00:39.57,Default,,0,0,0,,You only just realized that?
+Dialogue: 0,0:00:41.11,0:00:45.25,Default,,0,0,0,,Those three spend about\Nnine hours a day together
+Dialogue: 0,0:00:45.25,0:00:47.18,Default,,0,0,0,,while they're at school.
+Dialogue: 0,0:00:47.18,0:00:51.05,Default,,0,0,0,,You only see Haruhi\Nfor an hour or two at the club.
+Dialogue: 0,0:00:51.05,0:00:55.06,Default,,0,0,0,,In other words, your part\Nin Haruhi's life amounts to...
+Dialogue: 0,0:00:55.06,0:00:56.99,Default,,0,0,0,,...a mere three percent.
+Dialogue: 0,0:00:56.99,0:00:59.39,Default,,0,0,0,,I don't want to hear it!\NI don't want to hear it!

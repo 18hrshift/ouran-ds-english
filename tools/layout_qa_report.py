@@ -11,6 +11,9 @@ from glob import glob
 
 ENCODING = "shiftjis"
 FORMAT_CODE = re.compile(r"#[A-Za-z]+\[[^\]]+\]")
+NAME_RISK = re.compile(r"\b(Kane|Kaname|Hikari|Nekuzawa|predecessor|Mirror Night|Kan-senpai|Kazuya|Morino-senpai|Suzumi|Goudetsuchi|Gokurakuji)\b")
+MODEL_EXPLANATION = re.compile(r"please provide|without context|as an ai|here is (?:the|my) translation", re.I)
+
 SCALE_CODE = re.compile(r"#Scale\[([0-9.]+)\]")
 ENDERS = set("。！？」…?!♪☆★〜~』】")
 
@@ -18,7 +21,7 @@ ENDERS = set("。！？」…?!♪☆★〜~』】")
 # space advances by spacing only; ',' '.' add 4px pause; '~' is a fixed 12px
 # blank. Measured letter_spacing = 2; stock textbox budget = 32 chars * 7px.
 PIXEL_SPACING = 2
-PIXEL_BUDGET = 224
+PIXEL_BUDGET = 193   # calibrated in-game 2026-10-05: a line holds 193-199 px (see fix_dialog_width.py)
 
 _PIXEL_WIDTHS = None  # char -> glyph_w, loaded from an NFTR via --font
 
@@ -100,7 +103,9 @@ def limits(kind):
         return 32, 2
     if kind == "centered/title-card":
         return 32, 2
-    return 32, 3
+    # Four lines fit inside the original-font box. Reconfirmed in melonDS
+    # on 2026-10-29; see audit/2026-10-29-release/four-line-example-top-screen.png.
+    return 32, 4
 
 
 def risk_reasons(pointer):
@@ -119,11 +124,11 @@ def risk_reasons(pointer):
         reasons.append(f"too-many-lines:{len(lines)}>{max_lines}")
     if visible_lengths and max(visible_lengths) > width:
         reasons.append(f"line-too-long:{max(visible_lengths)}>{width}")
-    if "It looks like" in text or "please provide" in text.lower() or "without context" in text.lower():
+    if MODEL_EXPLANATION.search(text):
         reasons.append("model-explanation")
     if "　" in text:
         reasons.append("fullwidth-space")
-    if re.search(r"\b(Kane|Kaname|Hikari|Nekuzawa|predecessor)\b", text):
+    if NAME_RISK.search(text):
         reasons.append("name/term-risk")
     return kind, width, max_lines, visible_lengths, reasons
 
@@ -178,14 +183,14 @@ def group_risk_row(name, pointers, ids):
     for left_idx, right_idx in zip(ids, ids[1:]):
         left = pointers[left_idx].get("New Text") or ""
         right = pointers[right_idx].get("New Text") or ""
-        if left and right and re.search(r"[A-Za-z]$", left) and re.search(r"^[A-Z]", right):
+        if left and right and re.search(r"[A-Za-z]$", left) and re.search(r"^[A-Za-z]", right):
             reasons.append("possible-missing-space")
             break
-    if "It looks like" in text or "please provide" in text.lower() or "without context" in text.lower():
+    if MODEL_EXPLANATION.search(text):
         reasons.append("model-explanation")
     if "　" in text:
         reasons.append("fullwidth-space")
-    if re.search(r"\b(Kane|Kaname|Hikari|Nekuzawa|predecessor)\b", text):
+    if NAME_RISK.search(text):
         reasons.append("name/term-risk")
     if not reasons:
         return None

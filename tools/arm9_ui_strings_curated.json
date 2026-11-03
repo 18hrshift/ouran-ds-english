@@ -1,0 +1,110 @@
+[
+  {
+    "offset": "0xf4a1c",
+    "jp": "データを書けませんでした。\n電源を切って、カードを\n差し込み直して下さい。",
+    "sugoi": "Error Save Card",
+    "en": "Could not write data.\nTurn the power off,\nthen reinsert the card.",
+    "note": "System error text; likely needs a variable-length ARM9 patch strategy, not a fixed-slot overwrite."
+  },
+  {
+    "offset": "0xf4a68",
+    "jp": "データ破損状態です\nこのデータを\n初期化しますか？",
+    "sugoi": "Reset Data?",
+    "en": "Data is corrupted.\nInitialize this data?",
+    "note": "System error text; likely needs a variable-length ARM9 patch strategy, not a fixed-slot overwrite."
+  },
+  {
+    "offset": "0xf4a9c",
+    "jp": "データを読めませんでした。\n電源をきって、カードを\n差し込みなおして下さい。",
+    "sugoi": "Error",
+    "en": "Could not read data.\nTurn the power off,\nthen reinsert the card.",
+    "note": "System error text; likely needs a variable-length ARM9 patch strategy, not a fixed-slot overwrite."
+  },
+  {
+    "offset": "0xf4bb8",
+    "jp": "話す",
+    "sugoi": "Talk",
+    "en": "Talk"
+  },
+  {
+    "offset": "0xf4bc0",
+    "jp": "触れる",
+    "sugoi": "Touch",
+    "en": "Touch"
+  },
+  {
+    "offset": "0xf4bc8",
+    "jp": "食",
+    "sugoi": "Eat",
+    "en": "Eat",
+    "note": "Slot-safe fallback: this fixed ARM9 slot is 4 bytes including null, so Food does not fit without string relocation."
+  },
+  {
+    "offset": "0xf4bcc",
+    "jp": "健康",
+    "sugoi": "Status",
+    "en": "Health"
+  },
+  {
+    "offset": "0xf4bd4",
+    "jp": "飲み物",
+    "sugoi": "Drink",
+    "en": "Drink"
+  },
+  {
+    "offset": "0xf4bdc",
+    "jp": "食べ物",
+    "sugoi": "Food",
+    "en": "Food"
+  },
+  {
+    "offset": "0xf4be4",
+    "jp": "聞く",
+    "sugoi": "Listen",
+    "en": "Listen"
+  },
+  {
+    "offset": "0xf4bec",
+    "jp": "見つめる",
+    "sugoi": "Stare",
+    "en": "Gaze"
+  },
+  {
+    "offset": "0xf4bf8",
+    "jp": "勉強",
+    "sugoi": "Study",
+    "en": "Study"
+  },
+  {
+    "offset": "0xf4c00",
+    "jp": "雑学",
+    "sugoi": "Trivia",
+    "en": "Trivia"
+  },
+  {
+    "offset": "0xf4c08",
+    "jp": "運動",
+    "sugoi": "Exercise",
+    "en": "Sports"
+  },
+  {
+    "offset": "0xf4c10",
+    "jp": "娯楽",
+    "sugoi": "Entertainment",
+    "en": "Fun"
+  },
+  {
+    "offset": "0xf4c60",
+    "jp": "縦か横にスライドしてください",
+    "sugoi": "Slide",
+    "en": "Slide up/down or left/right",
+    "note": "Slot-safe wording: the ARM9 slot is 32 bytes including null."
+  },
+  {
+    "offset": "0xf6904",
+    "jp": "行動選択結果",
+    "sugoi": "Result",
+    "en": "Action Result",
+    "note": "Probably internal/debug label unless seen on-screen."
+  }
+]

@@ -1,0 +1,192 @@
+{
+    "Code Address": 120,
+    "Text Address": 594,
+    "Original Text Block Size": 169,
+    "pointers": [
+        {
+            "Type": 19968,
+            "Size": 6,
+            "Offset": 0,
+            "Text Position": 594,
+            "Pointer Position": 208,
+            "Original Text": "ev4200",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 5,
+            "Offset": 6,
+            "Text Position": 600,
+            "Pointer Position": 264,
+            "Original Text": "馨",
+            "New Text": "Kaoru",
+            "MT Text": "Kaoru",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 44,
+            "Offset": 11,
+            "Text Position": 605,
+            "Pointer Position": 276,
+            "Original Text": "「……光の……光のバカー！　光なんて大嫌いだー！！！」",
+            "New Text": "...Hikaru... You idiot! I hate\nyou, Hikaru!!",
+            "MT Text": "「...Light's... Light's bastard! I hate light so much!!!」",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 12544,
+            "Size": 8,
+            "Offset": 55,
+            "Text Position": 649,
+            "Pointer Position": 292,
+            "Original Text": "hikaru_a",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 9,
+            "Offset": 63,
+            "Text Position": 657,
+            "Pointer Position": 300,
+            "Original Text": "hikaru_a3",
+            "New Text": ""
+        },
+        {
+            "Type": 0,
+            "Size": 5,
+            "Offset": 72,
+            "Text Position": 666,
+            "Pointer Position": 308,
+            "Original Text": "awate",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 7,
+            "Offset": 77,
+            "Text Position": 671,
+            "Pointer Position": 366,
+            "Original Text": "お客様Ａ",
+            "New Text": "Guest A",
+            "MT Text": "Guest A",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 4,
+            "Offset": 84,
+            "Text Position": 678,
+            "Pointer Position": 378,
+            "Original Text": "「！！？」",
+            "New Text": "!!??",
+            "MT Text": "!!??",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Speaker",
+            "Size": 10,
+            "Offset": 88,
+            "Text Position": 682,
+            "Pointer Position": 410,
+            "Original Text": "お客様Ｂ",
+            "New Text": "Customer B",
+            "MT Text": "Customer B",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 3,
+            "Offset": 98,
+            "Text Position": 692,
+            "Pointer Position": 422,
+            "Original Text": "「！？」",
+            "New Text": "!!?",
+            "MT Text": "!!?",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Speaker",
+            "Size": 10,
+            "Offset": 101,
+            "Text Position": 695,
+            "Pointer Position": 454,
+            "Original Text": "お客様Ｃ",
+            "New Text": "Customer C",
+            "MT Text": "Customer C",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 4,
+            "Offset": 111,
+            "Text Position": 705,
+            "Pointer Position": 466,
+            "Original Text": "「！！？」",
+            "New Text": "!!??",
+            "MT Text": "!!??",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 13312,
+            "Size": 8,
+            "Offset": 115,
+            "Text Position": 709,
+            "Pointer Position": 482,
+            "Original Text": "hikaru_a",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 6,
+            "Offset": 123,
+            "Text Position": 717,
+            "Pointer Position": 528,
+            "Original Text": "ハルヒ",
+            "New Text": "Haruhi",
+            "MT Text": "Haruhi",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 11,
+            "Offset": 129,
+            "Text Position": 723,
+            "Pointer Position": 540,
+            "Original Text": "「あ、馨！！」",
+            "New Text": "Ah, Kaoru!!",
+            "MT Text": "「Ah, Kaoru!!」",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 8195,
+            "Size": 5,
+            "Offset": 140,
+            "Text Position": 734,
+            "Pointer Position": 580,
+            "Original Text": "sure1",
+            "New Text": ""
+        }
+    ],
+    "New Text Block Size": 145
+}

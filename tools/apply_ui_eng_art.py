@@ -108,6 +108,7 @@ def apply_cell(
     cell_idx: int,
     edited_path: Path,
     asset_label: str,
+    fit_transparent_margins: bool = False,
 ) -> list[Issue]:
     issues: list[Issue] = []
     char_off, char_size = ncgr_payload(ncgr_data)
@@ -124,8 +125,31 @@ def apply_cell(
 
     edited = Image.open(edited_path).convert("RGBA")
     if edited.size != size:
+        if fit_transparent_margins and edited.width >= size[0] and edited.height >= size[1]:
+            left = (edited.width - size[0]) // 2
+            top = (edited.height - size[1]) // 2
+            crop_box = (left, top, left + size[0], top + size[1])
+            alpha_box = edited.getchannel("A").getbbox()
+            if alpha_box is None or (
+                alpha_box[0] >= crop_box[0]
+                and alpha_box[1] >= crop_box[1]
+                and alpha_box[2] <= crop_box[2]
+                and alpha_box[3] <= crop_box[3]
+            ):
+                original_size = edited.size
+                edited = edited.crop(crop_box)
+                issues.append(
+                    Issue(
+                        "warning",
+                        asset_label,
+                        f"cell{cell_idx:02d}",
+                        f"cropped transparent margins from {original_size} to {size}",
+                    )
+                )
         issues.append(Issue("error", asset_label, f"cell{cell_idx:02d}", f"PNG size {edited.size} does not match cell size {size}"))
-        return issues
+        if edited.size != size:
+            return issues
+        issues.pop()
 
     palette = nitro_render.read_nclr(nclr_path)
     px = edited.load()
@@ -178,6 +202,11 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--patched-root", default="release/community_source_20260702_v3/art_work/ui_translated/ui")
     parser.add_argument("--report", default="release/community_source_20260702_v3/art_work/ui_translated/ui/apply_eng_art_report.csv")
     parser.add_argument("--copy-to-build", action="store_true")
+    parser.add_argument(
+        "--fit-transparent-margins",
+        action="store_true",
+        help="center-crop oversized PNG canvases only when all visible pixels fit",
+    )
     args = parser.parse_args(argv)
 
     ui_root = Path(args.ui_art_root)
@@ -185,6 +214,7 @@ def main(argv: list[str] | None = None) -> int:
     patched_root = Path(args.patched_root)
     issues: list[Issue] = []
     patched_assets: list[tuple[Path, Path]] = []
+    patched_cells = 0
 
     for done_dir in collect_done_dirs(ui_root):
         rel_parent, asset = done_dir_to_asset(done_dir, ui_root)
@@ -202,7 +232,18 @@ def main(argv: list[str] | None = None) -> int:
             if not match:
                 continue
             cell_idx = int(match.group(1))
-            issues.extend(apply_cell(ncgr_data, nclr, bank, cell_idx, png, asset_label))
+            patched_cells += 1
+            issues.extend(
+                apply_cell(
+                    ncgr_data,
+                    nclr,
+                    bank,
+                    cell_idx,
+                    png,
+                    asset_label,
+                    fit_transparent_margins=args.fit_transparent_margins,
+                )
+            )
         out_ncgr = patched_root / rel_parent / f"{asset}.NCGR"
         out_ncgr.parent.mkdir(parents=True, exist_ok=True)
         out_ncgr.write_bytes(ncgr_data)
@@ -219,6 +260,7 @@ def main(argv: list[str] | None = None) -> int:
             writer.writerow([issue.severity, issue.asset, issue.cell, issue.message])
 
     print(f"patched_assets={len(patched_assets)}")
+    print(f"patched_cells={patched_cells}")
     print(f"issues={len(issues)}")
     print(f"report={report}")
     if issues:

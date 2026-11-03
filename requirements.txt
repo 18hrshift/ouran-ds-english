@@ -1,3 +1,6 @@
-argostranslate>=1.11
 flask>=3.0
 huggingface-hub>=0.20.0
+
+# Artwork and candidate patch builds
+Pillow>=10.0
+bsdiff4>=1.2.4

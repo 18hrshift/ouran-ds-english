@@ -1,0 +1,138 @@
+{
+  "movie": "01",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 1154,
+  "source_sha256": "296fdf99a095a0ee9f8543d3f027a3f2228cdf26b0c8b316e90f139ca2f3f90f",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 31,
+      "end_frame": 60,
+      "speaker": "",
+      "japanese": "スキス フォーリン・ローズ",
+      "english": "Kiss, kiss, fall in love!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 135,
+      "end_frame": 229,
+      "speaker": "",
+      "japanese": "気づけば いつでも そばにいるけれど",
+      "english": "Before I know it,\nyou're always by my side.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 229,
+      "end_frame": 270,
+      "speaker": "",
+      "japanese": "本当は 嫌い好",
+      "english": "Do I hate you? Do I love you?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 270,
+      "end_frame": 313,
+      "speaker": "",
+      "japanese": "き 妄想なの",
+      "english": "Is it all in my head?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 313,
+      "end_frame": 403,
+      "speaker": "",
+      "japanese": "自分の気持ちが プリアに見えたら",
+      "english": "If I could see\nmy own feelings clearly,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 403,
+      "end_frame": 485,
+      "speaker": "",
+      "japanese": "レディーでも ポストでも 構わないよ",
+      "english": "I wouldn't care\nif you're a lady or a host.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 493,
+      "end_frame": 558,
+      "speaker": "",
+      "japanese": "好きになってくる理由は",
+      "english": "We all have different reasons...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 558,
+      "end_frame": 626,
+      "speaker": "",
+      "japanese": "みんな違うよねけど",
+      "english": "...for falling in love, but...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 631,
+      "end_frame": 661,
+      "speaker": "",
+      "japanese": "Maybe you're a love",
+      "english": "Maybe you're my love.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 661,
+      "end_frame": 745,
+      "speaker": "",
+      "japanese": "会いたい今 優しい君に",
+      "english": "I want to see you now,\nmy gentle love.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 745,
+      "end_frame": 809,
+      "speaker": "",
+      "japanese": "Sakura kiss トキメイたら",
+      "english": "Sakura kiss!\nWhen my heart starts fluttering,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 809,
+      "end_frame": 839,
+      "speaker": "",
+      "japanese": "戸惑いしよう",
+      "english": "let's fall in love!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 839,
+      "end_frame": 922,
+      "speaker": "",
+      "japanese": " 未来よりも 今が感じる",
+      "english": "This moment matters\nmore than the future.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 923,
+      "end_frame": 977,
+      "speaker": "",
+      "japanese": "うるわしい春の恋",
+      "english": "Love blossoms in the spring...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 977,
+      "end_frame": 1056,
+      "speaker": "",
+      "japanese": "は あなたを求めの魅力",
+      "english": "...a maiden's grace in bloom.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1103,
+      "end_frame": 1139,
+      "speaker": "",
+      "japanese": " Hey! Maybe you're my love",
+      "english": "Maybe you're my love.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

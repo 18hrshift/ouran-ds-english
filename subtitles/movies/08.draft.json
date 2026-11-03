@@ -1,0 +1,146 @@
+{
+  "movie": "08",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 788,
+  "source_sha256": "6a79e4611cc0da67b7e71cec0420371af63c7ee19cc954538a254057398c5c95",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 0,
+      "end_frame": 57,
+      "speaker": "",
+      "japanese": "今度の休みさ、お前んち遊びに行ってもいい?",
+      "english": "Can we come over to your place\non our next day off?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 68,
+      "end_frame": 96,
+      "speaker": "",
+      "japanese": "ん?なんでまた?",
+      "english": "Huh? Why all of a sudden?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 105,
+      "end_frame": 127,
+      "speaker": "",
+      "japanese": "すごく興味あるんだけど",
+      "english": "We're really curious.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 127,
+      "end_frame": 141,
+      "speaker": "",
+      "japanese": "ダメ",
+      "english": "No.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 141,
+      "end_frame": 156,
+      "speaker": "",
+      "japanese": "どうしても?",
+      "english": "Not even if we insist?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 161,
+      "end_frame": 191,
+      "speaker": "",
+      "japanese": "ダメ、どうせ馬鹿にするから",
+      "english": "No. You'd just make fun of it.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 191,
+      "end_frame": 213,
+      "speaker": "",
+      "japanese": "どんなに頼んでも?",
+      "english": "No matter how much we beg?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 221,
+      "end_frame": 228,
+      "speaker": "",
+      "japanese": "ダメ",
+      "english": "No.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 228,
+      "end_frame": 270,
+      "speaker": "",
+      "japanese": "それは俺も、金金春日のご家族",
+      "english": "I was thinking that I, too,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 270,
+      "end_frame": 308,
+      "speaker": "",
+      "japanese": "にはご挨拶すねばと思っていたの",
+      "english": "should pay my respects\nto Haruhi's family soon.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 308,
+      "end_frame": 328,
+      "speaker": "",
+      "japanese": "だ絶対ダメ",
+      "english": "Absolutely not.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 328,
+      "end_frame": 387,
+      "speaker": "",
+      "japanese": "じゃあこうしようよ、どっちがヒカルくんでしょうかゲーム",
+      "english": "Then let's play\n\"Which One Is Hikaru?\"",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 387,
+      "end_frame": 442,
+      "speaker": "",
+      "japanese": "で当てられなかったら罰として家に遊びに行く",
+      "english": "If you get it wrong, your penalty\nis letting us come over.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 518,
+      "end_frame": 555,
+      "speaker": "",
+      "japanese": "はい、どっちがヒカルくんでしょうか",
+      "english": "Okay! Which one is Hikaru?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 555,
+      "end_frame": 590,
+      "speaker": "",
+      "japanese": "こっちがカオルで、こっちがヒカル",
+      "english": "That's Kaoru, and that's Hikaru.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 590,
+      "end_frame": 630,
+      "speaker": "",
+      "japanese": "ブブー、外れでーす",
+      "english": "Bzzzt! Wrong!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 645,
+      "end_frame": 699,
+      "speaker": "",
+      "japanese": "外れてないよ、よく似てるけど、やっぱり違う",
+      "english": "I'm not wrong. You look alike,\nbut you're still different.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

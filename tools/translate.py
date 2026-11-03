@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
-"""Free, offline first-pass translation (Argos JA->EN) for extracted Ouran JSON.
+"""Local LLM first-pass translation (Sugoi-14B, "Sergio") for extracted Ouran JSON.
 
-Fills each pointer's "New Text" using a local Argos model -- no API cost, no rate
-limits, reproducible. Designed as a *first pass*: a separate model-agnostic
-review step (review.py, Claude/Gemini/Codex) polishes the output afterward.
+Fills each pointer's "New Text" using a local Sugoi-14B model served via an
+OpenAI-compatible API (Ollama) -- no API cost, no rate limits, reproducible.
+Designed as a *first pass*: a separate model-agnostic review step (review.py,
+Claude/Gemini/Codex) polishes the output afterward.
 
 Glossary anchoring
-  Argos doesn't know 環 is "Tamaki" or that ホスト部 is the "Host Club", so we
-  pre-substitute every glossary term (JP->EN, longest match first) into the
-  source *before* translating. Argos preserves embedded English tokens, so names
-  and key terms come through intact and consistent across all 62 files.
+  Optional glossary pre-substitution (JP->EN, longest match first) is available
+  via --glossary, though Sugoi is smart enough that --no-glossary is usually
+  preferred so it can use context naturally instead of literal substitution.
 
 Layout preservation
-  * In-text format codes (#Color[7], #Scale[1.8]) are preserved by Argos as-is.
+  * In-text format codes (#Color[7], #Scale[1.8]) are expected to be preserved
+    as-is by the model's system prompt.
   * Leading/trailing whitespace incl. full-width space U+3000 (used to center
-    text) is stripped before MT and reattached after -- Argos drops it otherwise.
+    text) is stripped before MT and reattached after.
   * Speaker labels that exactly match the glossary skip MT entirely.
 
 Output is Shift-JIS-sanitized so it can be inserted directly.
@@ -94,16 +95,6 @@ def apply_subs(text, subs):
         if jp in text:
             text = text.replace(jp, en)
     return text
-
-
-class ArgosEngine:
-    """Lazy wrapper so importing this module doesn't require the model loaded."""
-    def __init__(self):
-        import argostranslate.translate as tr
-        self._tr = tr
-
-    def __call__(self, text):
-        return self._tr.translate(text, "ja", "en")
 
 
 class SugoiApiEngine:
@@ -346,9 +337,9 @@ def main(argv=None):
                     help="With --overwrite, skip lines already tagged with this backend/model")
     ap.add_argument("--autosave-every", type=int, default=10,
                     help="Save progress after this many translated lines per file (0 disables)")
-    ap.add_argument("--backend", default="argos", choices=["argos", "sugoi-api", "sugoi-local"],
-                    help="Translation backend to use: 'argos' (default Argos Translate), "
-                         "'sugoi-api' (Sugoi 14B or generic LLM via local API like Ollama/llama.cpp/LM Studio), "
+    ap.add_argument("--backend", default="sugoi-api", choices=["sugoi-api", "sugoi-local"],
+                    help="Translation backend to use: 'sugoi-api' (default; Sugoi 14B or generic "
+                         "LLM via local API like Ollama/llama.cpp/LM Studio), "
                          "or 'sugoi-local' (local .gguf file via llama-cpp-python)")
     ap.add_argument("--api-url", default="http://localhost:11434/v1",
                     help="API URL for 'sugoi-api' backend (default: http://localhost:11434/v1 for Ollama)")
@@ -370,11 +361,7 @@ def main(argv=None):
 
     print(f"glossary: {len(speaker_map)} speaker labels, {len(subs)} substitutions")
 
-    if args.backend == "argos":
-        engine = ArgosEngine()
-        backend_id = "argos"
-        model_id = "argos-ja-en"
-    elif args.backend == "sugoi-api":
+    if args.backend == "sugoi-api":
         engine = SugoiApiEngine(args.api_url, args.api_model, args.api_key, args.system_prompt)
         backend_id = "sugoi-api"
         model_id = args.api_model

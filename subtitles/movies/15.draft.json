@@ -1,0 +1,235 @@
+{
+  "movie": "15",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 1950,
+  "source_sha256": "3c0d338a9f470c949e40bae8a9ee4743e39ae7f9a1619ac3ffe6782e2bf2d696",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 1,
+      "end_frame": 25,
+      "speaker": "",
+      "japanese": "見苦しいぞ",
+      "english": "You're being disgraceful.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 544,
+      "end_frame": 586,
+      "speaker": "",
+      "japanese": "森先輩ちょっと大丈夫ですか?",
+      "english": "Mori-senpai... Are you okay?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 765,
+      "end_frame": 804,
+      "speaker": "",
+      "japanese": "森先輩大ダメージじゃん",
+      "english": "That really hit Mori-senpai hard.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 804,
+      "end_frame": 853,
+      "speaker": "",
+      "japanese": "けど仕方ないっていうか自爆っていうか",
+      "english": "But he had it coming.\nHe did it to himself.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 853,
+      "end_frame": 889,
+      "speaker": "",
+      "japanese": "なへこむんなら最初からあんな嫌",
+      "english": "If it upsets him that much,",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 889,
+      "end_frame": 934,
+      "speaker": "",
+      "japanese": "われるような行動ばっか取らなきゃいいのに",
+      "english": "he shouldn't keep doing things\nthat make Honey-senpai hate him.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 949,
+      "end_frame": 962,
+      "speaker": "",
+      "japanese": "わざと",
+      "english": "On purpose...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 984,
+      "end_frame": 1021,
+      "speaker": "",
+      "japanese": "森先輩もしかして",
+      "english": "Mori-senpai, could it be...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1021,
+      "end_frame": 1070,
+      "speaker": "",
+      "japanese": "わざとハニー先輩に嫌われようとしてたんじゃないですか?",
+      "english": "...you were trying to make\nHoney-senpai hate you?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1098,
+      "end_frame": 1117,
+      "speaker": "",
+      "japanese": "んなわけないじゃん",
+      "english": "No way.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1117,
+      "end_frame": 1161,
+      "speaker": "",
+      "japanese": "ハニー先輩に嫌われるなんて森先輩",
+      "english": "For Mori-senpai,\nbeing hated by Honey-senpai",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1161,
+      "end_frame": 1204,
+      "speaker": "",
+      "japanese": "にとっちゃこの世の終わりみたいなもんなのに",
+      "english": "would be like the end of the world.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1204,
+      "end_frame": 1223,
+      "speaker": "",
+      "japanese": "なんでわざわざ",
+      "english": "Why would he do that on purpose?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1242,
+      "end_frame": 1284,
+      "speaker": "",
+      "japanese": "だから自分を傷つけるために",
+      "english": "That's why. To hurt himself.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1327,
+      "end_frame": 1339,
+      "speaker": "",
+      "japanese": "違いますか?",
+      "english": "Am I wrong?",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1389,
+      "end_frame": 1416,
+      "speaker": "",
+      "japanese": "聖だからだ",
+      "english": "Because it's my fault.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "corrected extraction ASR"
+    },
+    {
+      "start_frame": 1458,
+      "end_frame": 1521,
+      "speaker": "",
+      "japanese": "三津くんの虫歯は俺の不注意だ",
+      "english": "Mitsukuni got that cavity\nbecause I was careless.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "corrected extraction ASR"
+    },
+    {
+      "start_frame": 1575,
+      "end_frame": 1642,
+      "speaker": "",
+      "japanese": "昼寝の前に歯磨きさせるのを二度ほど忘れてた",
+      "english": "Twice, I forgot to make him\nbrush his teeth before his nap.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1660,
+      "end_frame": 1714,
+      "speaker": "",
+      "japanese": "そんなの森先輩の責任じゃないんじゃない?",
+      "english": "Surely that isn't\nyour responsibility, Mori-senpai.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1729,
+      "end_frame": 1765,
+      "speaker": "",
+      "japanese": "三津くにがそういればになったりしたら",
+      "english": "If Mitsukuni ends up\nwith a mouthful of dentures...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1772,
+      "end_frame": 1801,
+      "speaker": "",
+      "japanese": "俺は俺は",
+      "english": "I... I...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1814,
+      "end_frame": 1844,
+      "speaker": "",
+      "japanese": "いやならないならない",
+      "english": "No! That won't happen!",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1844,
+      "end_frame": 1874,
+      "speaker": "",
+      "japanese": "意外とネガティブなんですね",
+      "english": "You're surprisingly pessimistic.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1879,
+      "end_frame": 1915,
+      "speaker": "",
+      "japanese": "三津くにに投げ飛ばされるくらいじゃないと",
+      "english": "Unless Mitsukuni\nthrows me across the room...",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    },
+    {
+      "start_frame": 1924,
+      "end_frame": 1944,
+      "speaker": "",
+      "japanese": "俺の気が済まないんだ",
+      "english": "...I can't forgive myself.",
+      "source": "medium ASR words within timed interval; consult both ASR files",
+      "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    }
+  ]
+}

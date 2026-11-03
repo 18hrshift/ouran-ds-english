@@ -26,6 +26,7 @@ from flask import Flask, request, jsonify, render_template_string, abort
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sanitize import sanitize, check  # noqa: E402
+from json_storage import read_json, update_json  # noqa: E402
 from status_model import (is_translatable, status_of, file_progress,  # noqa: E402
                           STATUS_LABEL, STATUSES)
 
@@ -34,6 +35,10 @@ app = Flask(__name__)
 DATA_DIR = "translated"
 VERSION_DIRS = []
 PAGE_SIZE = 40
+
+
+class TranslationConflict(Exception):
+    """The line changed after a translation request took its snapshot."""
 
 
 def list_files():
@@ -52,7 +57,7 @@ def load(name, base_dir=None):
     path = _safe_json_path(base_dir, name)
     if not os.path.exists(path):
         abort(404)
-    return path, json.load(open(path, encoding=ENCODING))
+    return path, read_json(path, ENCODING)
 
 
 def json_dirs():
@@ -74,7 +79,22 @@ def load_optional(name, base_dir):
     path = _safe_json_path(base_dir, name)
     if not os.path.exists(path):
         return None
-    return json.load(open(path, encoding=ENCODING))
+    return read_json(path, ENCODING)
+
+
+def _set_new_text(pointer, text):
+    """Set insertable text while making intentional blanks unambiguous."""
+    pointer["New Text"] = text
+    if text:
+        pointer.pop("_force_empty", None)
+    else:
+        pointer["_force_empty"] = True
+
+
+def _pointer_version(pointer):
+    """Stable row version used to avoid overwriting an edit during MT."""
+    return json.dumps(pointer, ensure_ascii=False, sort_keys=True,
+                      separators=(",", ":"))
 
 
 def speaker_for(pts, idx):
@@ -480,19 +500,17 @@ subs = None
 def get_engine():
     global translation_engine, speaker_map, subs
     if translation_engine is None:
-        from translate import load_glossary, GLOSSARY_PATH, ArgosEngine, SugoiApiEngine, SugoiLocalEngine
-        
-        backend = app.config.get("TRANSLATE_BACKEND", "argos")
+        from translate import load_glossary, GLOSSARY_PATH, SugoiApiEngine, SugoiLocalEngine
+
+        backend = app.config.get("TRANSLATE_BACKEND", "sugoi-api")
         glossary_path = app.config.get("GLOSSARY_PATH", GLOSSARY_PATH)
         no_glossary = app.config.get("NO_GLOSSARY", False)
-        
+
         sm, l_subs = load_glossary(glossary_path)
         speaker_map = sm
         subs = [] if no_glossary else l_subs
-        
-        if backend == "argos":
-            translation_engine = ArgosEngine()
-        elif backend == "sugoi-api":
+
+        if backend == "sugoi-api":
             translation_engine = SugoiApiEngine(
                 api_url=app.config.get("API_URL"),
                 model_name=app.config.get("API_MODEL"),
@@ -516,7 +534,7 @@ def dashboard():
     tot = {s: 0 for s in STATUSES}
     translatable = 0
     for name in list_files():
-        d = json.load(open(os.path.join(DATA_DIR, name), encoding=ENCODING))
+        d = read_json(os.path.join(DATA_DIR, name), ENCODING)
         c = file_progress(d["pointers"])
         for s in STATUSES:
             tot[s] += c[s]
@@ -645,18 +663,29 @@ def save():
     idx = body.get("id")
     new_text = body.get("new_text", "")
     status = body.get("status", "ai")
-    path, d = load(name)
-    pts = d["pointers"]
-    if not isinstance(idx, int) or idx < 0 or idx >= len(pts):
+    if not isinstance(idx, int) or idx < 0:
         return jsonify(ok=False, error="bad id"), 400
     bad = check(new_text)
     if bad:
         return jsonify(ok=False, error="unsupported char: " + " ".join(bad)), 400
     clean = sanitize(new_text)
-    pts[idx]["New Text"] = clean
-    pts[idx]["Status"] = status if status in STATUS_LABEL else "ai"
-    json.dump(d, open(path, "w", encoding=ENCODING), ensure_ascii=False, indent=4)
-    return jsonify(ok=True, new_text=clean, status=pts[idx]["Status"])
+    path = _safe_json_path(DATA_DIR, name)
+    if not os.path.exists(path):
+        abort(404)
+
+    def mutate(data):
+        pts = data["pointers"]
+        if idx >= len(pts):
+            raise IndexError
+        _set_new_text(pts[idx], clean)
+        pts[idx]["Status"] = status if status in STATUS_LABEL else "ai"
+        return pts[idx]["Status"]
+
+    try:
+        saved_status = update_json(path, ENCODING, mutate)
+    except IndexError:
+        return jsonify(ok=False, error="bad id"), 400
+    return jsonify(ok=True, new_text=clean, status=saved_status)
 
 
 @app.route("/api/copy_variant", methods=["POST"])
@@ -671,19 +700,32 @@ def copy_variant():
     source = load_optional(name, source_dir)
     if source is None:
         return jsonify(ok=False, error="source file missing"), 404
-    path, target = load(name)
     source_pts = source["pointers"]
-    target_pts = target["pointers"]
-    if not isinstance(idx, int) or idx < 0 or idx >= len(target_pts) or idx >= len(source_pts):
+    if not isinstance(idx, int) or idx < 0 or idx >= len(source_pts):
         return jsonify(ok=False, error="bad id"), 400
-    new_text = source_pts[idx].get("New Text") or source_pts[idx].get("MT Text", "")
+    source_pointer = source_pts[idx]
+    # A flagged blank is a deliberate continuation, not an absent translation.
+    new_text = "" if source_pointer.get("_force_empty") else (
+        source_pointer.get("New Text") or source_pointer.get("MT Text", ""))
     bad = check(new_text)
     if bad:
         return jsonify(ok=False, error="unsupported char: " + " ".join(bad)), 400
     clean = sanitize(new_text)
-    target_pts[idx]["New Text"] = clean
-    target_pts[idx]["Status"] = "ai"
-    json.dump(target, open(path, "w", encoding=ENCODING), ensure_ascii=False, indent=4)
+    path = _safe_json_path(DATA_DIR, name)
+    if not os.path.exists(path):
+        abort(404)
+
+    def mutate(data):
+        target_pts = data["pointers"]
+        if idx >= len(target_pts):
+            raise IndexError
+        _set_new_text(target_pts[idx], clean)
+        target_pts[idx]["Status"] = "ai"
+
+    try:
+        update_json(path, ENCODING, mutate)
+    except IndexError:
+        return jsonify(ok=False, error="bad id"), 400
     return jsonify(ok=True, new_text=clean, status="ai")
 
 
@@ -692,12 +734,18 @@ def translate_line():
     body = request.get_json(force=True)
     name = body.get("file")
     idx = body.get("id")
-    path, d = load(name)
-    pts = d["pointers"]
-    if not isinstance(idx, int) or idx < 0 or idx >= len(pts):
+    if not isinstance(idx, int) or idx < 0:
         return jsonify(ok=False, error="bad id"), 400
-    
+    path = _safe_json_path(DATA_DIR, name)
+    if not os.path.exists(path):
+        abort(404)
+    initial = read_json(path, ENCODING)
+    pts = initial["pointers"]
+    if idx >= len(pts):
+        return jsonify(ok=False, error="bad id"), 400
+
     p = pts[idx]
+    expected_version = _pointer_version(p)
     is_spk = p.get("Type") == "Speaker"
     
     try:
@@ -705,11 +753,19 @@ def translate_line():
         from translate import translate_string
         new_text = translate_string(p["Original Text"], engine, smap, lsubs, is_spk)
         clean = sanitize(new_text)
-        p["MT Text"] = clean
-        p["New Text"] = clean
-        p["Status"] = "mt"
-        json.dump(d, open(path, "w", encoding=ENCODING), ensure_ascii=False, indent=4)
+        def mutate(data):
+            latest_pts = data["pointers"]
+            if idx >= len(latest_pts) or _pointer_version(latest_pts[idx]) != expected_version:
+                raise TranslationConflict("line changed while translation was running")
+            latest = latest_pts[idx]
+            latest["MT Text"] = clean
+            _set_new_text(latest, clean)
+            latest["Status"] = "mt"
+
+        update_json(path, ENCODING, mutate)
         return jsonify(ok=True, text=clean, status="mt")
+    except TranslationConflict as e:
+        return jsonify(ok=False, error=str(e)), 409
     except Exception as e:
         return jsonify(ok=False, error=str(e)), 500
 
@@ -718,7 +774,7 @@ def main(argv=None):
     global DATA_DIR, VERSION_DIRS
     from translate import GLOSSARY_PATH
     ap = argparse.ArgumentParser(description="Translation review web workbench")
-    ap.add_argument("--dir", default="translated", help="dir of JSON files to review")
+    ap.add_argument("--dir", default="translated_sergio_playable_wrapped", help="dir of JSON files to review")
     ap.add_argument("--compare-dir", action="append", default=[],
                     help="additional JSON directory to show in the side-by-side compare view")
     ap.add_argument("--port", type=int, default=5000)
@@ -727,9 +783,9 @@ def main(argv=None):
     ap.add_argument("--glossary", default=GLOSSARY_PATH)
     ap.add_argument("--no-glossary", action="store_true",
                     help="Do not pre-substitute glossary terms in the prompt (recommended for smart LLMs like Sugoi)")
-    ap.add_argument("--backend", default="argos", choices=["argos", "sugoi-api", "sugoi-local"],
-                    help="Translation backend to use: 'argos' (default Argos Translate), "
-                         "'sugoi-api' (Sugoi 14B or generic LLM via local API like Ollama/llama.cpp/LM Studio), "
+    ap.add_argument("--backend", default="sugoi-api", choices=["sugoi-api", "sugoi-local"],
+                    help="Translation backend to use: 'sugoi-api' (default; Sugoi 14B or generic "
+                         "LLM via local API like Ollama/llama.cpp/LM Studio), "
                          "or 'sugoi-local' (local .gguf file via llama-cpp-python)")
     ap.add_argument("--api-url", default="http://localhost:11434/v1",
                     help="API URL for 'sugoi-api' backend (default: http://localhost:11434/v1 for Ollama)")

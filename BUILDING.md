@@ -1,62 +1,38 @@
-# Building Locally
+# Building revision 5 locally
 
-These notes are for maintainers rebuilding the patch from a legally dumped Japanese ROM. The public community source package intentionally does not contain original game assets or rebuilt ROMs.
+The player package is `ouran-english-beta1-20261029-r5.zip` on GitHub Releases.
+Use the original dialogue font. The older narrow-font builds are historical.
 
 ## Requirements
 
-- Python 3.11 or newer.
-- Python packages from `requirements.txt`.
-- A legally dumped Japanese copy of *Ouran High School Host Club* for Nintendo DS.
-- Local extraction/repacking setup. This workspace uses `tools/bin/ndstool`.
+Python 3.11+, packages from requirements.txt, and local ndstool. On Windows,
+ndstool runs through WSL. Supply your own Japanese ROM and extracted game data.
+Original fonts, artwork, movies, ROMs and prepared scaffolds are not distributed
+in this repository. A source checkout alone is not a self-contained ROM build.
 
-## Expected Local Paths
+## Revision 5 build
 
-The scripts in this workspace expect these local-only folders:
+The recorded build starts from the locally prepared revision 4 scaffold, which
+contains approved artwork and all 22 subtitled movies:
 
-- `Game Files/` - unpacked original game files.
-- `Game Files/data/scr/bin/` - original script binaries.
-- `Game Files/data/fonts/LD937714LD937742.NFTR` - original dialogue font.
-- `translated_sergio_playable_wrapped/` - current English script JSON.
-- `patched_bins_sergio_wrapped/` - generated patched script binaries.
-- `build/` - local ROM build output.
-
-These paths are ignored by git where they contain game data or generated output.
-
-## Insert The Current English Scripts
-
-```bash
-.venv/bin/python tools/insert_all_scripts.py \
-  --json-dir translated_sergio_playable_wrapped \
-  --bin-dir "Game Files/data/scr/bin" \
-  --out-dir patched_bins_sergio_wrapped/data/scr/bin
+```powershell
+python tools/build_candidate.py --name 20261029-beta1-r5 --scaffold build/ouran-candidate-20261029-beta1-r4/ouran-candidate-20261029-beta1-r4.nds --font original --save-labels
 ```
 
-The insertion tool preserves intentionally blank continuation pointers through the `_force_empty` marker in the JSON.
+Use a new name if those outputs already exist. The builder inserts both script
+sets, verifies the original font and script pointers, applies guarded chapter
+label edits and verifies the patch roundtrip. All 144 published script hashes
+were compared to the original revision 5 candidate manifest before publication.
 
-## Build The Narrow Dialogue Font
+## Review and checks
 
-Normal dialogue does not parse `#Scale[...]`. The adopted fix is a readable narrow variant of the game's dialogue font, generated locally from the extracted font file:
-
-```bash
-.venv/bin/python tools/make_narrow_font.py \
-  --src "Game Files/data/fonts/LD937714LD937742.NFTR" \
-  --out build/testfonts/LD_narrow4.NFTR
+```powershell
+python -m unittest discover -s tests -v
+python tools/build_review_packet.py --out-dir work/reviewer-current
+python tools/layout_qa_report.py translated_sergio_playable_wrapped --font "Game Files/data/fonts/LD937714LD937742.NFTR" --out-prefix work/main-layout
+python tools/layout_qa_report.py translated_scenes_sugoi --font "Game Files/data/fonts/LD937714LD937742.NFTR" --out-prefix work/event-layout
 ```
 
-The font renderer details are documented in `FONT_AUDIT.md`.
-
-## Layout QA
-
-Run the pixel-aware layout report with the narrow font:
-
-```bash
-.venv/bin/python tools/layout_qa_report.py translated_sergio_playable_wrapped \
-  --font build/testfonts/LD_narrow4.NFTR \
-  --out-prefix transcripts/layout_qa_current_narrow4
-```
-
-As of July 2, 2026, this report flags 65 rows for review with the current narrow-font setup.
-
-## Player Patch
-
-For public testing, distribute a binary patch such as `release/ouran_en_patch.bsdiff`, not a ROM. The player-facing instructions are in `release/README.md`.
+The original-font checker allows four dialogue lines, confirmed in melonDS.
+Zero flags do not replace contextual bilingual review or route playthroughs.
+See release/BETA_TESTING.md and subtitles/movies/REVIEW_NOTES.md.

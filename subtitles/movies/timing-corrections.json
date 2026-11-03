@@ -1,0 +1,97 @@
+{
+  "02": {
+    "old_duration": 71.13866666666667,
+    "new_duration": 71.73866666666666,
+    "matches": [
+      {
+        "old_start": 0.0,
+        "new_start": 0.0,
+        "duration": 69.06933333333333
+      },
+      {
+        "old_start": 70.95466666666667,
+        "new_start": 71.55466666666666,
+        "duration": 0.184
+      }
+    ],
+    "method": "identical stereo PCM at 128-sample granularity; interpolate only inside damaged extraction spans"
+  },
+  "04": {
+    "old_duration": 59.32533333333333,
+    "new_duration": 59.858666666666664,
+    "matches": [
+      {
+        "old_start": 0.0,
+        "new_start": 0.0,
+        "duration": 23.490666666666666
+      },
+      {
+        "old_start": 25.365333333333332,
+        "new_start": 25.898666666666667,
+        "duration": 33.96
+      }
+    ],
+    "method": "identical stereo PCM at 128-sample granularity; interpolate only inside damaged extraction spans"
+  },
+  "12": {
+    "old_duration": 61.461333333333336,
+    "new_duration": 65.13066666666667,
+    "matches": [
+      {
+        "old_start": 0.0,
+        "new_start": 0.0,
+        "duration": 61.461333333333336
+      }
+    ],
+    "method": "identical stereo PCM at 128-sample granularity; interpolate only inside damaged extraction spans"
+  },
+  "15": {
+    "old_duration": 128.528,
+    "new_duration": 130.13066666666666,
+    "matches": [
+      {
+        "old_start": 0.0,
+        "new_start": 0.0,
+        "duration": 26.226666666666667
+      },
+      {
+        "old_start": 27.24266666666667,
+        "new_start": 27.376,
+        "duration": 37.757333333333335
+      },
+      {
+        "old_start": 65.02133333333333,
+        "new_start": 65.488,
+        "duration": 26.805333333333333
+      },
+      {
+        "old_start": 93.584,
+        "new_start": 94.11733333333333,
+        "duration": 9.52
+      },
+      {
+        "old_start": 103.13066666666667,
+        "new_start": 104.73333333333333,
+        "duration": 25.397333333333332
+      }
+    ],
+    "method": "identical stereo PCM at 128-sample granularity; interpolate only inside damaged extraction spans"
+  },
+  "18": {
+    "old_duration": 41.64266666666666,
+    "new_duration": 44.97866666666667,
+    "matches": [
+      {
+        "old_start": 0.0,
+        "new_start": 0.0,
+        "duration": 41.50933333333333
+      },
+      {
+        "old_start": 41.51733333333333,
+        "new_start": 44.85333333333333,
+        "duration": 0.12533333333333332
+      }
+    ],
+    "method": "identical stereo PCM at 128-sample granularity; interpolate only inside damaged extraction spans"
+  }
+}

@@ -1,0 +1,21 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:03.27,Default,,0,0,0,,I envy you two.
+Dialogue: 0,0:00:04.27,0:00:07.14,Default,,0,0,0,,You have someone\Nyou can lean on like that.
+Dialogue: 0,0:00:07.54,0:00:09.14,Default,,0,0,0,,Suoh-senpai...
+Dialogue: 0,0:00:09.14,0:00:12.15,Default,,0,0,0,,But you're the school's idol!
+Dialogue: 0,0:00:12.55,0:00:17.22,Default,,0,0,0,,An idol...
+Dialogue: 0,0:00:17.22,0:00:21.15,Default,,0,0,0,,If it means being fawned over\Nwith a hollow label like that...
+Dialogue: 0,0:00:21.82,0:00:23.96,Default,,0,0,0,,...I'd rather be alone.

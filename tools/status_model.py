@@ -4,13 +4,13 @@ Every translatable pointer carries these fields (added incrementally by the
 pipeline; older JSON without them is treated as 'untranslated'):
 
   Original Text : Japanese source (from extraction)         -- never edited
-  MT Text       : raw Argos machine-translation             -- reference, never edited after MT
+  MT Text       : raw Sugoi-14B machine-translation          -- reference, never edited after MT
   New Text      : current best English -> this is what gets inserted into the ROM
   Status        : workflow stage (see STATUSES below)
   Note          : optional reviewer/AI note
 
 Status lifecycle:
-  untranslated -> mt (Argos first pass) -> ai (an AI reviewed it) -> approved (human signed off)
+  untranslated -> mt (Sugoi-14B first pass) -> ai (an AI reviewed it) -> approved (human signed off)
 
 Anyone can promote/demote a line by editing New Text + Status. The ROM only ever
 reads New Text, so Status is purely for tracking and review -- it never affects
@@ -22,7 +22,7 @@ STATUSES = ["approved", "ai", "mt", "untranslated"]
 
 STATUS_LABEL = {
     "untranslated": "Untranslated",
-    "mt":           "Machine (Argos)",
+    "mt":           "Machine (Sugoi-14B)",
     "ai":           "AI reviewed",
     "approved":     "Human approved",
 }

@@ -195,7 +195,7 @@ def insert(bin_path, json_path, out_path):
         new_block_size = total_offset + newsize
         contents["New Text Block Size"] = new_block_size
         fout.seek(8)
-        fout.write(int2bytes(new_block_size))
+        fout.write(new_block_size.to_bytes(4, "little"))
 
         # update pointer table sizes/offsets in place
         for pointer in contents["pointers"]:
@@ -203,6 +203,12 @@ def insert(bin_path, json_path, out_path):
             assert fout.read(2) == b"\x03\x01", "pointer table desync"
             fout.write(int2bytes(pointer["Size"]))
             fout.write(int2bytes(pointer["Offset"], 4))
+
+        # The copied scaffold keeps the original file's length. If the new
+        # text block is shorter than the original (common: Shift-JIS is
+        # 2 bytes/char, English ASCII is 1), stale original bytes would
+        # otherwise linger past the declared block end.
+        fout.truncate(text_addr + new_block_size)
 
     with open(json_path, "w", encoding=ENCODING) as f:
         json.dump(contents, f, ensure_ascii=False, indent=4)
@@ -234,9 +240,10 @@ def selftest(bin_path, workdir="/tmp/ouran_selftest"):
     extract(patched, vj)
     v = json.load(open(vj, encoding=ENCODING))
 
-    matched = mismatched = 0
+    matched = 0
+    mismatched = abs(len(edited["pointers"]) - len(v["pointers"]))
     for a, b in zip(edited["pointers"], v["pointers"]):
-        expected = a["New Text"] if a.get("New Text") else a["Original Text"]
+        expected = "" if a.get("_force_empty") else (a.get("New Text") or a["Original Text"])
         if b["Original Text"] == expected:
             matched += 1
         else:

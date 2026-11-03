@@ -1,0 +1,22 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:18.08,0:00:20.62,Default,,0,0,0,,My teddy bear!
+Dialogue: 0,0:00:20.89,0:00:23.02,Default,,0,0,0,,We're next!
+Dialogue: 0,0:00:23.09,0:00:25.89,Default,,0,0,0,,Usa-chan's been found!
+Dialogue: 0,0:00:35.44,0:00:39.17,Default,,0,0,0,,Who got my Usa-chan dirty?
+Dialogue: 0,0:00:43.04,0:00:46.71,Default,,0,0,0,,H-help me, Mori-senpai!
+Dialogue: 0,0:00:47.25,0:00:51.12,Default,,0,0,0,,Usa-chan said he really wanted\Nsome tea!
+Dialogue: 0,0:00:55.12,0:00:58.59,Default,,0,0,0,,Oh, I see! That's why\Nhis face got dirty!
+Dialogue: 0,0:00:58.59,0:01:01.13,Default,,0,0,0,,Maybe he'd like some cake, too.

@@ -1,0 +1,274 @@
+{
+  "movie": "10",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 2070,
+  "source_sha256": "2c499548c50d7d6edbbe75e050bb7d1cb56165ffb4c7ca0d9b3e244293253aff",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 8,
+      "end_frame": 58,
+      "speaker": "",
+      "japanese": "これだけやってもまだ気が済まないのか?",
+      "english": "Still not satisfied,\neven after all this?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 67,
+      "end_frame": 85,
+      "speaker": "",
+      "japanese": "迷惑兄弟よ",
+      "english": "You two are a nuisance!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 85,
+      "end_frame": 97,
+      "speaker": "",
+      "japanese": "迷惑?",
+      "english": "A nuisance?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 102,
+      "end_frame": 118,
+      "speaker": "",
+      "japanese": "迷惑だって!",
+      "english": "Us, a nuisance?!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 126,
+      "end_frame": 136,
+      "speaker": "",
+      "japanese": "冗談じゃない!",
+      "english": "Give me a break!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 139,
+      "end_frame": 165,
+      "speaker": "",
+      "japanese": "迷惑してんな、こっちだよ!",
+      "english": "He's the one bothering me!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 171,
+      "end_frame": 197,
+      "speaker": "",
+      "japanese": "カオルなんかと顔もそっくりでさ",
+      "english": "Having the same face as Kaoru...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 209,
+      "end_frame": 245,
+      "speaker": "",
+      "japanese": "お前に間違われるのもうんざりだし",
+      "english": "I'm sick of being mistaken for you!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 245,
+      "end_frame": 285,
+      "speaker": "",
+      "japanese": "本当は、お前なんか大嫌いなんだ!",
+      "english": "The truth is, I hate you!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 309,
+      "end_frame": 334,
+      "speaker": "",
+      "japanese": "そんなのこっちのセリフだよ",
+      "english": "That's my line!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 334,
+      "end_frame": 401,
+      "speaker": "",
+      "japanese": "見ろ!猫沢先輩から買った呪い人形ベルゼネフだ!",
+      "english": "Look! I bought this Beelzenef\ncurse doll from Nekozawa-senpai!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 415,
+      "end_frame": 475,
+      "speaker": "",
+      "japanese": "この人形の背中にヒカルの名前を書いてやる",
+      "english": "I'll write Hikaru's name\non the back of this doll.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 489,
+      "end_frame": 561,
+      "speaker": "",
+      "japanese": "これからお前は沢山の不幸と悲しみに見舞われるんだ!",
+      "english": "From now on, your life will be\nfull of misery and sorrow!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 609,
+      "end_frame": 624,
+      "speaker": "",
+      "japanese": "いい加減にしろ!",
+      "english": "That's enough!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 644,
+      "end_frame": 691,
+      "speaker": "",
+      "japanese": "ただの喧嘩にこんなもの持ち込むんじゃない!",
+      "english": "Don't bring something like this\ninto a petty fight!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 697,
+      "end_frame": 724,
+      "speaker": "",
+      "japanese": "この喧嘩は二人とも悪いし",
+      "english": "You're both at fault here.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 724,
+      "end_frame": 763,
+      "speaker": "",
+      "japanese": "周りに迷惑かけるのはもっと悪いよ!",
+      "english": "And dragging everyone else into it\nis even worse!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 792,
+      "end_frame": 810,
+      "speaker": "",
+      "japanese": "ちゃんと仲直りしな!",
+      "english": "Make up properly!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 815,
+      "end_frame": 839,
+      "speaker": "",
+      "japanese": "今すぐ仲直りしないと",
+      "english": "If you don't make up right now,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 839,
+      "end_frame": 879,
+      "speaker": "",
+      "japanese": "一生うちになんか遊びに来させないからね!",
+      "english": "I'll never let you\ncome over to my house!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1044,
+      "end_frame": 1072,
+      "speaker": "",
+      "japanese": "じゃあ仲直りしたら",
+      "english": "So if we make up...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1072,
+      "end_frame": 1119,
+      "speaker": "",
+      "japanese": "春日の家に遊びに行ってもいいんだね?",
+      "english": "...we can come over\nto your house, Haruhi?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1360,
+      "end_frame": 1380,
+      "speaker": "",
+      "japanese": "ごめんよカオル",
+      "english": "I'm sorry, Kaoru.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1380,
+      "end_frame": 1433,
+      "speaker": "",
+      "japanese": "シナリオ通りとは言えあんなひどいことを言うなんて",
+      "english": "Even if it was in the script,\nsaying such awful things...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1444,
+      "end_frame": 1465,
+      "speaker": "",
+      "japanese": "お兄ちゃん失格だな",
+      "english": "I'm a failure as a big brother.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1489,
+      "end_frame": 1500,
+      "speaker": "",
+      "japanese": "そんな",
+      "english": "Don't say that!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1500,
+      "end_frame": 1576,
+      "speaker": "",
+      "japanese": "僕こそヒカルに怪我でもさせたらどうしようってすごく心配したんだから",
+      "english": "I was so worried\nI might actually hurt you, Hikaru!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1576,
+      "end_frame": 1611,
+      "speaker": "",
+      "japanese": "カオル!もう話さない!",
+      "english": "Kaoru! I'll never let you go!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1615,
+      "end_frame": 1653,
+      "speaker": "",
+      "japanese": "ヒカル!",
+      "english": "Hikaru!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1683,
+      "end_frame": 1761,
+      "speaker": "",
+      "japanese": "だ",
+      "english": "We were just bored!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1877,
+      "end_frame": 1910,
+      "speaker": "",
+      "japanese": "や、やられた",
+      "english": "Th-they got me...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 1930,
+      "end_frame": 2001,
+      "speaker": "",
+      "japanese": "ひ、ひまな双子は",
+      "english": "B-bored twins...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 2024,
+      "end_frame": 2042,
+      "speaker": "",
+      "japanese": "悪魔だ",
+      "english": "...are devils.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

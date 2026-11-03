@@ -1,0 +1,114 @@
+{
+  "movie": "16",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 702,
+  "source_sha256": "e8de9b79f054bd4085138ef93cbe39f7c62c7b946a1d049505d8acb73f99006e",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 0,
+      "end_frame": 74,
+      "speaker": "",
+      "japanese": "でも高校生にもなってこんな遊びをするとは思いませんでした",
+      "english": "I never thought we'd be playing\nlike this in high school.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 74,
+      "end_frame": 100,
+      "speaker": "",
+      "japanese": " 楽しくないか",
+      "english": "Isn't it fun?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 112,
+      "end_frame": 177,
+      "speaker": "",
+      "japanese": "まあ小学校の頃は友達とそれなりにやってましたけど",
+      "english": "Well, I did play with my friends\nin elementary school.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 177,
+      "end_frame": 208,
+      "speaker": "",
+      "japanese": " ふーんそっか",
+      "english": "Oh, I see.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 226,
+      "end_frame": 303,
+      "speaker": "",
+      "japanese": "俺は 同年代の友達があまりいなかったからな",
+      "english": "I didn't have many friends\nmy own age.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 303,
+      "end_frame": 343,
+      "speaker": "",
+      "japanese": "うちの母が病気がしてね",
+      "english": "My mother was often ill.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 343,
+      "end_frame": 400,
+      "speaker": "",
+      "japanese": " 俺は心配で表に出られない子供だったんだよ",
+      "english": "I worried so much about her\nthat I couldn't go out and play.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 400,
+      "end_frame": 463,
+      "speaker": "",
+      "japanese": "そして母を元気つけるためにいつもそばでピアノを弾いたりして",
+      "english": "I was always by her side,\nplaying piano to cheer her up.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 463,
+      "end_frame": 542,
+      "speaker": "",
+      "japanese": "た だから今はこうしてみんなと遊ぶのが楽しい",
+      "english": "That's why I enjoy getting\nto play with everyone like this.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 563,
+      "end_frame": 571,
+      "speaker": "",
+      "japanese": "えっ",
+      "english": "Huh?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 571,
+      "end_frame": 588,
+      "speaker": "",
+      "japanese": " すごく楽しい",
+      "english": "It's really fun.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 625,
+      "end_frame": 652,
+      "speaker": "",
+      "japanese": "またやろうな",
+      "english": "Let's do it again sometime.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 652,
+      "end_frame": 674,
+      "speaker": "",
+      "japanese": " そうですね",
+      "english": "Sure.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

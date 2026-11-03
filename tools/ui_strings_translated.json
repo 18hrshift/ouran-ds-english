@@ -35,7 +35,7 @@
   { "jp": "濃", "en": "Dark", "source": "manual-correction", "note": "sugoi gave 'Skip', nonsensical for this slider-endpoint label" },
   { "jp": "小", "en": "Small", "source": "sugoi-14b" },
   { "jp": "大", "en": "Big", "source": "sugoi-14b" },
-  { "jp": "強制", "en": "Force", "source": "sugoi-14b" },
+  { "jp": "強制", "en": "Fast", "source": "manual-correction", "note": "User-selected term for forced fast skipping; the top-screen status badge must also read FAST." },
   { "jp": "自動再生", "en": "Auto-Play", "source": "manual-correction", "note": "disambiguated from オートプレイ's short-button 'Auto'" },
   { "jp": "する", "en": "On", "source": "manual-correction", "note": "sugoi gave 'Do'; this is an On/Off toggle paired with しない" },
   { "jp": "しない", "en": "Off", "source": "manual-correction", "note": "sugoi gave 'Skip', wrong for an On/Off toggle" },

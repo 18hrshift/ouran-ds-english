@@ -1,0 +1,122 @@
+{
+  "movie": "03",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 746,
+  "source_sha256": "16091fa7379cf482174a029e116eb4b0092df90a9c8a4ebf6c3b0c0f60986364",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 89,
+      "end_frame": 118,
+      "speaker": "",
+      "japanese": "あのー、先輩!",
+      "english": "Um, Senpai!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 121,
+      "end_frame": 147,
+      "speaker": "",
+      "japanese": "おっ、着替えられたかにゃ?",
+      "english": "Oh! All changed?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 194,
+      "end_frame": 229,
+      "speaker": "",
+      "japanese": "この制服、貰っていいんですか?",
+      "english": "Can I really keep this uniform?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 239,
+      "end_frame": 271,
+      "speaker": "",
+      "japanese": "うぅぅぅ、なんて可愛いんだ!",
+      "english": "So adorable!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 271,
+      "end_frame": 300,
+      "speaker": "",
+      "japanese": "まるで女の子じゃないか!",
+      "english": "You look just like a girl!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 308,
+      "end_frame": 331,
+      "speaker": "",
+      "japanese": "春ちゃん可愛い!",
+      "english": "Haru-chan, you're so cute!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 339,
+      "end_frame": 383,
+      "speaker": "",
+      "japanese": "そんな顔してんなら、早く行ってよね",
+      "english": "You should've told us\nyou had a face like that.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 383,
+      "end_frame": 424,
+      "speaker": "",
+      "japanese": "これなら客も着くんじゃないか?",
+      "english": "You might get customers\nlooking like this.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 430,
+      "end_frame": 464,
+      "speaker": "",
+      "japanese": "そう、すべて計算通り",
+      "english": "Yes. All according to plan.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 499,
+      "end_frame": 525,
+      "speaker": "",
+      "japanese": "雑用係は卒業!",
+      "english": "You're done being our errand boy!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 531,
+      "end_frame": 572,
+      "speaker": "",
+      "japanese": "今日から君は、ホスト部の正式部員だ",
+      "english": "Today, you become\nan official Host Club member!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 579,
+      "end_frame": 619,
+      "speaker": "",
+      "japanese": "俺が一流のホストに育ててやる",
+      "english": "I'll make you a first-class host!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 619,
+      "end_frame": 661,
+      "speaker": "",
+      "japanese": "もし100人の使命客を集められたら、",
+      "english": "Bring in a hundred\ncustomers who request you,",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 661,
+      "end_frame": 697,
+      "speaker": "",
+      "japanese": "借金の800万はチャラにしてやろう",
+      "english": "and we'll cancel\nyour eight-million-yen debt.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

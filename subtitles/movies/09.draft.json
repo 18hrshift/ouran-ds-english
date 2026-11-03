@@ -1,0 +1,66 @@
+{
+  "movie": "09",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 505,
+  "source_sha256": "74afb740dd9197dca6f2693d0f27c019687080e3bdd82b197084a2d1da1beb4e",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 103,
+      "end_frame": 154,
+      "speaker": "",
+      "japanese": "ひかちゃんもかおちゃんもケーキを半分子でなかなおり",
+      "english": "Hika-chan, Kao-chan! Share a cake\nand make up, okay?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 154,
+      "end_frame": 171,
+      "speaker": "",
+      "japanese": "ねっ",
+      "english": "Okay?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 179,
+      "end_frame": 250,
+      "speaker": "",
+      "japanese": "ああでも僕も食べたいから三分の一個ずつか",
+      "english": "Oh, but I want some too,\nso we'll each get a third.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 250,
+      "end_frame": 312,
+      "speaker": "",
+      "japanese": "いちごは分けらんないからどうしよう",
+      "english": "What do we do about the strawberry?\nWe can't split that.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 312,
+      "end_frame": 346,
+      "speaker": "",
+      "japanese": "僕もらっていいかなだって",
+      "english": "Can I have it?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 346,
+      "end_frame": 385,
+      "speaker": "",
+      "japanese": "僕いちご好きだからいいよね",
+      "english": "I love strawberries,\nso that's okay, right?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 385,
+      "end_frame": 448,
+      "speaker": "",
+      "japanese": "ああでもひかちゃんもかおちゃんもいちご好き",
+      "english": "Oh, but Hika-chan and Kao-chan\nlove strawberries too...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

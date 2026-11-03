@@ -34,8 +34,10 @@ extracted movies, or emulator save states.
 
 ## Source and credits
 
-This repository contains historical community sources and current player
-instructions; its older source snapshot does not reproduce revision 5.
+Current main/event scripts match revision 5. Tools, subtitle cues, and reviewer
+files are refreshed. Build instructions require local game files and scaffolds.
+Use [the reviewer editor](release/reviewer_editor.html) by downloading it and
+opening it locally, or review [the CSV](release/full_translation_review.csv).
 The revision 5 player ZIP is the verified artifact for this beta.
 See [acknowledgements](ACKNOWLEDGEMENTS.md), the ZIP's `CREDITS.txt`, and
 [legal and packaging notes](LEGAL.md).

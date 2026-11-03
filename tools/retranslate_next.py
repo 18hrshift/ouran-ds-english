@@ -18,6 +18,11 @@ This script automates the repeatable parts of the human-quality pass:
       only to patch whatever the QA/artifact scan flags, not to retranslate
       everything.
 
+  --legacy-splits-only
+      with draft/auto/batch, select only multi-pointer Dialog groups that lack
+      confirmed whole-sentence provenance. Keep the assembled old English in
+      each todo record as `cur`, but force a fresh translation from joined JP.
+
   finish FILE.json
       merge /tmp/FILE_reviewed.jsonl, fix known non-dialog name labels, run
       layout QA, scan for common MT artifacts, rebuild bins/NDS, and print CRC.
@@ -156,7 +161,18 @@ def paths_for(file_name: str) -> tuple[Path, Path, Path, Path]:
     )
 
 
-def draft(file_name: str) -> int:
+def needs_legacy_split_retranslation(rec: dict) -> bool:
+    """True when a split Dialog lacks confirmed whole-sentence provenance."""
+    if rec["type"] != "Dialog" or len(rec["ids"]) < 2:
+        return False
+    return not any(
+        str(note).startswith(("retranslation pass", "joined legacy retranslation"))
+        for note in rec["note"]
+        if note
+    )
+
+
+def draft(file_name: str, legacy_splits_only: bool = False) -> int:
     json_path, backup_path, groups_path, reviewed_path = paths_for(file_name)
     if not json_path.exists():
         raise SystemExit(f"missing JSON: {json_path}")
@@ -171,7 +187,12 @@ def draft(file_name: str) -> int:
     for rec in group_records(json_path):
         if rec["type"] not in ("Dialog", "Choice"):
             continue
-        en = memory.get(rec["jp"], "")
+        if legacy_splits_only and not needs_legacy_split_retranslation(rec):
+            continue
+        # A legacy split must be translated freshly from its complete Japanese
+        # sentence. Do not prefill it from old per-pointer English or translation
+        # memory; `cur` remains in the todo record for side-by-side comparison.
+        en = "" if legacy_splits_only else memory.get(rec["jp"], "")
         out = {"gid": rec["gid"], "en": en}
         reviewed.append(out)
         if not en:
@@ -212,8 +233,10 @@ GROUP_SYSTEM_PROMPT = (
     "- Keep honorifics: -senpai, -kun, -chan, -san, -sama.\n"
     "- Character name glossary -- use these exact romanizations, never invent "
     "alternates: 環=Tamaki, 鏡夜=Kyoya, 光=Hikaru, 馨=Kaoru, 光邦=Honey (Mitsukuni), "
-    "崇=Mori (Takashi), 小百合=Sayuri (Sayuri Himemiya), 真嶋=Majima (Junichi Majima), "
-    "倉賀野=Kurakano, 上賀茂=Kamikamo, ハルヒ=Haruhi.\n"
+    "埴之塚=Haninozuka, ハニー=Honey, 崇=Mori (Takashi), モリ=Mori, "
+    "小百合=Sayuri (Sayuri Himemiya), 真嶋=Majima (Junichi Majima), "
+    "桜塚=Sakurazuka, 倉賀野=Kurakano, 上賀茂=Kamikamo, "
+    "王=Ou, 豪徳寺=Gotokuji, レオ=Leo, ハルヒ=Haruhi.\n"
     "- Match character voice: Haruhi is deadpan/casual first-person narration; "
     "Tamaki is theatrical and princely, calls Haruhi 'my princess' or refers to "
     "her as his daughter; Kyoya is polished and faintly menacing; Hikaru/Kaoru "
@@ -223,12 +246,21 @@ GROUP_SYSTEM_PROMPT = (
     "the same position in the sentence.\n"
     "- Output must be Shift-JIS safe: use -- instead of an em dash, no accented "
     "Latin letters, no curly ellipsis character (use ...).\n"
+    "- Keep normal dialogue concise enough for three lines of 32 English "
+    "characters (about 90 characters total) without dropping its meaning.\n"
     "- If the source is a short menu choice, keep the translation under 30 "
     "characters, imperative mood.\n"
 )
 
 
-def auto(file_name: str, api_url: str, api_model: str, api_key: str, limit: int | None = None) -> None:
+def auto(
+    file_name: str,
+    api_url: str,
+    api_model: str,
+    api_key: str,
+    limit: int | None = None,
+    legacy_splits_only: bool = False,
+) -> None:
     json_path, _, _, reviewed_path = paths_for(file_name)
     stem = Path(file_name).stem
     todo_path = Path("/tmp") / f"{stem}_todo.jsonl"
@@ -237,7 +269,7 @@ def auto(file_name: str, api_url: str, api_model: str, api_key: str, limit: int 
     # ever changes (or the file was touched since), stale gids silently
     # misalign and merge() splices the wrong English into the wrong textboxes.
     # draft() is cheap (just re-exports from the current file), so always run it.
-    draft(file_name)
+    draft(file_name, legacy_splits_only=legacy_splits_only)
     recs = [json.loads(line) for line in todo_path.open(encoding="utf-8") if line.strip()]
     if limit:
         recs = recs[:limit]
@@ -252,12 +284,52 @@ def auto(file_name: str, api_url: str, api_model: str, api_key: str, limit: int 
 
     filled = 0
     failed = []
+
+    def checkpoint() -> None:
+        merged = [by_gid[gid] for gid in sorted(by_gid)]
+        with reviewed_path.open("w", encoding="utf-8") as f:
+            for item in merged:
+                f.write(json.dumps(item, ensure_ascii=False) + "\n")
+
     for i, rec in enumerate(recs):
         jp = rec["jp"]
         try:
-            out = sanitize(engine(jp).strip())
-            if translate_mod.has_japanese(out) or not out:
-                raise ValueError("empty or still contains Japanese")
+            if legacy_splits_only:
+                prompt = (
+                    f"Complete Japanese source:\n{jp}\n\n"
+                    "Existing English assembled from older separately translated "
+                    f"fragments:\n{rec.get('cur', '')}\n\n"
+                    "Translate the complete Japanese accurately and naturally. Keep "
+                    "good existing wording when it is accurate, but restore anything "
+                    "the fragmented translation missed. Return only the final English."
+                )
+            else:
+                prompt = jp
+            last_error: Exception | None = None
+            for attempt in range(3):
+                out = sanitize(engine(prompt).strip())
+                if len(out) >= 2 and (out[0], out[-1]) in {
+                    ("「", "」"), ("『", "』"), ("“", "”")
+                }:
+                    out = out[1:-1].strip()
+                if translate_mod.has_japanese(out) or not out:
+                    raise ValueError("empty or still contains Japanese")
+                try:
+                    group_review.wrap_display_text(out)
+                    last_error = None
+                    break
+                except ValueError as exc:
+                    last_error = exc
+                    prompt = (
+                        f"Japanese source:\n{jp}\n\n"
+                        f"Draft English:\n{out}\n\n"
+                        "Rewrite the draft in at most 90 English characters. Preserve "
+                        "every clause, contrast, and factual detail from the Japanese; "
+                        "use tighter wording instead of omitting meaning. Return "
+                        "only the shortened English translation."
+                    )
+            if last_error is not None:
+                raise last_error
         except Exception as e:  # noqa: BLE001 - keep going, report at the end
             print(f"[{i+1}/{len(recs)}] gid {rec['gid']} FAILED: {e}")
             failed.append(rec["gid"])
@@ -265,12 +337,10 @@ def auto(file_name: str, api_url: str, api_model: str, api_key: str, limit: int 
         by_gid[rec["gid"]] = {"gid": rec["gid"], "en": normalize_en(out)}
         filled += 1
         if (i + 1) % 25 == 0 or i + 1 == len(recs):
+            checkpoint()
             print(f"[{i+1}/{len(recs)}] translated (gid {rec['gid']})")
 
-    merged = [by_gid[gid] for gid in sorted(by_gid)]
-    with reviewed_path.open("w", encoding="utf-8") as f:
-        for rec in merged:
-            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    checkpoint()
 
     print(f"auto: {filled}/{len(recs)} translated via {api_model}, {len(failed)} failed")
     if failed:
@@ -499,7 +569,13 @@ def remaining_from(file_name: str) -> None:
         print(name)
 
 
-def batch(file_name: str, api_url: str, api_model: str, api_key: str) -> None:
+def batch(
+    file_name: str,
+    api_url: str,
+    api_model: str,
+    api_key: str,
+    legacy_splits_only: bool = False,
+) -> None:
     """Run auto+finish over every file from file_name onward, in order.
 
     Stops (without losing any completed work) the moment a file's finish step
@@ -512,7 +588,13 @@ def batch(file_name: str, api_url: str, api_model: str, api_key: str) -> None:
     print(f"batch: {len(remaining)} file(s) starting at {file_name}")
     for i, name in enumerate(remaining):
         print(f"\n=== [{i+1}/{len(remaining)}] {name} ===")
-        auto(name, api_url, api_model, api_key)
+        auto(
+            name,
+            api_url,
+            api_model,
+            api_key,
+            legacy_splits_only=legacy_splits_only,
+        )
         try:
             finish(name)
         except SystemExit as e:
@@ -529,6 +611,8 @@ def main(argv: list[str] | None = None) -> int:
     for name in ("draft", "run", "remaining"):
         p = sub.add_parser(name)
         p.add_argument("file")
+        if name in ("draft", "run"):
+            p.add_argument("--legacy-splits-only", action="store_true")
     pf = sub.add_parser("finish")
     pf.add_argument("file")
     pf.add_argument("--allow-artifacts", action="store_true")
@@ -544,26 +628,41 @@ def main(argv: list[str] | None = None) -> int:
     pa.add_argument("--api-model", default="sugoi-14b")
     pa.add_argument("--api-key", default="sk-dummy")
     pa.add_argument("--limit", type=int, default=None, help="translate at most N groups (testing)")
+    pa.add_argument("--legacy-splits-only", action="store_true")
     pb = sub.add_parser("batch")
     pb.add_argument("file", help="first file to process (inclusive); use ls order, e.g. 112_3_2.json")
     pb.add_argument("--api-url", default="http://localhost:11434/v1")
     pb.add_argument("--api-model", default="sugoi-14b")
     pb.add_argument("--api-key", default="sk-dummy")
+    pb.add_argument("--legacy-splits-only", action="store_true")
     args = ap.parse_args(argv)
 
     if args.cmd == "draft":
-        return 1 if draft(args.file) else 0
+        return 1 if draft(args.file, legacy_splits_only=args.legacy_splits_only) else 0
     if args.cmd == "auto":
-        auto(args.file, args.api_url, args.api_model, args.api_key, limit=args.limit)
+        auto(
+            args.file,
+            args.api_url,
+            args.api_model,
+            args.api_key,
+            limit=args.limit,
+            legacy_splits_only=args.legacy_splits_only,
+        )
         return 0
     if args.cmd == "batch":
-        batch(args.file, args.api_url, args.api_model, args.api_key)
+        batch(
+            args.file,
+            args.api_url,
+            args.api_model,
+            args.api_key,
+            legacy_splits_only=args.legacy_splits_only,
+        )
         return 0
     if args.cmd == "finish":
         finish(args.file, allow_artifacts=args.allow_artifacts)
         return 0
     if args.cmd == "run":
-        todo = draft(args.file)
+        todo = draft(args.file, legacy_splits_only=args.legacy_splits_only)
         if todo:
             print("stopping before merge because todo groups remain")
             return 1

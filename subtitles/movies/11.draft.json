@@ -1,0 +1,50 @@
+{
+  "movie": "11",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 747,
+  "source_sha256": "b3ebbc333d8f6bcc2db8e77dae2b30317cbcd25c533b0834548e30e629fed1d4",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 20,
+      "end_frame": 71,
+      "speaker": "",
+      "japanese": "今日はピンクがカオルで、ブルーがヒカルだよ。",
+      "english": "Today, pink is Kaoru\nand blue is Hikaru.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 76,
+      "end_frame": 105,
+      "speaker": "",
+      "japanese": "色、交換したんだね。",
+      "english": "So you switched colors.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 576,
+      "end_frame": 598,
+      "speaker": "",
+      "japanese": "気づいてるか、ヒカル。",
+      "english": "Have you noticed, Hikaru?",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 610,
+      "end_frame": 678,
+      "speaker": "",
+      "japanese": "これまで世界は、僕らと僕ら以外の二つしかなかったけど、",
+      "english": "Until now, our world had only\ntwo sides: us and everyone else.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 694,
+      "end_frame": 731,
+      "speaker": "",
+      "japanese": "初めて本物の侵入者が現れたんだ。",
+      "english": "For the first time,\na real intruder has appeared.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

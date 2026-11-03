@@ -1,0 +1,27 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.94,Default,,0,0,0,,I never thought we'd be playing\Nlike this in high school.
+Dialogue: 0,0:00:04.94,0:00:06.67,Default,,0,0,0,,Isn't it fun?
+Dialogue: 0,0:00:07.47,0:00:11.81,Default,,0,0,0,,Well, I did play with my friends\Nin elementary school.
+Dialogue: 0,0:00:11.81,0:00:13.88,Default,,0,0,0,,Oh, I see.
+Dialogue: 0,0:00:15.08,0:00:20.22,Default,,0,0,0,,I didn't have many friends\Nmy own age.
+Dialogue: 0,0:00:20.22,0:00:22.89,Default,,0,0,0,,My mother was often ill.
+Dialogue: 0,0:00:22.89,0:00:26.69,Default,,0,0,0,,I worried so much about her\Nthat I couldn't go out and play.
+Dialogue: 0,0:00:26.69,0:00:30.90,Default,,0,0,0,,I was always by her side,\Nplaying piano to cheer her up.
+Dialogue: 0,0:00:30.90,0:00:36.17,Default,,0,0,0,,That's why I enjoy getting\Nto play with everyone like this.
+Dialogue: 0,0:00:37.57,0:00:38.10,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:38.10,0:00:39.24,Default,,0,0,0,,It's really fun.
+Dialogue: 0,0:00:41.71,0:00:43.51,Default,,0,0,0,,Let's do it again sometime.
+Dialogue: 0,0:00:43.51,0:00:44.98,Default,,0,0,0,,Sure.

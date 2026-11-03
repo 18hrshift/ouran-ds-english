@@ -1,0 +1,143 @@
+{
+    "Code Address": 120,
+    "Text Address": 478,
+    "Original Text Block Size": 221,
+    "pointers": [
+        {
+            "Type": 19968,
+            "Size": 6,
+            "Offset": 0,
+            "Text Position": 478,
+            "Pointer Position": 208,
+            "Original Text": "ev1200",
+            "New Text": ""
+        },
+        {
+            "Type": "Speaker",
+            "Size": 6,
+            "Offset": 6,
+            "Text Position": 484,
+            "Pointer Position": 264,
+            "Original Text": "環",
+            "New Text": "Tamaki",
+            "MT Text": "Tamaki",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 16,
+            "Offset": 12,
+            "Text Position": 490,
+            "Pointer Position": 276,
+            "Original Text": "「ハルヒ、ハルヒー！！」",
+            "New Text": "Haruhi! Haruhi!!",
+            "MT Text": "Haruhi! Haruhi!!",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Speaker",
+            "Size": 6,
+            "Offset": 28,
+            "Text Position": 506,
+            "Pointer Position": 308,
+            "Original Text": "ハルヒ",
+            "New Text": "Haruhi",
+            "MT Text": "Haruhi",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 33,
+            "Offset": 34,
+            "Text Position": 512,
+            "Pointer Position": 320,
+            "Original Text": "「！？　ど、どうしたんですか環先輩」",
+            "New Text": "!? W-What's wrong,\nTamaki-senpai?",
+            "MT Text": "!? W-What's wrong, Kan-senpai?",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 79,
+            "Offset": 67,
+            "Text Position": 545,
+            "Pointer Position": 336,
+            "Original Text": "必死の形相でこっちに駆けてくる環先輩と、何故か隣には５、６歳の女の子を連れている。",
+            "New Text": "Tamaki-senpai runs over,\nfrantic, with a five- or\nsix-year-old girl beside him.",
+            "MT Text": "Senpai's running over here with a serious look on her face, and for some reason she's got a 5 or 6 year old girl with her.",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Speaker",
+            "Size": 6,
+            "Offset": 146,
+            "Text Position": 624,
+            "Pointer Position": 368,
+            "Original Text": "環",
+            "New Text": "Tamaki",
+            "MT Text": "Tamaki",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 24,
+            "Offset": 152,
+            "Text Position": 630,
+            "Pointer Position": 380,
+            "Original Text": "「うむ。一大事だ！」",
+            "New Text": "Indeed. This is serious!",
+            "MT Text": "Indeed. This is serious!",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Speaker",
+            "Size": 6,
+            "Offset": 176,
+            "Text Position": 654,
+            "Pointer Position": 412,
+            "Original Text": "ハルヒ",
+            "New Text": "Haruhi",
+            "MT Text": "Haruhi",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": "Dialog",
+            "Size": 47,
+            "Offset": 182,
+            "Text Position": 660,
+            "Pointer Position": 424,
+            "Original Text": "「それだけじゃ全然わかりません」",
+            "New Text": "I still have no idea what you're\ntalking about.",
+            "MT Text": "I still have no idea what you're talking about.",
+            "Status": "mt",
+            "Backend": "sugoi-api",
+            "Model": "sugoi-14b"
+        },
+        {
+            "Type": 8195,
+            "Size": 5,
+            "Offset": 229,
+            "Text Position": 707,
+            "Pointer Position": 464,
+            "Original Text": "sure1",
+            "New Text": ""
+        }
+    ],
+    "New Text Block Size": 234
+}

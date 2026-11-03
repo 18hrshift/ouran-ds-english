@@ -1,0 +1,22 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.00,0:00:03.27,Default,,0,0,0,,What's wrong?\NIs something bothering you?
+Dialogue: 0,0:00:03.27,0:00:06.47,Default,,0,0,0,,I've always wondered...
+Dialogue: 0,0:00:06.47,0:00:12.68,Default,,0,0,0,,You and Kyoya-senpai started\Nthis Host Club together, right?
+Dialogue: 0,0:00:12.68,0:00:14.15,Default,,0,0,0,,That's right.
+Dialogue: 0,0:00:14.15,0:00:18.49,Default,,0,0,0,,But Kyoya-senpai is so coolheaded.
+Dialogue: 0,0:00:18.49,0:00:21.02,Default,,0,0,0,,Why did he agree to something\Nas outlandish as a host club?
+Dialogue: 0,0:00:21.02,0:00:21.82,Default,,0,0,0,,Hmm...
+Dialogue: 0,0:00:32.83,0:00:34.70,Default,,0,0,0,,Because it was outlandish.

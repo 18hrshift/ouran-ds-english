@@ -74,12 +74,12 @@
             "Text Position": 9156,
             "Pointer Position": 2240,
             "Original Text": "ホスト部もお休みだし、少しだけ図書室に寄っ",
-            "New Text": "Since Host Club's off today,\nlet's drop by the library before\nheading home.",
+            "New Text": "The Host Club's closed today, so\nlet's stop by the library on our\nway home.",
             "MT Text": "Since Host Club's off today,\nlet's drop by the library before\nheading home.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
@@ -93,7 +93,7 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
@@ -220,23 +220,23 @@
         },
         {
             "Type": "Dialog",
-            "Size": 73,
+            "Size": 81,
             "Offset": 243,
             "Text Position": 9335,
             "Pointer Position": 2542,
             "Original Text": "明日まで会わないと思っていたレオさんに声を",
-            "New Text": "I was approached by Leo-san whom\nI thought I wouldn't see until\ntomorrow.",
+            "New Text": "Leo-san called out to me even\nthough I thought I wouldn't see\nhim until tomorrow.",
             "MT Text": "I was approached by Leo-san whom\nI thought I wouldn't see until\ntomorrow.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 316,
-            "Text Position": 9408,
+            "Offset": 324,
+            "Text Position": 9416,
             "Pointer Position": 2554,
             "Original Text": "かけられた。",
             "New Text": "",
@@ -245,14 +245,14 @@
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
             "_flag": "sanitize: Failed to load model from file: /home/joe/.cache/huggingface/hub/models--sugoitoolkit--Sugoi-14B-Ultra-GGUF/snapshots/d8dd836bf519a604530779cbf5ce13ffb35c3eeb/./Sugoi-14B-Ultra-F16.gguf",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 316,
-            "Text Position": 9408,
+            "Offset": 324,
+            "Text Position": 9416,
             "Pointer Position": 2586,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -264,8 +264,8 @@
         {
             "Type": "Dialog",
             "Size": 16,
-            "Offset": 322,
-            "Text Position": 9414,
+            "Offset": 330,
+            "Text Position": 9422,
             "Pointer Position": 2598,
             "Original Text": "「今日は、どうしたんですか？」",
             "New Text": "What's up today?",
@@ -278,8 +278,8 @@
         {
             "Type": 12544,
             "Size": 8,
-            "Offset": 338,
-            "Text Position": 9430,
+            "Offset": 346,
+            "Text Position": 9438,
             "Pointer Position": 2614,
             "Original Text": "b-leo_a1",
             "New Text": ""
@@ -287,8 +287,8 @@
         {
             "Type": 0,
             "Size": 9,
-            "Offset": 346,
-            "Text Position": 9438,
+            "Offset": 354,
+            "Text Position": 9446,
             "Pointer Position": 2622,
             "Original Text": "b-leo_a12",
             "New Text": ""
@@ -296,8 +296,8 @@
         {
             "Type": 0,
             "Size": 5,
-            "Offset": 355,
-            "Text Position": 9447,
+            "Offset": 363,
+            "Text Position": 9455,
             "Pointer Position": 2630,
             "Original Text": "warai",
             "New Text": ""
@@ -305,8 +305,8 @@
         {
             "Type": "Speaker",
             "Size": 3,
-            "Offset": 360,
-            "Text Position": 9452,
+            "Offset": 368,
+            "Text Position": 9460,
             "Pointer Position": 2688,
             "Original Text": "レオ",
             "New Text": "Leo",
@@ -318,8 +318,8 @@
         {
             "Type": "Dialog",
             "Size": 50,
-            "Offset": 363,
-            "Text Position": 9455,
+            "Offset": 371,
+            "Text Position": 9463,
             "Pointer Position": 2700,
             "Original Text": "「明日のことを、鏡夜くんと話しに来たんだよ」",
             "New Text": "I came to talk about tomorrow\nwith you, Kyoya-kun.",
@@ -332,8 +332,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 413,
-            "Text Position": 9505,
+            "Offset": 421,
+            "Text Position": 9513,
             "Pointer Position": 2732,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -345,8 +345,8 @@
         {
             "Type": "Dialog",
             "Size": 29,
-            "Offset": 419,
-            "Text Position": 9511,
+            "Offset": 427,
+            "Text Position": 9519,
             "Pointer Position": 2744,
             "Original Text": "「勝負の内容は――」",
             "New Text": "The contents of the bet are--",
@@ -359,8 +359,8 @@
         {
             "Type": 13312,
             "Size": 8,
-            "Offset": 448,
-            "Text Position": 9540,
+            "Offset": 456,
+            "Text Position": 9548,
             "Pointer Position": 2760,
             "Original Text": "b-leo_a1",
             "New Text": ""
@@ -368,8 +368,8 @@
         {
             "Type": 6144,
             "Size": 8,
-            "Offset": 456,
-            "Text Position": 9548,
+            "Offset": 464,
+            "Text Position": 9556,
             "Pointer Position": 2790,
             "Original Text": "b-leo_a2",
             "New Text": ""
@@ -377,8 +377,8 @@
         {
             "Type": 12288,
             "Size": 8,
-            "Offset": 464,
-            "Text Position": 9556,
+            "Offset": 472,
+            "Text Position": 9564,
             "Pointer Position": 2802,
             "Original Text": "b-leo_a2",
             "New Text": ""
@@ -386,8 +386,8 @@
         {
             "Type": 0,
             "Size": 9,
-            "Offset": 472,
-            "Text Position": 9564,
+            "Offset": 480,
+            "Text Position": 9572,
             "Pointer Position": 2810,
             "Original Text": "b-leo_a22",
             "New Text": ""
@@ -395,8 +395,8 @@
         {
             "Type": 0,
             "Size": 5,
-            "Offset": 481,
-            "Text Position": 9573,
+            "Offset": 489,
+            "Text Position": 9581,
             "Pointer Position": 2818,
             "Original Text": "warai",
             "New Text": ""
@@ -404,8 +404,8 @@
         {
             "Type": 12800,
             "Size": 8,
-            "Offset": 486,
-            "Text Position": 9578,
+            "Offset": 494,
+            "Text Position": 9586,
             "Pointer Position": 2854,
             "Original Text": "b-leo_a2",
             "New Text": ""
@@ -413,8 +413,8 @@
         {
             "Type": "Speaker",
             "Size": 3,
-            "Offset": 494,
-            "Text Position": 9586,
+            "Offset": 502,
+            "Text Position": 9594,
             "Pointer Position": 2912,
             "Original Text": "レオ",
             "New Text": "Leo",
@@ -426,8 +426,8 @@
         {
             "Type": "Dialog",
             "Size": 41,
-            "Offset": 497,
-            "Text Position": 9589,
+            "Offset": 505,
+            "Text Position": 9597,
             "Pointer Position": 2924,
             "Original Text": "「言えないよ。お楽しみなんだから」",
             "New Text": "You'll have to find out. It's a\nsurprise!",
@@ -439,23 +439,23 @@
         },
         {
             "Type": "Dialog",
-            "Size": 86,
-            "Offset": 538,
-            "Text Position": 9630,
+            "Size": 75,
+            "Offset": 546,
+            "Text Position": 9638,
             "Pointer Position": 2940,
             "Original Text": "そう言ってレオさんは笑った。……本当に楽し",
-            "New Text": "That's what Leo said with a\nlaugh. ...It really feels like\nhe's looking forward to it.",
+            "New Text": "Leo laughed and said that. ...I\ncan tell he's really looking\nforward to it!",
             "MT Text": "That's what Leo said with a\nlaugh. ...It really feels like\nhe's looking forward to it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 624,
-            "Text Position": 9716,
+            "Offset": 621,
+            "Text Position": 9713,
             "Pointer Position": 2952,
             "Original Text": "みにしてるって感じがする。",
             "New Text": "",
@@ -463,14 +463,14 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": 12544,
             "Size": 8,
-            "Offset": 624,
-            "Text Position": 9716,
+            "Offset": 621,
+            "Text Position": 9713,
             "Pointer Position": 2968,
             "Original Text": "b-leo_a2",
             "New Text": ""
@@ -478,8 +478,8 @@
         {
             "Type": 0,
             "Size": 9,
-            "Offset": 632,
-            "Text Position": 9724,
+            "Offset": 629,
+            "Text Position": 9721,
             "Pointer Position": 2976,
             "Original Text": "b-leo_a23",
             "New Text": ""
@@ -487,8 +487,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 641,
-            "Text Position": 9733,
+            "Offset": 638,
+            "Text Position": 9730,
             "Pointer Position": 2984,
             "Original Text": "komari",
             "New Text": ""
@@ -496,8 +496,8 @@
         {
             "Type": "Speaker",
             "Size": 3,
-            "Offset": 647,
-            "Text Position": 9739,
+            "Offset": 644,
+            "Text Position": 9736,
             "Pointer Position": 3042,
             "Original Text": "レオ",
             "New Text": "Leo",
@@ -509,8 +509,8 @@
         {
             "Type": "Dialog",
             "Size": 44,
-            "Offset": 650,
-            "Text Position": 9742,
+            "Offset": 647,
+            "Text Position": 9739,
             "Pointer Position": 3054,
             "Original Text": "「それより、ボクのせいでいろいろ迷惑をかけ",
             "New Text": "Sorry for causing you trouble\nbecause of me.",
@@ -523,8 +523,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 694,
-            "Text Position": 9786,
+            "Offset": 691,
+            "Text Position": 9783,
             "Pointer Position": 3066,
             "Original Text": "てごめんね」",
             "New Text": "",
@@ -538,8 +538,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 694,
-            "Text Position": 9786,
+            "Offset": 691,
+            "Text Position": 9783,
             "Pointer Position": 3098,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -551,8 +551,8 @@
         {
             "Type": "Dialog",
             "Size": 22,
-            "Offset": 700,
-            "Text Position": 9792,
+            "Offset": 697,
+            "Text Position": 9789,
             "Pointer Position": 3110,
             "Original Text": "「いえ、そんな……」",
             "New Text": "No, that's not true...",
@@ -565,8 +565,8 @@
         {
             "Type": 13312,
             "Size": 8,
-            "Offset": 722,
-            "Text Position": 9814,
+            "Offset": 719,
+            "Text Position": 9811,
             "Pointer Position": 3126,
             "Original Text": "b-leo_a2",
             "New Text": ""
@@ -574,8 +574,8 @@
         {
             "Type": 6144,
             "Size": 8,
-            "Offset": 730,
-            "Text Position": 9822,
+            "Offset": 727,
+            "Text Position": 9819,
             "Pointer Position": 3156,
             "Original Text": "b-leo_a1",
             "New Text": ""
@@ -583,8 +583,8 @@
         {
             "Type": 12288,
             "Size": 8,
-            "Offset": 738,
-            "Text Position": 9830,
+            "Offset": 735,
+            "Text Position": 9827,
             "Pointer Position": 3168,
             "Original Text": "b-leo_a1",
             "New Text": ""
@@ -592,8 +592,8 @@
         {
             "Type": 0,
             "Size": 9,
-            "Offset": 746,
-            "Text Position": 9838,
+            "Offset": 743,
+            "Text Position": 9835,
             "Pointer Position": 3176,
             "Original Text": "b-leo_a12",
             "New Text": ""
@@ -601,8 +601,8 @@
         {
             "Type": 0,
             "Size": 5,
-            "Offset": 755,
-            "Text Position": 9847,
+            "Offset": 752,
+            "Text Position": 9844,
             "Pointer Position": 3184,
             "Original Text": "warai",
             "New Text": ""
@@ -610,8 +610,8 @@
         {
             "Type": 12800,
             "Size": 8,
-            "Offset": 760,
-            "Text Position": 9852,
+            "Offset": 757,
+            "Text Position": 9849,
             "Pointer Position": 3220,
             "Original Text": "b-leo_a1",
             "New Text": ""
@@ -619,8 +619,8 @@
         {
             "Type": "Speaker",
             "Size": 3,
-            "Offset": 768,
-            "Text Position": 9860,
+            "Offset": 765,
+            "Text Position": 9857,
             "Pointer Position": 3278,
             "Original Text": "レオ",
             "New Text": "Leo",
@@ -631,23 +631,23 @@
         },
         {
             "Type": "Dialog",
-            "Size": 70,
-            "Offset": 771,
-            "Text Position": 9863,
+            "Size": 75,
+            "Offset": 768,
+            "Text Position": 9860,
             "Pointer Position": 3290,
             "Original Text": "「でも、ホスト部のみんなが元に戻ってくれた",
-            "New Text": "But it's good to see that\neveryone in the Host Club is\nback to normal.",
+            "New Text": "But it's good to see that\neveryone in the Host Club has\nreturned to normal.",
             "MT Text": "But it's good to see that\neveryone in the Host Club is\nback to normal.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 841,
-            "Text Position": 9933,
+            "Offset": 843,
+            "Text Position": 9935,
             "Pointer Position": 3302,
             "Original Text": "みたいで良かった」",
             "New Text": "",
@@ -655,14 +655,14 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": 13568,
             "Size": 8,
-            "Offset": 841,
-            "Text Position": 9933,
+            "Offset": 843,
+            "Text Position": 9935,
             "Pointer Position": 3318,
             "Original Text": "b-leo_a1",
             "New Text": ""
@@ -670,8 +670,8 @@
         {
             "Type": 6144,
             "Size": 5,
-            "Offset": 849,
-            "Text Position": 9941,
+            "Offset": 851,
+            "Text Position": 9943,
             "Pointer Position": 3354,
             "Original Text": "ron_a",
             "New Text": ""
@@ -679,8 +679,8 @@
         {
             "Type": 12288,
             "Size": 5,
-            "Offset": 854,
-            "Text Position": 9946,
+            "Offset": 856,
+            "Text Position": 9948,
             "Pointer Position": 3366,
             "Original Text": "ron_a",
             "New Text": ""
@@ -688,8 +688,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 859,
-            "Text Position": 9951,
+            "Offset": 861,
+            "Text Position": 9953,
             "Pointer Position": 3374,
             "Original Text": "ron_a1",
             "New Text": ""
@@ -697,8 +697,8 @@
         {
             "Type": 0,
             "Size": 4,
-            "Offset": 865,
-            "Text Position": 9957,
+            "Offset": 867,
+            "Text Position": 9959,
             "Pointer Position": 3382,
             "Original Text": "suma",
             "New Text": ""
@@ -706,8 +706,8 @@
         {
             "Type": 12800,
             "Size": 5,
-            "Offset": 869,
-            "Text Position": 9961,
+            "Offset": 871,
+            "Text Position": 9963,
             "Pointer Position": 3418,
             "Original Text": "ron_a",
             "New Text": ""
@@ -715,8 +715,8 @@
         {
             "Type": "Speaker",
             "Size": 2,
-            "Offset": 874,
-            "Text Position": 9966,
+            "Offset": 876,
+            "Text Position": 9968,
             "Pointer Position": 3476,
             "Original Text": "王",
             "New Text": "Ou",
@@ -728,8 +728,8 @@
         {
             "Type": "Dialog",
             "Size": 27,
-            "Offset": 876,
-            "Text Position": 9968,
+            "Offset": 878,
+            "Text Position": 9970,
             "Pointer Position": 3488,
             "Original Text": "「勝手なことばかり言わないでください」",
             "New Text": "Stop saying selfish things.",
@@ -742,8 +742,8 @@
         {
             "Type": 13312,
             "Size": 8,
-            "Offset": 903,
-            "Text Position": 9995,
+            "Offset": 905,
+            "Text Position": 9997,
             "Pointer Position": 3504,
             "Original Text": "b-leo_a1",
             "New Text": ""
@@ -751,8 +751,8 @@
         {
             "Type": 6144,
             "Size": 5,
-            "Offset": 911,
-            "Text Position": 10003,
+            "Offset": 913,
+            "Text Position": 10005,
             "Pointer Position": 3534,
             "Original Text": "leo_a",
             "New Text": ""
@@ -760,8 +760,8 @@
         {
             "Type": 12288,
             "Size": 5,
-            "Offset": 916,
-            "Text Position": 10008,
+            "Offset": 918,
+            "Text Position": 10010,
             "Pointer Position": 3546,
             "Original Text": "leo_a",
             "New Text": ""
@@ -769,8 +769,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 921,
-            "Text Position": 10013,
+            "Offset": 923,
+            "Text Position": 10015,
             "Pointer Position": 3554,
             "Original Text": "leo_a2",
             "New Text": ""
@@ -778,8 +778,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 927,
-            "Text Position": 10019,
+            "Offset": 929,
+            "Text Position": 10021,
             "Pointer Position": 3562,
             "Original Text": "komari",
             "New Text": ""
@@ -787,8 +787,8 @@
         {
             "Type": 12800,
             "Size": 5,
-            "Offset": 933,
-            "Text Position": 10025,
+            "Offset": 935,
+            "Text Position": 10027,
             "Pointer Position": 3598,
             "Original Text": "leo_a",
             "New Text": ""
@@ -796,8 +796,8 @@
         {
             "Type": "Speaker",
             "Size": 3,
-            "Offset": 938,
-            "Text Position": 10030,
+            "Offset": 940,
+            "Text Position": 10032,
             "Pointer Position": 3656,
             "Original Text": "レオ",
             "New Text": "Leo",
@@ -808,12 +808,12 @@
         },
         {
             "Type": "Dialog",
-            "Size": 11,
-            "Offset": 941,
-            "Text Position": 10033,
+            "Size": 7,
+            "Offset": 943,
+            "Text Position": 10035,
             "Pointer Position": 3668,
             "Original Text": "「王……」",
-            "New Text": "「King...」",
+            "New Text": "King...",
             "MT Text": "King...",
             "Status": "ai",
             "Backend": "sugoi-api",
@@ -823,8 +823,8 @@
         {
             "Type": 12544,
             "Size": 5,
-            "Offset": 952,
-            "Text Position": 10044,
+            "Offset": 950,
+            "Text Position": 10042,
             "Pointer Position": 3684,
             "Original Text": "ron_a",
             "New Text": ""
@@ -832,8 +832,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 957,
-            "Text Position": 10049,
+            "Offset": 955,
+            "Text Position": 10047,
             "Pointer Position": 3692,
             "Original Text": "ron_a2",
             "New Text": ""
@@ -841,8 +841,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 963,
-            "Text Position": 10055,
+            "Offset": 961,
+            "Text Position": 10053,
             "Pointer Position": 3700,
             "Original Text": "majime",
             "New Text": ""
@@ -850,8 +850,8 @@
         {
             "Type": "Speaker",
             "Size": 2,
-            "Offset": 969,
-            "Text Position": 10061,
+            "Offset": 967,
+            "Text Position": 10059,
             "Pointer Position": 3758,
             "Original Text": "王",
             "New Text": "Ou",
@@ -863,8 +863,8 @@
         {
             "Type": "Dialog",
             "Size": 88,
-            "Offset": 971,
-            "Text Position": 10063,
+            "Offset": 969,
+            "Text Position": 10061,
             "Pointer Position": 3770,
             "Original Text": "「手早く用事を済ませてください。私には明日",
             "New Text": "Please hurry up and finish what\nyou're doing. I have to make\narrangements for tomorrow--",
@@ -877,8 +877,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 1059,
-            "Text Position": 10151,
+            "Offset": 1057,
+            "Text Position": 10149,
             "Pointer Position": 3782,
             "Original Text": "のことで手配しなくてはならないことが――」",
             "New Text": "",
@@ -892,8 +892,8 @@
         {
             "Type": 13312,
             "Size": 5,
-            "Offset": 1059,
-            "Text Position": 10151,
+            "Offset": 1057,
+            "Text Position": 10149,
             "Pointer Position": 3798,
             "Original Text": "leo_a",
             "New Text": ""
@@ -901,8 +901,8 @@
         {
             "Type": 6144,
             "Size": 11,
-            "Offset": 1064,
-            "Text Position": 10156,
+            "Offset": 1062,
+            "Text Position": 10154,
             "Pointer Position": 3828,
             "Original Text": "yoshituna_a",
             "New Text": ""
@@ -910,8 +910,8 @@
         {
             "Type": 12288,
             "Size": 11,
-            "Offset": 1075,
-            "Text Position": 10167,
+            "Offset": 1073,
+            "Text Position": 10165,
             "Pointer Position": 3840,
             "Original Text": "yoshituna_a",
             "New Text": ""
@@ -919,8 +919,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 1086,
-            "Text Position": 10178,
+            "Offset": 1084,
+            "Text Position": 10176,
             "Pointer Position": 3848,
             "Original Text": "yoshituna_a2",
             "New Text": ""
@@ -928,8 +928,8 @@
         {
             "Type": 0,
             "Size": 4,
-            "Offset": 1098,
-            "Text Position": 10190,
+            "Offset": 1096,
+            "Text Position": 10188,
             "Pointer Position": 3856,
             "Original Text": "suma",
             "New Text": ""
@@ -937,8 +937,8 @@
         {
             "Type": 12800,
             "Size": 11,
-            "Offset": 1102,
-            "Text Position": 10194,
+            "Offset": 1100,
+            "Text Position": 10192,
             "Pointer Position": 3892,
             "Original Text": "yoshituna_a",
             "New Text": ""
@@ -946,8 +946,8 @@
         {
             "Type": "Speaker",
             "Size": 8,
-            "Offset": 1113,
-            "Text Position": 10205,
+            "Offset": 1111,
+            "Text Position": 10203,
             "Pointer Position": 3950,
             "Original Text": "豪徳寺",
             "New Text": "Gotokuji",
@@ -959,8 +959,8 @@
         {
             "Type": "Dialog",
             "Size": 36,
-            "Offset": 1121,
-            "Text Position": 10213,
+            "Offset": 1119,
+            "Text Position": 10211,
             "Pointer Position": 3962,
             "Original Text": "「それなら先に戻ってろ」",
             "New Text": "Then go back to where you came\nfrom.",
@@ -972,8 +972,8 @@
         {
             "Type": 12544,
             "Size": 5,
-            "Offset": 1157,
-            "Text Position": 10249,
+            "Offset": 1155,
+            "Text Position": 10247,
             "Pointer Position": 3978,
             "Original Text": "ron_a",
             "New Text": ""
@@ -981,8 +981,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 1162,
-            "Text Position": 10254,
+            "Offset": 1160,
+            "Text Position": 10252,
             "Pointer Position": 3986,
             "Original Text": "ron_a1",
             "New Text": ""
@@ -990,8 +990,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 1168,
-            "Text Position": 10260,
+            "Offset": 1166,
+            "Text Position": 10258,
             "Pointer Position": 3994,
             "Original Text": "nirami",
             "New Text": ""
@@ -999,8 +999,8 @@
         {
             "Type": "Speaker",
             "Size": 2,
-            "Offset": 1174,
-            "Text Position": 10266,
+            "Offset": 1172,
+            "Text Position": 10264,
             "Pointer Position": 4052,
             "Original Text": "王",
             "New Text": "Ou",
@@ -1012,8 +1012,8 @@
         {
             "Type": "Dialog",
             "Size": 5,
-            "Offset": 1176,
-            "Text Position": 10268,
+            "Offset": 1174,
+            "Text Position": 10266,
             "Pointer Position": 4064,
             "Original Text": "「何？」",
             "New Text": "What?",
@@ -1026,8 +1026,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 1181,
-            "Text Position": 10273,
+            "Offset": 1179,
+            "Text Position": 10271,
             "Pointer Position": 4080,
             "Original Text": "yoshituna_a",
             "New Text": ""
@@ -1035,8 +1035,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 1192,
-            "Text Position": 10284,
+            "Offset": 1190,
+            "Text Position": 10282,
             "Pointer Position": 4088,
             "Original Text": "yoshituna_a1",
             "New Text": ""
@@ -1044,8 +1044,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 1204,
-            "Text Position": 10296,
+            "Offset": 1202,
+            "Text Position": 10294,
             "Pointer Position": 4096,
             "Original Text": "nirami",
             "New Text": ""
@@ -1053,8 +1053,8 @@
         {
             "Type": "Speaker",
             "Size": 8,
-            "Offset": 1210,
-            "Text Position": 10302,
+            "Offset": 1208,
+            "Text Position": 10300,
             "Pointer Position": 4154,
             "Original Text": "豪徳寺",
             "New Text": "Gotokuji",
@@ -1066,8 +1066,8 @@
         {
             "Type": "Dialog",
             "Size": 33,
-            "Offset": 1218,
-            "Text Position": 10310,
+            "Offset": 1216,
+            "Text Position": 10308,
             "Pointer Position": 4166,
             "Original Text": "「お前がレオについている必要はない」",
             "New Text": "You don't need to stick with\nLeo.",
@@ -1080,8 +1080,8 @@
         {
             "Type": 29952,
             "Size": 6,
-            "Offset": 1251,
-            "Text Position": 10343,
+            "Offset": 1249,
+            "Text Position": 10341,
             "Pointer Position": 4178,
             "Original Text": "switch",
             "New Text": ""
@@ -1089,8 +1089,8 @@
         {
             "Type": 12544,
             "Size": 5,
-            "Offset": 1257,
-            "Text Position": 10349,
+            "Offset": 1255,
+            "Text Position": 10347,
             "Pointer Position": 4242,
             "Original Text": "ron_a",
             "New Text": ""
@@ -1098,8 +1098,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 1262,
-            "Text Position": 10354,
+            "Offset": 1260,
+            "Text Position": 10352,
             "Pointer Position": 4250,
             "Original Text": "ron_a1",
             "New Text": ""
@@ -1107,8 +1107,8 @@
         {
             "Type": 0,
             "Size": 5,
-            "Offset": 1268,
-            "Text Position": 10360,
+            "Offset": 1266,
+            "Text Position": 10358,
             "Pointer Position": 4258,
             "Original Text": "ikari",
             "New Text": ""
@@ -1116,8 +1116,8 @@
         {
             "Type": "Speaker",
             "Size": 2,
-            "Offset": 1273,
-            "Text Position": 10365,
+            "Offset": 1271,
+            "Text Position": 10363,
             "Pointer Position": 4316,
             "Original Text": "王",
             "New Text": "Ou",
@@ -1129,8 +1129,8 @@
         {
             "Type": "Dialog",
             "Size": 43,
-            "Offset": 1275,
-            "Text Position": 10367,
+            "Offset": 1273,
+            "Text Position": 10365,
             "Pointer Position": 4328,
             "Original Text": "「護衛ごときが、私に指図を……」",
             "New Text": "An escort like you telling me\nwhat to do...",
@@ -1143,8 +1143,8 @@
         {
             "Type": 13312,
             "Size": 5,
-            "Offset": 1318,
-            "Text Position": 10410,
+            "Offset": 1316,
+            "Text Position": 10408,
             "Pointer Position": 4344,
             "Original Text": "ron_a",
             "New Text": ""
@@ -1152,8 +1152,8 @@
         {
             "Type": 13312,
             "Size": 11,
-            "Offset": 1323,
-            "Text Position": 10415,
+            "Offset": 1321,
+            "Text Position": 10413,
             "Pointer Position": 4374,
             "Original Text": "yoshituna_a",
             "New Text": ""
@@ -1161,8 +1161,8 @@
         {
             "Type": 6144,
             "Size": 5,
-            "Offset": 1334,
-            "Text Position": 10426,
+            "Offset": 1332,
+            "Text Position": 10424,
             "Pointer Position": 4404,
             "Original Text": "leo_a",
             "New Text": ""
@@ -1170,8 +1170,8 @@
         {
             "Type": 12288,
             "Size": 5,
-            "Offset": 1339,
-            "Text Position": 10431,
+            "Offset": 1337,
+            "Text Position": 10429,
             "Pointer Position": 4416,
             "Original Text": "leo_a",
             "New Text": ""
@@ -1179,8 +1179,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 1344,
-            "Text Position": 10436,
+            "Offset": 1342,
+            "Text Position": 10434,
             "Pointer Position": 4424,
             "Original Text": "leo_a1",
             "New Text": ""
@@ -1188,8 +1188,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 1350,
-            "Text Position": 10442,
+            "Offset": 1348,
+            "Text Position": 10440,
             "Pointer Position": 4432,
             "Original Text": "komari",
             "New Text": ""
@@ -1197,8 +1197,8 @@
         {
             "Type": 12800,
             "Size": 5,
-            "Offset": 1356,
-            "Text Position": 10448,
+            "Offset": 1354,
+            "Text Position": 10446,
             "Pointer Position": 4468,
             "Original Text": "leo_a",
             "New Text": ""
@@ -1206,8 +1206,8 @@
         {
             "Type": 22528,
             "Size": 3,
-            "Offset": 1361,
-            "Text Position": 10453,
+            "Offset": 1359,
+            "Text Position": 10451,
             "Pointer Position": 4514,
             "Original Text": "ase",
             "New Text": ""
@@ -1215,8 +1215,8 @@
         {
             "Type": "Speaker",
             "Size": 3,
-            "Offset": 1364,
-            "Text Position": 10456,
+            "Offset": 1362,
+            "Text Position": 10454,
             "Pointer Position": 4566,
             "Original Text": "レオ",
             "New Text": "Leo",
@@ -1227,12 +1227,12 @@
         },
         {
             "Type": "Dialog",
-            "Size": 42,
-            "Offset": 1367,
-            "Text Position": 10459,
+            "Size": 38,
+            "Offset": 1365,
+            "Text Position": 10457,
             "Pointer Position": 4578,
             "Original Text": "「ご、ごめんね、ハルヒくん。ボクらはこれ",
-            "New Text": "「S-Sorry, Haruhi-kun. We'll stop\nhere--」",
+            "New Text": "S-Sorry, Haruhi-kun. We'll stop\nhere--",
             "MT Text": "S-Sorry, Haruhikun. We're doing\nthis...",
             "Status": "ai",
             "Backend": "sugoi-api",
@@ -1242,8 +1242,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 1409,
-            "Text Position": 10501,
+            "Offset": 1403,
+            "Text Position": 10495,
             "Pointer Position": 4590,
             "Original Text": "で――」",
             "New Text": "",
@@ -1257,8 +1257,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 1409,
-            "Text Position": 10501,
+            "Offset": 1403,
+            "Text Position": 10495,
             "Pointer Position": 4622,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -1270,8 +1270,8 @@
         {
             "Type": "Dialog",
             "Size": 7,
-            "Offset": 1415,
-            "Text Position": 10507,
+            "Offset": 1409,
+            "Text Position": 10501,
             "Pointer Position": 4634,
             "Original Text": "「……はあ」",
             "New Text": "... Haa",
@@ -1284,8 +1284,8 @@
         {
             "Type": 12544,
             "Size": 5,
-            "Offset": 1422,
-            "Text Position": 10514,
+            "Offset": 1416,
+            "Text Position": 10508,
             "Pointer Position": 4650,
             "Original Text": "leo_a",
             "New Text": ""
@@ -1293,8 +1293,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 1427,
-            "Text Position": 10519,
+            "Offset": 1421,
+            "Text Position": 10513,
             "Pointer Position": 4658,
             "Original Text": "leo_a2",
             "New Text": ""
@@ -1302,8 +1302,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 1433,
-            "Text Position": 10525,
+            "Offset": 1427,
+            "Text Position": 10519,
             "Pointer Position": 4666,
             "Original Text": "tohoho",
             "New Text": ""
@@ -1311,8 +1311,8 @@
         {
             "Type": "Speaker",
             "Size": 3,
-            "Offset": 1439,
-            "Text Position": 10531,
+            "Offset": 1433,
+            "Text Position": 10525,
             "Pointer Position": 4724,
             "Original Text": "レオ",
             "New Text": "Leo",
@@ -1324,8 +1324,8 @@
         {
             "Type": "Dialog",
             "Size": 38,
-            "Offset": 1442,
-            "Text Position": 10534,
+            "Offset": 1436,
+            "Text Position": 10528,
             "Pointer Position": 4736,
             "Original Text": "「ほら、王も由綱もケンカしないでって言って",
             "New Text": "Look, both of you, I said no\nfighting.",
@@ -1338,8 +1338,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 1480,
-            "Text Position": 10572,
+            "Offset": 1474,
+            "Text Position": 10566,
             "Pointer Position": 4748,
             "Original Text": "るでしょ」",
             "New Text": "",
@@ -1353,31 +1353,31 @@
         {
             "Type": 13312,
             "Size": 5,
-            "Offset": 1480,
-            "Text Position": 10572,
+            "Offset": 1474,
+            "Text Position": 10566,
             "Pointer Position": 4764,
             "Original Text": "leo_a",
             "New Text": ""
         },
         {
             "Type": "Dialog",
-            "Size": 38,
-            "Offset": 1485,
-            "Text Position": 10577,
+            "Size": 67,
+            "Offset": 1479,
+            "Text Position": 10571,
             "Pointer Position": 4794,
             "Original Text": "ケンカでも始めそうな２人に声をかけながら、",
-            "New Text": "Leo called them, then vanished\ninside.",
+            "New Text": "As Leo called out to them, he\ndisappeared into the school\nbuilding.",
             "MT Text": "Leo called them, then vanished\ninside.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit local model shortening"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 1523,
-            "Text Position": 10615,
+            "Offset": 1546,
+            "Text Position": 10638,
             "Pointer Position": 4806,
             "Original Text": "レオさんは校舎のなかへ消えていった。",
             "New Text": "",
@@ -1385,37 +1385,37 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit local model shortening",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": "Dialog",
             "Size": 14,
-            "Offset": 1523,
-            "Text Position": 10615,
+            "Offset": 1546,
+            "Text Position": 10638,
             "Pointer Position": 4822,
             "Original Text": "…………。",
             "New Text": ""
         },
         {
             "Type": "Dialog",
-            "Size": 39,
-            "Offset": 1537,
-            "Text Position": 10629,
+            "Size": 35,
+            "Offset": 1560,
+            "Text Position": 10652,
             "Pointer Position": 4838,
             "Original Text": "絢爛のホスト部って、みんなバラバラみたいだ",
-            "New Text": "The Host Club seems pretty\nscattered...",
+            "New Text": "The Host Club seems so\nscattered...",
             "MT Text": "The Host Club seems pretty\nscattered...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 1576,
-            "Text Position": 10668,
+            "Offset": 1595,
+            "Text Position": 10687,
             "Pointer Position": 4850,
             "Original Text": "なあ……。",
             "New Text": "",
@@ -1423,14 +1423,14 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": "Dialog",
             "Size": 73,
-            "Offset": 1576,
-            "Text Position": 10668,
+            "Offset": 1595,
+            "Text Position": 10687,
             "Pointer Position": 4866,
             "Original Text": "なんか図書室に寄る気分じゃなくなったし、今",
             "New Text": "I don't feel like going to the\nlibrary anymore, so let's head\nhome today.",
@@ -1443,8 +1443,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 1649,
-            "Text Position": 10741,
+            "Offset": 1668,
+            "Text Position": 10760,
             "Pointer Position": 4878,
             "Original Text": "日はもう帰ろう。",
             "New Text": "",
@@ -1458,8 +1458,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 1649,
-            "Text Position": 10741,
+            "Offset": 1668,
+            "Text Position": 10760,
             "Pointer Position": 4890,
             "Original Text": "switch",
             "New Text": ""
@@ -1467,8 +1467,8 @@
         {
             "Type": 16128,
             "Size": 5,
-            "Offset": 1655,
-            "Text Position": 10747,
+            "Offset": 1674,
+            "Text Position": 10766,
             "Pointer Position": 4908,
             "Original Text": "sure2",
             "New Text": ""
@@ -1476,8 +1476,8 @@
         {
             "Type": 30208,
             "Size": 6,
-            "Offset": 1660,
-            "Text Position": 10752,
+            "Offset": 1679,
+            "Text Position": 10771,
             "Pointer Position": 4942,
             "Original Text": "switch",
             "New Text": ""
@@ -1485,8 +1485,8 @@
         {
             "Type": 8961,
             "Size": 1,
-            "Offset": 1666,
-            "Text Position": 10758,
+            "Offset": 1685,
+            "Text Position": 10777,
             "Pointer Position": 4952,
             "Original Text": "i",
             "New Text": ""
@@ -1494,8 +1494,8 @@
         {
             "Type": 19968,
             "Size": 6,
-            "Offset": 1667,
-            "Text Position": 10759,
+            "Offset": 1686,
+            "Text Position": 10778,
             "Pointer Position": 5110,
             "Original Text": "bg24_a",
             "New Text": ""
@@ -1503,8 +1503,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 1673,
-            "Text Position": 10765,
+            "Offset": 1692,
+            "Text Position": 10784,
             "Pointer Position": 5162,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -1516,8 +1516,8 @@
         {
             "Type": "Dialog",
             "Size": 11,
-            "Offset": 1679,
-            "Text Position": 10771,
+            "Offset": 1698,
+            "Text Position": 10790,
             "Pointer Position": 5174,
             "Original Text": "「あれ、あそこにいるのは……」",
             "New Text": "Is that...?",
@@ -1529,23 +1529,23 @@
         },
         {
             "Type": "Dialog",
-            "Size": 81,
-            "Offset": 1690,
-            "Text Position": 10782,
+            "Size": 78,
+            "Offset": 1709,
+            "Text Position": 10801,
             "Pointer Position": 5190,
             "Original Text": "倉賀野さんに桜塚さん、上賀茂さん……。ホス",
-            "New Text": "Kurakano-san, Sakurazaka-san,\nKamikamo-san... They're\ncustomers of the Host Club.",
+            "New Text": "Kurakano-san, Sakurazuka-san,\nKamikamo-san... They're guests\nof the Host Club!",
             "MT Text": "Kurakano-san, Sakurazaka-san,\nKamikamo-san... They're\ncustomers of the Host Club.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 1771,
-            "Text Position": 10863,
+            "Offset": 1787,
+            "Text Position": 10879,
             "Pointer Position": 5202,
             "Original Text": "ト部のお客さんたちだ。",
             "New Text": "",
@@ -1553,14 +1553,14 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": "Dialog",
             "Size": 62,
-            "Offset": 1771,
-            "Text Position": 10863,
+            "Offset": 1787,
+            "Text Position": 10879,
             "Pointer Position": 5218,
             "Original Text": "最近はいろいろあって、ゆっくりお話もしてな",
             "New Text": "Lately we haven't had much time\nto chat... I should say hello.",
@@ -1573,8 +1573,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 1833,
-            "Text Position": 10925,
+            "Offset": 1849,
+            "Text Position": 10941,
             "Pointer Position": 5230,
             "Original Text": "いし……。ちょっと声をかけてみようかな。",
             "New Text": "",
@@ -1588,8 +1588,8 @@
         {
             "Type": "Dialog",
             "Size": 55,
-            "Offset": 1833,
-            "Text Position": 10925,
+            "Offset": 1849,
+            "Text Position": 10941,
             "Pointer Position": 5246,
             "Original Text": "みんな帰るところだから、１人にしか声をかけ",
             "New Text": "I can only talk to one person\nsince everyone's leaving.",
@@ -1602,8 +1602,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 1888,
-            "Text Position": 10980,
+            "Offset": 1904,
+            "Text Position": 10996,
             "Pointer Position": 5258,
             "Original Text": "られないけど。",
             "New Text": "",
@@ -1618,8 +1618,8 @@
         {
             "Type": "Dialog",
             "Size": 23,
-            "Offset": 1888,
-            "Text Position": 10980,
+            "Offset": 1904,
+            "Text Position": 10996,
             "Pointer Position": 5274,
             "Original Text": "……誰にしようかな。",
             "New Text": "...Who should I choose?",
@@ -1632,8 +1632,8 @@
         {
             "Type": "Choice",
             "Size": 12,
-            "Offset": 1911,
-            "Text Position": 11003,
+            "Offset": 1927,
+            "Text Position": 11019,
             "Pointer Position": 5286,
             "Original Text": "倉賀野さん",
             "New Text": "Kurakano-san",
@@ -1646,8 +1646,8 @@
         {
             "Type": "Choice",
             "Size": 14,
-            "Offset": 1923,
-            "Text Position": 11015,
+            "Offset": 1939,
+            "Text Position": 11031,
             "Pointer Position": 5304,
             "Original Text": "桜塚さん",
             "New Text": "Sakurazuka-san",
@@ -1660,8 +1660,8 @@
         {
             "Type": "Choice",
             "Size": 12,
-            "Offset": 1937,
-            "Text Position": 11029,
+            "Offset": 1953,
+            "Text Position": 11045,
             "Pointer Position": 5322,
             "Original Text": "上賀茂さん",
             "New Text": "Kamikamo-san",
@@ -1674,8 +1674,8 @@
         {
             "Type": "Choice",
             "Size": 18,
-            "Offset": 1949,
-            "Text Position": 11041,
+            "Offset": 1965,
+            "Text Position": 11057,
             "Pointer Position": 5340,
             "Original Text": "声をかけない",
             "New Text": "Don't talk to her.",
@@ -1688,8 +1688,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 1967,
-            "Text Position": 11059,
+            "Offset": 1983,
+            "Text Position": 11075,
             "Pointer Position": 5364,
             "Original Text": "select",
             "New Text": ""
@@ -1697,8 +1697,8 @@
         {
             "Type": 29952,
             "Size": 6,
-            "Offset": 1973,
-            "Text Position": 11065,
+            "Offset": 1989,
+            "Text Position": 11081,
             "Pointer Position": 5376,
             "Original Text": "switch",
             "New Text": ""
@@ -1706,8 +1706,8 @@
         {
             "Type": 30208,
             "Size": 6,
-            "Offset": 1979,
-            "Text Position": 11071,
+            "Offset": 1995,
+            "Text Position": 11087,
             "Pointer Position": 5440,
             "Original Text": "select",
             "New Text": ""
@@ -1715,8 +1715,8 @@
         {
             "Type": 8961,
             "Size": 1,
-            "Offset": 1985,
-            "Text Position": 11077,
+            "Offset": 2001,
+            "Text Position": 11093,
             "Pointer Position": 5450,
             "Original Text": "i",
             "New Text": ""
@@ -1724,8 +1724,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 1986,
-            "Text Position": 11078,
+            "Offset": 2002,
+            "Text Position": 11094,
             "Pointer Position": 5482,
             "Original Text": "switch",
             "New Text": ""
@@ -1733,8 +1733,8 @@
         {
             "Type": 16128,
             "Size": 5,
-            "Offset": 1992,
-            "Text Position": 11084,
+            "Offset": 2008,
+            "Text Position": 11100,
             "Pointer Position": 5500,
             "Original Text": "sure3",
             "New Text": ""
@@ -1742,8 +1742,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 1997,
-            "Text Position": 11089,
+            "Offset": 2013,
+            "Text Position": 11105,
             "Pointer Position": 5536,
             "Original Text": "switch",
             "New Text": ""
@@ -1751,8 +1751,8 @@
         {
             "Type": 16128,
             "Size": 5,
-            "Offset": 2003,
-            "Text Position": 11095,
+            "Offset": 2019,
+            "Text Position": 11111,
             "Pointer Position": 5554,
             "Original Text": "sure4",
             "New Text": ""
@@ -1760,8 +1760,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 2008,
-            "Text Position": 11100,
+            "Offset": 2024,
+            "Text Position": 11116,
             "Pointer Position": 5590,
             "Original Text": "switch",
             "New Text": ""
@@ -1769,8 +1769,8 @@
         {
             "Type": 16128,
             "Size": 5,
-            "Offset": 2014,
-            "Text Position": 11106,
+            "Offset": 2030,
+            "Text Position": 11122,
             "Pointer Position": 5608,
             "Original Text": "sure5",
             "New Text": ""
@@ -1778,8 +1778,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 2019,
-            "Text Position": 11111,
+            "Offset": 2035,
+            "Text Position": 11127,
             "Pointer Position": 5644,
             "Original Text": "switch",
             "New Text": ""
@@ -1787,8 +1787,8 @@
         {
             "Type": 16128,
             "Size": 5,
-            "Offset": 2025,
-            "Text Position": 11117,
+            "Offset": 2041,
+            "Text Position": 11133,
             "Pointer Position": 5662,
             "Original Text": "sure6",
             "New Text": ""
@@ -1796,8 +1796,8 @@
         {
             "Type": 30208,
             "Size": 6,
-            "Offset": 2030,
-            "Text Position": 11122,
+            "Offset": 2046,
+            "Text Position": 11138,
             "Pointer Position": 5700,
             "Original Text": "switch",
             "New Text": ""
@@ -1805,43 +1805,45 @@
         {
             "Type": 8961,
             "Size": 1,
-            "Offset": 2036,
-            "Text Position": 11128,
+            "Offset": 2052,
+            "Text Position": 11144,
             "Pointer Position": 5710,
             "Original Text": "i",
             "New Text": ""
         },
         {
             "Type": 29952,
-            "Size": 8,
-            "Offset": 2037,
-            "Text Position": 11129,
+            "Size": 6,
+            "Offset": 2053,
+            "Text Position": 11145,
             "Pointer Position": 5794,
             "Original Text": "倉賀野",
-            "New Text": "Kurakano",
+            "New Text": "",
             "MT Text": "Kuragano",
-            "Status": "mt",
+            "Status": "untranslated",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "restored UI label wiped by earlier control-operand fix; restored internal identifier"
         },
         {
             "Type": 29952,
-            "Size": 22,
-            "Offset": 2045,
-            "Text Position": 11137,
+            "Size": 12,
+            "Offset": 2059,
+            "Text Position": 11151,
             "Pointer Position": 5812,
             "Original Text": "ハルヒ指名率",
-            "New Text": "Haruhi nomination rate",
+            "New Text": "",
             "MT Text": "Haruhi nomination rate",
-            "Status": "mt",
+            "Status": "untranslated",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "restored UI label wiped by earlier control-operand fix; restored internal identifier"
         },
         {
             "Type": 6144,
             "Size": 11,
-            "Offset": 2067,
-            "Text Position": 11159,
+            "Offset": 2071,
+            "Text Position": 11163,
             "Pointer Position": 5830,
             "Original Text": "b-momoka_a1",
             "New Text": ""
@@ -1849,8 +1851,8 @@
         {
             "Type": 12288,
             "Size": 11,
-            "Offset": 2078,
-            "Text Position": 11170,
+            "Offset": 2082,
+            "Text Position": 11174,
             "Pointer Position": 5842,
             "Original Text": "b-momoka_a1",
             "New Text": ""
@@ -1858,8 +1860,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 2089,
-            "Text Position": 11181,
+            "Offset": 2093,
+            "Text Position": 11185,
             "Pointer Position": 5850,
             "Original Text": "b-momoka_a11",
             "New Text": ""
@@ -1867,8 +1869,8 @@
         {
             "Type": 0,
             "Size": 4,
-            "Offset": 2101,
-            "Text Position": 11193,
+            "Offset": 2105,
+            "Text Position": 11197,
             "Pointer Position": 5858,
             "Original Text": "suma",
             "New Text": ""
@@ -1876,8 +1878,8 @@
         {
             "Type": 12800,
             "Size": 11,
-            "Offset": 2105,
-            "Text Position": 11197,
+            "Offset": 2109,
+            "Text Position": 11201,
             "Pointer Position": 5894,
             "Original Text": "b-momoka_a1",
             "New Text": ""
@@ -1885,8 +1887,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 2116,
-            "Text Position": 11208,
+            "Offset": 2120,
+            "Text Position": 11212,
             "Pointer Position": 5952,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -1898,8 +1900,8 @@
         {
             "Type": "Dialog",
             "Size": 12,
-            "Offset": 2122,
-            "Text Position": 11214,
+            "Offset": 2126,
+            "Text Position": 11218,
             "Pointer Position": 5964,
             "Original Text": "「倉賀野さん」",
             "New Text": "Kurakano-san",
@@ -1912,8 +1914,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 2134,
-            "Text Position": 11226,
+            "Offset": 2138,
+            "Text Position": 11230,
             "Pointer Position": 5980,
             "Original Text": "b-momoka_a1",
             "New Text": ""
@@ -1921,8 +1923,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 2145,
-            "Text Position": 11237,
+            "Offset": 2149,
+            "Text Position": 11241,
             "Pointer Position": 5988,
             "Original Text": "b-momoka_a12",
             "New Text": ""
@@ -1930,8 +1932,8 @@
         {
             "Type": 0,
             "Size": 5,
-            "Offset": 2157,
-            "Text Position": 11249,
+            "Offset": 2161,
+            "Text Position": 11253,
             "Pointer Position": 5996,
             "Original Text": "warai",
             "New Text": ""
@@ -1939,8 +1941,8 @@
         {
             "Type": "Speaker",
             "Size": 8,
-            "Offset": 2162,
-            "Text Position": 11254,
+            "Offset": 2166,
+            "Text Position": 11258,
             "Pointer Position": 6054,
             "Original Text": "倉賀野",
             "New Text": "Kurakano",
@@ -1952,8 +1954,8 @@
         {
             "Type": "Dialog",
             "Size": 28,
-            "Offset": 2170,
-            "Text Position": 11262,
+            "Offset": 2174,
+            "Text Position": 11266,
             "Pointer Position": 6066,
             "Original Text": "「あ、ハルヒ君もお帰りですか？」",
             "New Text": "Ah, you're back too, Haruhi?",
@@ -1966,8 +1968,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 2198,
-            "Text Position": 11290,
+            "Offset": 2202,
+            "Text Position": 11294,
             "Pointer Position": 6098,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -1979,8 +1981,8 @@
         {
             "Type": "Dialog",
             "Size": 25,
-            "Offset": 2204,
-            "Text Position": 11296,
+            "Offset": 2208,
+            "Text Position": 11300,
             "Pointer Position": 6110,
             "Original Text": "「はい、今日はお休みですから」",
             "New Text": "Sure, today's my day off.",
@@ -1993,8 +1995,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 2229,
-            "Text Position": 11321,
+            "Offset": 2233,
+            "Text Position": 11325,
             "Pointer Position": 6126,
             "Original Text": "b-momoka_a1",
             "New Text": ""
@@ -2002,8 +2004,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 2240,
-            "Text Position": 11332,
+            "Offset": 2244,
+            "Text Position": 11336,
             "Pointer Position": 6134,
             "Original Text": "b-momoka_a13",
             "New Text": ""
@@ -2011,8 +2013,8 @@
         {
             "Type": 0,
             "Size": 6,
-            "Offset": 2252,
-            "Text Position": 11344,
+            "Offset": 2256,
+            "Text Position": 11348,
             "Pointer Position": 6142,
             "Original Text": "komari",
             "New Text": ""
@@ -2020,8 +2022,8 @@
         {
             "Type": "Speaker",
             "Size": 8,
-            "Offset": 2258,
-            "Text Position": 11350,
+            "Offset": 2262,
+            "Text Position": 11354,
             "Pointer Position": 6200,
             "Original Text": "倉賀野",
             "New Text": "Kurakano",
@@ -2033,8 +2035,8 @@
         {
             "Type": "Dialog",
             "Size": 37,
-            "Offset": 2266,
-            "Text Position": 11358,
+            "Offset": 2270,
+            "Text Position": 11362,
             "Pointer Position": 6212,
             "Original Text": "「……明日に備えてですね」",
             "New Text": "...So I can be prepared for\ntomorrow.",
@@ -2047,8 +2049,8 @@
         {
             "Type": "Dialog",
             "Size": 50,
-            "Offset": 2303,
-            "Text Position": 11395,
+            "Offset": 2307,
+            "Text Position": 11399,
             "Pointer Position": 6228,
             "Original Text": "あ、そっか。鏡夜先輩が連絡してるから、事情",
             "New Text": "Oh, I see. Senpai already told\nme what's going on.",
@@ -2061,8 +2063,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 2353,
-            "Text Position": 11445,
+            "Offset": 2357,
+            "Text Position": 11449,
             "Pointer Position": 6240,
             "Original Text": "は知ってるんだ。",
             "New Text": "",
@@ -2076,8 +2078,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 2353,
-            "Text Position": 11445,
+            "Offset": 2357,
+            "Text Position": 11449,
             "Pointer Position": 6256,
             "Original Text": "b-momoka_a1",
             "New Text": ""
@@ -2085,8 +2087,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 2364,
-            "Text Position": 11456,
+            "Offset": 2368,
+            "Text Position": 11460,
             "Pointer Position": 6264,
             "Original Text": "b-momoka_a15",
             "New Text": ""
@@ -2094,8 +2096,8 @@
         {
             "Type": 0,
             "Size": 4,
-            "Offset": 2376,
-            "Text Position": 11468,
+            "Offset": 2380,
+            "Text Position": 11472,
             "Pointer Position": 6272,
             "Original Text": "kana",
             "New Text": ""
@@ -2103,8 +2105,8 @@
         {
             "Type": "Speaker",
             "Size": 8,
-            "Offset": 2380,
-            "Text Position": 11472,
+            "Offset": 2384,
+            "Text Position": 11476,
             "Pointer Position": 6330,
             "Original Text": "倉賀野",
             "New Text": "Kurakano",
@@ -2116,8 +2118,8 @@
         {
             "Type": "Dialog",
             "Size": 21,
-            "Offset": 2388,
-            "Text Position": 11480,
+            "Offset": 2392,
+            "Text Position": 11484,
             "Pointer Position": 6342,
             "Original Text": "「怪我なんて、しないでくださいね」",
             "New Text": "Don't get hurt, okay?",
@@ -2130,8 +2132,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 2409,
-            "Text Position": 11501,
+            "Offset": 2413,
+            "Text Position": 11505,
             "Pointer Position": 6374,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -2142,17 +2144,17 @@
         },
         {
             "Type": "Dialog",
-            "Size": 58,
-            "Offset": 2415,
-            "Text Position": 11507,
+            "Size": 54,
+            "Offset": 2419,
+            "Text Position": 11511,
             "Pointer Position": 6386,
             "Original Text": "「勝負ですけど、そんなに荒っぽいことにはな",
-            "New Text": "It's a competition, but I don't\nthink it'll get too rough.",
+            "New Text": "It's a contest, but I don't\nthink it'll get too rough.",
             "MT Text": "It's a competition, but I don't\nthink it'll get too rough.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
@@ -2166,7 +2168,7 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
@@ -2203,7 +2205,7 @@
             "Text Position": 11593,
             "Pointer Position": 6472,
             "Original Text": "そう言うと、倉賀野さんはうなずいてくれた。",
-            "New Text": "Kurakano-san nodded in response.",
+            "New Text": "Kurakano-san nodded in\nresponse.",
             "MT Text": "When I said that, Kurakano-san\nnodded in agreement.",
             "Status": "ai",
             "Backend": "sugoi-api",
@@ -2257,35 +2259,37 @@
         },
         {
             "Type": 29952,
-            "Size": 10,
+            "Size": 4,
             "Offset": 2562,
             "Text Position": 11654,
             "Pointer Position": 6664,
             "Original Text": "桜塚",
-            "New Text": "Sakurazuka",
+            "New Text": "",
             "MT Text": "Sakurazuka",
-            "Status": "mt",
+            "Status": "untranslated",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "restored UI label wiped by earlier control-operand fix; restored internal identifier"
         },
         {
             "Type": 29952,
-            "Size": 22,
-            "Offset": 2572,
-            "Text Position": 11664,
+            "Size": 12,
+            "Offset": 2566,
+            "Text Position": 11658,
             "Pointer Position": 6682,
             "Original Text": "ハルヒ指名率",
-            "New Text": "Haruhi nomination rate",
+            "New Text": "",
             "MT Text": "Haruhi nomination rate",
-            "Status": "mt",
+            "Status": "untranslated",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "restored UI label wiped by earlier control-operand fix; restored internal identifier"
         },
         {
             "Type": 6144,
             "Size": 11,
-            "Offset": 2594,
-            "Text Position": 11686,
+            "Offset": 2578,
+            "Text Position": 11670,
             "Pointer Position": 6700,
             "Original Text": "b-kimiko_a1",
             "New Text": ""
@@ -2293,8 +2297,8 @@
         {
             "Type": 12288,
             "Size": 11,
-            "Offset": 2605,
-            "Text Position": 11697,
+            "Offset": 2589,
+            "Text Position": 11681,
             "Pointer Position": 6712,
             "Original Text": "b-kimiko_a1",
             "New Text": ""
@@ -2302,8 +2306,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 2616,
-            "Text Position": 11708,
+            "Offset": 2600,
+            "Text Position": 11692,
             "Pointer Position": 6720,
             "Original Text": "b-kimiko_a11",
             "New Text": ""
@@ -2311,8 +2315,8 @@
         {
             "Type": 0,
             "Size": 4,
-            "Offset": 2628,
-            "Text Position": 11720,
+            "Offset": 2612,
+            "Text Position": 11704,
             "Pointer Position": 6728,
             "Original Text": "suma",
             "New Text": ""
@@ -2320,8 +2324,8 @@
         {
             "Type": 12800,
             "Size": 11,
-            "Offset": 2632,
-            "Text Position": 11724,
+            "Offset": 2616,
+            "Text Position": 11708,
             "Pointer Position": 6764,
             "Original Text": "b-kimiko_a1",
             "New Text": ""
@@ -2329,8 +2333,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 2643,
-            "Text Position": 11735,
+            "Offset": 2627,
+            "Text Position": 11719,
             "Pointer Position": 6822,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -2342,8 +2346,8 @@
         {
             "Type": "Dialog",
             "Size": 14,
-            "Offset": 2649,
-            "Text Position": 11741,
+            "Offset": 2633,
+            "Text Position": 11725,
             "Pointer Position": 6834,
             "Original Text": "「桜塚さん」",
             "New Text": "Sakurazaka-san",
@@ -2356,8 +2360,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 2663,
-            "Text Position": 11755,
+            "Offset": 2647,
+            "Text Position": 11739,
             "Pointer Position": 6850,
             "Original Text": "b-kimiko_a1",
             "New Text": ""
@@ -2365,8 +2369,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 2674,
-            "Text Position": 11766,
+            "Offset": 2658,
+            "Text Position": 11750,
             "Pointer Position": 6858,
             "Original Text": "b-kimiko_a12",
             "New Text": ""
@@ -2374,8 +2378,8 @@
         {
             "Type": 0,
             "Size": 5,
-            "Offset": 2686,
-            "Text Position": 11778,
+            "Offset": 2670,
+            "Text Position": 11762,
             "Pointer Position": 6866,
             "Original Text": "warai",
             "New Text": ""
@@ -2383,8 +2387,8 @@
         {
             "Type": "Speaker",
             "Size": 10,
-            "Offset": 2691,
-            "Text Position": 11783,
+            "Offset": 2675,
+            "Text Position": 11767,
             "Pointer Position": 6924,
             "Original Text": "桜塚",
             "New Text": "Sakurazuka",
@@ -2396,8 +2400,8 @@
         {
             "Type": "Dialog",
             "Size": 33,
-            "Offset": 2701,
-            "Text Position": 11793,
+            "Offset": 2685,
+            "Text Position": 11777,
             "Pointer Position": 6936,
             "Original Text": "「ハルヒ君も帰るところ？」",
             "New Text": "Are you heading home too,\nHaruhi?",
@@ -2410,8 +2414,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 2734,
-            "Text Position": 11826,
+            "Offset": 2718,
+            "Text Position": 11810,
             "Pointer Position": 6968,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -2423,8 +2427,8 @@
         {
             "Type": "Dialog",
             "Size": 20,
-            "Offset": 2740,
-            "Text Position": 11832,
+            "Offset": 2724,
+            "Text Position": 11816,
             "Pointer Position": 6980,
             "Original Text": "「はい、今日はお休みですから」",
             "New Text": "Sure, I'm off today.",
@@ -2437,8 +2441,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 2760,
-            "Text Position": 11852,
+            "Offset": 2744,
+            "Text Position": 11836,
             "Pointer Position": 6996,
             "Original Text": "b-kimiko_a1",
             "New Text": ""
@@ -2446,8 +2450,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 2771,
-            "Text Position": 11863,
+            "Offset": 2755,
+            "Text Position": 11847,
             "Pointer Position": 7004,
             "Original Text": "b-kimiko_a14",
             "New Text": ""
@@ -2455,8 +2459,8 @@
         {
             "Type": 0,
             "Size": 5,
-            "Offset": 2783,
-            "Text Position": 11875,
+            "Offset": 2767,
+            "Text Position": 11859,
             "Pointer Position": 7012,
             "Original Text": "ikari",
             "New Text": ""
@@ -2464,8 +2468,8 @@
         {
             "Type": "Speaker",
             "Size": 10,
-            "Offset": 2788,
-            "Text Position": 11880,
+            "Offset": 2772,
+            "Text Position": 11864,
             "Pointer Position": 7070,
             "Original Text": "桜塚",
             "New Text": "Sakurazuka",
@@ -2477,8 +2481,8 @@
         {
             "Type": "Dialog",
             "Size": 30,
-            "Offset": 2798,
-            "Text Position": 11890,
+            "Offset": 2782,
+            "Text Position": 11874,
             "Pointer Position": 7082,
             "Original Text": "「明日の決闘に備えて、ね」",
             "New Text": "Get ready for tomorrow's duel.",
@@ -2490,23 +2494,23 @@
         },
         {
             "Type": "Dialog",
-            "Size": 64,
-            "Offset": 2828,
-            "Text Position": 11920,
+            "Size": 67,
+            "Offset": 2812,
+            "Text Position": 11904,
             "Pointer Position": 7098,
             "Original Text": "……鏡夜先輩からの連絡は、微妙に間違って伝",
-            "New Text": "...It seems like I'm getting\nKyoya-senpai's message a bit\nwrong.",
+            "New Text": "...It seems like I'm getting\nKyoya-senpai's message slightly\nwrong.",
             "MT Text": "...It seems like I'm getting\nKyoya-senpai's message a bit\nwrong.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 2892,
-            "Text Position": 11984,
+            "Offset": 2879,
+            "Text Position": 11971,
             "Pointer Position": 7110,
             "Original Text": "わってるみたい。",
             "New Text": "",
@@ -2514,14 +2518,14 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 2892,
-            "Text Position": 11984,
+            "Offset": 2879,
+            "Text Position": 11971,
             "Pointer Position": 7142,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -2533,8 +2537,8 @@
         {
             "Type": "Dialog",
             "Size": 34,
-            "Offset": 2898,
-            "Text Position": 11990,
+            "Offset": 2885,
+            "Text Position": 11977,
             "Pointer Position": 7154,
             "Original Text": "「あの、『決闘』じゃなくて『勝負』です」",
             "New Text": "Actually, it's 'match' not\n'duel.'",
@@ -2547,8 +2551,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 2932,
-            "Text Position": 12024,
+            "Offset": 2919,
+            "Text Position": 12011,
             "Pointer Position": 7170,
             "Original Text": "b-kimiko_a1",
             "New Text": ""
@@ -2556,8 +2560,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 2943,
-            "Text Position": 12035,
+            "Offset": 2930,
+            "Text Position": 12022,
             "Pointer Position": 7178,
             "Original Text": "b-kimiko_a16",
             "New Text": ""
@@ -2565,8 +2569,8 @@
         {
             "Type": 0,
             "Size": 7,
-            "Offset": 2955,
-            "Text Position": 12047,
+            "Offset": 2942,
+            "Text Position": 12034,
             "Pointer Position": 7186,
             "Original Text": "odoroki",
             "New Text": ""
@@ -2574,8 +2578,8 @@
         {
             "Type": 22528,
             "Size": 10,
-            "Offset": 2962,
-            "Text Position": 12054,
+            "Offset": 2949,
+            "Text Position": 12041,
             "Pointer Position": 7232,
             "Original Text": "bikkuri1_r",
             "New Text": ""
@@ -2583,8 +2587,8 @@
         {
             "Type": "Speaker",
             "Size": 10,
-            "Offset": 2972,
-            "Text Position": 12064,
+            "Offset": 2959,
+            "Text Position": 12051,
             "Pointer Position": 7284,
             "Original Text": "桜塚",
             "New Text": "Sakurazuka",
@@ -2596,8 +2600,8 @@
         {
             "Type": "Dialog",
             "Size": 12,
-            "Offset": 2982,
-            "Text Position": 12074,
+            "Offset": 2969,
+            "Text Position": 12061,
             "Pointer Position": 7296,
             "Original Text": "「え？　そうなの？」",
             "New Text": "Huh? Really?",
@@ -2610,8 +2614,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 2994,
-            "Text Position": 12086,
+            "Offset": 2981,
+            "Text Position": 12073,
             "Pointer Position": 7328,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -2623,8 +2627,8 @@
         {
             "Type": "Dialog",
             "Size": 45,
-            "Offset": 3000,
-            "Text Position": 12092,
+            "Offset": 2987,
+            "Text Position": 12079,
             "Pointer Position": 7340,
             "Original Text": "「ええ、ですから心配していただくほど危ない",
             "New Text": "No, it's not dangerous enough to\nworry about.",
@@ -2637,8 +2641,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3045,
-            "Text Position": 12137,
+            "Offset": 3032,
+            "Text Position": 12124,
             "Pointer Position": 7352,
             "Original Text": "ことにはなりませんよ」",
             "New Text": "",
@@ -2652,8 +2656,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 3045,
-            "Text Position": 12137,
+            "Offset": 3032,
+            "Text Position": 12124,
             "Pointer Position": 7368,
             "Original Text": "b-kimiko_a1",
             "New Text": ""
@@ -2661,8 +2665,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 3056,
-            "Text Position": 12148,
+            "Offset": 3043,
+            "Text Position": 12135,
             "Pointer Position": 7376,
             "Original Text": "b-kimiko_a18",
             "New Text": ""
@@ -2670,8 +2674,8 @@
         {
             "Type": 0,
             "Size": 4,
-            "Offset": 3068,
-            "Text Position": 12160,
+            "Offset": 3055,
+            "Text Position": 12147,
             "Pointer Position": 7384,
             "Original Text": "yoro",
             "New Text": ""
@@ -2679,8 +2683,8 @@
         {
             "Type": "Speaker",
             "Size": 10,
-            "Offset": 3072,
-            "Text Position": 12164,
+            "Offset": 3059,
+            "Text Position": 12151,
             "Pointer Position": 7442,
             "Original Text": "桜塚",
             "New Text": "Sakurazuka",
@@ -2691,23 +2695,23 @@
         },
         {
             "Type": "Dialog",
-            "Size": 37,
-            "Offset": 3082,
-            "Text Position": 12174,
+            "Size": 47,
+            "Offset": 3069,
+            "Text Position": 12161,
             "Pointer Position": 7454,
             "Original Text": "「そうなんだ……。それなら、わたくしも安心か",
-            "New Text": "I see... Then maybe I'll feel\nbetter.",
+            "New Text": "That's a relief... Then maybe\nI'll feel better.",
             "MT Text": "I see... Then maybe I'll feel\nbetter.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3119,
-            "Text Position": 12211,
+            "Offset": 3116,
+            "Text Position": 12208,
             "Pointer Position": 7466,
             "Original Text": "な」",
             "New Text": "",
@@ -2716,14 +2720,14 @@
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
             "_flag": "sanitize: Failed to load model from file: /home/joe/.cache/huggingface/hub/models--sugoitoolkit--Sugoi-14B-Ultra-GGUF/snapshots/d8dd836bf519a604530779cbf5ce13ffb35c3eeb/./Sugoi-14B-Ultra-F16.gguf",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": "Dialog",
             "Size": 31,
-            "Offset": 3119,
-            "Text Position": 12211,
+            "Offset": 3116,
+            "Text Position": 12208,
             "Pointer Position": 7482,
             "Original Text": "そうつぶやくと、桜塚さんはにっこり笑ってく",
             "New Text": "She smiled sweetly in response.",
@@ -2736,8 +2740,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3150,
-            "Text Position": 12242,
+            "Offset": 3147,
+            "Text Position": 12239,
             "Pointer Position": 7494,
             "Original Text": "れた。",
             "New Text": "",
@@ -2751,8 +2755,8 @@
         {
             "Type": 13312,
             "Size": 11,
-            "Offset": 3150,
-            "Text Position": 12242,
+            "Offset": 3147,
+            "Text Position": 12239,
             "Pointer Position": 7510,
             "Original Text": "b-kimiko_a1",
             "New Text": ""
@@ -2760,8 +2764,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 3161,
-            "Text Position": 12253,
+            "Offset": 3158,
+            "Text Position": 12250,
             "Pointer Position": 7540,
             "Original Text": "switch",
             "New Text": ""
@@ -2769,8 +2773,8 @@
         {
             "Type": 16128,
             "Size": 5,
-            "Offset": 3167,
-            "Text Position": 12259,
+            "Offset": 3164,
+            "Text Position": 12256,
             "Pointer Position": 7558,
             "Original Text": "sure7",
             "New Text": ""
@@ -2778,8 +2782,8 @@
         {
             "Type": 30208,
             "Size": 6,
-            "Offset": 3172,
-            "Text Position": 12264,
+            "Offset": 3169,
+            "Text Position": 12261,
             "Pointer Position": 7592,
             "Original Text": "switch",
             "New Text": ""
@@ -2787,43 +2791,45 @@
         {
             "Type": 8961,
             "Size": 1,
-            "Offset": 3178,
-            "Text Position": 12270,
+            "Offset": 3175,
+            "Text Position": 12267,
             "Pointer Position": 7602,
             "Original Text": "i",
             "New Text": ""
         },
         {
             "Type": 29952,
-            "Size": 8,
-            "Offset": 3179,
-            "Text Position": 12271,
+            "Size": 6,
+            "Offset": 3176,
+            "Text Position": 12268,
             "Pointer Position": 7686,
             "Original Text": "上賀茂",
-            "New Text": "Kamikamo",
+            "New Text": "",
             "MT Text": "Kamigamo",
-            "Status": "mt",
+            "Status": "untranslated",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "restored UI label wiped by earlier control-operand fix; restored internal identifier"
         },
         {
             "Type": 29952,
-            "Size": 22,
-            "Offset": 3187,
-            "Text Position": 12279,
+            "Size": 12,
+            "Offset": 3182,
+            "Text Position": 12274,
             "Pointer Position": 7704,
             "Original Text": "ハルヒ指名率",
-            "New Text": "Haruhi nomination rate",
+            "New Text": "",
             "MT Text": "Haruhi nomination rate",
-            "Status": "mt",
+            "Status": "untranslated",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "restored UI label wiped by earlier control-operand fix; restored internal identifier"
         },
         {
             "Type": 6144,
             "Size": 11,
-            "Offset": 3209,
-            "Text Position": 12301,
+            "Offset": 3194,
+            "Text Position": 12286,
             "Pointer Position": 7722,
             "Original Text": "b-tubaki_a1",
             "New Text": ""
@@ -2831,8 +2837,8 @@
         {
             "Type": 12288,
             "Size": 11,
-            "Offset": 3220,
-            "Text Position": 12312,
+            "Offset": 3205,
+            "Text Position": 12297,
             "Pointer Position": 7734,
             "Original Text": "b-tubaki_a1",
             "New Text": ""
@@ -2840,8 +2846,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 3231,
-            "Text Position": 12323,
+            "Offset": 3216,
+            "Text Position": 12308,
             "Pointer Position": 7742,
             "Original Text": "b-tubaki_a11",
             "New Text": ""
@@ -2849,8 +2855,8 @@
         {
             "Type": 0,
             "Size": 4,
-            "Offset": 3243,
-            "Text Position": 12335,
+            "Offset": 3228,
+            "Text Position": 12320,
             "Pointer Position": 7750,
             "Original Text": "suma",
             "New Text": ""
@@ -2858,8 +2864,8 @@
         {
             "Type": 12800,
             "Size": 11,
-            "Offset": 3247,
-            "Text Position": 12339,
+            "Offset": 3232,
+            "Text Position": 12324,
             "Pointer Position": 7786,
             "Original Text": "b-tubaki_a1",
             "New Text": ""
@@ -2867,8 +2873,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 3258,
-            "Text Position": 12350,
+            "Offset": 3243,
+            "Text Position": 12335,
             "Pointer Position": 7844,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -2880,8 +2886,8 @@
         {
             "Type": "Dialog",
             "Size": 12,
-            "Offset": 3264,
-            "Text Position": 12356,
+            "Offset": 3249,
+            "Text Position": 12341,
             "Pointer Position": 7856,
             "Original Text": "「上賀茂さん」",
             "New Text": "Kamikamo-san",
@@ -2894,8 +2900,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 3276,
-            "Text Position": 12368,
+            "Offset": 3261,
+            "Text Position": 12353,
             "Pointer Position": 7872,
             "Original Text": "b-tubaki_a1",
             "New Text": ""
@@ -2903,8 +2909,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 3287,
-            "Text Position": 12379,
+            "Offset": 3272,
+            "Text Position": 12364,
             "Pointer Position": 7880,
             "Original Text": "b-tubaki_a12",
             "New Text": ""
@@ -2912,8 +2918,8 @@
         {
             "Type": 0,
             "Size": 5,
-            "Offset": 3299,
-            "Text Position": 12391,
+            "Offset": 3284,
+            "Text Position": 12376,
             "Pointer Position": 7888,
             "Original Text": "warai",
             "New Text": ""
@@ -2921,8 +2927,8 @@
         {
             "Type": "Speaker",
             "Size": 8,
-            "Offset": 3304,
-            "Text Position": 12396,
+            "Offset": 3289,
+            "Text Position": 12381,
             "Pointer Position": 7946,
             "Original Text": "上賀茂",
             "New Text": "Kamikamo",
@@ -2934,11 +2940,11 @@
         {
             "Type": "Dialog",
             "Size": 44,
-            "Offset": 3312,
-            "Text Position": 12404,
+            "Offset": 3297,
+            "Text Position": 12389,
             "Pointer Position": 7958,
             "Original Text": "「あら、ハルヒくん。今お帰りですのね」",
-            "New Text": "Oh, Haruhi-kun. You're home now,\naren't you?",
+            "New Text": "Oh, Haruhi-kun. You're home\nnow, aren't you?",
             "MT Text": "Oh, Haruhikun. You're just getting\nhome.",
             "Status": "ai",
             "Backend": "sugoi-api",
@@ -2948,8 +2954,8 @@
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 3356,
-            "Text Position": 12448,
+            "Offset": 3341,
+            "Text Position": 12433,
             "Pointer Position": 7990,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -2961,8 +2967,8 @@
         {
             "Type": "Dialog",
             "Size": 20,
-            "Offset": 3362,
-            "Text Position": 12454,
+            "Offset": 3347,
+            "Text Position": 12439,
             "Pointer Position": 8002,
             "Original Text": "「はい、今日はお休みですから」",
             "New Text": "Sure, I'm off today.",
@@ -2975,8 +2981,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 3382,
-            "Text Position": 12474,
+            "Offset": 3367,
+            "Text Position": 12459,
             "Pointer Position": 8018,
             "Original Text": "b-tubaki_a1",
             "New Text": ""
@@ -2984,8 +2990,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 3393,
-            "Text Position": 12485,
+            "Offset": 3378,
+            "Text Position": 12470,
             "Pointer Position": 8026,
             "Original Text": "b-tubaki_a18",
             "New Text": ""
@@ -2993,8 +2999,8 @@
         {
             "Type": 0,
             "Size": 4,
-            "Offset": 3405,
-            "Text Position": 12497,
+            "Offset": 3390,
+            "Text Position": 12482,
             "Pointer Position": 8034,
             "Original Text": "yoro",
             "New Text": ""
@@ -3002,8 +3008,8 @@
         {
             "Type": "Speaker",
             "Size": 8,
-            "Offset": 3409,
-            "Text Position": 12501,
+            "Offset": 3394,
+            "Text Position": 12486,
             "Pointer Position": 8092,
             "Original Text": "上賀茂",
             "New Text": "Kamikamo",
@@ -3014,23 +3020,23 @@
         },
         {
             "Type": "Dialog",
-            "Size": 73,
-            "Offset": 3417,
-            "Text Position": 12509,
+            "Size": 62,
+            "Offset": 3402,
+            "Text Position": 12494,
             "Pointer Position": 8104,
             "Original Text": "「明日のためにですのね。……わたくし、ホスト",
-            "New Text": "It's for tomorrow, after all.\n...I'm praying for the Host\nClub's victory.",
+            "New Text": "It's for tomorrow, after all.\n...I'm praying for your victory!",
             "MT Text": "It's for tomorrow, after all.\n...I'm praying for the Host\nClub's victory.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3490,
-            "Text Position": 12582,
+            "Offset": 3464,
+            "Text Position": 12556,
             "Pointer Position": 8116,
             "Original Text": "部のみなさんの勝利を祈っていますわ」",
             "New Text": "",
@@ -3038,14 +3044,14 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": "Speaker",
             "Size": 6,
-            "Offset": 3490,
-            "Text Position": 12582,
+            "Offset": 3464,
+            "Text Position": 12556,
             "Pointer Position": 8148,
             "Original Text": "ハルヒ",
             "New Text": "Haruhi",
@@ -3057,8 +3063,8 @@
         {
             "Type": "Dialog",
             "Size": 54,
-            "Offset": 3496,
-            "Text Position": 12588,
+            "Offset": 3470,
+            "Text Position": 12562,
             "Pointer Position": 8160,
             "Original Text": "「お願いします。上賀茂さんのお祈りなら、とっ",
             "New Text": "Please do. Kamikamo-san's\nprayers seem very effective.",
@@ -3071,8 +3077,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3550,
-            "Text Position": 12642,
+            "Offset": 3524,
+            "Text Position": 12616,
             "Pointer Position": 8172,
             "Original Text": "ても効果がありそうですから」",
             "New Text": "",
@@ -3086,8 +3092,8 @@
         {
             "Type": 12544,
             "Size": 11,
-            "Offset": 3550,
-            "Text Position": 12642,
+            "Offset": 3524,
+            "Text Position": 12616,
             "Pointer Position": 8188,
             "Original Text": "b-tubaki_a1",
             "New Text": ""
@@ -3095,8 +3101,8 @@
         {
             "Type": 0,
             "Size": 12,
-            "Offset": 3561,
-            "Text Position": 12653,
+            "Offset": 3535,
+            "Text Position": 12627,
             "Pointer Position": 8196,
             "Original Text": "b-tubaki_a17",
             "New Text": ""
@@ -3104,8 +3110,8 @@
         {
             "Type": 0,
             "Size": 4,
-            "Offset": 3573,
-            "Text Position": 12665,
+            "Offset": 3547,
+            "Text Position": 12639,
             "Pointer Position": 8204,
             "Original Text": "tere",
             "New Text": ""
@@ -3113,11 +3119,11 @@
         {
             "Type": "Dialog",
             "Size": 32,
-            "Offset": 3577,
-            "Text Position": 12669,
+            "Offset": 3551,
+            "Text Position": 12643,
             "Pointer Position": 8246,
             "Original Text": "そう言うと、上賀茂さんは恥ずかしそうに笑っ",
-            "New Text": "Kamikamo-san laughed sheepishly.",
+            "New Text": "Kamikamo-san laughed\nsheepishly.",
             "MT Text": "Saying that, Kamigamo laughed\nsheepishly.",
             "Status": "ai",
             "Backend": "sugoi-api",
@@ -3127,8 +3133,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3609,
-            "Text Position": 12701,
+            "Offset": 3583,
+            "Text Position": 12675,
             "Pointer Position": 8258,
             "Original Text": "た。",
             "New Text": "",
@@ -3143,8 +3149,8 @@
         {
             "Type": 13312,
             "Size": 11,
-            "Offset": 3609,
-            "Text Position": 12701,
+            "Offset": 3583,
+            "Text Position": 12675,
             "Pointer Position": 8274,
             "Original Text": "b-tubaki_a1",
             "New Text": ""
@@ -3152,8 +3158,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 3620,
-            "Text Position": 12712,
+            "Offset": 3594,
+            "Text Position": 12686,
             "Pointer Position": 8304,
             "Original Text": "switch",
             "New Text": ""
@@ -3161,8 +3167,8 @@
         {
             "Type": 16128,
             "Size": 5,
-            "Offset": 3626,
-            "Text Position": 12718,
+            "Offset": 3600,
+            "Text Position": 12692,
             "Pointer Position": 8322,
             "Original Text": "sure7",
             "New Text": ""
@@ -3170,8 +3176,8 @@
         {
             "Type": 30208,
             "Size": 6,
-            "Offset": 3631,
-            "Text Position": 12723,
+            "Offset": 3605,
+            "Text Position": 12697,
             "Pointer Position": 8356,
             "Original Text": "switch",
             "New Text": ""
@@ -3179,31 +3185,31 @@
         {
             "Type": 8961,
             "Size": 1,
-            "Offset": 3637,
-            "Text Position": 12729,
+            "Offset": 3611,
+            "Text Position": 12703,
             "Pointer Position": 8366,
             "Original Text": "i",
             "New Text": ""
         },
         {
             "Type": "Dialog",
-            "Size": 86,
-            "Offset": 3638,
-            "Text Position": 12730,
+            "Size": 79,
+            "Offset": 3612,
+            "Text Position": 12704,
             "Pointer Position": 8450,
             "Original Text": "……鏡夜先輩から事情は伝わってるはずだし、",
-            "New Text": "...Kyoya-senpai should have told\nyou everything, so I don't need\nto say anything else.",
+            "New Text": "...Kyoya-senpai should've\nfilled you in, so maybe I don't\nhave to say anything.",
             "MT Text": "...Kyoya-senpai should have told\nyou everything, so I don't need\nto say anything else.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3724,
-            "Text Position": 12816,
+            "Offset": 3691,
+            "Text Position": 12783,
             "Pointer Position": 8462,
             "Original Text": "声をかけなくてもいいかな。",
             "New Text": "",
@@ -3211,14 +3217,14 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": "Dialog",
             "Size": 14,
-            "Offset": 3724,
-            "Text Position": 12816,
+            "Offset": 3691,
+            "Text Position": 12783,
             "Pointer Position": 8478,
             "Original Text": "このまま帰ろう。",
             "New Text": "Let's go home.",
@@ -3231,8 +3237,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 3738,
-            "Text Position": 12830,
+            "Offset": 3705,
+            "Text Position": 12797,
             "Pointer Position": 8490,
             "Original Text": "switch",
             "New Text": ""
@@ -3240,8 +3246,8 @@
         {
             "Type": 16128,
             "Size": 5,
-            "Offset": 3744,
-            "Text Position": 12836,
+            "Offset": 3711,
+            "Text Position": 12803,
             "Pointer Position": 8508,
             "Original Text": "sure7",
             "New Text": ""
@@ -3249,8 +3255,8 @@
         {
             "Type": 30208,
             "Size": 6,
-            "Offset": 3749,
-            "Text Position": 12841,
+            "Offset": 3716,
+            "Text Position": 12808,
             "Pointer Position": 8542,
             "Original Text": "switch",
             "New Text": ""
@@ -3258,8 +3264,8 @@
         {
             "Type": 8961,
             "Size": 1,
-            "Offset": 3755,
-            "Text Position": 12847,
+            "Offset": 3722,
+            "Text Position": 12814,
             "Pointer Position": 8552,
             "Original Text": "i",
             "New Text": ""
@@ -3267,31 +3273,31 @@
         {
             "Type": 19968,
             "Size": 6,
-            "Offset": 3756,
-            "Text Position": 12848,
+            "Offset": 3723,
+            "Text Position": 12815,
             "Pointer Position": 8680,
             "Original Text": "bg43_c",
             "New Text": ""
         },
         {
             "Type": "Dialog",
-            "Size": 73,
-            "Offset": 3762,
-            "Text Position": 12854,
+            "Size": 72,
+            "Offset": 3729,
+            "Text Position": 12821,
             "Pointer Position": 8716,
             "Original Text": "明日が勝負の日なのに、肝心の内容は知らされ",
-            "New Text": "It's the day of the big match,\nyet I haven't been told what\nit's about...",
+            "New Text": "It's the day of the big match,\nyet I still don't know what it's\nabout...",
             "MT Text": "It's the day of the big match,\nyet I haven't been told what\nit's about...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3835,
-            "Text Position": 12927,
+            "Offset": 3801,
+            "Text Position": 12893,
             "Pointer Position": 8728,
             "Original Text": "ないまま……。",
             "New Text": "",
@@ -3299,14 +3305,14 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": "Dialog",
             "Size": 74,
-            "Offset": 3835,
-            "Text Position": 12927,
+            "Offset": 3801,
+            "Text Position": 12893,
             "Pointer Position": 8744,
             "Original Text": "これで大丈夫なのかなあって考えるだけ、無駄",
             "New Text": "Thinking about whether this will\nbe okay is probably just a waste\nof time.",
@@ -3319,8 +3325,8 @@
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3909,
-            "Text Position": 13001,
+            "Offset": 3875,
+            "Text Position": 12967,
             "Pointer Position": 8756,
             "Original Text": "なんだよね、きっと。",
             "New Text": "",
@@ -3334,31 +3340,31 @@
         {
             "Type": "Dialog",
             "Size": 14,
-            "Offset": 3909,
-            "Text Position": 13001,
+            "Offset": 3875,
+            "Text Position": 12967,
             "Pointer Position": 8772,
             "Original Text": "…………。",
             "New Text": ""
         },
         {
             "Type": "Dialog",
-            "Size": 41,
-            "Offset": 3923,
-            "Text Position": 13015,
+            "Size": 48,
+            "Offset": 3889,
+            "Text Position": 12981,
             "Pointer Position": 8788,
             "Original Text": "パソコンのチェック、忘れないうちにしておこ",
-            "New Text": "Let's check the computer before\nI forget.",
+            "New Text": "Let's check the computer while I\nstill remember.",
             "MT Text": "Let's check the computer before\nI forget.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "joined legacy retranslation 2026-07-15"
         },
         {
             "Type": "Dialog",
             "Size": 0,
-            "Offset": 3964,
-            "Text Position": 13056,
+            "Offset": 3937,
+            "Text Position": 13029,
             "Pointer Position": 8800,
             "Original Text": "う。",
             "New Text": "",
@@ -3366,30 +3372,31 @@
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap",
+            "Note": "joined legacy retranslation 2026-07-15",
             "_force_empty": true
         },
         {
             "Type": 29952,
-            "Size": 14,
-            "Offset": 3964,
-            "Text Position": 13056,
+            "Size": 10,
+            "Offset": 3937,
+            "Text Position": 13029,
             "Pointer Position": 8816,
             "Original Text": "グラフ経過",
-            "New Text": "Graph progress",
+            "New Text": "",
             "MT Text": "Graph progress",
-            "Status": "mt",
+            "Status": "untranslated",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "restored UI label wiped by earlier control-operand fix; restored internal identifier"
         },
         {
             "Type": 29696,
-            "Size": 15,
-            "Offset": 3978,
-            "Text Position": 13070,
+            "Size": 12,
+            "Offset": 3947,
+            "Text Position": 13039,
             "Pointer Position": 8834,
             "Original Text": "グラフキャラ",
-            "New Text": "graph character",
+            "New Text": "",
             "MT Text": "graph character",
             "Status": "mt",
             "Backend": "sugoi-api",
@@ -3398,8 +3405,8 @@
         {
             "Type": "Dialog",
             "Size": 28,
-            "Offset": 3993,
-            "Text Position": 13085,
+            "Offset": 3959,
+            "Text Position": 13051,
             "Pointer Position": 8870,
             "Original Text": "少し早いけど、今日はもう寝よう。",
             "New Text": "Let's go to bed early today.",
@@ -3412,8 +3419,8 @@
         {
             "Type": "Dialog",
             "Size": 35,
-            "Offset": 4021,
-            "Text Position": 13113,
+            "Offset": 3987,
+            "Text Position": 13079,
             "Pointer Position": 8886,
             "Original Text": "明日は、大変な１日になりそうだしね。",
             "New Text": "Tomorrow's going to be a rough\nday.",
@@ -3426,8 +3433,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 4056,
-            "Text Position": 13148,
+            "Offset": 4022,
+            "Text Position": 13114,
             "Pointer Position": 8898,
             "Original Text": "switch",
             "New Text": ""
@@ -3435,8 +3442,8 @@
         {
             "Type": 16128,
             "Size": 5,
-            "Offset": 4062,
-            "Text Position": 13154,
+            "Offset": 4028,
+            "Text Position": 13120,
             "Pointer Position": 8916,
             "Original Text": "sure8",
             "New Text": ""
@@ -3444,8 +3451,8 @@
         {
             "Type": 30208,
             "Size": 6,
-            "Offset": 4067,
-            "Text Position": 13159,
+            "Offset": 4033,
+            "Text Position": 13125,
             "Pointer Position": 8950,
             "Original Text": "switch",
             "New Text": ""
@@ -3453,8 +3460,8 @@
         {
             "Type": 8961,
             "Size": 1,
-            "Offset": 4073,
-            "Text Position": 13165,
+            "Offset": 4039,
+            "Text Position": 13131,
             "Pointer Position": 8960,
             "Original Text": "i",
             "New Text": ""
@@ -3462,8 +3469,8 @@
         {
             "Type": 29696,
             "Size": 6,
-            "Offset": 4074,
-            "Text Position": 13166,
+            "Offset": 4040,
+            "Text Position": 13132,
             "Pointer Position": 9054,
             "Original Text": "switch",
             "New Text": ""
@@ -3471,12 +3478,12 @@
         {
             "Type": 29696,
             "Size": 5,
-            "Offset": 4080,
-            "Text Position": 13172,
+            "Offset": 4046,
+            "Text Position": 13138,
             "Pointer Position": 9078,
             "Original Text": "sure1",
             "New Text": ""
         }
     ],
-    "New Text Block Size": 4085
+    "New Text Block Size": 4051
 }

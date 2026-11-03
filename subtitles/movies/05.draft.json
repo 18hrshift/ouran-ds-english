@@ -1,0 +1,66 @@
+{
+  "movie": "05",
+  "status": "translated; timing draft; pilot subtitle style approved",
+  "fps": "125703291/8388608",
+  "frame_count": 369,
+  "source_sha256": "32b1b62a08c68100e57c18c8da7a0a45e1cc8bafc9c840ba51f0f98968e80bdf",
+  "provenance": "English translated from local Japanese ASR with contextual correction; not a human listening review.",
+  "cues": [
+    {
+      "start_frame": 6,
+      "end_frame": 49,
+      "speaker": "",
+      "japanese": "君たちが、羨ましいな",
+      "english": "I envy you two.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 64,
+      "end_frame": 107,
+      "speaker": "",
+      "japanese": "そんな風に支え合える相手がいて",
+      "english": "You have someone\nyou can lean on like that.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 113,
+      "end_frame": 137,
+      "speaker": "",
+      "japanese": "スオー先輩…",
+      "english": "Suoh-senpai...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 137,
+      "end_frame": 182,
+      "speaker": "",
+      "japanese": "でも、スオー先輩は学院のアイドルで",
+      "english": "But you're the school's idol!",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 188,
+      "end_frame": 258,
+      "speaker": "",
+      "japanese": "アイドル…",
+      "english": "An idol...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 258,
+      "end_frame": 317,
+      "speaker": "",
+      "japanese": "そんな上辺だけの呼び方でしやほやされるくらいなら",
+      "english": "If it means being fawned over\nwith a hollow label like that...",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    },
+    {
+      "start_frame": 327,
+      "end_frame": 359,
+      "speaker": "",
+      "japanese": "きっと、一人の方がマシだ",
+      "english": "...I'd rather be alone.",
+      "source": "medium ASR words within timed interval; consult both ASR files"
+    }
+  ]
+}

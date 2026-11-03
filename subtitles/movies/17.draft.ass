@@ -1,0 +1,33 @@
+﻿[Script Info]
+Title: Ouran movie subtitles - DRAFT
+ScriptType: v4.00+
+PlayResX: 256
+PlayResY: 192
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.73,0:00:03.54,Default,,0,0,0,,Hello, Haninozuka-senpai.
+Dialogue: 0,0:00:05.67,0:00:09.21,Default,,0,0,0,,This is sudden, but would you\Nlike to start a club with me?
+Dialogue: 0,0:00:11.08,0:00:14.48,Default,,0,0,0,,You're Suoh, right?\NFrom the middle school division?
+Dialogue: 0,0:00:14.48,0:00:17.02,Default,,0,0,0,,What sort of club?
+Dialogue: 0,0:00:18.49,0:00:21.42,Default,,0,0,0,,I'm so glad you asked,\NHaninozuka-senpai!
+Dialogue: 0,0:00:23.09,0:00:27.96,Default,,0,0,0,,Wouldn't you like to make\Nbetter use of your appearance?
+Dialogue: 0,0:00:28.76,0:00:34.30,Default,,0,0,0,,To use your charm to comfort\Nyoung ladies with time to spare?
+Dialogue: 0,0:00:34.90,0:00:39.31,Default,,0,0,0,,To surround yourself\Nwith cute things and sweet cakes,
+Dialogue: 0,0:00:39.31,0:00:43.38,Default,,0,0,0,,and enjoy spending time with us?
+Dialogue: 0,0:00:46.51,0:00:49.38,Default,,0,0,0,,N-no! I don't like cake!
+Dialogue: 0,0:00:50.32,0:00:52.39,Default,,0,0,0,,And I have no interest\Nin cute things...
+Dialogue: 0,0:00:53.92,0:00:57.59,Default,,0,0,0,,N-none at all! Cute things...
+Dialogue: 0,0:00:59.99,0:01:03.93,Default,,0,0,0,,I don't know much\Nabout martial arts, but...
+Dialogue: 0,0:01:03.93,0:01:08.40,Default,,0,0,0,,...what is strength?\NWhat does true strength mean?
+Dialogue: 0,0:01:10.00,0:01:15.88,Default,,0,0,0,,Hiding yourself behind a proud front\Nseems like running away to me.
+Dialogue: 0,0:01:16.68,0:01:21.41,Default,,0,0,0,,Knowing what you truly love\Nand accepting it...
+Dialogue: 0,0:01:21.41,0:01:25.22,Default,,0,0,0,,...having the will\Nto enjoy those things...
+Dialogue: 0,0:01:25.22,0:01:28.09,Default,,0,0,0,,...isn't that true strength?
+Dialogue: 0,0:01:30.09,0:01:33.76,Default,,0,0,0,,I'll visit again.\NTake your time and think it over.
