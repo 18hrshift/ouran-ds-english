@@ -34,9 +34,8 @@ def _lock(path: str):
     lock_path = os.path.join(tempfile.gettempdir(), f"ouran-review-{digest}.lock")
     with open(lock_path, "a+b") as lock_file:
         if os.name == "nt":
-            if os.fstat(lock_file.fileno()).st_size == 0:
-                lock_file.write(b"\0")
-                lock_file.flush()
+            # Windows supports locking past EOF. Initializing the byte first
+            # races with another writer that has already locked the file.
             lock_file.seek(0)
             while True:
                 try:

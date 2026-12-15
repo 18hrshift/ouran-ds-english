@@ -1,43 +1,21 @@
-# Ouran DS English Translation
+# Ouran High School Host Club DS English translation
 
-English fan translation beta for *Ouran High School Host Club* on Nintendo DS.
+**Beta 1 revision 9** adds English Touch Mode dialogue and speaker names, quick-load messages, activity results and the DS menu title. The patch includes English story and event text, translated save prompts and subtitles for all 22 movies.
 
-## Play the current beta
+[Patch and play in your browser](https://ouran.18hrshift.com/) | [Download the offline patch](https://github.com/18hrshift/ouran-ds-english/releases/tag/beta1-r9-20261201) | [Release notes](RELEASE_NOTES.md)
 
-Use the [browser patcher](https://ouran-ds-english-beta.lancej1011.chatgpt.site)
-or download `ouran-english-beta1-20261029-r5.zip` from
-[GitHub releases](https://github.com/18hrshift/ouranpublic-en/releases).
-Extract the ZIP and follow `START_HERE.txt`. You need your own legally dumped
-Japanese game. No ROM is included.
+Use your own unmodified Japanese game dump. The browser patcher processes it locally. For offline patching, download `ouran-english-beta1-20261201-r9.zip`, extract it and follow `START_HERE.txt`. Back up existing saves first.
 
-Revision 5 uses the original dialogue font, approved title/AUTO artwork,
-English save/load prompts and chapter labels, current scripts, and 22 subtitled
-movies. Machine translation and AI assistance were used with human corrections.
-See [release notes](RELEASE_NOTES.md) and [known limits](KNOWN_ISSUES.md).
+## Help test the beta
 
-Old standalone patches, narrow-font recommendations, and reviewer exports
-elsewhere in this repository are historical. Share the revision 5 release ZIP
-or patcher URL. Do not distribute the mixed historical release directory.
+We used machine translation and AI assistance with subsequent corrections. Full bilingual review and testing across routes, endings and hardware are ongoing. Please include your build, device, route and steps when [reporting an issue](https://github.com/18hrshift/ouran-ds-english/issues/new/choose). Keep game files and saves private.
 
-## Help test and review
+[Testing checklist](release/BETA_TESTING.md) | [Known limits](KNOWN_ISSUES.md)
 
-Full route/ending testing, hardware coverage, contextual bilingual editing,
-and subtitle listening/timing review remain incomplete. Some scenery signs,
-embedded movie text, and original ending credits remain Japanese.
+## Special thanks
 
-Choose an assignment from the [testing checklist](release/BETA_TESTING.md)
-and [open an issue](https://github.com/18hrshift/ouranpublic-en/issues/new/choose)
-to volunteer or report results. Include build, platform/version, exact location,
-and reproduction steps. Successful route/hardware reports help too.
-Back up battery saves before testing. Do not upload ROMs, BIOS files,
-extracted movies, or emulator save states.
+[Kari (Scarylyn)](https://github.com/scarylyn/ouranpublic) shared the extracted scripts. [jaga8285](https://github.com/jaga8285/OuranExtractionTool) made the extraction tool, building on JJJewel's documentation of text pointers and azerty1's earlier tool. To help with Scarylyn's human translation project, visit [Scary's Corner](https://discord.com/invite/NjRG29bmK5).
 
-## Source and credits
+[18HRSHIFT](https://18hrshift.com/) made this English patch. The web player uses [EmulatorJS](https://github.com/EmulatorJS/EmulatorJS) and its melonDS core. [Acknowledgements](ACKNOWLEDGEMENTS.md) | [Packaging notes](LEGAL.md)
 
-Current main/event scripts match revision 5. Tools, subtitle cues, and reviewer
-files are refreshed. Build instructions require local game files and scaffolds.
-Use [the reviewer editor](release/reviewer_editor.html) by downloading it and
-opening it locally, or review [the CSV](release/full_translation_review.csv).
-The revision 5 player ZIP is the verified artifact for this beta.
-See [acknowledgements](ACKNOWLEDGEMENTS.md), the ZIP's `CREDITS.txt`, and
-[legal and packaging notes](LEGAL.md).
+The repository contains historical translation and review material. Use the linked player ZIP for revision 9.

@@ -10,7 +10,7 @@ body:
     id: build
     attributes:
       label: Build version
-      placeholder: ouran-english-beta1-20261029-r5
+      placeholder: ouran-english-beta1-20261201-r9
     validations:
       required: true
   - type: input

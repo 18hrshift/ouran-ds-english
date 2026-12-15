@@ -1,18 +1,17 @@
-# Beta 1 revision 5 testing
+# Beta 1 revision 9 testing
 
-Build: `ouran-english-beta1-20261029-r5`. Report results through
-https://github.com/18hrshift/ouranpublic-en/issues/new/choose .
+Build: `ouran-english-beta1-20261201-r9`. Report results through
+https://github.com/18hrshift/ouran-ds-english/issues/new/choose .
 Include build, emulator/browser version or hardware, route/chapter/day,
 reproduction steps, and screenshots where helpful. Report successful runs too.
 Do not upload ROMs, BIOS files, extracted movies, or emulator save states.
 
 ## Recorded coverage
 
-32 Python and 11 JavaScript tests pass. Prior release evidence verifies
-144 scripts / 74,007 pointers, both supported original input layouts,
-desktop Chrome patching/downloads, original-font four-line dialogue, and one
-existing battery save loading into the English prologue. These checks do not
-establish full-game or hardware compatibility.
+Both local Japanese input layouts produced the expected revision 9 output through
+the browser patch module and the offline patcher. All 38 Python tests and 12
+JavaScript tests passed. Please check Touch Mode names and line breaks, quick
+load, activity results and the title in the DS menu during playtesting.
 
 ## Gameplay assignments
 
@@ -52,5 +51,5 @@ Clip 06's appearance was owner-approved; this is not full listening coverage.
 Treat reproducible crashes, progression blockers, save loss, incorrect output
 hashes, and unusable downloads as urgent. Record translation/timing corrections
 separately with their exact location. Retest fixes in a new revision; preserve
-revision 5 and its checksum for comparison. Full coverage and contextual review
+revision 9 and its checksum for comparison. Full coverage and contextual review
 are required before claiming a fully reviewed 1.0.

@@ -1,30 +1,11 @@
-# Ouran DS English — Beta 1 revision 5
+# Ouran DS English - Beta 1 revision 9
 
-An English fan translation beta for Ouran High School Host Club on Nintendo DS.
-Uses the original dialogue font, approved title/AUTO artwork, English save/load
-prompts and chapter labels, current story scripts, and 22 subtitled movies.
-Machine translation and AI assistance were used with human corrections.
+Revision 9 adds English dialogue and speaker names in Touch Mode, quick-load messages, activity results and the title shown in the DS menu. It includes the revised story and event text, translated save prompts and English subtitles for all 22 movies.
 
-Browser patcher: https://ouran-ds-english-beta.lancej1011.chatgpt.site
+[Patch and play in your browser](https://ouran.18hrshift.com/) with your own unmodified Japanese copy of *Ouran High School Host Club DS*. The game file stays on your device. For offline use, download `ouran-english-beta1-20261201-r9.zip`, extract it and follow `START_HERE.txt`. The ZIP contains the patch, installer, instructions and credits. You supply the game.
 
-Alternatively, download the attached `ouran-english-beta1-20261029-r5.zip`,
-extract it, and follow `START_HERE.txt`. You need your own legally dumped
-Japanese game. No ROM is included.
+Machine translation and AI assistance were used with subsequent corrections. Full bilingual review, subtitle timing checks and broader route and hardware testing are ongoing. We especially welcome reports about Touch Mode text, quick load and activity results. [Report a problem](https://github.com/18hrshift/ouran-ds-english/issues/new/choose).
 
-Full route/ending and hardware testing, contextual bilingual editing, and
-subtitle listening/timing review remain incomplete. Some scenery signs,
-embedded movie text, and original ending credits remain Japanese.
-This release is a beta; please back up existing battery saves before testing.
+Thanks to [Kari (Scarylyn)](https://github.com/scarylyn/ouranpublic) for sharing the extracted scripts, [jaga8285](https://github.com/jaga8285/OuranExtractionTool) for the extraction tool, JJJewel for documenting text pointers and azerty1 for the original tool.
 
-Testing assignments: [Beta testing checklist](https://github.com/18hrshift/ouranpublic-en/blob/main/release/BETA_TESTING.md).
-Report bugs or volunteer for a route/listening pass through
-[GitHub issues](https://github.com/18hrshift/ouranpublic-en/issues/new/choose).
-Include build, platform/version, route/location, and reproducible steps.
-Do not attach ROMs, BIOS files, extracted movies, or emulator save states.
-
-Validation: 32 Python and 11 JavaScript tests pass. Prior release checks cover
-144 scripts / 74,007 pointers, both supported input layouts, desktop Chrome
-patching/downloads, and an existing battery save loading into English Prologue.
-These are not a full-game playthrough.
-
-ZIP SHA256: `5142749093103c285f5b76aeffd65bc80f6ca575f09783ea0429fae91c64f65c`
+ZIP SHA-256 `ade04645d36167fbdfd6b715fbe17120e81b239db9451772d29ed519b6bb48b9`

@@ -1,4 +1,4 @@
-# Beta 1 revision 5 known limits
+# Beta 1 revision 9 known limits
 
 - Full routes/endings, other-emulator, hardware, and mobile-browser coverage
   remain incomplete. One existing battery-save check covers Prologue only.
@@ -14,4 +14,4 @@ chapter display labels. The original font is intentional; four-line dialogue
 was checked in melonDS and layout scans passed.
 
 See [testing assignments](release/BETA_TESTING.md) and
-[report issues](https://github.com/18hrshift/ouranpublic-en/issues/new/choose).
+[report issues](https://github.com/18hrshift/ouran-ds-english/issues/new/choose).
