@@ -8,7 +8,7 @@ Use your own unmodified Japanese game dump. The browser patcher processes it loc
 
 ## Help test the beta
 
-We used machine translation and AI assistance with subsequent corrections. Full bilingual review and testing across routes, endings and hardware are ongoing. Please include your build, device, route and steps when [reporting an issue](https://github.com/18hrshift/ouran-ds-english/issues/new/choose). Keep game files and saves private.
+The script was translated with machine translation and AI, and the corrections were made with AI too. It has not had a full human check against the Japanese, so please report any line that reads wrong. Most of the English graphics were remade by hand. Testing across routes, endings and hardware is ongoing. Please include your build, device, route and steps when [reporting an issue](https://github.com/18hrshift/ouran-ds-english/issues/new/choose). Keep game files and saves private.
 
 [Testing checklist](release/BETA_TESTING.md) | [Known limits](KNOWN_ISSUES.md)
 
