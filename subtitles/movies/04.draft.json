@@ -168,5 +168,23 @@
       "source": "medium ASR words within timed interval; consult both ASR files",
       "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
     }
+  ],
+  "captions": [
+    {
+      "start_frame": 165,
+      "end_frame": 196,
+      "japanese": "クラスメイト仲良し3人組み",
+      "english": "Classmates: one close-knit trio",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    },
+    {
+      "start_frame": 614,
+      "end_frame": 850,
+      "japanese": "双子 / 殿 / ハルヒとの接点",
+      "english": "Left: Twins   Right: Milord\nPink: time with Haruhi",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    }
   ]
 }

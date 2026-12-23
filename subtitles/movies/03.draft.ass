@@ -9,6 +9,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+Style: Caption,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,8,8,8,6,1
+Style: CaptionLow,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -26,3 +28,6 @@ Dialogue: 0,0:00:35.44,0:00:38.17,Default,,0,0,0,,Today, you become\Nan official
 Dialogue: 0,0:00:38.64,0:00:41.31,Default,,0,0,0,,I'll make you a first-class host!
 Dialogue: 0,0:00:41.31,0:00:44.11,Default,,0,0,0,,Bring in a hundred\Ncustomers who request you,
 Dialogue: 0,0:00:44.11,0:00:46.51,Default,,0,0,0,,and we'll cancel\Nyour eight-million-yen debt.
+Dialogue: 1,0:00:05.01,0:00:07.47,Caption,,0,0,0,,Changing
+Dialogue: 1,0:00:21.62,0:00:27.03,Caption,,0,0,0,,Full uniform set: ¥300,000
+Dialogue: 1,0:00:31.03,0:00:32.50,Caption,,0,0,0,,Total lies...

@@ -39,7 +39,7 @@ import nitro_render  # noqa: E402
 from apply_ui_eng_art import cell_owners, set_tile_pixel  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-FLAT = ROOT / "Art_Still_Needs_Translation_20260720/FLAT_EDITABLE_PNGS"
+FLAT = ROOT / "art/untranslated_inventory_20260720/FLAT_EDITABLE_PNGS"
 REDO = ROOT / "art_work/seamless_redo_20260906"
 
 # newest first: (label, folder, filename suffix replacing ".png")

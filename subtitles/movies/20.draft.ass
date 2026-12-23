@@ -9,6 +9,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+Style: Caption,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,8,8,8,6,1
+Style: CaptionLow,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -23,3 +25,4 @@ Dialogue: 0,0:00:29.03,0:00:32.30,Default,,0,0,0,,and people will see Mori-senpa
 Dialogue: 0,0:00:32.30,0:00:36.97,Default,,0,0,0,,They'll interpret him positively,\Nas a fine, quiet young man!
 Dialogue: 0,0:00:36.97,0:00:40.97,Default,,0,0,0,,It would be no exaggeration to say\Nthat Honey-senpai is what brings out
 Dialogue: 0,0:00:40.97,0:00:44.51,Default,,0,0,0,,Mori-senpai's appeal!
+Dialogue: 1,0:00:35.30,0:00:37.50,Caption,,0,0,0,,That's the plan!

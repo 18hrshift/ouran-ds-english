@@ -9,6 +9,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+Style: Caption,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,8,8,8,6,1
+Style: CaptionLow,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -26,3 +28,5 @@ Dialogue: 0,0:00:47.58,0:00:51.52,Default,,0,0,0,,If you have no money,\Nyou'll 
 Dialogue: 0,0:00:51.52,0:00:55.32,Default,,0,0,0,,Starting today, you're\Nthe Host Club's dog!
 Dialogue: 0,0:00:59.59,0:01:02.00,Default,,0,0,0,,Mom...
 Dialogue: 0,0:01:02.00,0:01:06.60,Default,,0,0,0,,I've been captured by some weirdos\Nwho call themselves the Host Club.
+Dialogue: 1,0:00:50.58,0:00:55.12,Caption,,0,0,0,,Sudden change in attitude!
+Dialogue: 1,0:00:55.32,0:00:56.99,Caption,,0,0,0,,DOG

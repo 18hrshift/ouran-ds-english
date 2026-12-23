@@ -14,7 +14,7 @@ def main():
     root = art.ROOT
     out = art.REDO / "user_title_20261021"
     out.mkdir(exist_ok=True)
-    source = root / "Art_Review_20261005g/01_title_and_logos/BG_MAIN__Title__Title_cell00__english1.png"
+    source = root / "art/reviews/20261005g/01_title_and_logos/BG_MAIN__Title__Title_cell00__english1.png"
     shutil.copy2(source, out / "user_original.png")
     data = root / "build/ouran-candidate-20261005g/data"
     palette = nitro_render.read_nclr(art.find_asset(data, "bg__BG_MAIN", "Title", "NCLR"))
@@ -27,7 +27,7 @@ def main():
 
     title = mapped(original, palette[1:])
     Image.fromarray(title).convert("RGBA").save(out / "bg__BG_MAIN__Title__Title_cell00eng_user.png")
-    gallery = np.array(Image.open(root / "Art_Review_20261005g/01_title_and_logos/viewer__view_bg_title__english.png").convert("RGB"))
+    gallery = np.array(Image.open(root / "art/reviews/20261005g/01_title_and_logos/viewer__view_bg_title__english.png").convert("RGB"))
     used = {tuple(c) for c in title.reshape(-1,3)}
     reserved = set()
     for color in used:

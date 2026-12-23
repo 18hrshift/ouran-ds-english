@@ -54,5 +54,15 @@
       "english": "A full recovery is still\na long way off.",
       "source": "medium ASR words within timed interval; consult both ASR files"
     }
+  ],
+  "captions": [
+    {
+      "start_frame": 294,
+      "end_frame": 322,
+      "japanese": "アイスキャンディー",
+      "english": "POPSICLE",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    }
   ]
 }

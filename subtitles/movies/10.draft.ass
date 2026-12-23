@@ -9,6 +9,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+Style: Caption,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,8,8,8,6,1
+Style: CaptionLow,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -45,3 +47,5 @@ Dialogue: 0,0:01:52.31,0:01:57.52,Default,,0,0,0,,We were just bored!
 Dialogue: 0,0:02:05.26,0:02:07.46,Default,,0,0,0,,Th-they got me...
 Dialogue: 0,0:02:08.80,0:02:13.53,Default,,0,0,0,,B-bored twins...
 Dialogue: 0,0:02:15.07,0:02:16.27,Default,,0,0,0,,...are devils.
+Dialogue: 1,0:01:23.22,0:01:24.48,Caption,,0,0,0,,DUD
+Dialogue: 1,0:01:52.98,0:01:55.32,Caption,,0,0,0,,DUD

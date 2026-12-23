@@ -62,5 +62,15 @@
       "english": "Oh, but Hika-chan and Kao-chan\nlove strawberries too...",
       "source": "medium ASR words within timed interval; consult both ASR files"
     }
+  ],
+  "captions": [
+    {
+      "start_frame": 0,
+      "end_frame": 57,
+      "japanese": "うさぎずもう",
+      "english": "Bunny Sumo",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    }
   ]
 }

@@ -94,5 +94,15 @@
       "english": "Mori-senpai's appeal!",
       "source": "medium ASR words within timed interval; consult both ASR files"
     }
+  ],
+  "captions": [
+    {
+      "start_frame": 529,
+      "end_frame": 562,
+      "japanese": "寸法",
+      "english": "That's the plan!",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    }
   ]
 }

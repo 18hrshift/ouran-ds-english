@@ -13,7 +13,15 @@ Priorities for a listening pass:
 - **15:** confirm the deliberate pauses and the wording around Mori's admission. Corrected extraction restored audio missing from the first review copy; cue timing was rebased using matching PCM samples.
 - Whole set: check speaker changes, reading speed and scene transitions in the review player. Nonverbal cries/yawns and incidental music are generally omitted.
 
-These are spoken/sung subtitles over the existing animation. Japanese writing embedded in the original animation (such as clip 03's uniform-price plate and opening credits) has not been redrawn. Existing gallery caption artwork is unchanged.
+These are spoken/sung subtitles over the existing animation. Japanese writing embedded in the original animation is not redrawn. Existing gallery caption artwork is unchanged.
+
+## On-screen captions (November 18, 2026)
+
+All 22 movies were scanned frame by frame for on-screen Japanese text. The 15 captions that carry a joke or story beat are now translated as subtitles in `onscreen-captions.tsv`, in movies 02, 03, 04, 09, 10, 12, 14, 17 and 20 (for example clip 03's uniform-price plate, clip 10's ハズレ "DUD" reveal and clip 12's closing そんなんでいいのか? punchline). They use the same font and outline in a separate Caption style at the top of the screen, or at the bottom (`|bottom`) when the Japanese itself is at the top and no dialogue overlaps. `tools/add_onscreen_captions.py` writes them into `NN.draft.json` under `captions` and re-exports the ASS; `compile_movie_cues.py` preserves them.
+
+Deliberately not captioned: the opening's logo, staff credits and copyright (clip 01), clip 02's 800万えん (the dialogue says "eight million yen"), clip 09's イライラ sound-effect lines, and decorative English already in English. Clip 12's Mori line now ends with a period to match his deadpan delivery.
+
+The previous encodes of the nine changed movies are kept in `work/video_subtitles/NN/before-captions-20261118/`.
 
 ## Technical validation
 

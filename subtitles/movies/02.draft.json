@@ -132,5 +132,23 @@
       "source": "medium ASR words within timed interval; consult both ASR files",
       "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
     }
+  ],
+  "captions": [
+    {
+      "start_frame": 758,
+      "end_frame": 826,
+      "japanese": "態度急変",
+      "english": "Sudden change in attitude!",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    },
+    {
+      "start_frame": 829,
+      "end_frame": 854,
+      "japanese": "犬 / いぬ / イヌ",
+      "english": "DOG",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    }
   ]
 }

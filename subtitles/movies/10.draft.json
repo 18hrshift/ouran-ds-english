@@ -270,5 +270,23 @@
       "english": "...are devils.",
       "source": "medium ASR words within timed interval; consult both ASR files"
     }
+  ],
+  "captions": [
+    {
+      "start_frame": 1247,
+      "end_frame": 1266,
+      "japanese": "ハズレ",
+      "english": "DUD",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    },
+    {
+      "start_frame": 1693,
+      "end_frame": 1728,
+      "japanese": "ハズレ",
+      "english": "DUD",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    }
   ]
 }

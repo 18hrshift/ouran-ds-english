@@ -58,3 +58,25 @@ class SubtitleTests(unittest.TestCase):
                 {"start_frame":10,"end_frame":25,"speaker":"B","english":"Two"}]}))
             with self.assertRaises(ValueError):
                 export(path)
+
+    def test_onscreen_captions_render_separately_from_dialogue(self):
+        cue = {"start_frame":0,"end_frame":20,"speaker":"","english":"Hello"}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "cues.json"
+            # A top caption may overlap dialogue; it uses its own style and layer.
+            path.write_text(json.dumps({"fps":"15","frame_count":30,"cues":[cue],"captions":[
+                {"start_frame":5,"end_frame":15,"english":"DOG"},
+                {"start_frame":20,"end_frame":30,"english":"Total lies...","position":"bottom"}]}))
+            export(path)
+            events = [line for line in path.with_suffix(".ass").read_text(encoding="utf-8-sig").splitlines()
+                      if line.startswith("Dialogue:")]
+            self.assertEqual(len(events), 3)
+            self.assertIn(",Caption,,0,0,0,,DOG", events[1])
+            self.assertTrue(events[1].startswith("Dialogue: 1,"))
+            self.assertIn(",CaptionLow,,0,0,0,,Total lies...", events[2])
+            # A bottom caption would collide with dialogue, and captions may not overlap each other.
+            for captions in ([{"start_frame":10,"end_frame":25,"english":"X","position":"bottom"}],
+                             [{"start_frame":0,"end_frame":10,"english":"A"},{"start_frame":5,"end_frame":12,"english":"B"}]):
+                path.write_text(json.dumps({"fps":"15","frame_count":30,"cues":[cue],"captions":captions}))
+                with self.assertRaises(ValueError):
+                    export(path)

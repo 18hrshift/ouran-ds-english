@@ -1,0 +1,20 @@
+# On-screen Japanese captions translated as subtitles (added 2026-11-18). Top of the screen by default.
+# movie|start seconds|end seconds|Japanese on screen|English (literal \n separates lines)[|bottom]
+# Captions sit at the top unless the Japanese text is there; then add |bottom (no dialogue may overlap).
+# Times are measured on the corrected extraction (work/video_subtitles/NN/decoded.nut).
+# Credits, logos, scenery signs and sound-effect text stay untranslated on purpose.
+02|50.6|55.1|態度急変|Sudden change in attitude!
+02|55.3|57.0|犬 / いぬ / イヌ|DOG
+03|5.0|7.5|おきがえ中|Changing
+03|21.6|27.0|制服一式30万円也|Full uniform set: ¥300,000
+03|31.0|32.5|ウソばっか・・・|Total lies...
+04|11.0|13.1|クラスメイト仲良し3人組み|Classmates: one close-knit trio
+04|41.0|56.7|双子 / 殿 / ハルヒとの接点|Left: Twins   Right: Milord\nPink: time with Haruhi
+09|0.0|3.8|うさぎずもう|Bunny Sumo
+10|83.2|84.5|ハズレ|DUD
+10|113.0|115.3|ハズレ|DUD
+12|39.4|43.0|表情は御想像におまかせします|We'll leave his expression\nto your imagination.|bottom
+12|62.7|64.9|そんなんでいいのか?|Is that really okay?!
+14|19.6|21.5|アイスキャンディー|POPSICLE
+17|54.2|57.7|くぎづけ|Can't take his eyes off it
+20|35.3|37.5|寸法|That's the plan!

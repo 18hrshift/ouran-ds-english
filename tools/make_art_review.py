@@ -8,7 +8,7 @@ game shows) and from the original ROM, and saved as:
 The folder also gets index.csv (asset, group, source image) and README.txt.
 The folder holds game artwork: never commit or share it.
 
-Run:  python tools/make_art_review.py --build build/ouran-candidate-20261005 --out Art_Review_20261005
+Run:  python tools/make_art_review.py --build build/ouran-candidate-20261005 --out art/reviews/20261005
 """
 from __future__ import annotations
 

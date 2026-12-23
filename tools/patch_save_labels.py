@@ -22,7 +22,7 @@ LABELS = (
     (0xFD590, "第３話", "Ep. 3"),
     (0xFD598, "第３話\n青い瞳のお客様登場", "Ep. 3\nThe Blue-Eyed Guest"),
     (0xFD5B4, "第４話", "Ep. 4"),
-    (0xFD5BC, "第４話\nホスト部は活動停止せよ", "Ep. 4\nShut Down the Club"),
+    (0xFD5BC, "第４話\nホスト部は活動停止せよ", "Ep. 4\nSuspend the Club!"),
     (0xFD5DC, "第５話", "Ep. 5"),
     (0xFD5E4, "第５話\n絆は何よりも強く", "Ep. 5\nBonds Above All"),
     (0xFD5FC, "エピローグ\nいつも２人で", "Always the Two of Us"),
@@ -30,7 +30,7 @@ LABELS = (
     (0xFD62C, "エピローグ\n線の内側", "Inside the Line"),
     (0xFD640, "エピローグ\n僕たちの聖域", "Our Sanctuary"),
     (0xFD658, "エピローグ\nあま〜い生活", "A Sweeeet Life"),
-    (0xFD670, "エピローグ\n気になる存在", "Someone Special"),
+    (0xFD670, "エピローグ\n気になる存在", "Someone on My Mind"),
     (0xFD688, "お父さんと一緒", "With Dad"),
     (0xFD698, "鏡夜と猫澤先輩の\n熱き戦い", "Kyoya vs.\nNekozawa-senpai"),
     (0xFD6B4, "光の悩み相談", "Hikaru's Advice"),
@@ -38,6 +38,9 @@ LABELS = (
     (0xFD6D8, "ハニー先輩の悩み", "Honey's Worries"),
     (0xFD6EC, "モリ先輩と熱烈なファン", "Mori & His Fans"),
 )
+# English shipped by earlier revisions, accepted as input so a build can be
+# scaffolded on a ROM that already carries translated labels.
+PREVIOUS = {0xFD670: ("Someone Special",), 0xFD5BC: ("Ep. 4\nShut Down the Club",)}
 
 
 def patch_bytes(original):
@@ -50,7 +53,8 @@ def patch_bytes(original):
         if len(replacement) > size:
             raise ValueError(f'Save label exceeds fixed allocation: {english}')
         replacement = replacement.ljust(size, b'\0')
-        if len(data) < offset + size or data[offset:offset + size] not in (source, replacement):
+        earlier = [(old.encode('ascii') + b'\0').ljust(size, b'\0') for old in PREVIOUS.get(offset, ())]
+        if len(data) < offset + size or data[offset:offset + size] not in (source, replacement, *earlier):
             raise ValueError(f'Unexpected display label at {offset:#x}')
         if struct.unpack_from('<I', data, TABLE + index * 4)[0] != 0x2000000 + offset:
             raise ValueError(f'Unexpected display-label reference: {index}')

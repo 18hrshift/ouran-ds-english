@@ -9,6 +9,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+Style: Caption,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,8,8,8,6,1
+Style: CaptionLow,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -31,3 +33,4 @@ Dialogue: 0,0:01:16.68,0:01:21.41,Default,,0,0,0,,Knowing what you truly love\Na
 Dialogue: 0,0:01:21.41,0:01:25.22,Default,,0,0,0,,...having the will\Nto enjoy those things...
 Dialogue: 0,0:01:25.22,0:01:28.09,Default,,0,0,0,,...isn't that true strength?
 Dialogue: 0,0:01:30.09,0:01:33.76,Default,,0,0,0,,I'll visit again.\NTake your time and think it over.
+Dialogue: 1,0:00:54.19,0:00:57.72,Caption,,0,0,0,,Can't take his eyes off it

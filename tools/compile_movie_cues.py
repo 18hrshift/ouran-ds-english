@@ -61,6 +61,8 @@ def main():
         rows[movie]['cues'].append(cue)
     for movie,data in rows.items():
         path = ROOT/f'subtitles/movies/{movie}.draft.json'
+        if path.exists():  # On-screen captions come from add_onscreen_captions.py.
+            data['captions'] = json.loads(path.read_text(encoding='utf-8')).get('captions', [])
         path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         export(path)
         (WORK/movie/'preview.ass').write_bytes(path.with_suffix('.ass').read_bytes())

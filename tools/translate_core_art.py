@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 
 ROOT = Path(__file__).resolve().parents[1]
-CORE = ROOT / "Art_Still_Needs_Translation_20260720/FLAT_EDITABLE_PNGS/01_CORE"
+CORE = ROOT / "art/untranslated_inventory_20260720/FLAT_EDITABLE_PNGS/01_CORE"
 MANIFEST = CORE / "CORE_IMAGE_TRANSLATIONS.csv"
 SANS = Path("/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf")
 SERIF = Path("/usr/share/fonts/truetype/dejavu/DejaVuSerifCondensed-Bold.ttf")

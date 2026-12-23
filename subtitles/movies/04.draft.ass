@@ -9,6 +9,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
+Style: Caption,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,8,8,8,6,1
+Style: CaptionLow,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -30,3 +32,5 @@ Dialogue: 0,0:00:47.18,0:00:51.05,Default,,0,0,0,,You only see Haruhi\Nfor an ho
 Dialogue: 0,0:00:51.05,0:00:55.06,Default,,0,0,0,,In other words, your part\Nin Haruhi's life amounts to...
 Dialogue: 0,0:00:55.06,0:00:56.99,Default,,0,0,0,,...a mere three percent.
 Dialogue: 0,0:00:56.99,0:00:59.39,Default,,0,0,0,,I don't want to hear it!\NI don't want to hear it!
+Dialogue: 1,0:00:11.01,0:00:13.08,Caption,,0,0,0,,Classmates: one close-knit trio
+Dialogue: 1,0:00:40.97,0:00:56.72,Caption,,0,0,0,,Left: Twins   Right: Milord\NPink: time with Haruhi

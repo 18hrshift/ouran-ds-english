@@ -56,7 +56,7 @@
       "end_frame": 766,
       "speaker": "",
       "japanese": "うさちゃんが、どうしてもお茶を飲みたいって",
-      "english": "Usa-chan said he really wanted\nsome tea!",
+      "english": "Usa-chan said he really wanted\nsome tea.",
       "source": "medium ASR words within timed interval; consult both ASR files",
       "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
     },
@@ -77,6 +77,24 @@
       "english": "Maybe he'd like some cake, too.",
       "source": "medium ASR words within timed interval; consult both ASR files",
       "timing_source": "PCM-aligned to corrected extraction; see timing-corrections.json"
+    }
+  ],
+  "captions": [
+    {
+      "start_frame": 590,
+      "end_frame": 644,
+      "japanese": "表情は御想像におまかせします",
+      "english": "We'll leave his expression\nto your imagination.",
+      "position": "bottom",
+      "source": "on-screen text in the original animation"
+    },
+    {
+      "start_frame": 940,
+      "end_frame": 973,
+      "japanese": "そんなんでいいのか?",
+      "english": "Is that really okay?!",
+      "position": "top",
+      "source": "on-screen text in the original animation"
     }
   ]
 }

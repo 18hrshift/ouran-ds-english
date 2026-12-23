@@ -118,5 +118,31 @@
       "english": "and we'll cancel\nyour eight-million-yen debt.",
       "source": "medium ASR words within timed interval; consult both ASR files"
     }
+  ],
+  "captions": [
+    {
+      "start_frame": 75,
+      "end_frame": 112,
+      "japanese": "おきがえ中",
+      "english": "Changing",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    },
+    {
+      "start_frame": 324,
+      "end_frame": 405,
+      "japanese": "制服一式30万円也",
+      "english": "Full uniform set: ¥300,000",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    },
+    {
+      "start_frame": 465,
+      "end_frame": 487,
+      "japanese": "ウソばっか・・・",
+      "english": "Total lies...",
+      "position": "top",
+      "source": "on-screen text in the original animation"
+    }
   ]
 }

@@ -17,4 +17,4 @@ Check a language after editing it. This reports missing lines, broken format cod
 python tools/localize_script.py status es
 ```
 
-`tools/localize_script.py build` writes the game-ready JSON. A full ROM build also needs your own extracted game data, the prepared English scaffold, the translated artwork and the accented font, which are not distributed here.
+`tools/localize_script.py build` writes the game-ready JSON. A full ROM build also needs your own extracted game data, the prepared English scaffold, the translated artwork and the accented font, which are not distributed here. The two `tools/build_localized_*.py` art scripts are included for reference and need that artwork to run.
