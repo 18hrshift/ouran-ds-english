@@ -1,57 +1,61 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-519_ev2100.json,1,Dialog,,着替え終わって更衣室を出ると――、大福帳を,"When I finished changing and
-left--Kyoya-senpai waited there
-with Daitakucho.",,,
+519_ev2100.json,1,Dialog,,着替え終わって更衣室を出ると――、大福帳を,"When I finished changing and came
+out-- Kyoya-senpai was standing
+there with an old-fashioned
+account book.",,,
 519_ev2100.json,2,Dialog,,手にした鏡夜先輩が立っていた。,,,,
 519_ev2100.json,5,Dialog,Kyoya,「ほう……」,Hmm...,,,
-519_ev2100.json,8,Dialog,Haruhi,「どこか変ですか？」,Am I acting weird?,,,
-519_ev2100.json,11,Dialog,Kyoya,「いや、いいんじゃないか」,"Nah, maybe it's okay.",,,
-519_ev2100.json,14,Dialog,Haruhi,「え？　あの……、ありがとうございます」,Huh? Oh... thanks,,,
-519_ev2100.json,16,Dialog,Haruhi,鏡夜先輩のことだから、『馬子にも衣装だな』,"Knowing Kyoya-senpai, he'd say,
-'Fine clothes make anyone look
-good.'",,,
-519_ev2100.json,17,Dialog,Haruhi,とか言われると思ったのに……。ほめられるな,"I thought you'd criticize me... I
-wasn't expecting any praise!",,,
+519_ev2100.json,8,Dialog,Haruhi,「どこか変ですか？」,Does something look off?,,,
+519_ev2100.json,11,Dialog,Kyoya,「いや、いいんじゃないか」,"No, it looks good.",,,
+519_ev2100.json,14,Dialog,Haruhi,「え？　あの……、ありがとうございます」,Huh? Um... thank you.,,,
+519_ev2100.json,16,Dialog,Haruhi,鏡夜先輩のことだから、『馬子にも衣装だな』,"Knowing Kyoya-senpai, I thought
+he'd say something like",,,
+519_ev2100.json,17,Dialog,Haruhi,とか言われると思ったのに……。ほめられるな,"'Fine feathers make fine
+birds'... I never expected a
+compliment.",,,
 519_ev2100.json,18,Dialog,Haruhi,んて思わなかった。,,,,
-519_ev2100.json,21,Dialog,Kyoya,「これなら今後は、着物のレンタル代やその他,"This way, I should be able to
-cover the costs of kimono
-rentals and other expenses.",,,
+519_ev2100.json,21,Dialog,Kyoya,「これなら今後は、着物のレンタル代やその他,"With this, we should be able to
+add kimono rental fees and other
+expenses from now on.",,,
 519_ev2100.json,22,Dialog,Kyoya,の経費を上乗せしても大丈夫だろう」,,,,
-519_ev2100.json,25,Dialog,Haruhi,"#Pos[0,20]#Scale[1.4]　　　　「えーっ！！」","#Pos[0,20]#Scale[1.4] W-what!!?",,,
-519_ev2100.json,27,Dialog,Kyoya,「何を驚くことがある？　今まで請求していな,"What's there to be surprised
-about? I haven't billed you yet.
-Thanks would be nice.",,,
+519_ev2100.json,25,Dialog,Haruhi,"#Pos[0,20]#Scale[1.4]　　　　「えーっ！！」","#Pos[0,20]#Scale[1.4] Whaaat?!",,,
+519_ev2100.json,27,Dialog,Kyoya,「何を驚くことがある？　今まで請求していな,"What's so surprising? I'd like you
+to be grateful that I haven't
+charged you for it until now.",,,
 519_ev2100.json,28,Dialog,Kyoya,いことを、感謝して欲しいところだが」,,,,
 519_ev2100.json,29,Dialog,Kyoya,…………。,,,,
-519_ev2100.json,32,Dialog,Haruhi,「ソウデスネ、アリガトウゴザイマス」,"Thanks, I know.",,,
-519_ev2100.json,34,Dialog,Kyoya,「これからは、しっかり稼いでもらうぞ」,"I'm gonna make you earn your keep
-from now on.",,,
-519_ev2100.json,36,Dialog,Haruhi,「でも鏡夜先輩、それだと借金を返せるのがい,"But Kyoya-senpai, that way I
-won't know when I'll be able to pay
-back my debts!",,,
+519_ev2100.json,32,Dialog,Haruhi,「ソウデスネ、アリガトウゴザイマス」,"You're right. Thank you very
+much.",,,
+519_ev2100.json,34,Dialog,Kyoya,「これからは、しっかり稼いでもらうぞ」,"From now on, I'll need you to earn
+plenty.",,,
+519_ev2100.json,36,Dialog,Haruhi,「でも鏡夜先輩、それだと借金を返せるのがい,"But Kyoya-senpai, at that rate,
+who knows when I'll ever pay off
+my debt?",,,
 519_ev2100.json,37,Dialog,Haruhi,つになるのか分かりませんよ？」,,,,
 519_ev2100.json,39,Dialog,Kyoya,「それは好都合だ。おまえを辞めさせる気はな,"That's convenient. I have no
-intention of firing you.",,,
+intention of letting you quit.",,,
 519_ev2100.json,40,Dialog,Kyoya,いからな」,,,,
-519_ev2100.json,41,Dialog,Kyoya,……え？　それって……？,...Huh? You mean...?,,,
+519_ev2100.json,41,Dialog,Kyoya,……え？　それって……？,"...Huh? What does that
+mean...?",,,
 519_ev2100.json,43,Dialog,Kyoya,「説明が必要か？」,Do I need to explain?,,,
 519_ev2100.json,44,Dialog,Kyoya,……。,,,,
-519_ev2100.json,45,Dialog,Kyoya,理由はホスト部の集客率が下がる、とかそうい,"It's probably 'cause it'll lower
-our turnout... But I don't wanna
-say that...",,,
+519_ev2100.json,45,Dialog,Kyoya,理由はホスト部の集客率が下がる、とかそうい,"The reason is probably something
+like the Host Club's customer
+numbers dropping, but I don't
+want to just say that...",,,
 519_ev2100.json,46,Dialog,Kyoya,うことだろうけど、そのまま答えるのはなんか,,,,
 519_ev2100.json,47,Dialog,Kyoya,イヤだし……。,,,,
-519_ev2100.json,48,Dialog,Kyoya,……そうだ。,...Right.,,,
-519_ev2100.json,51,Dialog,Haruhi,「自分がいなくなると、寂しくなるからです,"Right? You'll miss me when I'm
-gone.",,,
+519_ev2100.json,48,Dialog,Kyoya,……そうだ。,...I know.,,,
+519_ev2100.json,51,Dialog,Haruhi,「自分がいなくなると、寂しくなるからです,"Because you'd be lonely if I were
+gone, right?",,,
 519_ev2100.json,52,Dialog,Haruhi,ね？」,,,,
-519_ev2100.json,55,Dialog,Kyoya,「……なかなか興味深い解釈だな」,"...That's quite an interesting
+519_ev2100.json,55,Dialog,Kyoya,「……なかなか興味深い解釈だな」,"...What an interesting
 interpretation.",,,
-519_ev2100.json,56,Dialog,Kyoya,……あれ？　つまらないことを言うなって笑わ,"...Huh? I thought you'd laugh at
-me for saying something
-boring...",,,
+519_ev2100.json,56,Dialog,Kyoya,……あれ？　つまらないことを言うなって笑わ,"...Huh? I thought he'd laugh at
+me for saying something silly...",,,
 519_ev2100.json,57,Dialog,Kyoya,れるかと思ったのに……。,,,,
-519_ev2100.json,60,Dialog,Kyoya,「さて、ムダ話はここまでだ。ハルヒは帯を少,"Alright, that's enough chitchat.
-Fix your belt and come back.",,,
+519_ev2100.json,60,Dialog,Kyoya,「さて、ムダ話はここまでだ。ハルヒは帯を少,"Now then, that's enough idle
+chatter. Haruhi, fix your obi a
+little and then come.",,,
 519_ev2100.json,61,Dialog,Kyoya,し直してから来てくれ」,,,,
-519_ev2100.json,63,Dialog,Haruhi,「え、あ、はい」,"Uh, y-yes.",,,
+519_ev2100.json,63,Dialog,Haruhi,「え、あ、はい」,"Huh, ah, okay.",,,

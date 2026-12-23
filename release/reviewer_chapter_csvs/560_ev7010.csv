@@ -1,21 +1,22 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-560_ev7010.json,1,Dialog,,カシャッ！,Click!,,,
-560_ev7010.json,2,Dialog,,それから一緒に写真を撮ったんだっけ……。な,"I think we took a picture
-together... It feels so long
-ago.",,,
+560_ev7010.json,1,Dialog,,カシャッ！,*Click!*,,,
+560_ev7010.json,2,Dialog,,それから一緒に写真を撮ったんだっけ……。な,"And then we took a picture
+together, didn't we... That
+brings back memories.",,,
 560_ev7010.json,3,Dialog,,つかしいなあ。,,,,
 560_ev7010.json,4,Dialog,,……。,,,,
-560_ev7010.json,5,Dialog,,思い出してみれば、目の前にいる小百合の姿が,"Looking at Sayuri now, I remember
-how she cried and got angry back
-then.",,,
+560_ev7010.json,5,Dialog,,思い出してみれば、目の前にいる小百合の姿が,"Now that I remember, the Sayuri in
+front of me overlaps with how she
+looked back then, crying and
+angry.",,,
 560_ev7010.json,6,Dialog,,あのとき、泣きながら怒っていた姿に重なる。,,,,
-560_ev7010.json,7,Dialog,,今日は泣いてないけど、怒っている姿は幼稚園,"I'm not crying today, but my
-angry face is just as childish as
-ever.",,,
+560_ev7010.json,7,Dialog,,今日は泣いてないけど、怒っている姿は幼稚園,"She's not crying today, but the
+way she gets angry hasn't
+changed since kindergarten.",,,
 560_ev7010.json,8,Dialog,,の頃から変わっていない。,,,,
-560_ev7010.json,10,Dialog,Sayuri,「ねえハルちゃん。私の勘なんだけど、ものす,"Hey Haru-chan. My gut tells me
-you're thinking something really
-impolite!",,,
+560_ev7010.json,10,Dialog,Sayuri,「ねえハルちゃん。私の勘なんだけど、ものす,"Hey, Haru-chan. Call it a hunch,
+but aren't you thinking something
+really rude?",,,
 560_ev7010.json,11,Dialog,Sayuri,ごく失礼なこと考えてない？」,,,,
-560_ev7010.json,12,Dialog,Sayuri,小百合の声に、ふと我に返る。,"Koyuri's voice snaps me back to
-reality.",,,
+560_ev7010.json,12,Dialog,Sayuri,小百合の声に、ふと我に返る。,"Sayuri's voice brought me back to
+my senses.",,,

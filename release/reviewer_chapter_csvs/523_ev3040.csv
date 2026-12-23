@@ -1,21 +1,22 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-523_ev3040.json,1,Dialog,,トレイをテーブルに置くと、光はさっさと自分,"I put the tray on the table, and
-Hikaru pulls it toward him to
-drink.",,,
+523_ev3040.json,1,Dialog,,トレイをテーブルに置くと、光はさっさと自分,"When I put the tray on the table,
+Hikaru promptly pulled the drink
+toward himself and started
+drinking.",,,
 523_ev3040.json,2,Dialog,,の手前に引き寄せて飲み始める。,,,,
-523_ev3040.json,4,Dialog,Haruhi,「それ、２人分だよ」,That's for both of us.,,,
-523_ev3040.json,6,Dialog,Hikaru,「へー、そうなんだ」,"Wow, really?",,,
-523_ev3040.json,8,Dialog,Haruhi,「あのねえ……」,Hey listen...,,,
-523_ev3040.json,9,Dialog,Haruhi,まさかとは思うけど、１人でぜんぶ飲んじゃう,"Surely he isn't planning to drink it
-all alone? If so, before it's
-gone--",,,
+523_ev3040.json,4,Dialog,Haruhi,「それ、２人分だよ」,That's for two people.,,,
+523_ev3040.json,6,Dialog,Hikaru,「へー、そうなんだ」,"Huh, is that so.",,,
+523_ev3040.json,8,Dialog,Haruhi,「あのねえ……」,Come on...,,,
+523_ev3040.json,9,Dialog,Haruhi,まさかとは思うけど、１人でぜんぶ飲んじゃう,"Surely he isn't going to drink the
+whole thing himself? Then,
+before it's all gone--",,,
 523_ev3040.json,10,Dialog,Haruhi,つもりかな？　それなら無くなる前に――。,,,,
-523_ev3040.json,14,Dialog,Hikaru,「え？　おまえも飲むの！？」,Huh? You're drinking too!?,,,
-523_ev3040.json,16,Dialog,Haruhi,「だから、２人分なんだって」,So that's why it's for two people.,,,
-523_ev3040.json,17,Dialog,Haruhi,ストローに手を伸ばしただけなのに、そんなに,"I was just reaching for a straw,
-but there's no need to be so
+523_ev3040.json,14,Dialog,Hikaru,「え？　おまえも飲むの！？」,Huh? You're drinking it too?!,,,
+523_ev3040.json,16,Dialog,Haruhi,「だから、２人分なんだって」,"Like I said, it's for two.",,,
+523_ev3040.json,17,Dialog,Haruhi,ストローに手を伸ばしただけなのに、そんなに,"I only reached for the straw. He
+doesn't have to be that
 surprised.",,,
 523_ev3040.json,18,Dialog,Haruhi,おどろかなくてもいいと思うんだけど。,,,,
-523_ev3040.json,21,Dialog,Hikaru,「…………わかってるけど」,"......I know, but",,,
-523_ev3040.json,23,Dialog,Haruhi,「じゃあいいよね」,Then that's cool.,,,
-523_ev3040.json,25,Dialog,Hikaru,#Scale[1.4]「わっ」,#Scale[1.4]Eek!,,,
+523_ev3040.json,21,Dialog,Hikaru,「…………わかってるけど」,"......I know, but...",,,
+523_ev3040.json,23,Dialog,Haruhi,「じゃあいいよね」,"Then it's fine, right?",,,
+523_ev3040.json,25,Dialog,Hikaru,#Scale[1.4]「わっ」,#Scale[1.4]Whoa!,,,

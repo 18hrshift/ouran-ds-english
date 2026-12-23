@@ -1,572 +1,582 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-150_3_6_2.json,14,Dialog,,部室は、重苦しい雰囲気に包まれていた。,"The clubroom was enveloped in a
-heavy atmosphere.",,,
-150_3_6_2.json,16,Dialog,Renge,「まさか、まさかの結果発表ですわ……」,It's the unexpected results...,,,
-150_3_6_2.json,21,Dialog,Renge,「絢爛ホスト部の勝利、つまり……、環さんは,"Elegant Host Club's victory...
-means you belong to
-Leo-sama...!",,,
+150_3_6_2.json,14,Dialog,,部室は、重苦しい雰囲気に包まれていた。,"The clubroom was wrapped in a
+heavy silence.",,,
+150_3_6_2.json,16,Dialog,Renge,「まさか、まさかの結果発表ですわ……」,"What an unexpected
+announcement...",,,
+150_3_6_2.json,21,Dialog,Renge,「絢爛ホスト部の勝利、つまり……、環さんは,"A Kenran Host Club victory would
+mean... Tamaki-san belongs to
+Leo-san...!",,,
 150_3_6_2.json,22,Dialog,Renge,レオさんのものに……！」,,,,
 150_3_6_2.json,27,Dialog,Sayuri,「桜蘭ホスト部が……」,Our Ouran Host Club...,,,
-150_3_6_2.json,41,Dialog,Leo,「環、ボクたちの勝ちだよ」,"Tamaki, we won!",,,
+150_3_6_2.json,41,Dialog,Leo,「環、ボクたちの勝ちだよ」,"Tamaki, we win.",,,
 150_3_6_2.json,46,Dialog,Tamaki,「無念だ……」,It's a shame...,,,
-150_3_6_2.json,47,Dialog,Tamaki,ホスト部が負けてしまった。ということはつま,"The Host Club lost... That
+150_3_6_2.json,47,Dialog,Tamaki,ホスト部が負けてしまった。ということはつま,"The Host Club lost. Which
 means...",,,
 150_3_6_2.json,48,Dialog,Tamaki,り……。,,,,
-150_3_6_2.json,53,Dialog,Leo,「ボクはうれしいよ。これから一緒に、絢爛ホ,"I'm so glad! Let's work together
-to make the Extravagant Host
-Club even more popular!",,,
+150_3_6_2.json,53,Dialog,Leo,「ボクはうれしいよ。これから一緒に、絢爛ホ,"I'm so happy. From now on, let's
+make the Kenran Host Club a
+success together.",,,
 150_3_6_2.json,54,Dialog,Leo,スト部を盛り上げていこうね」,,,,
 150_3_6_2.json,59,Dialog,Tamaki,「待て！　ハルヒも、なんとか言ってくれ！」,"Wait! Haruhi, say something!",,,
-150_3_6_2.json,61,Dialog,Haruhi,「……ごめんなさい」,...I am sorry.,,,
+150_3_6_2.json,61,Dialog,Haruhi,「……ごめんなさい」,...I'm sorry.,,,
 150_3_6_2.json,65,Dialog,Haruhi,　,,,,
 150_3_6_2.json,83,Dialog,Renge,「さあ、今ここに始まりました、世紀の対戦！,"And so, here we begin, the
 battle of the century!",,,
-150_3_6_2.json,84,Dialog,Renge,我が桜蘭ホスト部ＶＳ絢爛ホスト部。実況は、,"Ouran Host Club vs Extravagant
-Host Club! I'll be your
-commentator, Renge Houshakuji!",,,
+150_3_6_2.json,84,Dialog,Renge,我が桜蘭ホスト部ＶＳ絢爛ホスト部。実況は、,"Ouran Host Club vs. Kenran Host
+Club! Your commentator is Renge
+Houshakuji!",,,
 150_3_6_2.json,85,Dialog,Renge,宝積寺れんげが務めさせていただきますわ」,,,,
-150_3_6_2.json,86,Dialog,Renge,れんげちゃんが実況役なのはいいんだけど――。,"I don't mind Renge being the
-commentator--.",,,
-150_3_6_2.json,88,Dialog,Sayuri,「ア、アシスタントの……、姫宮小百合です」,A-Assistant... Sayuri Himemiya.,,,
-150_3_6_2.json,89,Dialog,Sayuri,どうして小百合まで……。あの困っている様子,"Why Sayuri too...? She looks so
-troubled. They must have asked
-her right away.",,,
+150_3_6_2.json,86,Dialog,Renge,れんげちゃんが実況役なのはいいんだけど――。,"Renge-chan being the
+commentator is fine, but--",,,
+150_3_6_2.json,88,Dialog,Sayuri,「ア、アシスタントの……、姫宮小百合です」,"A-And your assistant... Sayuri
+Himemiya.",,,
+150_3_6_2.json,89,Dialog,Sayuri,どうして小百合まで……。あの困っている様子,"Why is Sayuri doing it too...
+Judging from how flustered she
+looks, they probably sprang it on
+her.",,,
 150_3_6_2.json,90,Dialog,Sayuri,を見ると、いきなりお願いされたんだろうなあ。,,,,
-150_3_6_2.json,95,Dialog,Renge,「待ちに待った因縁の対決ですが、今回の勝負,"Long-awaited grudge match, but
-what do you think of this
-contest, Miss Himemiya?",,,
+150_3_6_2.json,95,Dialog,Renge,「待ちに待った因縁の対決ですが、今回の勝負,"It's the long-awaited showdown
+between fated rivals! What do you
+think of this contest,
+Himemiya-san?",,,
 150_3_6_2.json,96,Dialog,Renge,をどう思いますか、姫宮さん？」,,,,
-150_3_6_2.json,102,Dialog,Sayuri,「あの、宝積寺さん……。私には、『因縁』と,"Um, Houjyuji-san... I don't
-really get what 'destiny'
-means...",,,
+150_3_6_2.json,102,Dialog,Sayuri,「あの、宝積寺さん……。私には、『因縁』と,"Um, Houshakuji-san... I don't
+really get the 'fated rivals'
+part...",,,
 150_3_6_2.json,103,Dialog,Sayuri,かよくわからないんだけど……」,,,,
-150_3_6_2.json,109,Dialog,Renge,「姫宮さん！　そういうことは脳内で補完して,"Ms. Himemiya! You have to fill
-in the blanks in your head!",,,
+150_3_6_2.json,109,Dialog,Renge,「姫宮さん！　そういうことは脳内で補完して,"Himemiya-san! That's the kind of
+thing you're supposed to fill in
+with your imagination!",,,
 150_3_6_2.json,110,Dialog,Renge,いただかなくては困りますわ」,,,,
-150_3_6_2.json,116,Dialog,Sayuri,「は……、はい？」,H-Hi?,,,
-150_3_6_2.json,124,Dialog,Renge,「……こほん。さて、第１試合は、『ネコ探し』,"Ahem. All right, the first game
-will be 'Cat Hunt.'",,,
-150_3_6_2.json,125,Dialog,Renge,ですわっ！」,That's it!,,,
+150_3_6_2.json,116,Dialog,Sayuri,「は……、はい？」,Y-Yes?,,,
+150_3_6_2.json,124,Dialog,Renge,「……こほん。さて、第１試合は、『ネコ探し』,"Ahem. Now then, the first match
+is--",,,
+150_3_6_2.json,125,Dialog,Renge,ですわっ！」,The 'Cat Hunt'!,,,
 150_3_6_2.json,130,Dialog,Renge,「ターゲットは、白い靴下柄の黒ネコですわ。,"The target is a black cat with
 white sock patterns.",,,
 150_3_6_2.json,131,Dialog,Renge,首輪には鈴がついてますから、音も頼りにして,"Please rely on the sound of the
 bell as well!",,,
 150_3_6_2.json,132,Dialog,Renge,くださいませ」,,,,
-150_3_6_2.json,137,Dialog,Sayuri,「桜蘭ホスト部は、須王先輩、鳳先輩チーム,It's the Suoh and Otori teams!,,,
+150_3_6_2.json,137,Dialog,Sayuri,「桜蘭ホスト部は、須王先輩、鳳先輩チーム,"For the Ouran Host Club, team
+Suoh-senpai and Otori-senpai!",,,
 150_3_6_2.json,138,Dialog,Sayuri,です！」,,,,
 150_3_6_2.json,151,Dialog,,きゃ〜〜〜！,Kyaa!!!,,,
-150_3_6_2.json,166,Dialog,Renge,「そして絢爛ホスト部の選手は……、ジャン・,"And the contestants for the
-splendid Host Club are...
-Jean-Pierre Leo and two others!",,,
+150_3_6_2.json,166,Dialog,Renge,「そして絢爛ホスト部の選手は……、ジャン・,"And for the Kenran Host Club...
+Jean-Pierre Leo-san and two
+others!",,,
 150_3_6_2.json,167,Dialog,Renge,ピエール・レオさんと他２名ですわっ！」,,,,
-150_3_6_2.json,171,Dialog,Renge,れんげちゃん、他２名ってあんまりじゃ……。,"Renge-chan and two others isn't
-fair...",,,
-150_3_6_2.json,176,Dialog,Renge,「いきなりの部長対決！　果たして先に１勝を,"Sudden president showdown!
-Which one of us will get the first
-win? The first match begins now!",,,
+150_3_6_2.json,171,Dialog,Renge,れんげちゃん、他２名ってあんまりじゃ……。,"Renge-chan, 'two others' is a bit
+harsh...",,,
+150_3_6_2.json,176,Dialog,Renge,「いきなりの部長対決！　果たして先に１勝を,"A presidents' showdown right off
+the bat! Which side will take the
+first win? Round one--start!",,,
 150_3_6_2.json,177,Dialog,Renge,上げるのはどちらなのか！　第１回戦、スター,,,,
 150_3_6_2.json,178,Dialog,Renge,トですわっ！」,,,,
 150_3_6_2.json,181,Dialog,Renge,#Color[7]#Scale[1.8]ネコ探し,#Color[7]#Scale[1.8]Find the Cat,,,
-150_3_6_2.json,182,Dialog,Renge,パン！,Punch!,,,
-150_3_6_2.json,183,Dialog,,れんげちゃんの合図で、いよいよ第１回戦が始,"With Renge's signal, the first
-match finally begins!",,,
+150_3_6_2.json,182,Dialog,Renge,パン！,Bang!,,,
+150_3_6_2.json,183,Dialog,,れんげちゃんの合図で、いよいよ第１回戦が始,"At Renge-chan's signal, the first
+round finally began.",,,
 150_3_6_2.json,184,Dialog,,まった。,,,,
-150_3_6_2.json,185,Dialog,,チリンチリン……。,Ding-dong...,,,
-150_3_6_2.json,186,Dialog,,あれ、鈴の音が……。,Hm? I hear bells...,,,
-150_3_6_2.json,187,Dialog,,にゃー。,Nya--,,,
-150_3_6_2.json,189,Dialog,Haruhi,「……あれ？」,......huh?,,,
-150_3_6_2.json,190,Dialog,Haruhi,鈴の音が近づいてきたと思ったら、どこからと,"I thought I heard bells getting
-closer, but then a black cat
-appeared out of nowhere!",,,
+150_3_6_2.json,185,Dialog,,チリンチリン……。,"Jingle, jingle...",,,
+150_3_6_2.json,186,Dialog,,あれ、鈴の音が……。,"Huh, a bell...",,,
+150_3_6_2.json,187,Dialog,,にゃー。,Meow.,,,
+150_3_6_2.json,189,Dialog,Haruhi,「……あれ？」,...Huh?,,,
+150_3_6_2.json,190,Dialog,Haruhi,鈴の音が近づいてきたと思ったら、どこからと,"Just as I noticed the bell getting
+closer, a dark cat appeared out
+of nowhere.",,,
 150_3_6_2.json,191,Dialog,Haruhi,もなく黒っぽいネコが現れた。,,,,
-150_3_6_2.json,197,Dialog,,ネコは匂いをかぎながら、鏡夜先輩の足元にま,"The cat sniffs around
-Kyoya-senpai's feet.",,,
+150_3_6_2.json,197,Dialog,,ネコは匂いをかぎながら、鏡夜先輩の足元にま,"Sniffing around, the cat winds
+itself around Kyoya-senpai's
+feet.",,,
 150_3_6_2.json,198,Dialog,,とわりついている。,,,,
-150_3_6_2.json,200,Dialog,,鏡夜先輩が持ってる小さなカバンが気になるら,"I'm curious about the small bag
-Senior Kyoya has.",,,
+150_3_6_2.json,200,Dialog,,鏡夜先輩が持ってる小さなカバンが気になるら,"It seems interested in the small
+bag Kyoya-senpai is carrying.",,,
 150_3_6_2.json,201,Dialog,,しい。,,,,
-150_3_6_2.json,206,Dialog,Kyoya,「よしよし」,"Aww, there there.",,,
-150_3_6_2.json,207,Dialog,Kyoya,鏡夜先輩が、まとわりついてくるネコを、自然,"Kyoya-senpai picks up the cat
-clinging to him naturally.",,,
+150_3_6_2.json,206,Dialog,Kyoya,「よしよし」,"There, there.",,,
+150_3_6_2.json,207,Dialog,Kyoya,鏡夜先輩が、まとわりついてくるネコを、自然,"Kyoya-senpai calmly picks up the
+cat clinging to him.",,,
 150_3_6_2.json,208,Dialog,Kyoya,に抱き上げる。,,,,
-150_3_6_2.json,209,Dialog,Kyoya,あれ、もしかしてこれって……。,Could this be...?,,,
-150_3_6_2.json,211,Dialog,Kyoya,ピーーーーーーーーッ！,Beep!,,,
-150_3_6_2.json,224,Dialog,Renge,「勝負ありですわっ！　第１回戦『ネコ探し』,"I win! Round One: 'Find the
-Cat'!",,,
-150_3_6_2.json,225,Dialog,Renge,は、桜蘭ホスト部の勝利です！」,"I-it's Ouran Host Club's
-victory!",,,
-150_3_6_2.json,229,Dialog,Haruhi,「勝っちゃった……」,I won...,,,
-150_3_6_2.json,230,Dialog,Haruhi,あっという間に。しかも全く探さず、ネコの方,"Oh, so fast. And without even
-looking for it, the cat came to
-me. Oh, that's right, the bag--.",,,
+150_3_6_2.json,209,Dialog,Kyoya,あれ、もしかしてこれって……。,"Huh, could this be...",,,
+150_3_6_2.json,211,Dialog,Kyoya,ピーーーーーーーーッ！,Tweeeeeeet!,,,
+150_3_6_2.json,224,Dialog,Renge,「勝負ありですわっ！　第１回戦『ネコ探し』,"We have a winner! Round one, the
+'Cat Hunt,'",,,
+150_3_6_2.json,225,Dialog,Renge,は、桜蘭ホスト部の勝利です！」,goes to the Ouran Host Club!,,,
+150_3_6_2.json,229,Dialog,Haruhi,「勝っちゃった……」,We won...,,,
+150_3_6_2.json,230,Dialog,Haruhi,あっという間に。しかも全く探さず、ネコの方,"Just like that. We didn't even
+search; the cat came to us. Oh,
+right--that bag--",,,
 150_3_6_2.json,231,Dialog,Haruhi,からやってきて。あ、そうかあのカバン――。,,,,
-150_3_6_2.json,238,Dialog,Ou,「ちょっと、待ってください！？」,Wait a second!?,,,
-150_3_6_2.json,246,Dialog,Kyoya,「道具の使用は認められているし、マタタビを,"There's nothing here that says
-we can't use tools or catnip.",,,
+150_3_6_2.json,238,Dialog,Wang,「ちょっと、待ってください！？」,W-Wait a minute?!,,,
+150_3_6_2.json,246,Dialog,Kyoya,「道具の使用は認められているし、マタタビを,"Using tools is allowed, and
+nowhere does it say we can't use
+catnip.",,,
 150_3_6_2.json,247,Dialog,Kyoya,使用するなとは、どこにも書いていない」,,,,
-150_3_6_2.json,252,Dialog,Ou,「くっ！？」,Gh!!?,,,
-150_3_6_2.json,253,Dialog,Ou,まあ、自分たちが勝ったんだからいいか。,"Well, since we won, it's fine.",,,
-150_3_6_2.json,273,Dialog,Renge,「さあお次は……。第２回戦！　『大食い対決』,"All right then... Round Two!
-'Eating Contest'!",,,
-150_3_6_2.json,274,Dialog,Renge,ですわっ！」,That's it!,,,
-150_3_6_2.json,276,Dialog,Sayuri,「この対決では、用意されたデザートを先に完,"The team that finishes the
-prepared desserts first will win
-this showdown.",,,
+150_3_6_2.json,252,Dialog,Wang,「くっ！？」,Ngh?!,,,
+150_3_6_2.json,253,Dialog,Wang,まあ、自分たちが勝ったんだからいいか。,"Well, we won, so I guess it's fine.",,,
+150_3_6_2.json,273,Dialog,Renge,「さあお次は……。第２回戦！　『大食い対決』,And next... Round Two!,,,
+150_3_6_2.json,274,Dialog,Renge,ですわっ！」,The 'Eating Contest'!,,,
+150_3_6_2.json,276,Dialog,Sayuri,「この対決では、用意されたデザートを先に完,"In this showdown, the first team
+to finish all the prepared
+desserts wins.",,,
 150_3_6_2.json,277,Dialog,Sayuri,食したチームが勝利となります」,,,,
 150_3_6_2.json,282,Dialog,Renge,「それではこの種目を戦う選手の登場ですわ！,"And now, here come the
 contestants for this event!",,,
-150_3_6_2.json,283,Dialog,Renge,まずは絢爛ホスト部。張満腹さん、張空腹さん,"First, the Extravagant Host
-Club! Manpuku Cho-san and
-Kufuku Cho-san enter!",,,
+150_3_6_2.json,283,Dialog,Renge,まずは絢爛ホスト部。張満腹さん、張空腹さん,"First, from the Kenran Host Club:
+Zhang Manpuku-san and Zhang
+Kufuku-san!",,,
 150_3_6_2.json,284,Dialog,Renge,の入場です！」,,,,
-150_3_6_2.json,287,Dialog,Renge,満腹に空腹って……。まあ、たぶん予想通りな,"I'm full but still hungry...
-Well, I guess that's to be
-expected.",,,
+150_3_6_2.json,287,Dialog,Renge,満腹に空腹って……。まあ、たぶん予想通りな,"'Manpuku' and 'Kufuku'...
+'Full' and 'Hungry.' Well, I guess
+that figures.",,,
 150_3_6_2.json,288,Dialog,Renge,んだろうけど。,,,,
 150_3_6_2.json,289,Dialog,,……。,,,,
-150_3_6_2.json,290,Dialog,,『大食い』を体で表したような人たちが、のし,"People who look like living
-""gluttony"" symbols are walking
-over here.",,,
+150_3_6_2.json,290,Dialog,,『大食い』を体で表したような人たちが、のし,"Two people who look like the very
+embodiment of 'big eaters' come
+stomping in.",,,
 150_3_6_2.json,291,Dialog,,のしと歩いてくる。,,,,
-150_3_6_2.json,299,Dialog,Tamaki,「……絢爛ホスト部では、あのようなタイプも,"...Kenran's Host Club has that
-type too...? Even Ouran has a
-'chubby' category...",,,
+150_3_6_2.json,299,Dialog,Tamaki,「……絢爛ホスト部では、あのようなタイプも,"...So the Kenran Host Club has
+that type too... Should Ouran
+consider a 'chubby type'",,,
 150_3_6_2.json,300,Dialog,Tamaki,揃えているのか……。桜蘭でも『ぽっちゃり系』,,,,
-150_3_6_2.json,301,Dialog,Tamaki,を視野に入れるべきか」,Should I consider it?,,,
-150_3_6_2.json,302,Dialog,Tamaki,あれは『ぽっちゃり』じゃないです。というか、,"That's not ""chubby"". In fact,
-he's definitely not even a host.",,,
+150_3_6_2.json,301,Dialog,Tamaki,を視野に入れるべきか」,as well?,,,
+150_3_6_2.json,302,Dialog,Tamaki,あれは『ぽっちゃり』じゃないです。というか、,"That's not 'chubby.' And
+besides, they're definitely not
+even hosts.",,,
 150_3_6_2.json,303,Dialog,Tamaki,間違いなくホストですらないのに。,,,,
-150_3_6_2.json,311,Dialog,Haruhi,「鏡夜先輩、抗議したほうが……」,"Kyoya-senpai, you should
-protest...",,,
-150_3_6_2.json,316,Dialog,Kyoya,「こちらには、ハニー先輩がいる。あの程度な,"There's Honey-senpai here! Even
-if there were ten of them, they
-wouldn't be a problem!",,,
+150_3_6_2.json,311,Dialog,Haruhi,「鏡夜先輩、抗議したほうが……」,"Kyoya-senpai, shouldn't we
+protest...?",,,
+150_3_6_2.json,316,Dialog,Kyoya,「こちらには、ハニー先輩がいる。あの程度な,"We have Honey-senpai. Even ten
+of those wouldn't be a problem.",,,
 150_3_6_2.json,317,Dialog,Kyoya,ら、１０人いても問題にならないだろう」,,,,
 150_3_6_2.json,318,Dialog,Kyoya,それは、確かに……。,That's true...,,,
-150_3_6_2.json,332,Dialog,Renge,「対する桜蘭ホスト部はハニー先輩、モリ先輩,"That's Honey-senpai and
+150_3_6_2.json,332,Dialog,Renge,「対する桜蘭ホスト部はハニー先輩、モリ先輩,"Facing them for the Ouran Host
+Club, Honey-senpai and
 Mori-senpai!",,,
 150_3_6_2.json,333,Dialog,Renge,の２人ですわっ！」,,,,
 150_3_6_2.json,346,Dialog,,きゃ〜〜〜！,Kyaa!!!,,,
 150_3_6_2.json,347,Dialog,,ハニー先輩とモリ先輩が前に進み出ると、歓声,"When Honey-senpai and
 Mori-senpai stepped forward,
-cheers erupted!",,,
+the crowd cheered.",,,
 150_3_6_2.json,348,Dialog,,がわきあがった。,,,,
 150_3_6_2.json,353,Dialog,Honey,「がんばろうね、崇！」,"Let's do our best, Takashi!",,,
 150_3_6_2.json,358,Dialog,Mori,「……ああ」,...Yeah.,,,
-150_3_6_2.json,359,Dialog,Mori,ハニー先輩はこれからたくさんデザートを食べ,"Honey-senpai looks happy, like
-he'll eat lots of desserts...
-Not exactly ready for a fight.",,,
+150_3_6_2.json,359,Dialog,Mori,ハニー先輩はこれからたくさんデザートを食べ,"Honey-senpai looks thrilled at
+the prospect of eating tons of
+dessert. He doesn't look like
+someone about to compete at all.",,,
 150_3_6_2.json,360,Dialog,Mori,られるとあって幸せそうだった。とても勝負に,,,,
 150_3_6_2.json,361,Dialog,Mori,挑む顔には見えない。,,,,
-150_3_6_2.json,376,Dialog,Renge,「では第２回戦、始めですわっ！！」,"And so, let's begin the second
-round!!",,,
-150_3_6_2.json,379,Dialog,Renge,#Color[7]#Scale[1.8]大食い対決,#Color[7]#Scale[1.8]Eating Contest!,,,
+150_3_6_2.json,376,Dialog,Renge,「では第２回戦、始めですわっ！！」,Then let the second round begin!!,,,
+150_3_6_2.json,379,Dialog,Renge,#Color[7]#Scale[1.8]大食い対決,#Color[7]#Scale[1.8]Eating Contest,,,
 150_3_6_2.json,380,Dialog,Renge,パン！,Punch!,,,
-150_3_6_2.json,381,Dialog,Renge,れんげちゃんの合図で、第２回戦が始まった。,"With Renge's signal, the second
-round began.",,,
-150_3_6_2.json,383,Dialog,,れんげちゃんのかけ声とともに、両チームすご,"With Renge's cheer, both teams
-dig in at incredible speeds!",,,
+150_3_6_2.json,381,Dialog,Renge,れんげちゃんの合図で、第２回戦が始まった。,"At Renge-chan's signal, the
+second round began.",,,
+150_3_6_2.json,383,Dialog,,れんげちゃんのかけ声とともに、両チームすご,"At Renge-chan's call, both teams
+start eating at incredible speed.",,,
 150_3_6_2.json,384,Dialog,,い勢いで食べ始める。,,,,
-150_3_6_2.json,391,Dialog,Honey,「あーむ……、んぐんぐ……。おいしー♪」,Aaah... *suck*... Yummy♪,,,
-150_3_6_2.json,400,Dialog,Tamaki,「おお！　ハニー先輩、すごいスピードだ！」,"Wow! Honey-senpai, amazing
-speed!",,,
-150_3_6_2.json,413,Dialog,Hikaru,「あんなに体格差があるのに」,"Even with such a difference in
-size...",,,
-150_3_6_2.json,415,Dialog,Kaoru,「ぜんぜん負けてないよ！」,I'm not losing at all!,,,
-150_3_6_2.json,418,Dialog,Kaoru,負けてないどころか、ハニー先輩の方が少しリー,"Honey-senpai's actually in the
-lead.",,,
+150_3_6_2.json,391,Dialog,Honey,「あーむ……、んぐんぐ……。おいしー♪」,Ahm... mmf mmf... Yummy♪,,,
+150_3_6_2.json,400,Dialog,Tamaki,「おお！　ハニー先輩、すごいスピードだ！」,"Ooh! Honey-senpai, what speed!",,,
+150_3_6_2.json,413,Dialog,Hikaru,「あんなに体格差があるのに」,"Even with that big a size
+difference...",,,
+150_3_6_2.json,415,Dialog,Kaoru,「ぜんぜん負けてないよ！」,...he's not losing at all!,,,
+150_3_6_2.json,418,Dialog,Kaoru,負けてないどころか、ハニー先輩の方が少しリー,"Not losing--Honey-senpai's
+actually a little ahead.",,,
 150_3_6_2.json,419,Dialog,Kaoru,ドしている。,,,,
-150_3_6_2.json,420,Dialog,Kaoru,これは勝てるかもしれない……。,This might be winnable...,,,
-150_3_6_2.json,427,Dialog,Mori,「光邦、急ぎすぎだ……」,"Honey, you're rushing...",,,
-150_3_6_2.json,428,Dialog,Mori,モリ先輩が、ペースを落とすように指示した。,"Senior Mori told us to slow
-down.",,,
-150_3_6_2.json,436,Dialog,Honey,「だいじょーぶ♪」,I'm fine!♪,,,
-150_3_6_2.json,437,Dialog,Honey,でも、ハニー先輩は食べるのに夢中で、ペース,"But Honey-senpai's so focused
-on eating that his pace isn't
-slowing down...!",,,
+150_3_6_2.json,420,Dialog,Kaoru,これは勝てるかもしれない……。,We might actually win this...,,,
+150_3_6_2.json,427,Dialog,Mori,「光邦、急ぎすぎだ……」,"Mitsukuni, you're going too
+fast...",,,
+150_3_6_2.json,428,Dialog,Mori,モリ先輩が、ペースを落とすように指示した。,Mori-senpai told him to slow down.,,,
+150_3_6_2.json,436,Dialog,Honey,「だいじょーぶ♪」,I'm fiiine♪,,,
+150_3_6_2.json,437,Dialog,Honey,でも、ハニー先輩は食べるのに夢中で、ペース,"But Honey-senpai is so absorbed
+in eating that instead of slowing
+down, he's speeding up...",,,
 150_3_6_2.json,438,Dialog,Honey,が落ちるどころか上がってる……。,,,,
-150_3_6_2.json,441,Dialog,Haruhi,「さすがにちょっと早すぎないですか？」,Aren't you rushing things a bit?,,,
-150_3_6_2.json,448,Dialog,Kyoya,「どうやら、暴走しているようだな」,It seems to be running wild.,,,
-150_3_6_2.json,450,Dialog,Kyoya,ハニー先輩は、いつもより一度に口に入れる量,"Honey-senpai seems to be putting
-more in his mouth at once than
-usual.",,,
+150_3_6_2.json,441,Dialog,Haruhi,「さすがにちょっと早すぎないですか？」,Isn't that a little too fast?,,,
+150_3_6_2.json,448,Dialog,Kyoya,「どうやら、暴走しているようだな」,"Looks like he's gotten carried
+away.",,,
+150_3_6_2.json,450,Dialog,Kyoya,ハニー先輩は、いつもより一度に口に入れる量,"Honey-senpai seems to be
+stuffing more into his mouth at
+once than usual.",,,
 150_3_6_2.json,451,Dialog,Kyoya,が多いみたいだ。,,,,
-150_3_6_2.json,459,Dialog,Mori,「光邦！」,Honey!,,,
-150_3_6_2.json,461,Dialog,Mori,モリ先輩が叫んだそのとき──。,Just as Mori-senpai shouted--.,,,
-150_3_6_2.json,468,Dialog,Honey,「むぐっ！？」,Mmff!?,,,
-150_3_6_2.json,469,Dialog,Honey,ハニー先輩の動きが止まった。,Honey-senpai froze.,,,
-150_3_6_2.json,484,Dialog,Sayuri,「埴之塚先輩の動きが止まりましたっ！　何か,"Kurakano-senpai's movements
-have stopped! Is something
-wrong!?",,,
+150_3_6_2.json,459,Dialog,Mori,「光邦！」,Mitsukuni!,,,
+150_3_6_2.json,461,Dialog,Mori,モリ先輩が叫んだそのとき──。,Just as Mori-senpai shouted--,,,
+150_3_6_2.json,468,Dialog,Honey,「むぐっ！？」,Mmff?!,,,
+150_3_6_2.json,469,Dialog,Honey,ハニー先輩の動きが止まった。,Honey-senpai stopped moving.,,,
+150_3_6_2.json,484,Dialog,Sayuri,「埴之塚先輩の動きが止まりましたっ！　何か,"Haninozuka-senpai has stopped
+moving! Did something happen?!",,,
 150_3_6_2.json,485,Dialog,Sayuri,あったのでしょうか！？」,,,,
-150_3_6_2.json,488,Dialog,Renge,「……あれは、フルーツがのどにつまってしまっ,"That seems to be fruit stuck in
-her throat!",,,
+150_3_6_2.json,488,Dialog,Renge,「……あれは、フルーツがのどにつまってしまっ,"...It seems a piece of fruit got
+stuck in his throat!",,,
 150_3_6_2.json,489,Dialog,Renge,たようです！」,,,,
 150_3_6_2.json,504,Dialog,Mori,「大丈夫か……」,Are you okay...?,,,
 150_3_6_2.json,505,Dialog,Mori,モリ先輩がハニー先輩の背中をトントンと叩く。,"Mori-senpai pats Honey-senpai on
 the back.",,,
-150_3_6_2.json,514,Dialog,Honey,「むぐぐぐぐ……。ぷはっ！」,Mmmph... *pffft*!,,,
-150_3_6_2.json,518,Dialog,Honey,ハニー先輩が息を吹き返す。キョトンとしてい,"Honey-senpai comes to. His blank
-expression twists in an
-instant--.",,,
+150_3_6_2.json,514,Dialog,Honey,「むぐぐぐぐ……。ぷはっ！」,Mmmmph... Pwah!,,,
+150_3_6_2.json,518,Dialog,Honey,ハニー先輩が息を吹き返す。キョトンとしてい,"Honey-senpai can breathe again.
+His dazed face slowly crumples,
+and--",,,
 150_3_6_2.json,519,Dialog,Honey,た顔が、見る見るゆがんでいき――。,,,,
-150_3_6_2.json,528,Dialog,Honey,「うわ〜〜ん！　苦しかったよ〜〜！！」,Aww! It was so uncomfortable!!,,,
-150_3_6_2.json,529,Dialog,Honey,よっぽど驚いたんだろう、ハニー先輩は泣き出,"Honey-senpai must've been really
-surprised--he started crying.",,,
+150_3_6_2.json,528,Dialog,Honey,「うわ〜〜ん！　苦しかったよ〜〜！！」,Waaah! That was awful!!,,,
+150_3_6_2.json,529,Dialog,Honey,よっぽど驚いたんだろう、ハニー先輩は泣き出,"He must have been really scared;
+Honey-senpai burst into tears.",,,
 150_3_6_2.json,530,Dialog,Honey,してしまった。,,,,
-150_3_6_2.json,535,Dialog,Mori,「……ゆっくり食べろ」,Eat slowly.,,,
-150_3_6_2.json,540,Dialog,Honey,「うん、わかった……」,"Yeah, I understand...",,,
-150_3_6_2.json,541,Dialog,Honey,いや、ゆっくり食べたら勝てないんじゃ……。,"No, if I eat slowly, I won't
+150_3_6_2.json,535,Dialog,Mori,「……ゆっくり食べろ」,...Eat slowly.,,,
+150_3_6_2.json,540,Dialog,Honey,「うん、わかった……」,"Okay, I will...",,,
+150_3_6_2.json,541,Dialog,Honey,いや、ゆっくり食べたら勝てないんじゃ……。,"Wait, if he eats slowly, we can't
 win...",,,
-150_3_6_2.json,549,Dialog,Honey,「もぐ、もぐ……、もぐ……」,"Munch, munch... *munch*...",,,
-150_3_6_2.json,552,Dialog,Honey,味わうように食べるハニー先輩を尻目に、絢爛,"Watching Honey-senpai savor his
-food, we quickly turn the
-tables.",,,
+150_3_6_2.json,549,Dialog,Honey,「もぐ、もぐ……、もぐ……」,"Munch, munch... munch...",,,
+150_3_6_2.json,552,Dialog,Honey,味わうように食べるハニー先輩を尻目に、絢爛,"While Honey-senpai savors every
+bite, the Kenran Host Club
+quickly takes the lead.",,,
 150_3_6_2.json,553,Dialog,Honey,ホスト部があっという間に逆転。,,,,
-150_3_6_2.json,554,Dialog,Honey,ピーーーーーーーーッ！,Beep!,,,
-150_3_6_2.json,567,Dialog,Renge,「終了〜〜！　そこまでですわ！」,Game over! That's enough!,,,
+150_3_6_2.json,554,Dialog,Honey,ピーーーーーーーーッ！,Tweeeeeeet!,,,
+150_3_6_2.json,567,Dialog,Renge,「終了〜〜！　そこまでですわ！」,Time's up! That's it!,,,
 150_3_6_2.json,571,Dialog,Haruhi,「終わっちゃった……」,It's over...,,,
-150_3_6_2.json,572,Dialog,Haruhi,結局、最終的には大差をつけられて負けてしまっ,"In the end, we lost by a wide
+150_3_6_2.json,572,Dialog,Haruhi,結局、最終的には大差をつけられて負けてしまっ,"In the end, we lost by a huge
 margin...",,,
 150_3_6_2.json,573,Dialog,Haruhi,た……。,,,,
 150_3_6_2.json,585,Dialog,Honey,「ごめんね……」,I'm sorry...,,,
-150_3_6_2.json,587,Dialog,Mori,「すまない」,I'm sorry.,,,
-150_3_6_2.json,590,Dialog,Mori,これで１勝１敗か。,So it's one win and one loss.,,,
-150_3_6_2.json,591,Dialog,Mori,決着は、最終戦へ――。,"The final decision will be in
-the last battle--.",,,
-150_3_6_2.json,609,Dialog,Renge,「勝負は１対１のまま、ついに最終戦！」,"It's still one-on-one, and now
-it's the final round!",,,
-150_3_6_2.json,614,Dialog,Sayuri,「次の試合で勝利したチームの優勝ね」,Winning team gets it!,,,
-150_3_6_2.json,619,Dialog,Renge,「それでは、参加選手の紹介です！　桜蘭ホス,"And now, let's introduce our
-contestants! Hikaru-kun,
-Kaoru-kun, and Haruhi-kun!",,,
+150_3_6_2.json,587,Dialog,Mori,「すまない」,Sorry.,,,
+150_3_6_2.json,590,Dialog,Mori,これで１勝１敗か。,So that's one win and one loss.,,,
+150_3_6_2.json,591,Dialog,Mori,決着は、最終戦へ――。,"It all comes down to the final
+round--",,,
+150_3_6_2.json,609,Dialog,Renge,「勝負は１対１のまま、ついに最終戦！」,"Still tied one to one, it's finally
+the last round!",,,
+150_3_6_2.json,614,Dialog,Sayuri,「次の試合で勝利したチームの優勝ね」,"Whichever team wins the next
+match takes the whole contest.",,,
+150_3_6_2.json,619,Dialog,Renge,「それでは、参加選手の紹介です！　桜蘭ホス,"Now, introducing the
+contestants! From the Ouran Host
+Club, Hikaru-kun, Kaoru-kun,
+and Haruhi-kun!",,,
 150_3_6_2.json,620,Dialog,Renge,ト部からは光くん、馨くん、そしてハルヒ君で,,,,
 150_3_6_2.json,621,Dialog,Renge,すわ！」,,,,
-150_3_6_2.json,635,Dialog,,ここまでは１勝１敗。もしこれに負けたら……。,"It's one win each so far. If I
-lose this...",,,
-150_3_6_2.json,640,Dialog,Hikaru,「心配しなくても楽勝だって」,"Don't worry, it'll be easy.",,,
-150_3_6_2.json,645,Dialog,Kaoru,「僕らのチームワークがあればね」,With our teamwork...,,,
-150_3_6_2.json,647,Dialog,Haruhi,「いちおう聞いておくけど、金魚すくいをした,"Have you ever tried goldfish
-scooping?",,,
+150_3_6_2.json,635,Dialog,,ここまでは１勝１敗。もしこれに負けたら……。,"One win each so far. If we lose
+this...",,,
+150_3_6_2.json,640,Dialog,Hikaru,「心配しなくても楽勝だって」,"Don't worry, it'll be a cinch.",,,
+150_3_6_2.json,645,Dialog,Kaoru,「僕らのチームワークがあればね」,"As long as we've got our
+teamwork.",,,
+150_3_6_2.json,647,Dialog,Haruhi,「いちおう聞いておくけど、金魚すくいをした,"Just to check--have you ever
+done goldfish scooping?",,,
 150_3_6_2.json,648,Dialog,Haruhi,ことは？」,,,,
-150_3_6_2.json,656,Dialog,Hikaru,「初めてに決まってるじゃん」,"It's my first time, duh.",,,
-150_3_6_2.json,664,Dialog,Kaoru,「楽しみだよね」,Looking forward to it.,,,
-150_3_6_2.json,666,Dialog,Haruhi,「……やっぱり」,I knew it...,,,
-150_3_6_2.json,667,Dialog,Haruhi,でも、絢爛学園だって同じような校風の学校。,"But, even Extravagant Academy
-has a similar school atmosphere.",,,
-150_3_6_2.json,668,Dialog,Haruhi,だったら、条件は一緒なのかも。,"Then maybe the conditions are
-the same.",,,
-150_3_6_2.json,685,Dialog,Renge,「絢爛ホスト部の選手ですが……、あ、あれ,"I'm an Elegant Host Club
-member... B-but that's...!!",,,
+150_3_6_2.json,656,Dialog,Hikaru,「初めてに決まってるじゃん」,"First time, obviously.",,,
+150_3_6_2.json,664,Dialog,Kaoru,「楽しみだよね」,Can't wait.,,,
+150_3_6_2.json,666,Dialog,Haruhi,「……やっぱり」,...Figures.,,,
+150_3_6_2.json,667,Dialog,Haruhi,でも、絢爛学園だって同じような校風の学校。,"But Kenran Academy is the same
+kind of school as ours.",,,
+150_3_6_2.json,668,Dialog,Haruhi,だったら、条件は一緒なのかも。,So maybe we're on equal footing.,,,
+150_3_6_2.json,685,Dialog,Renge,「絢爛ホスト部の選手ですが……、あ、あれ,"The Kenran Host Club's
+contestant is... Wh-what is
+that...!!",,,
 150_3_6_2.json,686,Dialog,Renge,は……！！」,,,,
-150_3_6_2.json,689,Dialog,Renge,そのとき、どよめきが上がった。,"At that moment, a murmur rose
-up.",,,
-150_3_6_2.json,690,Dialog,Renge,姿を現した絢爛ホスト部のメンバーは……。,"The members of the splendid Host
-Club appear...",,,
+150_3_6_2.json,689,Dialog,Renge,そのとき、どよめきが上がった。,"Just then, the crowd started
+murmuring.",,,
+150_3_6_2.json,690,Dialog,Renge,姿を現した絢爛ホスト部のメンバーは……。,"The Kenran Host Club members who
+appeared were...",,,
 150_3_6_2.json,703,Dialog,Hikaru,「……何、アレ？」,...What's that?,,,
-150_3_6_2.json,705,Dialog,Kaoru,「あれで、僕らと同い年なの？」,Is she really our age?,,,
-150_3_6_2.json,706,Dialog,Kaoru,現れたのは、かなり老けた感じの２人組。どう,"The two people who appeared
-looked quite old... They
-definitely had to be over 50...",,,
+150_3_6_2.json,705,Dialog,Kaoru,「あれで、僕らと同い年なの？」,They're the same age as us?,,,
+150_3_6_2.json,706,Dialog,Kaoru,現れたのは、かなり老けた感じの２人組。どう,"The pair who appeared looked
+pretty old. Any way you look at
+it, they're definitely over
+fifty...",,,
 150_3_6_2.json,707,Dialog,Kaoru,見ても確実に５０才は過ぎてるかと……。,,,,
-150_3_6_2.json,717,Dialog,Kyoya,「おそらく、金魚すくいのプロフェッショナル,"Probably brought in professional
-goldfish scoopers.",,,
+150_3_6_2.json,717,Dialog,Kyoya,「おそらく、金魚すくいのプロフェッショナル,"They probably brought in
+professional goldfish scoopers.",,,
 150_3_6_2.json,718,Dialog,Kyoya,を連れてきたんだろう」,,,,
-150_3_6_2.json,720,Dialog,Haruhi,「それって、反則なんじゃないですか？　生徒,"That's not fair, right? Letting
-someone who's not even a
-student participate.",,,
+150_3_6_2.json,720,Dialog,Haruhi,「それって、反則なんじゃないですか？　生徒,"Isn't that against the rules?
+Letting people who aren't even
+students compete?",,,
 150_3_6_2.json,721,Dialog,Haruhi,でもない人が参加するなんて」,,,,
 150_3_6_2.json,726,Dialog,Kyoya,「いや、問題ないよう手を回してあるだろう。,"No, I'm sure it's already taken
 care of.",,,
-150_3_6_2.json,727,Dialog,Kyoya,……もしかしたら今この時点においては、あの,"...Maybe at this point, those
-two are still students too.",,,
+150_3_6_2.json,727,Dialog,Kyoya,……もしかしたら今この時点においては、あの,"...Perhaps, as of this moment,
+those two are students too.",,,
 150_3_6_2.json,728,Dialog,Kyoya,２人も生徒なのかもしれない」,,,,
-150_3_6_2.json,733,Dialog,Kyoya,「もっとも、明日にはもう生徒ではなくなって,"Of course, you won't be a
-student tomorrow.",,,
+150_3_6_2.json,733,Dialog,Kyoya,「もっとも、明日にはもう生徒ではなくなって,"Of course, by tomorrow they
+probably won't be students
+anymore.",,,
 150_3_6_2.json,734,Dialog,Kyoya,いるだろうがな」,,,,
-150_3_6_2.json,735,Dialog,Kyoya,そんなことまでするなんて……。,You'd go that far...?,,,
+150_3_6_2.json,735,Dialog,Kyoya,そんなことまでするなんて……。,They'd go that far...,,,
 150_3_6_2.json,750,Dialog,Sayuri,「えーっと、両チーム３名ですが、水のなかに,"Um, each team has three
-members, but only two can go in
+members, but only two may go in
 the water.",,,
 150_3_6_2.json,751,Dialog,Sayuri,入っていいのは２名までです」,,,,
-150_3_6_2.json,753,Dialog,Renge,「全員入ったら失格ですので、お気をつけてく,"Please be careful. All
-participants must enter together
-or they'll lose.",,,
+150_3_6_2.json,753,Dialog,Renge,「全員入ったら失格ですので、お気をつけてく,"If all three go in, you're
+disqualified, so please be
+careful.",,,
 150_3_6_2.json,754,Dialog,Renge,ださいませ」,,,,
-150_3_6_2.json,755,Dialog,Renge,水に入ってもいいんだ。これはもう、金魚すく,"I can get in the water... This
-isn't just a goldfish scooping
-game...?",,,
+150_3_6_2.json,755,Dialog,Renge,水に入ってもいいんだ。これはもう、金魚すく,"We're allowed in the water? Is this
+even goldfish scooping
+anymore...?",,,
 150_3_6_2.json,756,Dialog,Renge,いじゃないんじゃ……？,,,,
-150_3_6_2.json,761,Dialog,Renge,「ちなみに、獲得した金魚の種類によって得点,"By the way, your score changes
-depending on the type of
-goldfish you get!",,,
+150_3_6_2.json,761,Dialog,Renge,「ちなみに、獲得した金魚の種類によって得点,"By the way, the points you earn
+depend on the kind of goldfish
+you catch!",,,
 150_3_6_2.json,762,Dialog,Renge,が変わりますわ！」,,,,
-150_3_6_2.json,767,Dialog,Renge,「錦鯉は最も高得点ですので、がんばってチャ,"Go for the gold with the carp!
-It's worth the most points!",,,
+150_3_6_2.json,767,Dialog,Renge,「錦鯉は最も高得点ですので、がんばってチャ,"Nishikigoi carp are worth the
+most, so do try for them!",,,
 150_3_6_2.json,768,Dialog,Renge,レンジしてください」,,,,
-150_3_6_2.json,769,Dialog,Renge,錦鯉って……。金魚じゃないし。,It's not even a goldfish...,,,
+150_3_6_2.json,769,Dialog,Renge,錦鯉って……。金魚じゃないし。,"Nishikigoi... Those aren't even
+goldfish.",,,
 150_3_6_2.json,774,Dialog,Sayuri,「次に高得点の金魚は、江戸地金（えどじきん）,"The next high-scoring goldfish
 is Edojikin!",,,
 150_3_6_2.json,775,Dialog,Sayuri,です」,,,,
-150_3_6_2.json,780,Dialog,Renge,「配点の方は、錦鯉が１００点、江戸地金が,"Scoring: nishikigoi 100 points,
-edo leaf 30 points, regular
+150_3_6_2.json,780,Dialog,Renge,「配点の方は、錦鯉が１００点、江戸地金が,"Scoring: nishikigoi are 100 points,
+Edojikin 30 points, and regular
 goldfish 1 point!",,,
 150_3_6_2.json,781,Dialog,Renge,３０点、普通の金魚は１点となっております,,,,
 150_3_6_2.json,782,Dialog,Renge,わよ」,,,,
-150_3_6_2.json,783,Dialog,Renge,#Color[7]#Scale[1.8]司会の独断で点数決定,#Color[7]#Scale[1.8]Determine points on my own!,,,
-150_3_6_2.json,784,Dialog,Renge,これ点数の配分に差がありすぎじゃ……。,"There's too much of a difference
-in the point distribution...",,,
-150_3_6_2.json,799,Dialog,Kaoru,「じゃあ、ハルヒは外にいて」,"Then stay outside, Haruhi.",,,
-150_3_6_2.json,801,Dialog,Hikaru,「なかは僕らにまかせてよ。高得点の金魚をす,"Leave it to us. We'll catch you
-some high-scoring goldfish!",,,
+150_3_6_2.json,783,Dialog,Renge,#Color[7]#Scale[1.8]司会の独断で点数決定,#Color[7]#Scale[1.8]Points set by the host's whim,,,
+150_3_6_2.json,784,Dialog,Renge,これ点数の配分に差がありすぎじゃ……。,"Isn't that point spread way too
+big...",,,
+150_3_6_2.json,799,Dialog,Kaoru,「じゃあ、ハルヒは外にいて」,"Then you stay outside, Haruhi.",,,
+150_3_6_2.json,801,Dialog,Hikaru,「なかは僕らにまかせてよ。高得点の金魚をす,"Leave the inside to us. We'll
+scoop up the high-scoring
+goldfish.",,,
 150_3_6_2.json,802,Dialog,Hikaru,くってくるから」,,,,
-150_3_6_2.json,803,Dialog,Hikaru,２人は、初めての金魚すくいとあって張り切っ,"The two of them are pumped up
-for their first goldfish
-scooping.",,,
+150_3_6_2.json,803,Dialog,Hikaru,２人は、初めての金魚すくいとあって張り切っ,"It's their first time goldfish
+scooping, so they're all fired
+up.",,,
 150_3_6_2.json,804,Dialog,Hikaru,ている。,,,,
-150_3_6_2.json,805,Dialog,Hikaru,２人だけにまかせていいのかな……。,"Can I leave it to just the two
-of them...?",,,
-150_3_6_2.json,806,Choice,Hikaru,自分が……,I am...,,,
-150_3_6_2.json,807,Choice,Hikaru,がんばって,Do your best!,,,
-150_3_6_2.json,819,Dialog,Haruhi,「ちょっと待って。自分が……」,Wait a second. I'm...,,,
-150_3_6_2.json,820,Dialog,Haruhi,初めての２人だけにまかせておくのもちょっ,"I'm a little worried about
-leaving it to just the two of
-them for the first time.",,,
+150_3_6_2.json,805,Dialog,Hikaru,２人だけにまかせていいのかな……。,"Is it okay to leave it to just the
+two of them...?",,,
+150_3_6_2.json,806,Choice,Hikaru,自分が……,I'll go in...,,,
+150_3_6_2.json,807,Choice,Hikaru,がんばって,Good luck,,,
+150_3_6_2.json,819,Dialog,Haruhi,「ちょっと待って。自分が……」,Wait a minute. I'll...,,,
+150_3_6_2.json,820,Dialog,Haruhi,初めての２人だけにまかせておくのもちょっ,"I'm a little worried about leaving it
+to two first-timers.",,,
 150_3_6_2.json,821,Dialog,Haruhi,と不安だ。,,,,
-150_3_6_2.json,829,Dialog,Kaoru,「そんなこと言ったって、水着はどうするの？,"Even if you say so, what about
-the swimsuits?",,,
-150_3_6_2.json,830,Dialog,Kaoru,水着になったら女だって一発でバレるよ」,"You'll be exposed as a girl the
-second you put on a swimsuit.",,,
-150_3_6_2.json,832,Dialog,Haruhi,「わざわざ水着にならなくても……。ズボンの,"You don't have to go as far as
-wearing a swimsuit... Rolling up
-your pant legs might work.",,,
+150_3_6_2.json,829,Dialog,Kaoru,「そんなこと言ったって、水着はどうするの？,"Even if you say that, what about
+a swimsuit?",,,
+150_3_6_2.json,830,Dialog,Kaoru,水着になったら女だって一発でバレるよ」,"Put on a swimsuit and everyone
+will know you're a girl in a second.",,,
+150_3_6_2.json,832,Dialog,Haruhi,「わざわざ水着にならなくても……。ズボンの,"I don't have to wear a swimsuit...
+Can't I just roll up my pant legs?",,,
 150_3_6_2.json,833,Dialog,Haruhi,裾をまくればなんとかなるんじゃない？」,,,,
-150_3_6_2.json,841,Dialog,Hikaru,「ダメダメ！　シャツが濡れて透けたりしても,"No no! It'd be bad if your shirt
-got wet and see-through!",,,
+150_3_6_2.json,841,Dialog,Hikaru,「ダメダメ！　シャツが濡れて透けたりしても,"No, no! It'd be bad if your shirt
+got wet and see-through, too!",,,
 150_3_6_2.json,842,Dialog,Hikaru,ヤバいじゃん！」,,,,
-150_3_6_2.json,856,Dialog,Hikaru & Kaoru,「ハルヒはやっぱ外」,"Haruhi, you're still out.",,,
-150_3_6_2.json,859,Dialog,Hikaru & Kaoru,２人はさっさとそう決めつけて、水に入る準備,"The two of them quickly decide
-that and start getting ready to
-go in the water.",,,
+150_3_6_2.json,856,Dialog,Hikaru & Kaoru,「ハルヒはやっぱ外」,Haruhi's staying outside.,,,
+150_3_6_2.json,859,Dialog,Hikaru & Kaoru,２人はさっさとそう決めつけて、水に入る準備,"Deciding that on their own, the
+two of them start getting ready
+to go in the water.",,,
 150_3_6_2.json,860,Dialog,Hikaru & Kaoru,を初めてしまう。,,,,
-150_3_6_2.json,873,Dialog,,やる気になってるみたいだし、ここは２人にま,"They seem motivated, so maybe I
-should leave it to them.",,,
+150_3_6_2.json,873,Dialog,,やる気になってるみたいだし、ここは２人にま,"They seem really into it, so maybe
+I should leave it to them.",,,
 150_3_6_2.json,874,Dialog,,かせた方がいいかな。,,,,
-150_3_6_2.json,876,Dialog,Haruhi,「じゃあ２人にまかせるよ。自分は外で様子見,"Then I'll leave it to you two.
-I'll wait outside and call out
-if anything happens.",,,
+150_3_6_2.json,876,Dialog,Haruhi,「じゃあ２人にまかせるよ。自分は外で様子見,"Okay, I'll leave it to you two. I'll
+watch from outside and call out to
+you.",,,
 150_3_6_2.json,877,Dialog,Haruhi,て声かけるから」,,,,
-150_3_6_2.json,890,Dialog,,そう言うと、２人は自信たっぷりの笑みを浮か,"Saying that, the two of them
-flashed confident smiles.",,,
+150_3_6_2.json,890,Dialog,,そう言うと、２人は自信たっぷりの笑みを浮か,"When I said that, the two of them
+grinned with total confidence.",,,
 150_3_6_2.json,891,Dialog,,べた。,,,,
-150_3_6_2.json,894,Dialog,Hikaru,「まかせてよ！」,Leave it to me!,,,
-150_3_6_2.json,897,Dialog,Kaoru,「やっぱりこういうのは僕らじゃないとね！」,It's gotta be us!,,,
-150_3_6_2.json,900,Dialog,Kaoru,２人はすっかりやる気満々。,They're both ready to go.,,,
-150_3_6_2.json,916,Dialog,Hikaru,「それじゃあ、水に入ることだし」,"Then, I'm going in the water.",,,
+150_3_6_2.json,894,Dialog,Hikaru,「まかせてよ！」,Leave it to us!,,,
+150_3_6_2.json,897,Dialog,Kaoru,「やっぱりこういうのは僕らじゃないとね！」,This kind of thing is all us!,,,
+150_3_6_2.json,900,Dialog,Kaoru,２人はすっかりやる気満々。,They're completely fired up.,,,
+150_3_6_2.json,916,Dialog,Hikaru,「それじゃあ、水に入ることだし」,"Well, since we're going in the
+water...",,,
 150_3_6_2.json,918,Dialog,Kaoru,「着替えないとね」,Time to change clothes.,,,
-150_3_6_2.json,919,Dialog,Kaoru,そう言うと２人は制服に手をかけて――。,"Saying that, the two of them
-reached for their uniforms--.",,,
+150_3_6_2.json,919,Dialog,Kaoru,そう言うと２人は制服に手をかけて――。,"With that, the two of them took
+hold of their uniforms and--",,,
 150_3_6_2.json,923,Dialog,Kaoru,バッ！,Bang!,,,
-150_3_6_2.json,924,Dialog,Kaoru,勢い良く制服を脱ぎ捨てた。,"I threw off my uniform with
-vigor.",,,
-150_3_6_2.json,943,Dialog,Renge,「んーーーーーーっ！！　見逃せないサービス,"Ah!! It's a service shot you
-can't miss!",,,
+150_3_6_2.json,924,Dialog,Kaoru,勢い良く制服を脱ぎ捨てた。,--whipped them off in one go.,,,
+150_3_6_2.json,943,Dialog,Renge,「んーーーーーーっ！！　見逃せないサービス,"Mmmmm!! A service shot you can't
+miss!",,,
 150_3_6_2.json,944,Dialog,Renge,ショットですわっ！」,,,,
-150_3_6_2.json,947,Dialog,Sayuri,「なななな、何で脱ぐのよっ！」,"Wh-W-Why are you taking off your
-clothes!",,,
+150_3_6_2.json,947,Dialog,Sayuri,「なななな、何で脱ぐのよっ！」,"Wh-wh-wh-why are you taking your
+clothes off?!",,,
 150_3_6_2.json,948,Dialog,Sayuri,……。,,,,
 150_3_6_2.json,956,Dialog,Renge,「……あら？」,Oh?,,,
-150_3_6_2.json,971,Dialog,Hikaru,「実はちゃんと水着を着てたんだよね」,"I was actually wearing a proper
-swimsuit.",,,
-150_3_6_2.json,973,Dialog,Haruhi,「ビックリした……」,I'm surprised...,,,
-150_3_6_2.json,989,Dialog,Hikaru & Kaoru,「残念？」,Sad?,,,
-150_3_6_2.json,991,Dialog,Haruhi,「え？　何で？」,Huh? Why?,,,
-150_3_6_2.json,998,Dialog,,残念って聞かれてもなあ。別に光と馨が水着に,"I don't really feel bad about
-it. After all, Hikaru and Kaoru
-just ended up in swimsuits...",,,
+150_3_6_2.json,971,Dialog,Hikaru,「実はちゃんと水着を着てたんだよね」,"We were actually wearing
+swimsuits underneath.",,,
+150_3_6_2.json,973,Dialog,Haruhi,「ビックリした……」,That startled me...,,,
+150_3_6_2.json,989,Dialog,Hikaru & Kaoru,「残念？」,Disappointed?,,,
+150_3_6_2.json,991,Dialog,Haruhi,「え？　何で？」,Huh? Why would I be?,,,
+150_3_6_2.json,998,Dialog,,残念って聞かれてもなあ。別に光と馨が水着に,"Disappointed? It's just Hikaru
+and Kaoru in swimsuits...",,,
 150_3_6_2.json,999,Dialog,,なっただけだし……。,,,,
-150_3_6_2.json,1016,Dialog,Renge,「それでは最終戦、スタートですわっ！」,"And so, the final battle...
-begins!",,,
-150_3_6_2.json,1020,Dialog,Renge,#Color[7]#Scale[1.8]金魚すくい,#Color[7]#Scale[1.8]Goldfish scooping,,,
+150_3_6_2.json,1016,Dialog,Renge,「それでは最終戦、スタートですわっ！」,"And now, the final round--start!",,,
+150_3_6_2.json,1020,Dialog,Renge,#Color[7]#Scale[1.8]金魚すくい,#Color[7]#Scale[1.8]Goldfish Scooping,,,
 150_3_6_2.json,1021,Dialog,Renge,パン！,Punch!,,,
-150_3_6_2.json,1022,Dialog,Renge,れんげちゃんの合図で、ついに最終戦が始まっ,"With Renge's signal, the final
-battle has begun!",,,
+150_3_6_2.json,1022,Dialog,Renge,れんげちゃんの合図で、ついに最終戦が始まっ,"At Renge-chan's signal, the final
+round finally began.",,,
 150_3_6_2.json,1023,Dialog,,た。,,,,
-150_3_6_2.json,1036,Dialog,Hikaru & Kaoru,「いくよ！」,Let's go!,,,
+150_3_6_2.json,1036,Dialog,Hikaru & Kaoru,「いくよ！」,Here we go!,,,
 150_3_6_2.json,1040,Dialog,Hikaru & Kaoru,バシャン！,Splash!,,,
-150_3_6_2.json,1041,Dialog,Hikaru & Kaoru,光と馨がいきなり水に飛び込む。,"Hikaru and Kaoru suddenly dive
+150_3_6_2.json,1041,Dialog,Hikaru & Kaoru,光と馨がいきなり水に飛び込む。,"Hikaru and Kaoru suddenly leap
 into the water.",,,
-150_3_6_2.json,1043,Dialog,Haruhi,「そんなことしたら、金魚がぜんぶ逃げちゃう,"That would make all the goldfish
-run away!",,,
+150_3_6_2.json,1043,Dialog,Haruhi,「そんなことしたら、金魚がぜんぶ逃げちゃう,"If you do that, all the goldfish
+will swim away!",,,
 150_3_6_2.json,1044,Dialog,Haruhi,じゃん！」,,,,
-150_3_6_2.json,1056,Dialog,Hikaru,「大丈夫だって」,It is fine.,,,
-150_3_6_2.json,1058,Dialog,Kaoru,「すぐ捕まえるからさ」,Gotcha!,,,
-150_3_6_2.json,1059,Dialog,Kaoru,本当に大丈夫かなあ……。,I wonder if it's really okay...,,,
-150_3_6_2.json,1075,Dialog,Renge,「さあ、始まりました最終戦！　常陸院ブラ,"Let's begin! The final battle
-starts! Packed with Hikaru and
-Kaoru's service shots!",,,
+150_3_6_2.json,1056,Dialog,Hikaru,「大丈夫だって」,It's fine.,,,
+150_3_6_2.json,1058,Dialog,Kaoru,「すぐ捕まえるからさ」,We'll catch them in no time.,,,
+150_3_6_2.json,1059,Dialog,Kaoru,本当に大丈夫かなあ……。,Is it really fine...?,,,
+150_3_6_2.json,1075,Dialog,Renge,「さあ、始まりました最終戦！　常陸院ブラ,"And the final round is underway! I
+sense a Hitachiin Brothers
+service-shot bonanza!",,,
 150_3_6_2.json,1076,Dialog,Renge,ザーズのサービスショット満載の予感です！」,,,,
-150_3_6_2.json,1078,Dialog,Sayuri,「絢爛チーム、かなりの手際です！」,"Team Splendid, you're really
-slick!",,,
-150_3_6_2.json,1082,Dialog,Sayuri,絢爛ホスト部の水に入ったおじさん２人が、す,"The two men in the water were
+150_3_6_2.json,1078,Dialog,Sayuri,「絢爛チーム、かなりの手際です！」,Team Kenran is really slick!,,,
+150_3_6_2.json,1082,Dialog,Sayuri,絢爛ホスト部の水に入ったおじさん２人が、す,"The two old men from the Kenran
+Host Club in the water were
 scooping up goldfish with
-amazing skill.",,,
+incredible skill.",,,
 150_3_6_2.json,1083,Dialog,Sayuri,ばらしい手つきで金魚をすくいまくっていた。,,,,
-150_3_6_2.json,1092,Dialog,Honey,「すご〜い」,Awesome!,,,
-150_3_6_2.json,1100,Dialog,Kyoya,「さすが本職だな」,You're the pro.,,,
-150_3_6_2.json,1105,Dialog,Haruhi,「光！　馨！　がんばって！」,Hikaru! Kaoru! Do your best!,,,
-150_3_6_2.json,1121,Dialog,Hikaru,「あ〜！　また破れた！！」,Aa! It's broken again!!,,,
-150_3_6_2.json,1127,Dialog,Kaoru,「やっぱ紙なんかですくえるわけないって！」,"That's impossible! You can't
-pick up water with paper!",,,
-150_3_6_2.json,1130,Dialog,Kaoru,２人は大苦戦していた。,"The two of them were having a
-hard time.",,,
-150_3_6_2.json,1131,Dialog,Kaoru,初めての金魚すくいに、まったく勝手がわから,"It's the twins' first try at
-goldfish scooping. They can't
-get the hang of it and grow
-frustrated.",,,
+150_3_6_2.json,1092,Dialog,Honey,「すご〜い」,Amaaazing!,,,
+150_3_6_2.json,1100,Dialog,Kyoya,「さすが本職だな」,True professionals.,,,
+150_3_6_2.json,1105,Dialog,Haruhi,「光！　馨！　がんばって！」,Hikaru! Kaoru! You can do it!,,,
+150_3_6_2.json,1121,Dialog,Hikaru,「あ〜！　また破れた！！」,Argh! It tore again!!,,,
+150_3_6_2.json,1127,Dialog,Kaoru,「やっぱ紙なんかですくえるわけないって！」,"There's no way you can scoop with
+paper!",,,
+150_3_6_2.json,1130,Dialog,Kaoru,２人は大苦戦していた。,"The two of them were struggling
+badly.",,,
+150_3_6_2.json,1131,Dialog,Kaoru,初めての金魚すくいに、まったく勝手がわから,"It's their first try and they can't
+get the hang of it. Both Hikaru
+and Kaoru are getting more and
+more irritated.",,,
 150_3_6_2.json,1132,Dialog,Kaoru,ないようで、光も馨もどんどんイラついていく,,,,
 150_3_6_2.json,1133,Dialog,Kaoru,のがわかる。,,,,
-150_3_6_2.json,1135,Dialog,Haruhi,「落ち着いて！　あわてないで！」,Calm down! Don't panic!,,,
+150_3_6_2.json,1135,Dialog,Haruhi,「落ち着いて！　あわてないで！」,Calm down! Don't rush!,,,
 150_3_6_2.json,1148,Dialog,Hikaru,「わかってるよ！　馨、そっちから金魚を追い,"I get it! Kaoru, herd the
 goldfish from that side!",,,
 150_3_6_2.json,1149,Dialog,Hikaru,込んで！」,,,,
-150_3_6_2.json,1155,Dialog,Kaoru,「え〜？　僕だってすくいたいのに。光が追い,"Hey? I want to hide too! Chase
-me!",,,
+150_3_6_2.json,1155,Dialog,Kaoru,「え〜？　僕だってすくいたいのに。光が追い,"Huh? I want to scoop too. You do
+the herding, Hikaru!",,,
 150_3_6_2.json,1156,Dialog,Kaoru,込んでよ！」,,,,
-150_3_6_2.json,1157,Dialog,Kaoru,とうとう２人で、もめ始めちゃった……。,"They've finally started
+150_3_6_2.json,1157,Dialog,Kaoru,とうとう２人で、もめ始めちゃった……。,"Now the two of them have started
 arguing...",,,
-150_3_6_2.json,1171,Dialog,Tamaki,「コラーッ！　ケンカしてないで真面目にや,"Hey! Quit fooling around and
-take it seriously!",,,
+150_3_6_2.json,1171,Dialog,Tamaki,「コラーッ！　ケンカしてないで真面目にや,"Hey! Stop fighting and take this
+seriously!",,,
 150_3_6_2.json,1172,Dialog,Tamaki,れ！」,,,,
-150_3_6_2.json,1173,Dialog,Tamaki,見ていられなかったんだろう、環先輩が２人に,"I couldn't bear to watch... And
-Senpai tried to step in...",,,
+150_3_6_2.json,1173,Dialog,Tamaki,見ていられなかったんだろう、環先輩が２人に,"He must not have been able to
+stand watching; Tamaki-senpai
+tried to step in, but...",,,
 150_3_6_2.json,1174,Dialog,Tamaki,割って入ろうとするけど……。,,,,
 150_3_6_2.json,1185,Dialog,Renge,「チームメンバー以外の介入は禁止ですわ！」,No outside interference allowed!,,,
-150_3_6_2.json,1186,Dialog,Renge,れんげちゃんに止められてしまった。,Renge stopped me.,,,
-150_3_6_2.json,1195,Dialog,Kyoya,「ハルヒ、あとは頼む」,"Haruhi, I'm counting on you.",,,
-150_3_6_2.json,1197,Dialog,Haruhi,「頼むって言われても……」,I can't do it even if you ask...,,,
-150_3_6_2.json,1215,Dialog,Hikaru,「いいから大人しく言うこと聞けって！」,"Just do as you're told and be
-quiet!",,,
-150_3_6_2.json,1221,Dialog,Kaoru,「光のやり方が悪いんでしょ！　僕は悪くない,"It's Hikaru's fault! I didn't do
-anything wrong!",,,
+150_3_6_2.json,1186,Dialog,Renge,れんげちゃんに止められてしまった。,Renge-chan stopped him.,,,
+150_3_6_2.json,1195,Dialog,Kyoya,「ハルヒ、あとは頼む」,"Haruhi, I'm leaving it to you.",,,
+150_3_6_2.json,1197,Dialog,Haruhi,「頼むって言われても……」,Even if you leave it to me...,,,
+150_3_6_2.json,1215,Dialog,Hikaru,「いいから大人しく言うこと聞けって！」,Just shut up and do what I say!,,,
+150_3_6_2.json,1221,Dialog,Kaoru,「光のやり方が悪いんでしょ！　僕は悪くない,"It's your technique that's bad,
+Hikaru! It's not my fault!",,,
 150_3_6_2.json,1222,Dialog,Kaoru,からね！」,,,,
-150_3_6_2.json,1223,Dialog,Kaoru,光たちのケンカは止まらない。残り時間もあと,"The twins' fight shows no sign
-of stopping. We're almost out of
-time... What should I do...?",,,
+150_3_6_2.json,1223,Dialog,Kaoru,光たちのケンカは止まらない。残り時間もあと,"Hikaru and Kaoru won't stop
+fighting. There's hardly any time
+left... What do I do...",,,
 150_3_6_2.json,1224,Dialog,Kaoru,わずかなのに、どうしたら……。,,,,
-150_3_6_2.json,1225,Choice,Kaoru,本気で怒る,Get serious!,,,
-150_3_6_2.json,1226,Choice,Kaoru,…………,,,,
-150_3_6_2.json,1239,Dialog,Haruhi,「ケンカしないで真面目にやんな！！」,"Stop fighting and take it
+150_3_6_2.json,1225,Choice,Kaoru,本気で怒る,Get really angry,,,
+150_3_6_2.json,1226,Choice,Kaoru,…………,......,,,
+150_3_6_2.json,1239,Dialog,Haruhi,「ケンカしないで真面目にやんな！！」,"Stop fighting and take this
 seriously!!",,,
-150_3_6_2.json,1246,Dialog,,自分の声に気づいて、２人はピタリと動きを止,"Noticing their own voices, they
+150_3_6_2.json,1246,Dialog,,自分の声に気づいて、２人はピタリと動きを止,"At my shout, the two of them
 froze.",,,
 150_3_6_2.json,1247,Dialog,,めた。,,,,
-150_3_6_2.json,1252,Dialog,Hikaru,「なんだよ……」,What's up...,,,
+150_3_6_2.json,1252,Dialog,Hikaru,「なんだよ……」,What...,,,
 150_3_6_2.json,1257,Dialog,Kaoru,「そんな大声出さなくてもいいのに……」,"You didn't have to shout so
 loud...",,,
-150_3_6_2.json,1258,Dialog,Kaoru,不満そうな顔で、こっちをにらむように見つめ,"She glares at me with an unhappy
-expression. Did she sulk...?",,,
+150_3_6_2.json,1258,Dialog,Kaoru,不満そうな顔で、こっちをにらむように見つめ,"He glares at me, looking
+unhappy. Is he sulking...?",,,
 150_3_6_2.json,1259,Dialog,Kaoru,る。すねちゃったかな……。,,,,
-150_3_6_2.json,1260,Dialog,Kaoru,でも、黙ってたらいつまでもやってそうだし。,"But if I stay quiet, it'll never
-end.",,,
-150_3_6_2.json,1262,Dialog,Haruhi,「ほら、もう時間ないんだから。早く――」,"Come on, we're running out of
-time. Hurry up--",,,
-150_3_6_2.json,1266,Dialog,Haruhi,ピーーーーーーーーッ！,Beep!,,,
-150_3_6_2.json,1279,Dialog,Renge,「そこまで！　終了ですわ！」,That's enough! We're done!,,,
-150_3_6_2.json,1280,Dialog,Renge,れんげちゃんの終了の合図だ。周囲からも大き,"Renge's signal to end has come.
-Sighs escape from those around
-us.",,,
+150_3_6_2.json,1260,Dialog,Kaoru,でも、黙ってたらいつまでもやってそうだし。,"But if I stay quiet, they'll keep
+this up forever.",,,
+150_3_6_2.json,1262,Dialog,Haruhi,「ほら、もう時間ないんだから。早く――」,"Come on, there's no time left.
+Hurry--",,,
+150_3_6_2.json,1266,Dialog,Haruhi,ピーーーーーーーーッ！,Tweeeeeeet!,,,
+150_3_6_2.json,1279,Dialog,Renge,「そこまで！　終了ですわ！」,That's it! Time's up!,,,
+150_3_6_2.json,1280,Dialog,Renge,れんげちゃんの終了の合図だ。周囲からも大き,"Renge-chan signals the end. Big
+sighs escape from the crowd.",,,
 150_3_6_2.json,1281,Dialog,Renge,なため息がもれる。,,,,
-150_3_6_2.json,1282,Dialog,Renge,こっちはまだほとんどすくってないのに、相手,"Our team hasn't even filled up
-our bowls yet, but theirs are
-already overflowing.",,,
+150_3_6_2.json,1282,Dialog,Renge,こっちはまだほとんどすくってないのに、相手,"We've barely scooped anything,
+but the other team's bowls are
+almost overflowing.",,,
 150_3_6_2.json,1283,Dialog,Renge,チームはおわんがいっぱいになるほどだ。,,,,
-150_3_6_2.json,1284,Dialog,Renge,これは負けた、かな……。,I guess I lost...,,,
-150_3_6_2.json,1294,Dialog,Hikaru,「ハルヒ、そんな顔するなって」,"Don't make that face, Haruhi.",,,
-150_3_6_2.json,1296,Dialog,Haruhi,「だって、これで１勝２敗だから……」,"But that means we've lost two
-and won one...",,,
-150_3_6_2.json,1297,Dialog,Haruhi,桜蘭ホスト部の負け決定。,Ouran Host Club loses for sure.,,,
-150_3_6_2.json,1305,Dialog,Kaoru,「負けだって勝手に決めないでさ。ほら、ちゃ,"Don't just decide that you lost.
-Look carefully.",,,
+150_3_6_2.json,1284,Dialog,Renge,これは負けた、かな……。,I guess we lost...,,,
+150_3_6_2.json,1294,Dialog,Hikaru,「ハルヒ、そんな顔するなって」,"Haruhi, don't make that face.",,,
+150_3_6_2.json,1296,Dialog,Haruhi,「だって、これで１勝２敗だから……」,"But that makes it one win and two
+losses...",,,
+150_3_6_2.json,1297,Dialog,Haruhi,桜蘭ホスト部の負け決定。,"The Ouran Host Club's loss is
+decided.",,,
+150_3_6_2.json,1305,Dialog,Kaoru,「負けだって勝手に決めないでさ。ほら、ちゃ,"Don't just decide we lost. Here,
+look properly.",,,
 150_3_6_2.json,1306,Dialog,Kaoru,んと見てよ」,,,,
-150_3_6_2.json,1308,Dialog,Haruhi,「見るって……？」,Watch...?,,,
+150_3_6_2.json,1308,Dialog,Haruhi,「見るって……？」,Look at what...?,,,
 150_3_6_2.json,1322,Dialog,Hikaru & Kaoru,「じゃーん！」,Ta-da!,,,
-150_3_6_2.json,1324,Dialog,Haruhi,「え――！？」,Eh--!?,,,
-150_3_6_2.json,1329,Dialog,Haruhi,光と馨が、自分の手におわんを乗せた。そこに,"Hikaru and Kaoru held a bowl
-with two goldfish--one black,
-one red--...",,,
+150_3_6_2.json,1324,Dialog,Haruhi,「え――！？」,Wha--?!,,,
+150_3_6_2.json,1329,Dialog,Haruhi,光と馨が、自分の手におわんを乗せた。そこに,"Hikaru and Kaoru set a bowl in my
+hands. In it were two goldfish,
+mottled black and red--",,,
 150_3_6_2.json,1330,Dialog,Haruhi,は、黒と赤のまだらの金魚が２匹――。,,,,
-150_3_6_2.json,1333,Dialog,Haruhi,「これって……、もしかして」,Could it be...,,,
-150_3_6_2.json,1336,Dialog,Hikaru,「そう、どっちも江戸地金」,"That's right, both are Edo gold.",,,
-150_3_6_2.json,1339,Dialog,Kaoru,「高得点なんでしょ？」,"High score, right?",,,
-150_3_6_2.json,1341,Dialog,Haruhi,「どうして？」,Why not?,,,
-150_3_6_2.json,1344,Dialog,Hikaru & Kaoru,「僕らがすくったに決まってるじゃん」,"We're the ones who saved her,
-duh.",,,
-150_3_6_2.json,1346,Dialog,Haruhi,「でも、２人ともずっとケンカしてたじゃん。,"But you two have been fighting
-all along, right?",,,
-150_3_6_2.json,1347,Dialog,Haruhi,いつのまに？」,When did that happen?,,,
-150_3_6_2.json,1348,Dialog,Haruhi,ほんとにサッパリ気づかなかった。２人はニヤ,"I really didn't notice at all.
-The two of them are grinning.",,,
+150_3_6_2.json,1333,Dialog,Haruhi,「これって……、もしかして」,Could this be...,,,
+150_3_6_2.json,1336,Dialog,Hikaru,「そう、どっちも江戸地金」,"Yep, both of them are Edojikin.",,,
+150_3_6_2.json,1339,Dialog,Kaoru,「高得点なんでしょ？」,"Those are worth a lot, right?",,,
+150_3_6_2.json,1341,Dialog,Haruhi,「どうして？」,How?,,,
+150_3_6_2.json,1344,Dialog,Hikaru & Kaoru,「僕らがすくったに決まってるじゃん」,"We scooped them, obviously.",,,
+150_3_6_2.json,1346,Dialog,Haruhi,「でも、２人ともずっとケンカしてたじゃん。,"But you two were fighting the
+whole time.",,,
+150_3_6_2.json,1347,Dialog,Haruhi,いつのまに？」,When did you do it?,,,
+150_3_6_2.json,1348,Dialog,Haruhi,ほんとにサッパリ気づかなかった。２人はニヤ,"I really didn't notice at all. The
+two of them are grinning.",,,
 150_3_6_2.json,1349,Dialog,Haruhi,ニヤと笑っている。,,,,
-150_3_6_2.json,1351,Dialog,Hikaru,「ケンカするふりで、相手を油断させる作戦だっ,"Feigning an argument to lull the
-opponent into a false sense of
-security.",,,
+150_3_6_2.json,1351,Dialog,Hikaru,「ケンカするふりで、相手を油断させる作戦だっ,"Pretending to fight was a plan to
+make the other side let their
+guard down.",,,
 150_3_6_2.json,1352,Dialog,Hikaru,たんだよ」,,,,
-150_3_6_2.json,1354,Dialog,Kaoru,「本当は、すぐに２匹捕まえてたんだ。敵をあ,"Actually, I caught them both
-right away. First deceive your
-allies, then your enemies!",,,
+150_3_6_2.json,1354,Dialog,Kaoru,「本当は、すぐに２匹捕まえてたんだ。敵をあ,"Actually, we caught both of them
+right away. To fool your
+enemies, first fool your
+friends.",,,
 150_3_6_2.json,1355,Dialog,Kaoru,ざむくにはまず味方からってね」,,,,
-150_3_6_2.json,1357,Dialog,Haruhi,「そうだったんだ……」,I see...,,,
-150_3_6_2.json,1358,Dialog,Haruhi,絢爛ホスト部は、数は多いけど小物ばかり。こ,"The flashy Host Club may have
-numbers, but they're all small
-fry. With this...",,,
+150_3_6_2.json,1357,Dialog,Haruhi,「そうだったんだ……」,So that's what happened...,,,
+150_3_6_2.json,1358,Dialog,Haruhi,絢爛ホスト部は、数は多いけど小物ばかり。こ,"The Kenran Host Club has a lot of
+fish, but they're all small fry.
+With these...",,,
 150_3_6_2.json,1359,Dialog,Haruhi,れなら……。,,,,
-150_3_6_2.json,1373,Dialog,Renge,「ふたごチーム、大逆転です！」,"Twins team, big comeback!",,,
-150_3_6_2.json,1374,Dialog,Renge,ギャラリーが一段と盛り上がった。やった、自,"The gallery got even more
-excited. We did it! It's our
-victory!",,,
+150_3_6_2.json,1373,Dialog,Renge,「ふたごチーム、大逆転です！」,A huge comeback for Team Twins!,,,
+150_3_6_2.json,1374,Dialog,Renge,ギャラリーが一段と盛り上がった。やった、自,"The crowd got even more excited.
+We did it--we won!",,,
 150_3_6_2.json,1375,Dialog,Renge,分たちの勝ちだ！,,,,
-150_3_6_2.json,1380,Dialog,Sayuri,「これで勝敗は２対１。ということは……」,"That means it's now two to one
-in favor...",,,
-150_3_6_2.json,1385,Dialog,Renge,「桜蘭ホスト部の大勝利です〜〜〜！！」,"It's an overwhelming victory for
-the Ouran Host Club!!",,,
-150_3_6_2.json,1400,Dialog,Hikaru & Kaoru,「やったね！」,Yay!,,,
-150_3_6_2.json,1401,Dialog,Hikaru & Kaoru,一時はどうなることかと思ったけど、２人に任,"I was worried for a moment, but
-I'm glad I left it to them.",,,
+150_3_6_2.json,1380,Dialog,Sayuri,「これで勝敗は２対１。ということは……」,"That makes it two to one. Which
+means...",,,
+150_3_6_2.json,1385,Dialog,Renge,「桜蘭ホスト部の大勝利です〜〜〜！！」,"A great victory for the Ouran
+Host Club!!",,,
+150_3_6_2.json,1400,Dialog,Hikaru & Kaoru,「やったね！」,We did it!,,,
+150_3_6_2.json,1401,Dialog,Hikaru & Kaoru,一時はどうなることかと思ったけど、２人に任,"I was worried for a while there,
+but I'm glad I left it to them.",,,
 150_3_6_2.json,1402,Dialog,Hikaru & Kaoru,せて良かった。,,,,
-150_3_6_2.json,1409,Dialog,,ケンカはいつものことだし。とりあえず放って,"It's just a usual fight. I'll
-leave them be for now...",,,
+150_3_6_2.json,1409,Dialog,,ケンカはいつものことだし。とりあえず放って,"They fight all the time anyway.
+I'll leave them be for now...",,,
 150_3_6_2.json,1410,Dialog,,おこう……。,,,,
-150_3_6_2.json,1415,Dialog,Kaoru,「あー、もう！　ぜんぜんすくえないよ！」,"Aaah, geez! I can't scoop it up
-at all!",,,
-150_3_6_2.json,1420,Dialog,Hikaru,「だから馨が向こう行けってば！」,Kaoru told you to go over there!,,,
-150_3_6_2.json,1423,Dialog,Hikaru,ドンッ……、と光が馨を押した。そのひょうし,"Thud... Hikaru shoved Kaoru! As
-a result, the goldfish bowl
-tipped over!",,,
+150_3_6_2.json,1415,Dialog,Kaoru,「あー、もう！　ぜんぜんすくえないよ！」,"Argh, geez! I can't scoop
+anything!",,,
+150_3_6_2.json,1420,Dialog,Hikaru,「だから馨が向こう行けってば！」,"That's why I told you to go over
+there, Kaoru!",,,
+150_3_6_2.json,1423,Dialog,Hikaru,ドンッ……、と光が馨を押した。そのひょうし,"Thump... Hikaru pushed Kaoru.
+And with that, the bowl holding
+their goldfish tipped over.",,,
 150_3_6_2.json,1424,Dialog,Hikaru,に、金魚を入れる器がひっくり返ってしまった。,,,,
-150_3_6_2.json,1428,Dialog,Haruhi,「あれ？　なんか逃げたけど……」,Huh? Someone ran away...,,,
-150_3_6_2.json,1429,Dialog,Haruhi,ひっくり返った器から、黒と赤のまだらの金魚,"Two goldfish, one black and one
-red, swam out of the overturned
-container.",,,
+150_3_6_2.json,1428,Dialog,Haruhi,「あれ？　なんか逃げたけど……」,Huh? Something just got away...,,,
+150_3_6_2.json,1429,Dialog,Haruhi,ひっくり返った器から、黒と赤のまだらの金魚,"From the overturned bowl, two
+goldfish, mottled black and red,
+swam away.",,,
 150_3_6_2.json,1430,Dialog,Haruhi,が２匹、泳いで出て行った。,,,,
-150_3_6_2.json,1442,Dialog,Hikaru & Kaoru,"#Pos[0,20]#Scale[1.4] 「あーーーーーーーーっ！！」",AHHHHHHHH!!!,,,
-150_3_6_2.json,1444,Dialog,Haruhi,「どうしたの２人とも……」,What's wrong with both of you...,,,
-150_3_6_2.json,1445,Dialog,Haruhi,まだあんまりすくってないんだし、そんなに叫,"I haven't been able to scoop up
-that many yet... You don't have
-to shout.",,,
+150_3_6_2.json,1442,Dialog,Hikaru & Kaoru,"#Pos[0,20]#Scale[1.4] 「あーーーーーーーーっ！！」","#Pos[0,20]#Scale[1.4] AAAAAAAAAH!!",,,
+150_3_6_2.json,1444,Dialog,Haruhi,「どうしたの２人とも……」,What's wrong with you two...,,,
+150_3_6_2.json,1445,Dialog,Haruhi,まだあんまりすくってないんだし、そんなに叫,"They haven't even scooped much
+yet. No need to scream like
+that...",,,
 150_3_6_2.json,1446,Dialog,Haruhi,ばなくても……。,,,,
-150_3_6_2.json,1451,Dialog,Hikaru,「どうしたも何も……、江戸地金だよ、今の！」,"Whatever you do... it's Edo gold
-now!",,,
-150_3_6_2.json,1456,Dialog,Kaoru,「最初に捕まえて、あとはケンカして敵を油断,"We caught them first and were
-planning to fight them to make
-them let their guard down...",,,
+150_3_6_2.json,1451,Dialog,Hikaru,「どうしたも何も……、江戸地金だよ、今の！」,"What's wrong?! Those were
+Edojikin just now!",,,
+150_3_6_2.json,1456,Dialog,Kaoru,「最初に捕まえて、あとはケンカして敵を油断,"We caught them first, then
+pretended to fight to make the
+other team let their guard
+down...",,,
 150_3_6_2.json,1457,Dialog,Kaoru,させようとしてたのに……」,,,,
-150_3_6_2.json,1458,Dialog,Kaoru,そういう作戦だったのか。,That was your plan all along?,,,
-150_3_6_2.json,1460,Dialog,Haruhi,「ふたりとも、もう時間ないよ！　早く――」,"Both of you, we don't have much
-time left! Hurry up--",,,
-150_3_6_2.json,1463,Dialog,Haruhi,ピーーーーーーーーッ！,Beep!,,,
-150_3_6_2.json,1477,Dialog,Renge,「終了〜〜！　時間ですわ！」,Time's up!,,,
+150_3_6_2.json,1458,Dialog,Kaoru,そういう作戦だったのか。,So that was their plan.,,,
+150_3_6_2.json,1460,Dialog,Haruhi,「ふたりとも、もう時間ないよ！　早く――」,"You two, there's no time left!
+Hurry--",,,
+150_3_6_2.json,1463,Dialog,Haruhi,ピーーーーーーーーッ！,Tweeeeeeet!,,,
+150_3_6_2.json,1477,Dialog,Renge,「終了〜〜！　時間ですわ！」,Time's up! That's the end!,,,
 150_3_6_2.json,1478,Dialog,Renge,終わっちゃった……。,It's over...,,,
-150_3_6_2.json,1493,Dialog,Hikaru & Kaoru,「あーあ……」,Oh no...,,,
-150_3_6_2.json,1494,Dialog,Hikaru & Kaoru,これで２敗。桜蘭ホスト部の負け……。,"This makes two losses. The Ouran
+150_3_6_2.json,1493,Dialog,Hikaru & Kaoru,「あーあ……」,Aww...,,,
+150_3_6_2.json,1494,Dialog,Hikaru & Kaoru,これで２敗。桜蘭ホスト部の負け……。,"That's two losses. The Ouran
 Host Club loses...",,,

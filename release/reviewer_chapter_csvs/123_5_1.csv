@@ -1,794 +1,821 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
 123_5_1.json,4,Chapter name,,第５話,Episode 5,,,
-123_5_1.json,6,Dialog,,桜蘭高校の生徒２人が警察に補導された。,"Two Ouran High School students
-were taken in by the police.",,,
+123_5_1.json,6,Dialog,,桜蘭高校の生徒２人が警察に補導された。,"Two Ouran students were picked
+up by the police.",,,
 123_5_1.json,8,Dialog,,２人のデートは駆け落ち騒動に発展して、,"Their date turned into an
 elopement scandal,",,,
-123_5_1.json,10,Dialog,,なぜかホスト部が活動停止するはめに……。,"and somehow the Host Club was
-suspended...",,,
-123_5_1.json,12,Dialog,,補導された生徒は部員ではないけれど、,"The students taken in weren't
-club members, but",,,
-123_5_1.json,14,Dialog,,ホスト部のせいで学院の風紀が乱れ、,"people accused the Host Club of
-disrupting school discipline",,,
-123_5_1.json,16,Dialog,,不祥事が起きたと抗議の声がでたせいだった。,and causing the scandal.,,,
+123_5_1.json,10,Dialog,,なぜかホスト部が活動停止するはめに……。,"and somehow the Host Club ended
+up suspended...",,,
+123_5_1.json,12,Dialog,,補導された生徒は部員ではないけれど、,"The students weren't club
+members, but",,,
+123_5_1.json,14,Dialog,,ホスト部のせいで学院の風紀が乱れ、,"people protested that the Host
+Club had corrupted school morals",,,
+123_5_1.json,16,Dialog,,不祥事が起きたと抗議の声がでたせいだった。,and caused the scandal.,,,
 123_5_1.json,18,Dialog,,ホスト部の活動停止は解けることになったけど、,"The Host Club's suspension would
 be lifted, but",,,
 123_5_1.json,20,Dialog,,理事長が交代するかもしれない事態に――。,"now the chairman might be
 replaced--",,,
-123_5_1.json,21,Dialog,,南校舎の最上階。北側廊下のつきあたり。,"South building, top floor. End
-of north hallway.",,,
+123_5_1.json,21,Dialog,,南校舎の最上階。北側廊下のつきあたり。,"South wing, top floor. The end of
+the north hallway.",,,
 123_5_1.json,23,Dialog,,扉をあけると、そこは豪華絢爛（ごうかけんら,"Opening the door should reveal
-the Host Club in all its splendor,
-but...",,,
+the Host Club in all its dazzling
+splendor, but...",,,
 123_5_1.json,24,Dialog,,ん）たる、ホスト部絵巻が繰り広げられている,,,,
 123_5_1.json,25,Dialog,,はずなのに……。,,,,
-123_5_1.json,26,Dialog,,『いらっしゃいませ』のあいさつも、今日は聞,"I didn't even hear ""welcome""
-today.",,,
+123_5_1.json,26,Dialog,,『いらっしゃいませ』のあいさつも、今日は聞,"Today, I didn't even hear a
+'Welcome.'",,,
 123_5_1.json,27,Dialog,,こえなかった。,,,,
-123_5_1.json,28,Dialog,,#Color[7]#Scale[1.8]ホスト部、一時活動停止中,#Color[7]#Scale[1.8]Host Club temporarily inactive #Color[7]#Scale[1.8],,,
+123_5_1.json,28,Dialog,,#Color[7]#Scale[1.8]ホスト部、一時活動停止中,#Color[7]#Scale[1.8]Host Club: Suspended,,,
 123_5_1.json,29,Dialog,,…………。,,,,
-123_5_1.json,43,Dialog,Hikaru & Kaoru,「な〜んだハルヒかあ」,"Oh, it's you, Haruhi.",,,
-123_5_1.json,48,Dialog,Hikaru,「お客さんかと思って」,I thought you were a customer.,,,
-123_5_1.json,53,Dialog,Kaoru,「出迎えて損した」,Losing out by welcoming them.,,,
+123_5_1.json,43,Dialog,Hikaru & Kaoru,「な〜んだハルヒかあ」,"Oh, it's just Haruhi.",,,
+123_5_1.json,48,Dialog,Hikaru,「お客さんかと思って」,We thought you were a guest.,,,
+123_5_1.json,53,Dialog,Kaoru,「出迎えて損した」,What a waste of a welcome.,,,
 123_5_1.json,54,Dialog,Kaoru,……失礼な。,...Rude.,,,
 123_5_1.json,63,Dialog,Honey,「ハルちゃ〜ん……」,Haru-chan...,,,
-123_5_1.json,64,Dialog,Honey,泣きそうなハニー先輩が駆け寄ってきた。さす,"Senpai was running over with
-tears in his eyes. He must
-really be shocked.",,,
+123_5_1.json,64,Dialog,Honey,泣きそうなハニー先輩が駆け寄ってきた。さす,"Honey-senpai ran over, on the
+verge of tears. He must really be
+shaken.",,,
 123_5_1.json,65,Dialog,Honey,がにショックを受けてるんだなあ。,,,,
-123_5_1.json,67,Dialog,Haruhi,「ハニー先輩、そんなに気を落とさないでくだ,"Don't worry so much,
-Honey-senpai.",,,
+123_5_1.json,67,Dialog,Haruhi,「ハニー先輩、そんなに気を落とさないでくだ,"Honey-senpai, please don't be so
+down.",,,
 123_5_1.json,68,Dialog,Haruhi,さい」,,,,
-123_5_1.json,77,Dialog,Honey,「あのね、お休みだからね、ケーキもない,"Hey, it's closed, so there's no
-cake...",,,
+123_5_1.json,77,Dialog,Honey,「あのね、お休みだからね、ケーキもない,"Y'know, since we're closed,
+there's no cake either...",,,
 123_5_1.json,78,Dialog,Honey,の……」,,,,
-123_5_1.json,79,Dialog,Honey,……ケーキのことでしたか。,...You mean about the cake?,,,
+123_5_1.json,79,Dialog,Honey,……ケーキのことでしたか。,...So it's about the cake.,,,
 123_5_1.json,92,Dialog,Kyoya,「申し訳ありません、ハニー先輩」,"I'm sorry, Honey-senpai.",,,
-123_5_1.json,97,Dialog,Honey,「……うう〜」,...Uu!,,,
-123_5_1.json,100,Dialog,Honey,ハニー先輩には我慢してもらうとして、気にな,"I'll let Honey-senpai handle it,
-but I'm worried about what
-happens when we resume--",,,
+123_5_1.json,97,Dialog,Honey,「……うう〜」,...Waaah.,,,
+123_5_1.json,100,Dialog,Honey,ハニー先輩には我慢してもらうとして、気にな,"Honey-senpai will just have to
+bear with it. What I'm worried
+about is the suspension being
+lifted, and--",,,
 123_5_1.json,101,Dialog,Honey,るのは、一時活動停止が解けることと――。,,,,
-123_5_1.json,102,Dialog,Honey,バサ……。,Swish...,,,
-123_5_1.json,108,Dialog,,自分の考えをさえぎるように、環先輩が手に持っ,"To cut off my thoughts, Senpai
-dropped the newspaper he was
-holding onto the floor.",,,
+123_5_1.json,102,Dialog,Honey,バサ……。,*Rustle...*,,,
+123_5_1.json,108,Dialog,,自分の考えをさえぎるように、環先輩が手に持っ,"As if to interrupt my thoughts,
+Tamaki-senpai let the newspaper
+in his hand fall to the floor.",,,
 123_5_1.json,109,Dialog,,ていた新聞を床に落とした。,,,,
-123_5_1.json,111,Dialog,Haruhi,「……環先輩？」,...Tama-chan?,,,
-123_5_1.json,113,Dialog,Haruhi,どうしたんだろうと思いながら拾ってみる,"Wondering what it was, I picked
-it up... It was the Newspaper
-Club's school paper.",,,
+123_5_1.json,111,Dialog,Haruhi,「……環先輩？」,...Tamaki-senpai?,,,
+123_5_1.json,113,Dialog,Haruhi,どうしたんだろうと思いながら拾ってみる,"Wondering what was wrong, I
+picked it up... It was the school
+paper put out by the Newspaper
+Club.",,,
 123_5_1.json,114,Dialog,Haruhi,と……。それは、新聞部が発行している校,,,,
 123_5_1.json,115,Dialog,Haruhi,内新聞だった。,,,,
-123_5_1.json,116,Dialog,Haruhi,『桜スポ』って呼ばれている、いいかげんなス,"A gossip paper called ""Sakura
-Sports"" that prints nothing but
-half-baked scandals.",,,
+123_5_1.json,116,Dialog,Haruhi,『桜スポ』って呼ばれている、いいかげんなス,"A gossip rag people call 'Ouran
+Sports,' full of sloppy scandal
+stories.",,,
 123_5_1.json,117,Dialog,Haruhi,キャンダルばかり書くゴシップ紙。,,,,
-123_5_1.json,118,Dialog,,何が載っているのか紙面を見ると、そこに,"Looking at the paper, I see that
-it says--.",,,
+123_5_1.json,118,Dialog,,何が載っているのか紙面を見ると、そこに,"When I looked to see what was in
+it--",,,
 123_5_1.json,119,Dialog,,は――。,,,,
-123_5_1.json,120,Dialog,,#Scale[1.4]『ホスト部活動停止！！』,#Scale[1.4]Host Club Suspended!!,,,
-123_5_1.json,121,Dialog,,#Scale[1.4]『理事長、交代か！？』,#Scale[1.4]'President Stepping Down!?',,,
-123_5_1.json,122,Dialog,,という、見出しが大きく書かれていた。,"That headline was written in
-large letters.",,,
+123_5_1.json,120,Dialog,,#Scale[1.4]『ホスト部活動停止！！』,#Scale[1.4]'Host Club Suspended!!',,,
+123_5_1.json,121,Dialog,,#Scale[1.4]『理事長、交代か！？』,#Scale[1.4]'Chairman to Be Replaced?!',,,
+123_5_1.json,122,Dialog,,という、見出しが大きく書かれていた。,"Those were the headlines, in
+huge letters.",,,
 123_5_1.json,123,Dialog,,…………。,,,,
-123_5_1.json,130,Dialog,Haruhi,「こんな記事、気にしないでいいですよ。環先,"Don't worry about this article,
-Tama-chan.",,,
+123_5_1.json,130,Dialog,Haruhi,「こんな記事、気にしないでいいですよ。環先,"Don't let an article like this
+bother you, Tamaki-senpai.",,,
 123_5_1.json,131,Dialog,Haruhi,輩」,,,,
-123_5_1.json,132,Dialog,Haruhi,実際にホスト部の活動停止は解けるわけだし、,"The Host Club's suspension isn't
-real anyway. You're full of
+123_5_1.json,132,Dialog,Haruhi,実際にホスト部の活動停止は解けるわけだし、,"The Host Club's suspension is
+actually being lifted, so it's all
 lies.",,,
 123_5_1.json,133,Dialog,Haruhi,ウソばっかりだ。,,,,
-123_5_1.json,142,Dialog,Tamaki,「ハルヒ〜」,Haruhi!,,,
-123_5_1.json,144,Dialog,Haruhi,「どさくさにまぎれて抱きつこうとしないでく,Don't try to sneak in a hug.,,,
+123_5_1.json,142,Dialog,Tamaki,「ハルヒ〜」,Haruhiii...,,,
+123_5_1.json,144,Dialog,Haruhi,「どさくさにまぎれて抱きつこうとしないでく,"Don't try to sneak a hug in the
+confusion.",,,
 123_5_1.json,145,Dialog,Haruhi,ださい」,,,,
-123_5_1.json,152,Dialog,,環先輩を押し返していると、悲しそうな顔でハ,"As I push Tamaki-senpai away,
-Honey-senpai mutters sadly.",,,
+123_5_1.json,152,Dialog,,環先輩を押し返していると、悲しそうな顔でハ,"While I was pushing Tamaki-senpai
+away, Honey-senpai murmured
+sadly.",,,
 123_5_1.json,153,Dialog,,ニー先輩がつぶやく。,,,,
-123_5_1.json,159,Dialog,Honey,「でもね……、ぜーんぶウソってワケでもない,"But you know... it's not all
-lies.",,,
+123_5_1.json,159,Dialog,Honey,「でもね……、ぜーんぶウソってワケでもない,But y'know... it's not aaall lies.,,,
 123_5_1.json,160,Dialog,Honey,の」,,,,
-123_5_1.json,162,Dialog,Haruhi,「そんな……。じゃあやっぱり、理事長は本当,"That can't be... So the board of
-directors really is changing?",,,
+123_5_1.json,162,Dialog,Haruhi,「そんな……。じゃあやっぱり、理事長は本当,"No way... So the chairman really
+is being replaced?",,,
 123_5_1.json,163,Dialog,Haruhi,に交代を？」,,,,
-123_5_1.json,171,Dialog,Kyoya,「完全に決まったわけじゃない。ただそういう,"It's not set in stone, but that
-idea has been brought up.",,,
+123_5_1.json,171,Dialog,Kyoya,「完全に決まったわけじゃない。ただそういう,"It's not completely decided. But
+it's a fact that the idea has come
+up.",,,
 123_5_1.json,172,Dialog,Kyoya,話がでているのは事実だ」,,,,
-123_5_1.json,174,Dialog,Haruhi,「……もしかして、環先輩がホスト部の部長で、,"...Is it because you're the host
-club president and the
+123_5_1.json,174,Dialog,Haruhi,「……もしかして、環先輩がホスト部の部長で、,"...Is it because Tamaki-senpai is
+the Host Club's president and the
 chairman's son?",,,
 123_5_1.json,175,Dialog,Haruhi,理事長の息子だからですか？」,,,,
-123_5_1.json,183,Dialog,Kyoya,「察しがいいな。ま、須王グループにダメージ,"You're perceptive. Well, this
-will be great news for those who
-wish to harm the Suoh Group.",,,
+123_5_1.json,183,Dialog,Kyoya,「察しがいいな。ま、須王グループにダメージ,"Sharp of you. Well, it's good
+news for anyone who wants to
+hurt the Suoh Group.",,,
 123_5_1.json,184,Dialog,Kyoya,を与えたいと考えている連中には朗報だな」,,,,
-123_5_1.json,185,Dialog,Kyoya,言いながら、鏡夜先輩がメガネを押し上げる。,"As he spoke, Kyoya-senpai
-pushed up his glasses.",,,
+123_5_1.json,185,Dialog,Kyoya,言いながら、鏡夜先輩がメガネを押し上げる。,"Kyoya-senpai pushed up his
+glasses as he said it.",,,
 123_5_1.json,186,Dialog,Kyoya,…………。,,,,
-123_5_1.json,187,Dialog,Kyoya,そんなことを本気で考えて、騒ぎにする人たち,"I can't believe people actually
-take that seriously and make a
-fuss about it...",,,
+123_5_1.json,187,Dialog,Kyoya,そんなことを本気で考えて、騒ぎにする人たち,"To think there are people who'd
+seriously think that way and stir
+up trouble...",,,
 123_5_1.json,188,Dialog,Kyoya,がいるなんて……。,,,,
-123_5_1.json,196,Dialog,Kyoya,「説明する必要もなさそうだが、ホスト部の問,"It seems like Host Club issues
-led to talk of a new board
-president.",,,
+123_5_1.json,196,Dialog,Kyoya,「説明する必要もなさそうだが、ホスト部の問,"I hardly need to explain, but it
+seems the Host Club problem has
+spread into talk of replacing the
+chairman.",,,
 123_5_1.json,197,Dialog,Kyoya,題から、理事長交代に話が広がったようだな」,,,,
-123_5_1.json,199,Dialog,Haruhi,「じゃあ活動停止が解けるっていうのは？」,"So what does it mean to be
-allowed to resume activities?",,,
-123_5_1.json,204,Dialog,Kyoya,「理事長の交代と引き換えだ。理事長が代われ,"I'll change presidents for a
-price. That way, it won't be
-privatized.",,,
+123_5_1.json,199,Dialog,Haruhi,「じゃあ活動停止が解けるっていうのは？」,"Then what about the suspension
+being lifted?",,,
+123_5_1.json,204,Dialog,Kyoya,「理事長の交代と引き換えだ。理事長が代われ,"It's in exchange for the chairman
+stepping down. If the chairman
+changes, no one can say the
+school is his private property.",,,
 123_5_1.json,205,Dialog,Kyoya,ば、私物化にはならないからな」,,,,
-123_5_1.json,206,Dialog,Kyoya,そんなことって……。,There's no way...,,,
+123_5_1.json,206,Dialog,Kyoya,そんなことって……。,That's just...,,,
 123_5_1.json,208,Dialog,Kyoya,…………。,,,,
-123_5_1.json,209,Dialog,Kyoya,……環先輩、大丈夫かな。,...Is Tamaki-senpai okay?,,,
-123_5_1.json,215,Dialog,,そう思いながら視線を向けると、悲しそうな目,"As I thought that, my eyes met
-with Tama-chan's sad gaze.",,,
+123_5_1.json,209,Dialog,Kyoya,……環先輩、大丈夫かな。,"...I wonder if Tamaki-senpai is
+okay.",,,
+123_5_1.json,215,Dialog,,そう思いながら視線を向けると、悲しそうな目,"When I glanced over with that
+thought, my eyes met
+Tamaki-senpai's sad ones.",,,
 123_5_1.json,216,Dialog,,をした環先輩と目が合った。,,,,
-123_5_1.json,224,Dialog,Tamaki,「すまない、ハルヒ。……すべては俺が招いた,"I'm sorry, Haruhi. ...It's all
-my fault.",,,
+123_5_1.json,224,Dialog,Tamaki,「すまない、ハルヒ。……すべては俺が招いた,"I'm sorry, Haruhi. ...I brought
+all of this on.",,,
 123_5_1.json,225,Dialog,Tamaki,問題だ」,,,,
-123_5_1.json,227,Dialog,Haruhi,「そんなことないですよ」,It's not like that.,,,
-123_5_1.json,233,Dialog,Tamaki,「俺のせいで、計画中だった庶民イベントが、,"It's my fault... The commoner
-event we were planning couldn't
-be held...",,,
+123_5_1.json,227,Dialog,Haruhi,「そんなことないですよ」,That's not true.,,,
+123_5_1.json,233,Dialog,Tamaki,「俺のせいで、計画中だった庶民イベントが、,"Because of me, the commoner
+event we were planning can't be
+held...",,,
 123_5_1.json,234,Dialog,Tamaki,開催できなくなった……」,,,,
-123_5_1.json,236,Dialog,Haruhi,「……またそんなこと考えてたんですか」,...Were you thinking that again?,,,
-123_5_1.json,249,Dialog,Hikaru & Kaoru,「あーあ、楽しみにしてたのにねー。庶民イベ,"Aww, what a drag. It's just a
-commoner event.",,,
+123_5_1.json,236,Dialog,Haruhi,「……またそんなこと考えてたんですか」,"...That's what you were thinking
+about again?",,,
+123_5_1.json,249,Dialog,Hikaru & Kaoru,「あーあ、楽しみにしてたのにねー。庶民イベ,"Aww, and we were looking forward
+to it, too. The commoner event.",,,
 123_5_1.json,250,Dialog,Hikaru & Kaoru,ント」,,,,
-123_5_1.json,265,Dialog,Honey,「残念だねえ、崇……」,"What a pity, Takashi...",,,
+123_5_1.json,265,Dialog,Honey,「残念だねえ、崇……」,"It's too bad, huh, Takashi...",,,
 123_5_1.json,267,Dialog,Mori,「ああ」,Yeah.,,,
-123_5_1.json,276,Dialog,Tamaki,「すみません、ハニー先輩、モリ先輩」,"Sorry, Honey-senpai,
+123_5_1.json,276,Dialog,Tamaki,「すみません、ハニー先輩、モリ先輩」,"I'm sorry, Honey-senpai,
 Mori-senpai.",,,
-123_5_1.json,281,Dialog,Tamaki,「みんなにも……、迷惑をかけるな」,"Don't cause trouble for
-everyone else...",,,
-123_5_1.json,282,Dialog,Tamaki,申し訳なさそうに、頭をさげる環先輩。,Tama-chan bows apologetically.,,,
+123_5_1.json,281,Dialog,Tamaki,「みんなにも……、迷惑をかけるな」,"And everyone... I've caused you
+trouble.",,,
+123_5_1.json,282,Dialog,Tamaki,申し訳なさそうに、頭をさげる環先輩。,"Tamaki-senpai bowed his head
+apologetically.",,,
 123_5_1.json,284,Dialog,Tamaki,…………。,,,,
 123_5_1.json,285,Dialog,Tamaki,企画のことは、別にどうでもいいけど……。,"I don't really care about the
-plan...",,,
-123_5_1.json,287,Dialog,Haruhi,「やっぱりこんな理不尽なこと、自分は納得で,"I can't accept something so
+event, but...",,,
+123_5_1.json,287,Dialog,Haruhi,「やっぱりこんな理不尽なこと、自分は納得で,"I just can't accept something this
 unreasonable.",,,
 123_5_1.json,288,Dialog,Haruhi,きません」,,,,
-123_5_1.json,295,Dialog,Kyoya,「おまえが納得できるかは別問題だ。今回は、,"It's another matter whether
-you'll be satisfied. This time,
-there's nothing we can do.",,,
+123_5_1.json,295,Dialog,Kyoya,「おまえが納得できるかは別問題だ。今回は、,"Whether you accept it is another
+matter. This time, there's
+nothing we can do.",,,
 123_5_1.json,296,Dialog,Kyoya,俺たちにできることは何もない」,,,,
-123_5_1.json,301,Dialog,Kyoya,「状況から考えれば、活動停止のまま大人しく,"It's smarter to stay put and be
-quiet.",,,
+123_5_1.json,301,Dialog,Kyoya,「状況から考えれば、活動停止のまま大人しく,"Given the situation, it's wiser to
+stay suspended and keep quiet.",,,
 123_5_1.json,302,Dialog,Kyoya,しているほうが利口（りこう）だな」,,,,
-123_5_1.json,304,Dialog,Haruhi,「どうにかできないんですか？　鏡夜先輩」,"Can't you do something,
+123_5_1.json,304,Dialog,Haruhi,「どうにかできないんですか？　鏡夜先輩」,"Isn't there anything you can do,
 Kyoya-senpai?",,,
-123_5_1.json,312,Dialog,Kyoya,「俺を買ってくれているのはうれしいが、俺も,"I'm happy you're supporting me,
-but I'm just an ordinary high
-school student.",,,
+123_5_1.json,312,Dialog,Kyoya,「俺を買ってくれているのはうれしいが、俺も,"I'm flattered you think so highly
+of me, but I'm just an ordinary
+high school student.",,,
 123_5_1.json,313,Dialog,Kyoya,一介の高校生なんでね」,,,,
-123_5_1.json,314,Dialog,Kyoya,そうかなあ。こんなときこそ、鏡夜先輩の出番,"I see... But I think this is
-Kyoya-senpai's moment to shine!",,,
+123_5_1.json,314,Dialog,Kyoya,そうかなあ。こんなときこそ、鏡夜先輩の出番,"I wonder... I'd have thought this
+is exactly when Kyoya-senpai
+steps in--",,,
 123_5_1.json,315,Dialog,Kyoya,だと思うんだけど――。,,,,
-123_5_1.json,320,Dialog,Kyoya,「不満そうだな」,You seem unhappy.,,,
-123_5_1.json,322,Dialog,Haruhi,「いえ、そういう訳じゃ……」,"No, that's not it...",,,
-123_5_1.json,323,Dialog,Haruhi,おかしい……、いつもの鏡夜先輩じゃない気が,"Something's off... This doesn't
-feel like my usual Kyoya-senpai.",,,
+123_5_1.json,320,Dialog,Kyoya,「不満そうだな」,You look dissatisfied.,,,
+123_5_1.json,322,Dialog,Haruhi,「いえ、そういう訳じゃ……」,"No, it's not that...",,,
+123_5_1.json,323,Dialog,Haruhi,おかしい……、いつもの鏡夜先輩じゃない気が,"Something's strange... This
+doesn't feel like the usual
+Kyoya-senpai.",,,
 123_5_1.json,324,Dialog,Haruhi,する。,,,,
-123_5_1.json,327,Dialog,Haruhi,「でも、いつもみたいにいろいろ考えればいい,"But you can just think about
-everything like usual, right?",,,
+123_5_1.json,327,Dialog,Haruhi,「でも、いつもみたいにいろいろ考えればいい,"But you could just come up with
+something like you always do,
+right?",,,
 123_5_1.json,328,Dialog,Haruhi,じゃないですか」,,,,
-123_5_1.json,335,Dialog,Tamaki,「ハルヒ、そこまでホスト部のことを考えてく,"Haruhi, you actually care this
-much about the Host Club!?",,,
+123_5_1.json,335,Dialog,Tamaki,「ハルヒ、そこまでホスト部のことを考えてく,"Haruhi, you care that much about
+the Host Club?!",,,
 123_5_1.json,336,Dialog,Tamaki,れるというのか！」,,,,
-123_5_1.json,338,Dialog,Tamaki,環先輩が、涙を浮かべながら手を握ってくる。,"Tama-chan comes over with tears
-in his eyes and grabs my hand.",,,
-123_5_1.json,339,Dialog,Tamaki,そこまで感動することは言ってないと思うけ,"I didn't say it was that
-touching...",,,
+123_5_1.json,338,Dialog,Tamaki,環先輩が、涙を浮かべながら手を握ってくる。,"Tamaki-senpai grabbed my hands,
+tears welling in his eyes.",,,
+123_5_1.json,339,Dialog,Tamaki,そこまで感動することは言ってないと思うけ,"I don't think I said anything that
+moving...",,,
 123_5_1.json,340,Dialog,Tamaki,ど……。,,,,
 123_5_1.json,348,Dialog,Tamaki,「まあ、ホスト部が活動停止のままだと、俺に,"Well, if the Host Club stays
-closed, I won't get to see you
-as much.",,,
+suspended, you'll have less time
+to see me, after all.",,,
 123_5_1.json,349,Dialog,Tamaki,会える時間も減るからな」,,,,
-123_5_1.json,362,Dialog,Hikaru & Kaoru,「僕らは同じクラスだからいいけどねー」,"We're in the same class, so it's
-fine!",,,
-123_5_1.json,372,Dialog,Tamaki,「な――！」,Wah--!,,,
-123_5_1.json,374,Dialog,Tamaki,……はあ、またこの人たちは毎度毎度。,"...Sigh, every single time.",,,
-123_5_1.json,376,Dialog,Tamaki,本当、成長しないよね。,"You really haven't grown up at
-all.",,,
-123_5_1.json,383,Dialog,Kaoru,「そんな顔するくらいなら」,Don't make that face.,,,
-123_5_1.json,390,Dialog,Hikaru,「今から留年すればいいじゃん」,Spend another year here then.,,,
-123_5_1.json,400,Dialog,Tamaki,「…………なるほど」,...I see.,,,
-123_5_1.json,402,Dialog,Haruhi,「本気で考えないでください」,Don't take it seriously.,,,
-123_5_1.json,404,Dialog,Haruhi,でも、言われてみれば……。,Now that you mention it...,,,
-123_5_1.json,405,Dialog,Haruhi,ホスト部が活動停止のままだと、先輩たちに会,"If the Host Club stays closed,
-I'll have less chances to meet
-the senpais.",,,
+123_5_1.json,362,Dialog,Hikaru & Kaoru,「僕らは同じクラスだからいいけどねー」,"Well, we're in the same class, so
+we're fine!",,,
+123_5_1.json,372,Dialog,Tamaki,「な――！」,Wha--!,,,
+123_5_1.json,374,Dialog,Tamaki,……はあ、またこの人たちは毎度毎度。,"...Sigh, these people, every
+single time.",,,
+123_5_1.json,376,Dialog,Tamaki,本当、成長しないよね。,They really never grow up.,,,
+123_5_1.json,383,Dialog,Kaoru,「そんな顔するくらいなら」,"If it bugs you that much,",,,
+123_5_1.json,390,Dialog,Hikaru,「今から留年すればいいじゃん」,just get held back a year.,,,
+123_5_1.json,400,Dialog,Tamaki,「…………なるほど」,......I see.,,,
+123_5_1.json,402,Dialog,Haruhi,「本気で考えないでください」,"Please don't actually consider
+it.",,,
+123_5_1.json,404,Dialog,Haruhi,でも、言われてみれば……。,But now that they mention it...,,,
+123_5_1.json,405,Dialog,Haruhi,ホスト部が活動停止のままだと、先輩たちに会,"If the Host Club stays
+suspended, I'll have fewer
+chances to see the senpai.",,,
 123_5_1.json,406,Dialog,Haruhi,う機会も少なくなるんだ。,,,,
-123_5_1.json,407,Dialog,Haruhi,言われるまで、ぜんぜん気がつかなかった。,"I didn't notice until you said
-something.",,,
-123_5_1.json,414,Dialog,Tamaki,「ハルヒが寂しがるのもムリはない」,"It's not surprising Haruhi feels
+123_5_1.json,407,Dialog,Haruhi,言われるまで、ぜんぜん気がつかなかった。,"I didn't realize that at all until
+they said it.",,,
+123_5_1.json,414,Dialog,Tamaki,「ハルヒが寂しがるのもムリはない」,"It's no wonder Haruhi feels
 lonely.",,,
-123_5_1.json,423,Dialog,Tamaki,「こんな麗しい先輩と一緒にいられる部活は、,"There's no club where I can be
-with such a beautiful senpai!",,,
+123_5_1.json,423,Dialog,Tamaki,「こんな麗しい先輩と一緒にいられる部活は、,"There's no other club where you
+can be with such a beautiful
+senpai.",,,
 123_5_1.json,424,Dialog,Tamaki,どこにもないからな」,,,,
-123_5_1.json,426,Dialog,Tamaki,まったく……。この人は、こんなときにもマイ,"Honestly... Even at times like
-this, he's still so laid-back.",,,
+123_5_1.json,426,Dialog,Tamaki,まったく……。この人は、こんなときにもマイ,"Honestly... Even at a time like
+this, he's in his own little world.",,,
 123_5_1.json,427,Dialog,Tamaki,ペースなんだから。,,,,
-123_5_1.json,429,Dialog,Tamaki,あのときだって……。,Even back then...,,,
-123_5_1.json,431,Dialog,,……自分に酔うって、ああいうことを言うんだ,"...That's what he means by
-getting drunk on himself.",,,
+123_5_1.json,429,Dialog,Tamaki,あのときだって……。,"Like that time, too...",,,
+123_5_1.json,431,Dialog,,……自分に酔うって、ああいうことを言うんだ,"...That's what they mean by
+being in love with yourself.",,,
 123_5_1.json,432,Dialog,,ろうな。,,,,
-123_5_1.json,439,Dialog,Tamaki,「特に、環先輩と離れるはイヤですという、ハ,"I can hear Haruhi's voice saying
-she doesn't want to be separated
-from Tama-chan!",,,
+123_5_1.json,439,Dialog,Tamaki,「特に、環先輩と離れるはイヤですという、ハ,"I can hear Haruhi's voice saying,
+'I especially don't want to be
+apart from Tamaki-senpai!'",,,
 123_5_1.json,440,Dialog,Tamaki,ルヒの声が聞こえるぞ！」,,,,
-123_5_1.json,454,Dialog,Hikaru,「どこどこー」,Where is it?,,,
-123_5_1.json,457,Dialog,Kaoru,「聞こえなーい」,Can't hear you!,,,
-123_5_1.json,467,Dialog,Tamaki,「そんなことないよねっ、ハルヒ」,"It's not like that, Haruhi.",,,
-123_5_1.json,469,Dialog,Haruhi,「幻聴じゃないんですか」,"Isn't it just an auditory
-hallucination?",,,
-123_5_1.json,478,Dialog,Tamaki,「な――！？」,Wha--!?,,,
-123_5_1.json,483,Dialog,Tamaki,#Scale[1.4]ガーン！,#Scale[1.4]Gah!,,,
-123_5_1.json,487,Dialog,,あ、環先輩が部屋の隅に……。,"Oh, Tama-chan's in the
-corner...!",,,
-123_5_1.json,495,Dialog,Kyoya,「ハルヒが部の心配をするようになったことは,"I'm glad to see you've started
-worrying about the club...
-but...",,,
+123_5_1.json,454,Dialog,Hikaru,「どこどこー」,"Where, where?",,,
+123_5_1.json,457,Dialog,Kaoru,「聞こえなーい」,I can't hear it!,,,
+123_5_1.json,467,Dialog,Tamaki,「そんなことないよねっ、ハルヒ」,"That's how you feel, isn't it,
+Haruhi?",,,
+123_5_1.json,469,Dialog,Haruhi,「幻聴じゃないんですか」,Isn't that just in your head?,,,
+123_5_1.json,478,Dialog,Tamaki,「な――！？」,Wha--?!,,,
+123_5_1.json,483,Dialog,Tamaki,#Scale[1.4]ガーン！,#Scale[1.4]*SHOCK!*,,,
+123_5_1.json,487,Dialog,,あ、環先輩が部屋の隅に……。,"Oh, Tamaki-senpai's gone to the
+corner...",,,
+123_5_1.json,495,Dialog,Kyoya,「ハルヒが部の心配をするようになったことは,"I'm glad Haruhi has started
+worrying about the club, but...",,,
 123_5_1.json,496,Dialog,Kyoya,喜ばしいが……」,,,,
-123_5_1.json,497,Dialog,Kyoya,鏡夜先輩のメガネがキラリと光る。,Kyoya-senpai's glasses sparkle.,,,
-123_5_1.json,502,Dialog,Kyoya,「今動くと、廃部になりかねない」,"Moving now could lead to our
-club being disbanded.",,,
+123_5_1.json,497,Dialog,Kyoya,鏡夜先輩のメガネがキラリと光る。,Kyoya-senpai's glasses glinted.,,,
+123_5_1.json,502,Dialog,Kyoya,「今動くと、廃部になりかねない」,"If we make a move now, the club
+could be shut down.",,,
 123_5_1.json,504,Dialog,Haruhi,「……そんな」,...No way.,,,
-123_5_1.json,506,Dialog,Haruhi,こんなことで廃部になるなんて……。,"We're going to get disbanded
-over something like this...?",,,
-123_5_1.json,518,Dialog,Honey,「廃部なんてイヤだよう〜。崇〜」,"I don't wanna disband, Takashi!",,,
-123_5_1.json,520,Dialog,Honey,ハニー先輩が、モリ先輩に泣きつく。,"Honey-senpai whines to
-Mori-senpai.",,,
-123_5_1.json,525,Dialog,Mori,「……ああ、困る」,"...Man, this is troublesome.",,,
+123_5_1.json,506,Dialog,Haruhi,こんなことで廃部になるなんて……。,"The club getting shut down over
+something like this...",,,
+123_5_1.json,518,Dialog,Honey,「廃部なんてイヤだよう〜。崇〜」,"I don't want the club shut down!
+Takashiii!",,,
+123_5_1.json,520,Dialog,Honey,ハニー先輩が、モリ先輩に泣きつく。,"Honey-senpai clung to Mori-senpai
+in tears.",,,
+123_5_1.json,525,Dialog,Mori,「……ああ、困る」,...Yeah. That would be bad.,,,
 123_5_1.json,534,Dialog,Kyoya,「特にハルヒ、おまえには何の力もないことを,"Especially you, Haruhi. Be aware
-that you have no power.",,,
+that you have no power here.",,,
 123_5_1.json,535,Dialog,Kyoya,自覚しておけ」,,,,
-123_5_1.json,537,Dialog,Haruhi,「それは……、どういうことですか？」,What does that mean?,,,
-123_5_1.json,546,Dialog,Kyoya,「特待生は生活態度も大事だろう。うかつに動,"Scholarship students must
-behave well. Recklessness risks
-expulsion.",,,
+123_5_1.json,537,Dialog,Haruhi,「それは……、どういうことですか？」,What... do you mean by that?,,,
+123_5_1.json,546,Dialog,Kyoya,「特待生は生活態度も大事だろう。うかつに動,"For a scholarship student,
+conduct matters. If you act
+carelessly, you could be pushed
+into expulsion.",,,
 123_5_1.json,547,Dialog,Kyoya,くと、退学に追い込まれる可能性もある」,,,,
-123_5_1.json,548,Dialog,Kyoya,#Scale[1.4]た、退学！？,#Scale[1.4]T-Take leave!?,,,
-123_5_1.json,550,Dialog,Haruhi,「…………」,,,,
+123_5_1.json,548,Dialog,Kyoya,#Scale[1.4]た、退学！？,#Scale[1.4]E-Expulsion?!,,,
+123_5_1.json,550,Dialog,Haruhi,「…………」,......,,,
 123_5_1.json,563,Dialog,Honey,「ハルちゃん……」,Haru-chan...,,,
 123_5_1.json,568,Dialog,Mori,「…………大丈夫か」,......Are you okay?,,,
-123_5_1.json,582,Dialog,Hikaru,「こりゃあ、大人しく」,Behave yourself.,,,
-123_5_1.json,587,Dialog,Kaoru,「するしかないね」,We have no choice.,,,
-123_5_1.json,594,Dialog,,光と馨は、肩をすくめる。,Hikaru and Kaoru shrug.,,,
-123_5_1.json,597,Dialog,,……本当にお手上げ状態かもしれない。,"...I might really be in over my
-head.",,,
+123_5_1.json,582,Dialog,Hikaru,「こりゃあ、大人しく」,Guess we've got no choice,,,
+123_5_1.json,587,Dialog,Kaoru,「するしかないね」,but to behave ourselves.,,,
+123_5_1.json,594,Dialog,,光と馨は、肩をすくめる。,Hikaru and Kaoru shrugged.,,,
+123_5_1.json,597,Dialog,,……本当にお手上げ状態かもしれない。,"...Maybe there really is nothing
+we can do.",,,
 123_5_1.json,598,Dialog,,…………。,,,,
-123_5_1.json,605,Dialog,Tamaki,「現状は、理解してもらえたと思う」,"I think you understand the
+123_5_1.json,605,Dialog,Tamaki,「現状は、理解してもらえたと思う」,"I think you all understand the
 current situation.",,,
-123_5_1.json,606,Dialog,Tamaki,いつの間にか立ち直っていた環先輩が、静かに,"Before I knew it, Senpai had
-recovered, and he quietly said.",,,
+123_5_1.json,606,Dialog,Tamaki,いつの間にか立ち直っていた環先輩が、静かに,"Tamaki-senpai, who had
+recovered at some point, spoke
+quietly.",,,
 123_5_1.json,607,Dialog,Tamaki,言う。,,,,
-123_5_1.json,612,Dialog,Tamaki,「すべてが解決するまで、ホスト部は再開でき,"The Host Club won't resume until
-everything is settled... That's
-all.",,,
+123_5_1.json,612,Dialog,Tamaki,「すべてが解決するまで、ホスト部は再開でき,"Until everything is resolved, the
+Host Club cannot reopen.
+...That is all.",,,
 123_5_1.json,613,Dialog,Tamaki,ない。……以上だ」,,,,
-123_5_1.json,615,Dialog,Haruhi,「……環先輩らしくありません」,"You're not acting like yourself,
+123_5_1.json,615,Dialog,Haruhi,「……環先輩らしくありません」,"...That's not like you,
 Tamaki-senpai.",,,
-123_5_1.json,623,Dialog,Tamaki,「ハルヒ。残念だけどこうするしかないんだ。,"Haruhi. Sorry, but there's no
-other way.",,,
-123_5_1.json,624,Dialog,Tamaki,ふがいないお父さんを許しておくれ」,Forgive your unworthy father.,,,
-123_5_1.json,625,Dialog,Tamaki,環先輩の言葉に、みんな何も言わない。,"Everyone stays silent at
+123_5_1.json,623,Dialog,Tamaki,「ハルヒ。残念だけどこうするしかないんだ。,"Haruhi. I'm sorry, but this is the
+only way.",,,
+123_5_1.json,624,Dialog,Tamaki,ふがいないお父さんを許しておくれ」,"Please forgive your useless
+daddy.",,,
+123_5_1.json,625,Dialog,Tamaki,環先輩の言葉に、みんな何も言わない。,"No one said anything after
 Tamaki-senpai's words.",,,
 123_5_1.json,627,Dialog,Tamaki,…………。,,,,
-123_5_1.json,628,Dialog,Tamaki,しんと静まり返った部室で、最初に口を開いた,"In the quiet club room, Hikaru
-and Kaoru spoke up first.",,,
+123_5_1.json,628,Dialog,Tamaki,しんと静まり返った部室で、最初に口を開いた,"In the silent clubroom, Hikaru and
+Kaoru were the first to speak.",,,
 123_5_1.json,629,Dialog,Tamaki,のは光と馨だった。,,,,
-123_5_1.json,641,Dialog,Hikaru,「じゃあ、僕らは帰るね。お客も来ないんじゃ,"Well, let's go home then.
-There's no point staying if no
-customers are coming.",,,
+123_5_1.json,641,Dialog,Hikaru,「じゃあ、僕らは帰るね。お客も来ないんじゃ,"Well, we're going home. There's
+no point staying if no guests are
+coming.",,,
 123_5_1.json,642,Dialog,Hikaru,あ、しょうがないし」,,,,
-123_5_1.json,647,Dialog,Kaoru,「そうだね。……あ、ねえ光」,"Yeah, that's right. Oh, Hikaru.",,,
-123_5_1.json,653,Dialog,Hikaru,「ん、何？」,Hm? What's up?,,,
-123_5_1.json,658,Dialog,Kaoru,「これからハルヒの家に遊びに行かない？」,"Want to go play at Haruhi's
-house?",,,
-123_5_1.json,660,Dialog,Haruhi,「絶対にダメ。……こんなときに」,"No way. ...Not at a time like
-this.",,,
-123_5_1.json,665,Dialog,Hikaru,「ちぇっ、つまんねーの」,"Tch, boring.",,,
-123_5_1.json,670,Dialog,Kaoru,「帰ろ、帰ろ」,Let's go home.,,,
-123_5_1.json,673,Dialog,Kaoru,光と馨は、そう言いながら部室を出て行った。,"Hikaru and Kaoru said so and
+123_5_1.json,647,Dialog,Kaoru,「そうだね。……あ、ねえ光」,"Yeah. ...Oh, hey, Hikaru.",,,
+123_5_1.json,653,Dialog,Hikaru,「ん、何？」,"Hm, what?",,,
+123_5_1.json,658,Dialog,Kaoru,「これからハルヒの家に遊びに行かない？」,"Why don't we go hang out at
+Haruhi's place?",,,
+123_5_1.json,660,Dialog,Haruhi,「絶対にダメ。……こんなときに」,"Absolutely not. ...Not at a time
+like this.",,,
+123_5_1.json,665,Dialog,Hikaru,「ちぇっ、つまんねーの」,"Tch, how boring.",,,
+123_5_1.json,670,Dialog,Kaoru,「帰ろ、帰ろ」,"Let's go home, let's go home.",,,
+123_5_1.json,673,Dialog,Kaoru,光と馨は、そう言いながら部室を出て行った。,"Saying that, Hikaru and Kaoru
 left the clubroom.",,,
-123_5_1.json,674,Dialog,Kaoru,くう〜……。,Uu...,,,
-123_5_1.json,675,Dialog,Kaoru,ハニー先輩のおなかから、かわいい音が鳴る。,"Cute noises come from
+123_5_1.json,674,Dialog,Kaoru,くう〜……。,*Grrrumble...*,,,
+123_5_1.json,675,Dialog,Kaoru,ハニー先輩のおなかから、かわいい音が鳴る。,"A cute sound came from
 Honey-senpai's tummy.",,,
-123_5_1.json,687,Dialog,Mori,「……光邦」,Honey...,,,
-123_5_1.json,689,Dialog,Honey,「あのね崇、僕、お腹がすいてきちゃった」,"Takashi, I'm getting hungry.",,,
+123_5_1.json,687,Dialog,Mori,「……光邦」,...Mitsukuni.,,,
+123_5_1.json,689,Dialog,Honey,「あのね崇、僕、お腹がすいてきちゃった」,"Y'know, Takashi, I'm getting
+hungry.",,,
 123_5_1.json,691,Dialog,Mori,「……そうか」,...I see.,,,
-123_5_1.json,695,Dialog,Mori,モリ先輩はハニー先輩を抱き上げると、２人で,"Mori-senpai picked up
-Honey-senpai and left the
-clubroom with him.",,,
+123_5_1.json,695,Dialog,Mori,モリ先輩はハニー先輩を抱き上げると、２人で,"Mori-senpai picked Honey-senpai
+up, and the two of them left the
+clubroom.",,,
 123_5_1.json,696,Dialog,Mori,部室を出て行った。,,,,
-123_5_1.json,697,Dialog,Mori,いつものことだけど、あれだけのやりとりで意,"As usual, our minds connect even
-with just that little
+123_5_1.json,697,Dialog,Mori,いつものことだけど、あれだけのやりとりで意,"As usual, they understand each
+other with just that little
 exchange...",,,
 123_5_1.json,698,Dialog,,思が通じているんだね……。,,,,
-123_5_1.json,705,Dialog,Tamaki,「俺も帰る」,Me too.,,,
-123_5_1.json,713,Dialog,Haruhi,「環せんぱ――」,Tamaki-senpai--,,,
+123_5_1.json,705,Dialog,Tamaki,「俺も帰る」,I'm going home too.,,,
+123_5_1.json,713,Dialog,Haruhi,「環せんぱ――」,Tamaki-senpa--,,,
 123_5_1.json,721,Dialog,Tamaki,「ハルヒも一緒に帰ろう。送るよ」,"Haruhi, let's go home together.
 I'll take you.",,,
-123_5_1.json,723,Dialog,Haruhi,「自分はいいです」,I'm good.,,,
-123_5_1.json,731,Dialog,,何かできることがあるはずなのに……。どうし,"There's got to be something I
-can do... But why are they all
-going home?",,,
+123_5_1.json,723,Dialog,Haruhi,「自分はいいです」,I'm fine.,,,
+123_5_1.json,731,Dialog,,何かできることがあるはずなのに……。どうし,"There must be something I can
+do... I don't understand why
+everyone's just going home.",,,
 123_5_1.json,732,Dialog,,てみんな帰っていくのかわからない。,,,,
-123_5_1.json,740,Dialog,Tamaki,「こんな情けないお父さんとは、一緒に帰りた,"Don't you want to go home with
-such an embarrassing
-father...?",,,
+123_5_1.json,740,Dialog,Tamaki,「こんな情けないお父さんとは、一緒に帰りた,"You don't want to go home with
+such a pathetic daddy...",,,
 123_5_1.json,741,Dialog,Tamaki,くないか……」,,,,
-123_5_1.json,743,Dialog,Tamaki,環先輩はがっくりと肩を落とすと、そのまま部,"Tamaki-senpai slumped his
-shoulders and left the
-clubroom...",,,
+123_5_1.json,743,Dialog,Tamaki,環先輩はがっくりと肩を落とすと、そのまま部,"Tamaki-senpai's shoulders
+slumped, and he left the
+clubroom just like that...",,,
 123_5_1.json,744,Dialog,Tamaki,室を出て行ってしまった……。,,,,
-123_5_1.json,746,Dialog,Tamaki,みんなが部室から出て行くと、ちょっと寂しい,"I feel a little lonely when
-everyone leaves the clubroom.",,,
+123_5_1.json,746,Dialog,Tamaki,みんなが部室から出て行くと、ちょっと寂しい,"With everyone gone from the
+clubroom, I feel a little lonely.",,,
 123_5_1.json,747,Dialog,,気がする。,,,,
-123_5_1.json,748,Dialog,,家族がバラバラになっていくみたいだ。,"It feels like my family is
-falling apart.",,,
-123_5_1.json,749,Dialog,,……この考え方って、環先輩みたいだな……。,"...This way of thinking is just
-like Senpai...",,,
-123_5_1.json,750,Dialog,,実は、影響されてるのかもしれない。,"Actually, I might be influenced
-by them.",,,
-123_5_1.json,757,Dialog,Kyoya,「どうした？　そんな顔をして」,"What's wrong? You look so
-serious.",,,
-123_5_1.json,759,Dialog,Haruhi,「自分はここにいます」,I'm right here.,,,
-123_5_1.json,765,Dialog,Kyoya,「……ほう、そこまでホスト部に愛着を持って,"... So you actually care about
-the Host Club that much? I never
-would've guessed.",,,
+123_5_1.json,748,Dialog,,家族がバラバラになっていくみたいだ。,It's like a family falling apart.,,,
+123_5_1.json,749,Dialog,,……この考え方って、環先輩みたいだな……。,"...That's a very Tamaki-senpai
+way of thinking...",,,
+123_5_1.json,750,Dialog,,実は、影響されてるのかもしれない。,"Maybe he's actually rubbing off
+on me.",,,
+123_5_1.json,757,Dialog,Kyoya,「どうした？　そんな顔をして」,What's wrong? Why the face?,,,
+123_5_1.json,759,Dialog,Haruhi,「自分はここにいます」,I'm staying here.,,,
+123_5_1.json,765,Dialog,Kyoya,「……ほう、そこまでホスト部に愛着を持って,"...Oh? I didn't expect you to be
+so attached to the Host Club.",,,
 123_5_1.json,766,Dialog,Kyoya,いたとは、意外だな」,,,,
 123_5_1.json,768,Dialog,Haruhi,「何かできるかもしれませんから」,I might be able to do something.,,,
-123_5_1.json,773,Dialog,Kyoya,「おまえに何ができる」,What can you do?,,,
-123_5_1.json,775,Dialog,Haruhi,「……それは――」,That's...,,,
-123_5_1.json,777,Dialog,Haruhi,鏡夜先輩の言う通りで、自分には何もできない,"Just like you said,
-Kyoya-senpai... I know there's
-nothing I can do about it--.",,,
+123_5_1.json,773,Dialog,Kyoya,「おまえに何ができる」,What could you do?,,,
+123_5_1.json,775,Dialog,Haruhi,「……それは――」,...That's--,,,
+123_5_1.json,777,Dialog,Haruhi,鏡夜先輩の言う通りで、自分には何もできない,"Kyoya-senpai's right. I know
+there's nothing I can do, but--",,,
 123_5_1.json,778,Dialog,Haruhi,のはわかっているけど――。,,,,
-123_5_1.json,779,Dialog,Haruhi,このままなんて……。,"I can't just leave it like
-this...",,,
+123_5_1.json,779,Dialog,Haruhi,このままなんて……。,Leaving things like this...,,,
 123_5_1.json,780,Dialog,Haruhi,…………。,,,,
-123_5_1.json,781,Dialog,Haruhi,納得はできないけど、今の自分には何の考えも,"I don't agree, but nothing's
+123_5_1.json,781,Dialog,Haruhi,納得はできないけど、今の自分には何の考えも,"I can't accept it, but no ideas are
 coming to me right now.",,,
 123_5_1.json,782,Dialog,,浮かんでこない。,,,,
-123_5_1.json,784,Dialog,Haruhi,「…………帰ります」,......I'm going home,,,
-123_5_1.json,785,Dialog,Haruhi,そう答えて部室を出ようとすると……。,"As I tried to answer like that
-and leave the clubroom...",,,
+123_5_1.json,784,Dialog,Haruhi,「…………帰ります」,......I'm going home.,,,
+123_5_1.json,785,Dialog,Haruhi,そう答えて部室を出ようとすると……。,"I answered that and started to
+leave the clubroom...",,,
 123_5_1.json,787,Dialog,Kyoya,「ハルヒ」,Haruhi.,,,
 123_5_1.json,788,Dialog,Kyoya,鏡夜先輩の声が、優しく背中に届いた。,"Kyoya-senpai's voice reached my
-back gently.",,,
+back, gently.",,,
 123_5_1.json,795,Dialog,Haruhi,「何ですか？」,What is it?,,,
-123_5_1.json,800,Dialog,Kyoya,「……いや、気をつけてな」,"...No, be careful.",,,
-123_5_1.json,804,Dialog,Kyoya,――結局、部室から追い出されてしまった気が,"--I feel like I got thrown out
-of the club room.",,,
+123_5_1.json,800,Dialog,Kyoya,「……いや、気をつけてな」,...Nothing. Take care.,,,
+123_5_1.json,804,Dialog,Kyoya,――結局、部室から追い出されてしまった気が,"--I feel like I ended up getting
+pushed out of the clubroom.",,,
 123_5_1.json,805,Dialog,Kyoya,する。,,,,
 123_5_1.json,806,Dialog,Kyoya,…………。,,,,
-123_5_1.json,807,Dialog,,本当にこのまま、何もせずに見ているだけしか,"Is this really all I can do?
-Just sit here and watch?",,,
+123_5_1.json,807,Dialog,,本当にこのまま、何もせずに見ているだけしか,"Can I really do nothing but stand
+by and watch?",,,
 123_5_1.json,808,Dialog,,できないのかな。,,,,
 123_5_1.json,809,Dialog,,そう考えると、少し胸の奥が苦しくなる……。,"Thinking about it makes my chest
-feel tight...",,,
-123_5_1.json,811,Dialog,,天国のお母さん、ホスト部が最大のピンチを迎,"Heavenly Mother, the Host Club
-might be in its biggest crisis!",,,
+tighten a little...",,,
+123_5_1.json,811,Dialog,,天国のお母さん、ホスト部が最大のピンチを迎,"Mom in heaven, the Host Club may
+be facing its biggest crisis ever.",,,
 123_5_1.json,812,Dialog,,えているかもしれません。,,,,
-123_5_1.json,813,Dialog,,お母さんみたいに優秀な弁護士だったら、いろ,"If only I were a brilliant lawyer like
-Mom, I might've devised some
-countermeasures...",,,
+123_5_1.json,813,Dialog,,お母さんみたいに優秀な弁護士だったら、いろ,"If I were a brilliant lawyer like
+you, Mom, I might have been able
+to come up with something...",,,
 123_5_1.json,814,Dialog,,いろ対策を考えられたかもしれないのに……。,,,,
-123_5_1.json,815,Dialog,,ふう……。ため息ばかりが出てくるなあ。,Phew... I can only sigh.,,,
-123_5_1.json,817,Dialog,,……このまま帰ろうかな。,...I guess I'll head home.,,,
+123_5_1.json,815,Dialog,,ふう……。ため息ばかりが出てくるなあ。,Phew... All I can do is sigh.,,,
+123_5_1.json,817,Dialog,,……このまま帰ろうかな。,......Should I just go home?,,,
 123_5_1.json,818,Dialog,,…………。,,,,
-123_5_1.json,819,Dialog,,少しだけ図書室に寄ってからにしよう。１人で,"Let's stop by the library first.
-Being alone makes me think of
-boring stuff.",,,
+123_5_1.json,819,Dialog,,少しだけ図書室に寄ってからにしよう。１人で,"I'll stop by the library for a bit
+first. If I'm alone, I'll just end up
+thinking about pointless things.",,,
 123_5_1.json,820,Dialog,,いると、つまらないことばかり考えそうだしね。,,,,
 123_5_1.json,826,Dialog,,#Color[7]#Scale[1.8]第四図書室,#Color[7]#Scale[1.8]Fourth Library,,,
-123_5_1.json,827,Dialog,,相変わらず図書室には――。,The library is still empty...,,,
-123_5_1.json,828,Dialog,,勉強をするでもなく、本を読むでもない人たち,"There are only people who don't
-study or read books.",,,
+123_5_1.json,827,Dialog,,相変わらず図書室には――。,"As usual, the library is full of--",,,
+123_5_1.json,828,Dialog,,勉強をするでもなく、本を読むでもない人たち,"people who aren't studying or
+reading.",,,
 123_5_1.json,829,Dialog,,ばかりがいる。,,,,
-123_5_1.json,830,Dialog,,とりあえず、棚から参考書を抜き出してパラパ,"First, take out some reference
-books from the shelf and skim
-through them.",,,
+123_5_1.json,830,Dialog,,とりあえず、棚から参考書を抜き出してパラパ,"For now, I pulled a reference
+book from the shelf and flipped
+through it.",,,
 123_5_1.json,831,Dialog,,ラ開いて目を通す。,,,,
-123_5_1.json,832,Dialog,,……そういえば、ここで勉強できないからって,"I was looking for a quiet place
-to study when I stumbled upon
+123_5_1.json,832,Dialog,,……そういえば、ここで勉強できないからって,"...Come to think of it, I couldn't
+study here, so I went looking for
+a quiet place and wandered into
 the Host Club.",,,
 123_5_1.json,833,Dialog,,静かなところを探し回っていて、ホスト部に迷,,,,
 123_5_1.json,834,Dialog,,い込んだんだよね。,,,,
-123_5_1.json,835,Dialog,,今思えば、あれが不幸の始まりだった……。と,"Looking back, that's where my
-problems started... But I've
-gotten used to it now.",,,
+123_5_1.json,835,Dialog,,今思えば、あれが不幸の始まりだった……。と,"Looking back, that was the start
+of my misfortune... Though by
+now I've gotten completely used
+to it.",,,
 123_5_1.json,836,Dialog,,は言っても、今じゃすっかりなじんじゃったん,,,,
 123_5_1.json,837,Dialog,,だけど。,,,,
-123_5_1.json,838,Dialog,,毎日ホスト部に出てたから、こうやって活動停,"I've been here daily, so now
-we're on hiatus, I don't know
-how to spend my time...",,,
+123_5_1.json,838,Dialog,,毎日ホスト部に出てたから、こうやって活動停,"I've been going to the Host Club
+every day, so with it suspended,
+I don't know what to do with my
+time...",,,
 123_5_1.json,839,Dialog,,止になっていると、時間の使い方に困る……。,,,,
-123_5_1.json,840,Dialog,,いや、勉強できるからいいのかな。,"No, maybe it's fine since I can
+123_5_1.json,840,Dialog,,いや、勉強できるからいいのかな。,"No, maybe it's good, since I can
 study.",,,
-123_5_1.json,841,Dialog,,ずっと、こうしたいって思ってたんだし……。,"I've always wanted it to be like
-this...",,,
-123_5_1.json,843,Dialog,,……ダメだ。,...No way.,,,
-123_5_1.json,844,Dialog,,考えないようにしようとすると、余計に集中で,"The more I try not to think
-about it, the less I can focus
-on anything.",,,
+123_5_1.json,841,Dialog,,ずっと、こうしたいって思ってたんだし……。,"That's what I always wanted,
+after all...",,,
+123_5_1.json,843,Dialog,,……ダメだ。,...It's no good.,,,
+123_5_1.json,844,Dialog,,考えないようにしようとすると、余計に集中で,"The harder I try not to think
+about it, the less I can focus,
+and nothing sinks in.",,,
 123_5_1.json,845,Dialog,,きなくて何も頭に入ってこない。,,,,
-123_5_1.json,875,Dialog,Kurakano,「ハルヒ君、大丈夫ですか？」,"Are you okay, Haruhi?",,,
-123_5_1.json,882,Dialog,,顔を上げると、いつの間にか倉賀野さんがそば,"Looking up, I saw that Sensei
-had been standing next to me the
-whole time.",,,
+123_5_1.json,875,Dialog,Kurakano,「ハルヒ君、大丈夫ですか？」,"Haruhi-kun, are you all right?",,,
+123_5_1.json,882,Dialog,,顔を上げると、いつの間にか倉賀野さんがそば,"When I looked up, Kurakano-san
+was standing beside me.",,,
 123_5_1.json,883,Dialog,,に立っていた。,,,,
-123_5_1.json,888,Dialog,Kurakano,「聞きましたわ……。ホスト部はしばらく活動,"I heard... The Host Club will be
-on hiatus for a while.",,,
+123_5_1.json,888,Dialog,Kurakano,「聞きましたわ……。ホスト部はしばらく活動,"I heard... The Host Club is
+suspended for a while, isn't it?",,,
 123_5_1.json,889,Dialog,Kurakano,停止ですってね」,,,,
-123_5_1.json,891,Dialog,Haruhi,「……はい。桜スポにもあんなに大きく……」,"...Yes. Even on the sakura
-sports team...",,,
-123_5_1.json,896,Dialog,Kurakano,「桜スポの記事なんて気にしなくていいですよ」,"Don't worry about the Shuzenji
-newspaper article.",,,
-123_5_1.json,901,Dialog,Kurakano,「環様や理事長がホスト部を私物化しているな,"Calling President Suoh and
-Tamaki-senpai self-centered is
+123_5_1.json,891,Dialog,Haruhi,「……はい。桜スポにもあんなに大きく……」,"...Yes. And Ouran Sports made
+such a big deal of it...",,,
+123_5_1.json,896,Dialog,Kurakano,「桜スポの記事なんて気にしなくていいですよ」,"You don't need to worry about an
+Ouran Sports article.",,,
+123_5_1.json,901,Dialog,Kurakano,「環様や理事長がホスト部を私物化しているな,"Writing that Tamaki-sama and the
+chairman treat the Host Club as
+their private property... It's
 terrible.",,,
 123_5_1.json,902,Dialog,Kurakano,んて書き方、ひどいですわ」,,,,
-123_5_1.json,904,Dialog,Haruhi,「ありがとう、倉賀野さん」,"Thanks, Kurakano-san",,,
-123_5_1.json,909,Dialog,Kurakano,「ホスト部が女性の夢を叶えるところだという,"We know best that the Host Club
-fulfills women's dreams.",,,
+123_5_1.json,904,Dialog,Haruhi,「ありがとう、倉賀野さん」,"Thank you, Kurakano-san.",,,
+123_5_1.json,909,Dialog,Kurakano,「ホスト部が女性の夢を叶えるところだという,"We know better than anyone that
+the Host Club is a place that
+makes girls' dreams come true.",,,
 123_5_1.json,910,Dialog,Kurakano,のは、わたくしたちが一番よく知っています」,,,,
-123_5_1.json,911,Dialog,Kurakano,――そっか。見てくれている人は、ちゃんと見,"--I see. The people watching are
-really paying attention.",,,
+123_5_1.json,911,Dialog,Kurakano,――そっか。見てくれている人は、ちゃんと見,"--I see. The people who've been
+watching really do understand.",,,
 123_5_1.json,912,Dialog,Kurakano,てくれてるんだな。,,,,
-123_5_1.json,913,Dialog,Kurakano,『ホスト部は女の子のしあわせのために存在す,"I'm sure that Tama-chan's
-feelings come across: The Host
-Club exists to make girls happy!",,,
+123_5_1.json,913,Dialog,Kurakano,『ホスト部は女の子のしあわせのために存在す,"Tamaki-senpai's belief that 'the
+Host Club exists for girls'
+happiness' really has gotten
+through to them.",,,
 123_5_1.json,914,Dialog,Kurakano,る！』っていう環先輩の気持ちは、ちゃんと伝,,,,
 123_5_1.json,915,Dialog,Kurakano,わっているんだ。,,,,
-123_5_1.json,921,Dialog,Kurakano,「……せっかく、れんげさんとホスト部……、,"...We put so much effort into
-making the doujinshi with
-Renge-san and the Host Club...",,,
+123_5_1.json,921,Dialog,Kurakano,「……せっかく、れんげさんとホスト部……、,"...And just when Renge-san and
+the Host Club... the doujinshi
+we were making...",,,
 123_5_1.json,922,Dialog,Kurakano,同人誌の制作も……」,,,,
-123_5_1.json,923,Dialog,Kurakano,#Color[7]#Scale[1.8]オタク伝染中……,#Color[7]#Scale[1.8]Otaku infection active...,,,
-123_5_1.json,925,Dialog,Haruhi,「同人誌？」,Fanzine?,,,
-123_5_1.json,931,Dialog,Kurakano,「あ！　いえっ、な、何でもないです」,Ah! N-nothing!,,,
-123_5_1.json,933,Dialog,Haruhi,「……はあ」,... Haa,,,
-123_5_1.json,938,Dialog,Kurakano,「あまり気にしないでくださいね。あんなウワ,"Don't worry about it too much.
-Rumors like that fade away
-quickly.",,,
+123_5_1.json,923,Dialog,Kurakano,#Color[7]#Scale[1.8]オタク伝染中……,#Color[7]#Scale[1.8]Otaku infection spreading...,,,
+123_5_1.json,925,Dialog,Haruhi,「同人誌？」,Doujinshi?,,,
+123_5_1.json,931,Dialog,Kurakano,「あ！　いえっ、な、何でもないです」,"Ah! N-No, i-it's nothing!",,,
+123_5_1.json,933,Dialog,Haruhi,「……はあ」,...Okay.,,,
+123_5_1.json,938,Dialog,Kurakano,「あまり気にしないでくださいね。あんなウワ,"Please don't worry too much.
+Rumors like that will disappear
+soon.",,,
 123_5_1.json,939,Dialog,Kurakano,サなんて、すぐに消えますよ」,,,,
-123_5_1.json,941,Dialog,Haruhi,「そうですね……」,That's right...,,,
+123_5_1.json,941,Dialog,Haruhi,「そうですね……」,I suppose...,,,
 123_5_1.json,946,Dialog,Kurakano,「ハルヒ君……」,Haruhi-kun...,,,
 123_5_1.json,947,Dialog,Kurakano,自分の元気のない答えに、倉賀野さんの表情ま,"My gloomy answer made
-Kurakano-sensei's expression
+Kurakano-san's expression
 darken too.",,,
 123_5_1.json,948,Dialog,Kurakano,で暗くなってしまった。,,,,
-123_5_1.json,949,Dialog,Kurakano,……せっかくはげましてくれているのに。これ,"...You're trying to cheer me up,
-but this makes me fail as a
-friend--I mean, as a host.",,,
+123_5_1.json,949,Dialog,Kurakano,……せっかくはげましてくれているのに。これ,"...She's trying so hard to cheer
+me up. At this rate I'm a failure as
+a host-- no, as a friend.",,,
 123_5_1.json,950,Dialog,Kurakano,じゃあホスト失格――、じゃなくて友だち失格,,,,
 123_5_1.json,951,Dialog,Kurakano,だ。,,,,
-123_5_1.json,954,Dialog,Haruhi,「……大丈夫、すぐに再開します」,"...It's okay, we'll start again
-right away.",,,
-123_5_1.json,958,Dialog,Haruhi,そうなればとの思いを込めて言うと、倉賀野さ,"With that thought in mind,
-Kurakano-san's expression
-returned to its usual smile.",,,
+123_5_1.json,954,Dialog,Haruhi,「……大丈夫、すぐに再開します」,"...It'll be okay. We'll be open
+again soon.",,,
+123_5_1.json,958,Dialog,Haruhi,そうなればとの思いを込めて言うと、倉賀野さ,"When I said it, hoping it would come
+true, Kurakano-san smiled
+again.",,,
 123_5_1.json,959,Dialog,Haruhi,んの表情にも笑みが戻った。,,,,
-123_5_1.json,961,Dialog,Haruhi,「ホスト部の営業が始まったら、遊びに来てく,"Come play when our business
-starts, okay?",,,
+123_5_1.json,961,Dialog,Haruhi,「ホスト部の営業が始まったら、遊びに来てく,"When the Host Club opens again,
+please come visit.",,,
 123_5_1.json,962,Dialog,Haruhi,ださいね」,,,,
-123_5_1.json,966,Dialog,Haruhi,倉賀野さんは、微笑んでうなずく。,Kurakano smiles and nods.,,,
+123_5_1.json,966,Dialog,Haruhi,倉賀野さんは、微笑んでうなずく。,Kurakano-san smiled and nodded.,,,
 123_5_1.json,974,Dialog,Kurakano,「それじゃあ、わたくしはこれで。また明日ね、,"Then I shall take my leave. See
 you tomorrow, Haruhi-kun.",,,
 123_5_1.json,975,Dialog,Kurakano,ハルヒ君」,,,,
-123_5_1.json,977,Dialog,Haruhi,「はい、また明日」,See you tomorrow.,,,
+123_5_1.json,977,Dialog,Haruhi,「はい、また明日」,"Yes, see you tomorrow.",,,
 123_5_1.json,979,Dialog,Haruhi,…………。,,,,
 123_5_1.json,980,Dialog,Haruhi,笑顔の戻った倉賀野さんを見送ったあと、参考,"After seeing Kurakano-san off
-with a smile, I opened my
-textbook... but...",,,
+with her smile back, I tried
+opening my reference book,
+but...",,,
 123_5_1.json,981,Dialog,Haruhi,書を開いてはみたけれど……。,,,,
-123_5_1.json,982,Dialog,Haruhi,やっぱり頭に入らなかった。,Guess it didn't sink in.,,,
-123_5_1.json,983,Dialog,Haruhi,先輩たちの顔が浮かんでは――、消える。,"The faces of my seniors appear
-and disappear.",,,
+123_5_1.json,982,Dialog,Haruhi,やっぱり頭に入らなかった。,Nothing sank in after all.,,,
+123_5_1.json,983,Dialog,Haruhi,先輩たちの顔が浮かんでは――、消える。,"The senpai's faces kept
+appearing-- and fading away.",,,
 123_5_1.json,984,Dialog,,…………。,,,,
-123_5_1.json,985,Dialog,,これじゃあ勉強にならないし、帰ろう。,"This isn't productive, let's go
-home.",,,
-123_5_1.json,987,Dialog,,ぜんぜん勉強をしないまま、図書室から出てき,"You left the library without
-studying at all...",,,
+123_5_1.json,985,Dialog,,これじゃあ勉強にならないし、帰ろう。,"I'm not getting any studying done
+like this. I'll go home.",,,
+123_5_1.json,987,Dialog,,ぜんぜん勉強をしないまま、図書室から出てき,"I left the library without studying
+at all...",,,
 123_5_1.json,988,Dialog,,ちゃったなあ……。,,,,
-123_5_1.json,989,Dialog,,でも、こんなふうにホスト部のことを心配する,"But I never imagined there'd be
-a time when I'd worry about the
-Host Club...",,,
+123_5_1.json,989,Dialog,,でも、こんなふうにホスト部のことを心配する,"But I never imagined there'd be a
+day when I'd worry about the Host
+Club like this.",,,
 123_5_1.json,990,Dialog,,ときがくるなんて……、考えたこともなかった。,,,,
-123_5_1.json,997,Dialog,Sakurazuka,「ホスト部、活動停止なんですってね……」,"The Host Club's activities have
-been suspended...",,,
-123_5_1.json,1004,Dialog,,顔を上げると、心配そうな顔をした桜塚さんが,"Looking up, I see Sakurazuka-san
-standing there with a worried
-look.",,,
+123_5_1.json,997,Dialog,Sakurazuka,「ホスト部、活動停止なんですってね……」,"I hear the Host Club has been
+suspended...",,,
+123_5_1.json,1004,Dialog,,顔を上げると、心配そうな顔をした桜塚さんが,"When I looked up,
+Sakurazuka-san was standing
+there, looking worried.",,,
 123_5_1.json,1005,Dialog,,立っていた。,,,,
 123_5_1.json,1007,Dialog,Haruhi,「……うん」,...Yeah.,,,
-123_5_1.json,1012,Dialog,Sakurazuka,「ハルヒ君、大丈夫？　落ち込んだりしていな,"Haruhi, are you okay? You're not
-depressed or anything, right?",,,
+123_5_1.json,1012,Dialog,Sakurazuka,「ハルヒ君、大丈夫？　落ち込んだりしていな,"Haruhi-kun, are you all right?
+You're not feeling down?",,,
 123_5_1.json,1013,Dialog,Sakurazuka,い？」,,,,
-123_5_1.json,1015,Dialog,Haruhi,「落ち込んではいないけど、寂しいね。こうし,"I'm not depressed but lonely.
-Fewer chances to talk to you,
-Sakurazuka-san.",,,
+123_5_1.json,1015,Dialog,Haruhi,「落ち込んではいないけど、寂しいね。こうし,"I'm not down, but it's lonely. I'll
+have fewer chances to talk with
+you like this, Sakurazuka-san.",,,
 123_5_1.json,1016,Dialog,Haruhi,て桜塚さんとお話する機会も少なくなるし」,,,,
-123_5_1.json,1022,Dialog,Sakurazuka,「……ハルヒ君……」,...Haruhi...,,,
+123_5_1.json,1022,Dialog,Sakurazuka,「……ハルヒ君……」,...Haruhi-kun...,,,
 123_5_1.json,1023,Dialog,Sakurazuka,……あれ？,...Huh?,,,
 123_5_1.json,1025,Dialog,Haruhi,「どうしたの？　顔が赤いよ」,What's wrong? Your face is red.,,,
-123_5_1.json,1031,Dialog,Sakurazuka,「……いえ、何でも……。あの、わたしもホス,"...No, it's nothing... I'm
-looking forward to the Host Club
-reopening too!",,,
+123_5_1.json,1031,Dialog,Sakurazuka,「……いえ、何でも……。あの、わたしもホス,"...N-No, it's nothing... Um, I'm
+waiting for the Host Club to
+reopen too.",,,
 123_5_1.json,1032,Dialog,Sakurazuka,ト部の再開を待ってるから」,,,,
-123_5_1.json,1034,Dialog,Haruhi,「……はい」,...Yes.,,,
-123_5_1.json,1039,Dialog,Sakurazuka,「お役に立てることがあったら、何でもいって,"Feel free to ask if you need any
-help. We talked about doing that
-together.",,,
+123_5_1.json,1034,Dialog,Haruhi,「……はい」,...Okay.,,,
+123_5_1.json,1039,Dialog,Sakurazuka,「お役に立てることがあったら、何でもいって,"If there's anything we can do to
+help, just say so. We've all
+talked about it.",,,
 123_5_1.json,1040,Dialog,Sakurazuka,ね。みんなでそうしようって話し合ってたの」,,,,
-123_5_1.json,1042,Dialog,Haruhi,「ありがとう。何かあったときはお願いするね」,"Thanks. I'll ask you for help if
-anything comes up.",,,
-123_5_1.json,1047,Dialog,Sakurazuka,「きっとよ、ハルヒ君。それじゃあ、また明日」,"Sure will, Haruhi. See you
-tomorrow.",,,
-123_5_1.json,1049,Dialog,Haruhi,「はい、また明日」,See you tomorrow.,,,
-123_5_1.json,1051,Dialog,Haruhi,桜塚さんは、微笑みを残して図書室を出て行っ,Sakurazaka left with a smile.,,,
+123_5_1.json,1042,Dialog,Haruhi,「ありがとう。何かあったときはお願いするね」,"Thank you. If anything comes up,
+I'll ask.",,,
+123_5_1.json,1047,Dialog,Sakurazuka,「きっとよ、ハルヒ君。それじゃあ、また明日」,"Promise, Haruhi-kun. Well then,
+see you tomorrow.",,,
+123_5_1.json,1049,Dialog,Haruhi,「はい、また明日」,"Yes, see you tomorrow.",,,
+123_5_1.json,1051,Dialog,Haruhi,桜塚さんは、微笑みを残して図書室を出て行っ,"Sakurazuka-san smiled and left
+the library.",,,
 123_5_1.json,1052,Dialog,Haruhi,た。,,,,
 123_5_1.json,1053,Dialog,Haruhi,…………。,,,,
 123_5_1.json,1054,Dialog,Haruhi,桜塚さんを見送ったあと、参考書を開いてはみ,"After seeing Sakurazuka-san
 off, I tried opening my reference
-books...",,,
+book, but...",,,
 123_5_1.json,1055,Dialog,Haruhi,たけれど……。,,,,
-123_5_1.json,1056,Dialog,,やっぱり頭に入らなかった。,Guess it didn't sink in.,,,
-123_5_1.json,1057,Dialog,,先輩たちの顔が浮かんでは――、消える。,"The faces of my seniors appear
-and disappear.",,,
+123_5_1.json,1056,Dialog,,やっぱり頭に入らなかった。,Nothing sank in after all.,,,
+123_5_1.json,1057,Dialog,,先輩たちの顔が浮かんでは――、消える。,"The senpai's faces kept
+appearing-- and fading away.",,,
 123_5_1.json,1058,Dialog,,…………。,,,,
-123_5_1.json,1060,Dialog,,これじゃあ勉強にならないし、帰ろう。,"This isn't productive, let's go
-home.",,,
-123_5_1.json,1062,Dialog,,ぜんぜん勉強をしないまま、図書室から出てき,"You left the library without
-studying at all...",,,
+123_5_1.json,1060,Dialog,,これじゃあ勉強にならないし、帰ろう。,"I'm not getting any studying done
+like this. I'll go home.",,,
+123_5_1.json,1062,Dialog,,ぜんぜん勉強をしないまま、図書室から出てき,"I left the library without studying
+at all...",,,
 123_5_1.json,1063,Dialog,,ちゃったなあ……。,,,,
-123_5_1.json,1064,Dialog,,でも、こんなふうにホスト部のことを心配する,"But I never imagined there'd be
-a time when I'd worry about the
-Host Club...",,,
+123_5_1.json,1064,Dialog,,でも、こんなふうにホスト部のことを心配する,"But I never imagined there'd be a
+day when I'd worry about the Host
+Club like this.",,,
 123_5_1.json,1065,Dialog,,ときがくるなんて……、考えたこともなかった。,,,,
-123_5_1.json,1072,Dialog,Kamikamo,「ホスト部、お休みですって？」,The Host Club's closed?,,,
-123_5_1.json,1079,Dialog,,顔を上げると、悲しそうな顔をした上賀茂さん,"Looking up, I saw Kamikamo-san
-standing there with a sorrowful
-expression.",,,
+123_5_1.json,1072,Dialog,Kamikamo,「ホスト部、お休みですって？」,I hear the Host Club is closed?,,,
+123_5_1.json,1079,Dialog,,顔を上げると、悲しそうな顔をした上賀茂さん,"When I looked up, Kamikamo-san
+was standing there, looking sad.",,,
 123_5_1.json,1080,Dialog,,が立っていた。,,,,
-123_5_1.json,1082,Dialog,Haruhi,「すみません、ご迷惑をかけます……」,I'm sorry to trouble you...,,,
-123_5_1.json,1087,Dialog,Kamikamo,「ご迷惑なんて、そんな……」,"It's not like it's any
-trouble...",,,
-123_5_1.json,1089,Dialog,Kamikamo,「ねえハルヒくん。環様……、落ち込んでいらっ,"Hey Haruhi. Do you think
-Tama-chan... is feeling down?",,,
+123_5_1.json,1082,Dialog,Haruhi,「すみません、ご迷惑をかけます……」,"I'm sorry for the
+inconvenience...",,,
+123_5_1.json,1087,Dialog,Kamikamo,「ご迷惑なんて、そんな……」,Inconvenience? Not at all...,,,
+123_5_1.json,1089,Dialog,Kamikamo,「ねえハルヒくん。環様……、落ち込んでいらっ,"Say, Haruhi-kun.
+Tamaki-sama... he isn't feeling
+down, is he?",,,
 123_5_1.json,1090,Dialog,Kamikamo,しゃらないかしら」,,,,
-123_5_1.json,1092,Dialog,Haruhi,「……ものすごく責任を感じているみたいです」,"...He seems to feel very
+123_5_1.json,1092,Dialog,Haruhi,「……ものすごく責任を感じているみたいです」,"...He seems to feel extremely
 responsible.",,,
-123_5_1.json,1097,Dialog,Kamikamo,「ああ……、なぐさめてさしあげたいですわ」,Oh... I want to comfort you.,,,
-123_5_1.json,1099,Dialog,Haruhi,「行ってあげてください。環先輩、喜びますよ」,"Please go for me. Tama-chan will
-be happy.",,,
-123_5_1.json,1104,Dialog,Kamikamo,「……ダメですわ、ハルヒくん。ホスト部とい,"...No way, Haruhi. It's because
-of the Host Club that Tama-chan
-and I can be alone together...",,,
+123_5_1.json,1097,Dialog,Kamikamo,「ああ……、なぐさめてさしあげたいですわ」,"Oh... How I wish I could comfort
+him.",,,
+123_5_1.json,1099,Dialog,Haruhi,「行ってあげてください。環先輩、喜びますよ」,"Please go see him. Tamaki-senpai
+would be happy.",,,
+123_5_1.json,1104,Dialog,Kamikamo,「……ダメですわ、ハルヒくん。ホスト部とい,"...I couldn't, Haruhi-kun. It's
+only because the Host Club exists
+that I can create a world for just
+Tamaki-sama and me...",,,
 123_5_1.json,1105,Dialog,Kamikamo,う場所があるからこそ、環様と２人っきりの世,,,,
 123_5_1.json,1106,Dialog,Kamikamo,界を作りあげられるのですから……」,,,,
-123_5_1.json,1107,Dialog,Kamikamo,そういうものですか……。,Is that how it is...?,,,
+123_5_1.json,1107,Dialog,Kamikamo,そういうものですか……。,Is that how it works...?,,,
 123_5_1.json,1108,Dialog,Kamikamo,でも、上賀茂さんにとってホスト部は、環先輩,"But for Kamikamo-san, the Host
 Club was an important bond with
-Tama-chan!",,,
+Tamaki-senpai.",,,
 123_5_1.json,1109,Dialog,Kamikamo,との大事な絆だったんだなあ。,,,,
-123_5_1.json,1114,Dialog,Kamikamo,「……ねえ、ハルヒくん。こんなときにこそ、,"...Hey, Haruhi. Isn't this the
-time to unite everyone's
-strength?",,,
+123_5_1.json,1114,Dialog,Kamikamo,「……ねえ、ハルヒくん。こんなときにこそ、,"...Say, Haruhi-kun. Isn't a time
+like this exactly when everyone
+should join forces?",,,
 123_5_1.json,1115,Dialog,Kamikamo,みなさんの力を合わせるときではなくって？」,,,,
-123_5_1.json,1117,Dialog,Haruhi,「はい、自分もそう思います」,"Yeah, I think so too.",,,
-123_5_1.json,1122,Dialog,Kamikamo,「わたくしもお手伝いしますわ」,I'll help too.,,,
-123_5_1.json,1123,Dialog,Kamikamo,宣言するように、上賀茂さんは力強く言う。,"Kamikamo says firmly as if
-declaring something.",,,
-123_5_1.json,1125,Dialog,Haruhi,「ありがとうございます。でも、そのお気持ち,"Thank you. But your feelings
-alone are enough--",,,
+123_5_1.json,1117,Dialog,Haruhi,「はい、自分もそう思います」,"Yes, I think so too.",,,
+123_5_1.json,1122,Dialog,Kamikamo,「わたくしもお手伝いしますわ」,I'll help as well.,,,
+123_5_1.json,1123,Dialog,Kamikamo,宣言するように、上賀茂さんは力強く言う。,"Kamikamo-san said it firmly, like a
+declaration.",,,
+123_5_1.json,1125,Dialog,Haruhi,「ありがとうございます。でも、そのお気持ち,"Thank you. But just the thought
+is enough--",,,
 123_5_1.json,1126,Dialog,Haruhi,だけで――」,,,,
-123_5_1.json,1131,Dialog,Kamikamo,「……そう、ですか。では、わたくし……。再開,"...Is that so? Then, I... will
-pray for your return.",,,
+123_5_1.json,1131,Dialog,Kamikamo,「……そう、ですか。では、わたくし……。再開,"...I... see. Then I shall pray
+that you can reopen.",,,
 123_5_1.json,1132,Dialog,Kamikamo,できるようにと祈っていますわ」,,,,
-123_5_1.json,1134,Dialog,Kamikamo,何か言いたそうだったけど、上賀茂さんは寂し,"Kamikamo-san seemed ready to
-speak, but bowed sadly and
-quietly left the library.",,,
+123_5_1.json,1134,Dialog,Kamikamo,何か言いたそうだったけど、上賀茂さんは寂し,"She looked like she wanted to say
+something, but Kamikamo-san
+bowed sadly and quietly left the
+library.",,,
 123_5_1.json,1135,Dialog,Kamikamo,そうに会釈をすると、静かに図書室を出て行っ,,,,
 123_5_1.json,1136,Dialog,Kamikamo,た。,,,,
 123_5_1.json,1137,Dialog,Kamikamo,…………。,,,,
-123_5_1.json,1138,Dialog,,協力してくれる気持ちはうれしいけど。,"I'm happy you want to help,
+123_5_1.json,1138,Dialog,,協力してくれる気持ちはうれしいけど。,"I'm happy she wants to help,
 but...",,,
-123_5_1.json,1140,Dialog,,ヘタに動かないほうが利口だって、鏡夜先輩も,"Kyoya-senpai also said it's
-smart not to move too much...",,,
+123_5_1.json,1140,Dialog,,ヘタに動かないほうが利口だって、鏡夜先輩も,"Kyoya-senpai did say it's smarter
+not to do anything careless...",,,
 123_5_1.json,1141,Dialog,,言ってたし……。,,,,
-123_5_1.json,1142,Dialog,,納得はできないけど、今は本当にそうすること,"I don't agree, but maybe this
-really is for the best right
+123_5_1.json,1142,Dialog,,納得はできないけど、今は本当にそうすること,"I can't accept it, but I also think
+maybe that really is best right
 now.",,,
 123_5_1.json,1143,Dialog,,が一番なのかもしれない、とも思う。,,,,
-123_5_1.json,1144,Dialog,,同時に、先輩たちの顔が浮かんでは消える。,"At the same time, the faces of my
-seniors appear and disappear.",,,
+123_5_1.json,1144,Dialog,,同時に、先輩たちの顔が浮かんでは消える。,"At the same time, the senpai's
+faces kept appearing and fading
+away.",,,
 123_5_1.json,1145,Dialog,,…………。,,,,
-123_5_1.json,1146,Dialog,,これじゃあ勉強にならないし、帰ろう。,"This isn't productive, let's go
-home.",,,
-123_5_1.json,1148,Dialog,,ぜんぜん勉強をしないまま、図書室から出てき,"You left the library without
-studying at all...",,,
+123_5_1.json,1146,Dialog,,これじゃあ勉強にならないし、帰ろう。,"I'm not getting any studying done
+like this. I'll go home.",,,
+123_5_1.json,1148,Dialog,,ぜんぜん勉強をしないまま、図書室から出てき,"I left the library without studying
+at all...",,,
 123_5_1.json,1149,Dialog,,ちゃったなあ……。,,,,
-123_5_1.json,1150,Dialog,,でも、こんなふうにホスト部のことを心配する,"But I never imagined there'd
-come a day when I'd worry about
-the Host Club...",,,
+123_5_1.json,1150,Dialog,,でも、こんなふうにホスト部のことを心配する,"But I never imagined there'd be a
+day when I'd worry about the Host
+Club like this.",,,
 123_5_1.json,1151,Dialog,,ときがくるなんて……、考えたこともなかった。,,,,
-123_5_1.json,1157,Dialog,Sayuri,「ハルちゃん、ホスト部って活動停止のままな,"Haru-chan, is the Host Club
-still inactive?",,,
+123_5_1.json,1157,Dialog,Sayuri,「ハルちゃん、ホスト部って活動停止のままな,"Haru-chan, is the Host Club still
+suspended?",,,
 123_5_1.json,1158,Dialog,Sayuri,の？」,,,,
-123_5_1.json,1165,Dialog,,顔を上げると、いつの間にか小百合の姿があっ,"Looking up, there she
-was--Sayuri had been there all
-along.",,,
+123_5_1.json,1165,Dialog,,顔を上げると、いつの間にか小百合の姿があっ,"When I looked up, Sayuri was
+there.",,,
 123_5_1.json,1166,Dialog,,た。,,,,
-123_5_1.json,1168,Dialog,Haruhi,「……うん、そうなんだ」,"... Yeah, I see.",,,
-123_5_1.json,1176,Dialog,Sayuri,「ふうん。……ハルちゃん、ぜんぜん納得して,"Hmm... Haru-chan, you look
-totally unconvinced.",,,
+123_5_1.json,1168,Dialog,Haruhi,「……うん、そうなんだ」,"...Yeah, it is.",,,
+123_5_1.json,1176,Dialog,Sayuri,「ふうん。……ハルちゃん、ぜんぜん納得して,"Hmm. ...Haru-chan, you look
+like you can't accept it at all.",,,
 123_5_1.json,1177,Dialog,Sayuri,ないって顔してるわね」,,,,
-123_5_1.json,1179,Dialog,Haruhi,「わかるの？」,Get it?,,,
-123_5_1.json,1184,Dialog,Sayuri,「鏡を見てみたら？　納得いかないって顔に書,"Check the mirror? Your face says
-you're not convinced.",,,
+123_5_1.json,1179,Dialog,Haruhi,「わかるの？」,You can tell?,,,
+123_5_1.json,1184,Dialog,Sayuri,「鏡を見てみたら？　納得いかないって顔に書,"Why don't you look in a mirror? 'I
+can't accept this' is written all
+over your face.",,,
 123_5_1.json,1185,Dialog,Sayuri,いてあるわよ」,,,,
-123_5_1.json,1187,Dialog,Haruhi,「ふふ……。ありがと、小百合」,"Hmm... Thanks, Sayuri.",,,
-123_5_1.json,1195,Dialog,Sayuri,「悪いウワサも流れているけど、私はわかって,"Even though there are bad
-rumors, I understand what I'm
-doing.",,,
+123_5_1.json,1187,Dialog,Haruhi,「ふふ……。ありがと、小百合」,"Heh... Thanks, Sayuri.",,,
+123_5_1.json,1195,Dialog,Sayuri,「悪いウワサも流れているけど、私はわかって,"There are nasty rumors going
+around, but I know the truth,
+okay?",,,
 123_5_1.json,1196,Dialog,Sayuri,るからね」,,,,
 123_5_1.json,1198,Dialog,Haruhi,「うん」,Yeah.,,,
-123_5_1.json,1203,Dialog,Sayuri,「ホスト部はいい部活よ、私が保障する」,"I guarantee you, the Host Club
-is a great club.",,,
-123_5_1.json,1205,Dialog,Sayuri,「真嶋くんとのことだって、ホスト部のみんな,"I don't think I could have
-pulled it off without the Host
-Club guys.",,,
+123_5_1.json,1203,Dialog,Sayuri,「ホスト部はいい部活よ、私が保障する」,"The Host Club is a good club. I
+guarantee it.",,,
+123_5_1.json,1205,Dialog,Sayuri,「真嶋くんとのことだって、ホスト部のみんな,"Things with Majima-kun wouldn't
+have worked out without
+everyone in the Host Club,
+either.",,,
 123_5_1.json,1206,Dialog,Sayuri,がいなければうまくいかなかったと思うしね」,,,,
-123_5_1.json,1211,Dialog,Sayuri,「いい？　負けないでよ」,"Don't lose, okay?",,,
-123_5_1.json,1213,Dialog,Haruhi,「うん、大丈夫」,"Yeah, I'm fine",,,
-123_5_1.json,1215,Dialog,Haruhi,小百合の言葉にうなずきながら、そんなことも,"Nodding along with Sayuri's
-words, I recall that as well.",,,
+123_5_1.json,1211,Dialog,Sayuri,「いい？　負けないでよ」,Okay? Don't let them beat you.,,,
+123_5_1.json,1213,Dialog,Haruhi,「うん、大丈夫」,"Yeah, I'll be fine.",,,
+123_5_1.json,1215,Dialog,Haruhi,小百合の言葉にうなずきながら、そんなことも,"As I nodded at Sayuri's words, I
+remembered how all that had
+happened.",,,
 123_5_1.json,1216,Dialog,Haruhi,あったなあって思い出す。,,,,
-123_5_1.json,1217,Dialog,Haruhi,最近のことなのに、なんだかすごくなつかしい,"Even though it was recent, I
-feel incredibly nostalgic...",,,
+123_5_1.json,1217,Dialog,Haruhi,最近のことなのに、なんだかすごくなつかしい,"It wasn't that long ago, but
+somehow it feels so nostalgic...",,,
 123_5_1.json,1218,Dialog,Haruhi,気がする……。,,,,
 123_5_1.json,1219,Dialog,Haruhi,それに……。,And...,,,
-123_5_1.json,1220,Dialog,,庶民ラーメンの研究とか、庶民の駄菓子フェア,"Studying common ramen or hosting
-a cheap candy fair!",,,
+123_5_1.json,1220,Dialog,,庶民ラーメンの研究とか、庶民の駄菓子フェア,"Researching commoner ramen,
+the commoner candy fair...",,,
 123_5_1.json,1221,Dialog,,だとか。,,,,
-123_5_1.json,1222,Dialog,,いろいろあったなあ……。,It's been quite a ride...,,,
-123_5_1.json,1223,Dialog,,おかしなこともたくさんしてきたけど、女の子,"I've done plenty of weird stuff,
-but I've always tried to make
-girls happy--",,,
+123_5_1.json,1222,Dialog,,いろいろあったなあ……。,So much has happened...,,,
+123_5_1.json,1223,Dialog,,おかしなこともたくさんしてきたけど、女の子,"We've done plenty of weird
+things, but everything we did to
+make girls happy--",,,
 123_5_1.json,1224,Dialog,,が楽しくいられるようにしてきたことは――。,,,,
-123_5_1.json,1225,Dialog,,まちがってないんだ、きっと。,I'm sure I'm not wrong.,,,
+123_5_1.json,1225,Dialog,,まちがってないんだ、きっと。,wasn't wrong. I'm sure of it.,,,
 123_5_1.json,1226,Dialog,,…………。,,,,
-123_5_1.json,1234,Dialog,Sayuri,「すぐに再開できるって」,Let's start over right away.,,,
-123_5_1.json,1236,Dialog,Haruhi,「うん、……そうなるといいね」,"Yeah, ...I hope so.",,,
-123_5_1.json,1242,Dialog,Sayuri,「そうなるとじゃなくて、そうするの！　ハル,"Not 'if it happens'--we'll make it
-happen! You need to pull yourself
-together, Haru-chan!",,,
+123_5_1.json,1234,Dialog,Sayuri,「すぐに再開できるって」,I bet it'll reopen soon.,,,
+123_5_1.json,1236,Dialog,Haruhi,「うん、……そうなるといいね」,Yeah... I hope so.,,,
+123_5_1.json,1242,Dialog,Sayuri,「そうなるとじゃなくて、そうするの！　ハル,"Not 'hope so'--make it happen!
+What are you doing, Haru-chan?
+You need to be strong.",,,
 123_5_1.json,1243,Dialog,Sayuri,ちゃんがしっかりしなくてどうするのよ」,,,,
-123_5_1.json,1251,Dialog,Sayuri,「応援している人はたくさんいるんだから、ね」,"There are lots of people
-cheering for you!",,,
-123_5_1.json,1252,Dialog,Sayuri,その言葉に笑顔でうなずくと、小百合も安心し,"Sayuri smiled and nodded with
-relief.",,,
+123_5_1.json,1251,Dialog,Sayuri,「応援している人はたくさんいるんだから、ね」,"There are lots of people rooting
+for you, you know.",,,
+123_5_1.json,1252,Dialog,Sayuri,その言葉に笑顔でうなずくと、小百合も安心し,"When I nodded with a smile, Sayuri
+smiled back, relieved.",,,
 123_5_1.json,1253,Dialog,Sayuri,たように笑った。,,,,
-123_5_1.json,1259,Dialog,Sayuri,「そ、それじゃあ私、帰るね」,S-So I'll be going now.,,,
-123_5_1.json,1261,Dialog,Sayuri,そう言うと、小百合はあっという間に図書室か,"Sayuri left the library in an
-instant after saying that.",,,
+123_5_1.json,1259,Dialog,Sayuri,「そ、それじゃあ私、帰るね」,"W-Well, I'm going home now.",,,
+123_5_1.json,1261,Dialog,Sayuri,そう言うと、小百合はあっという間に図書室か,"With that, Sayuri hurried out of
+the library in no time.",,,
 123_5_1.json,1262,Dialog,Sayuri,ら出て行った。,,,,
-123_5_1.json,1263,Dialog,Sayuri,……どうしたんだろ？,...What was that?,,,
+123_5_1.json,1263,Dialog,Sayuri,……どうしたんだろ？,...What was that about?,,,
 123_5_1.json,1264,Dialog,Sayuri,…………。,,,,
-123_5_1.json,1265,Dialog,Sayuri,……しまった。,...Dang it.,,,
-123_5_1.json,1266,Dialog,,残された自分に、冷たいが視線が注がれている,"I notice that cold eyes are
-fixed on me.",,,
+123_5_1.json,1265,Dialog,Sayuri,……しまった。,...Oops.,,,
+123_5_1.json,1266,Dialog,,残された自分に、冷たいが視線が注がれている,"Left behind, I realized cold
+stares were pointed my way.",,,
 123_5_1.json,1267,Dialog,,ことに気づく。,,,,
 123_5_1.json,1268,Dialog,,…………。,,,,
-123_5_1.json,1269,Dialog,,き、今日はもう帰ろう……。,L-Let's go home today...,,,
-123_5_1.json,1276,Dialog,Haruhi,「あれ……、もう夕方になってる」,Oh... It's already evening.,,,
-123_5_1.json,1277,Dialog,Haruhi,西日に照らされて、初めて日が暮れかけている,"I realized it was getting late
-as the sun set in the west.",,,
+123_5_1.json,1269,Dialog,,き、今日はもう帰ろう……。,I-I'll just go home for today...,,,
+123_5_1.json,1276,Dialog,Haruhi,「あれ……、もう夕方になってる」,Huh... it's already evening.,,,
+123_5_1.json,1277,Dialog,Haruhi,西日に照らされて、初めて日が暮れかけている,"Only when the setting sun lit the
+room did I realize it was getting
+dark.",,,
 123_5_1.json,1278,Dialog,Haruhi,ことに気づいた。,,,,
-123_5_1.json,1279,Dialog,Haruhi,図書室でまともに勉強ができたわけでもないの,"So much time has passed... I
-haven't even studied
-properly...",,,
+123_5_1.json,1279,Dialog,Haruhi,図書室でまともに勉強ができたわけでもないの,"I didn't even study properly in the
+library, and yet this much time
+has gone by...",,,
 123_5_1.json,1280,Dialog,Haruhi,に、こんなに時間が経っているだなんて……。,,,,
-123_5_1.json,1281,Dialog,Haruhi,それだけ、ずっと考えていたんだなあ。,"That's all you've been thinking
-about, huh?",,,
+123_5_1.json,1281,Dialog,Haruhi,それだけ、ずっと考えていたんだなあ。,"I must have been thinking about it
+the whole time.",,,
 123_5_1.json,1282,Dialog,Haruhi,…………。,,,,
-123_5_1.json,1283,Dialog,,ホスト部での時間がムダみたいに思ってたけど、,"I thought my time in the Host
-Club was a waste, but maybe it
-wasn't?",,,
+123_5_1.json,1283,Dialog,,ホスト部での時間がムダみたいに思ってたけど、,"I thought my time in the Host Club
+was a waste, but maybe it was
+actually fulfilling?",,,
 123_5_1.json,1284,Dialog,,もしかして充実していたのかな？,,,,
 123_5_1.json,1285,Dialog,,……うーん。,...Hmm.,,,
-123_5_1.json,1286,Dialog,,まさか自分が、こんなことを考えるなんて……。,"I never thought I'd think like
-this...",,,
-123_5_1.json,1287,Dialog,,ホスト部に入部した――、じゃなくてさせられ,"Thinking about when I joined--or
-rather, was forced to join--the
-Host Club...",,,
+123_5_1.json,1286,Dialog,,まさか自分が、こんなことを考えるなんて……。,"To think I'd ever think something
+like this...",,,
+123_5_1.json,1287,Dialog,,ホスト部に入部した――、じゃなくてさせられ,"When I remember how I joined the
+Host Club-- no, how I was made to
+join...",,,
 123_5_1.json,1288,Dialog,,たときのことを考えると……。,,,,
 123_5_1.json,1289,Dialog,,悪い冗談みたい。,It's like a bad joke.,,,
 123_5_1.json,1290,Dialog,,…………。,,,,
-123_5_1.json,1291,Dialog,,このまま本当に廃部になったりすることはない,"I don't think we'll really get
-disbanded... but I wonder
-what's going to happen from now
-on.",,,
+123_5_1.json,1291,Dialog,,このまま本当に廃部になったりすることはない,"I don't think it'll actually be shut
+down, but what's going to happen
+now...",,,
 123_5_1.json,1292,Dialog,,と思うけど、これからどうなるんだろう……。,,,,
-123_5_1.json,1293,Dialog,,何か起こりそうなのに起こらない。,"Something's about to happen but
-it doesn't.",,,
-123_5_1.json,1294,Dialog,,こういう状況、なんていうんだっけ……？,"What's this situation called
-again...?",,,
+123_5_1.json,1293,Dialog,,何か起こりそうなのに起こらない。,"It feels like something's about to
+happen, but nothing does.",,,
+123_5_1.json,1294,Dialog,,こういう状況、なんていうんだっけ……？,"What do you call a situation like
+this again...?",,,
 123_5_1.json,1295,Dialog,,……えーと。,...Um.,,,
 123_5_1.json,1296,Dialog,,……あっ！,...Oh!,,,
-123_5_1.json,1298,Dialog,Haruhi,「嵐の前の静けさ」,Calm before the storm,,,
+123_5_1.json,1298,Dialog,Haruhi,「嵐の前の静けさ」,The calm before the storm.,,,
 123_5_1.json,1299,Dialog,Haruhi,…………。,,,,
 123_5_1.json,1301,Dialog,Haruhi,……言わなきゃ良かった。,...I wish I hadn't said that.,,,
-123_5_1.json,1302,Dialog,Haruhi,自分の言葉で、苦手なカミナリを思い出してし,"I shiver recalling my weakness
-for thunder in my own words.",,,
+123_5_1.json,1302,Dialog,Haruhi,自分の言葉で、苦手なカミナリを思い出してし,"My own words reminded me of
+thunder, which I hate, and I
+shivered.",,,
 123_5_1.json,1303,Dialog,Haruhi,まい、身震いする。,,,,
 123_5_1.json,1304,Dialog,Haruhi,…………。,,,,
-123_5_1.json,1305,Dialog,,……帰ろう。,...Let's go home.,,,
-123_5_1.json,1311,Dialog,,どう考えてみても……。,"No matter how I think about
-it...",,,
-123_5_1.json,1312,Dialog,,ホスト部が活動停止になることや、理事長が交,"I don't think the Host Club
-shutting down or the board
-changing would be right.",,,
+123_5_1.json,1305,Dialog,,……帰ろう。,...I'll go home.,,,
+123_5_1.json,1311,Dialog,,どう考えてみても……。,No matter how I look at it...,,,
+123_5_1.json,1312,Dialog,,ホスト部が活動停止になることや、理事長が交,"It's wrong for the Host Club to be
+suspended, or for there to be
+talk of replacing the chairman.",,,
 123_5_1.json,1313,Dialog,,代なんて話になることはおかしいと思う。,,,,
-123_5_1.json,1314,Dialog,,家で勉強をしていても、考えるのはホスト部の,"Even when I studied at home, all
-I could think about was the Host
-Club.",,,
+123_5_1.json,1314,Dialog,,家で勉強をしていても、考えるのはホスト部の,"Even studying at home, all I could
+think about was the Host Club.",,,
 123_5_1.json,1315,Dialog,,ことばかりだった。,,,,
-123_5_1.json,1316,Dialog,,結局、図書室にいたときと同じで――。,"In the end, it's just like when
-I was in the library--.",,,
-123_5_1.json,1317,Dialog,,『何かできることは？』,Can I do anything?,,,
-123_5_1.json,1318,Dialog,,という思いが、頭のなかをぐるぐる回っている。,"Those thoughts are spinning
-around in my head.",,,
-123_5_1.json,1319,Dialog,,……はあ。ため息をついて目を閉じる。,... Sigh. Close my eyes.,,,
-123_5_1.json,1327,Dialog,Kyoya,「特待生は生活態度も大事だろう。うかつに動,"Scholarship students must
-behave well. Recklessness risks
-expulsion!",,,
+123_5_1.json,1316,Dialog,,結局、図書室にいたときと同じで――。,"In the end, it was the same as in
+the library--",,,
+123_5_1.json,1317,Dialog,,『何かできることは？』,'Isn't there something I can do?',,,
+123_5_1.json,1318,Dialog,,という思いが、頭のなかをぐるぐる回っている。,"That thought kept going around
+and around in my head.",,,
+123_5_1.json,1319,Dialog,,……はあ。ため息をついて目を閉じる。,"...Sigh. I sighed and closed my
+eyes.",,,
+123_5_1.json,1327,Dialog,Kyoya,「特待生は生活態度も大事だろう。うかつに動,"For a scholarship student,
+conduct matters. If you act
+carelessly, you could be pushed
+into expulsion.",,,
 123_5_1.json,1328,Dialog,Kyoya,くと、退学に追い込まれる可能性もある」,,,,
-123_5_1.json,1341,Dialog,Hikaru,「こりゃあ、大人しく」,You better behave.,,,
-123_5_1.json,1346,Dialog,Kaoru,「するしかないね」,Guess we have to do it.,,,
-123_5_1.json,1360,Dialog,Honey,「廃部なんてイヤだよう〜。崇〜」,"I don't wanna disband,
-Takashi!",,,
-123_5_1.json,1365,Dialog,Mori,「……ああ、困る」,"...Man, this is annoying.",,,
-123_5_1.json,1374,Dialog,Tamaki,「すべてが解決するまで、ホスト部は再開でき,"The Host Club won't resume until
-everything's settled... That's
-all.",,,
+123_5_1.json,1341,Dialog,Hikaru,「こりゃあ、大人しく」,Guess we've got no choice,,,
+123_5_1.json,1346,Dialog,Kaoru,「するしかないね」,but to behave ourselves.,,,
+123_5_1.json,1360,Dialog,Honey,「廃部なんてイヤだよう〜。崇〜」,"I don't want the club shut down!
+Takashiii!",,,
+123_5_1.json,1365,Dialog,Mori,「……ああ、困る」,...Yeah. That would be bad.,,,
+123_5_1.json,1374,Dialog,Tamaki,「すべてが解決するまで、ホスト部は再開でき,"Until everything is resolved, the
+Host Club cannot reopen.
+...That is all.",,,
 123_5_1.json,1375,Dialog,Tamaki,ない。……以上だ」,,,,
 123_5_1.json,1378,Dialog,Tamaki,…………。,,,,
-123_5_1.json,1379,Dialog,Tamaki,……みんな、いつもと違う気がする。でも、何,"...Everyone feels off today.
-But I can't pinpoint why.",,,
+123_5_1.json,1379,Dialog,Tamaki,……みんな、いつもと違う気がする。でも、何,"...Everyone seems different
+from usual. But I can't tell
+what's different.",,,
 123_5_1.json,1380,Dialog,Tamaki,が違うのかはわからない。,,,,
-123_5_1.json,1381,Dialog,,それに、みんなが何を考えているかもわからな,"And besides, I have no idea what
-everyone else is thinking.",,,
+123_5_1.json,1381,Dialog,,それに、みんなが何を考えているかもわからな,"And I don't know what anyone is
+thinking, either.",,,
 123_5_1.json,1382,Dialog,,い。,,,,
-123_5_1.json,1383,Dialog,,自分で動いてみようとも思うけど……。,"I want to try moving on my
-own... but...",,,
-123_5_1.json,1385,Dialog,Kyoya,「今動くと、廃部になりかねない」,"Moving now could lead to our
-club being disbanded.",,,
-123_5_1.json,1386,Dialog,Kyoya,鏡夜先輩の言葉が、その考えを否定する。,"Kyoya-senpai's words reject
-that idea.",,,
+123_5_1.json,1383,Dialog,,自分で動いてみようとも思うけど……。,"I've thought about trying to do
+something myself, but...",,,
+123_5_1.json,1385,Dialog,Kyoya,「今動くと、廃部になりかねない」,"If we make a move now, the club
+could be shut down.",,,
+123_5_1.json,1386,Dialog,Kyoya,鏡夜先輩の言葉が、その考えを否定する。,"Kyoya-senpai's words shoot that
+idea down.",,,
 123_5_1.json,1387,Dialog,Kyoya,……自分のせいで、ホスト部がなくなってしま,"...Because of me, the Host Club
 might disappear.",,,
 123_5_1.json,1388,Dialog,Kyoya,うかもしれない。,,,,
-123_5_1.json,1389,Dialog,Kyoya,そう考えると、もう少しだけ待ってみたほうが,"Thinking about it, maybe I
-should wait a bit longer.",,,
+123_5_1.json,1389,Dialog,Kyoya,そう考えると、もう少しだけ待ってみたほうが,"When I think that, maybe I should
+wait just a little longer.",,,
 123_5_1.json,1390,Dialog,Kyoya,いいのかなと思う。,,,,
-123_5_1.json,1392,Dialog,,……待ってるだけというのが、こんなに苦しい,"...I didn't know waiting could
-be so painful.",,,
+123_5_1.json,1392,Dialog,,……待ってるだけというのが、こんなに苦しい,"...I never knew just waiting
+could be so painful.",,,
 123_5_1.json,1393,Dialog,,思いをするものなんて知らなかった。,,,,
 123_5_1.json,1394,Dialog,,…………。,,,,
-123_5_1.json,1395,Dialog,,やめよう。同じことを考えてばかりいてもしか,"Let's stop. It's pointless to
-just think about the same thing
-over and over.",,,
+123_5_1.json,1395,Dialog,,やめよう。同じことを考えてばかりいてもしか,"I'll stop. Thinking the same thing
+over and over won't help.",,,
 123_5_1.json,1396,Dialog,,たないし。,,,,
-123_5_1.json,1399,Dialog,,パソコンを確認したら、今日はもう寝よう。,"Check your computer and go to
-bed.",,,
-123_5_1.json,1400,Dialog,,これから……、どうなっちゃうのかな……。,"What's going to happen from now
-on...?",,,
-123_5_1.json,1401,Chapter name,,第５話　絆は何よりも強く,Ep. 5: Bonds Stronger Than All,,,
+123_5_1.json,1399,Dialog,,パソコンを確認したら、今日はもう寝よう。,"I'll check the computer and then
+go to bed.",,,
+123_5_1.json,1400,Dialog,,これから……、どうなっちゃうのかな……。,"What's going to... happen from
+here on...?",,,
+123_5_1.json,1401,Chapter name,,第５話　絆は何よりも強く,Ep. 5: Bonds Above All,,,
 123_5_1.json,1403,Dialog,,　,,,,

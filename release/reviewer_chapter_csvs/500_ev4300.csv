@@ -1,43 +1,42 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-500_ev4300.json,2,Dialog,Haruhi,「だから……自分はここに座らせてもらうね」,"So... I'll go ahead and sit here,
-then.",,,
-500_ev4300.json,3,Dialog,Haruhi,馨を座らせてから、真ん中に自分が座る。,"I seat Kaoru, then sit between
-them.",,,
-500_ev4300.json,4,Dialog,Haruhi,目の前には微笑ましい光景を見るように、にこにこと笑っているお客様たち。,"In front of me were customers
-smiling sweetly, grinning from ear
-to ear at the heartwarming
-scene.",,,
+500_ev4300.json,2,Dialog,Haruhi,「だから……自分はここに座らせてもらうね」,So... I'll sit right here.,,,
+500_ev4300.json,3,Dialog,Haruhi,馨を座らせてから、真ん中に自分が座る。,"I had Kaoru sit down, then sat
+between them.",,,
+500_ev4300.json,4,Dialog,Haruhi,目の前には微笑ましい光景を見るように、にこにこと笑っているお客様たち。,"In front of us, the guests were
+beaming, as if watching a
+heartwarming scene.",,,
 500_ev4300.json,6,Dialog,Guest A,「ハルヒくんと馨くん、光くんは仲がよろしいのね」,"Haruhi-kun, Kaoru-kun, and
-Hikaru-kun are close, aren't
-they?",,,
-500_ev4300.json,8,Dialog,Customer B,「クラスも一緒でしたわよね？　確かお席も近かったような……」,"We were also in the same class,
-right? I think our seats were
-close too...",,,
-500_ev4300.json,10,Dialog,Haruhi,「そうだね。今座ってるみたいな感じかな」,"Yeah, I guess it's like I'm sitting
-there.",,,
-500_ev4300.json,12,Dialog,Customer C,「まあ！　本当に仲がよろしいのね」,"Oh! You guys really are close,
-huh?",,,
+Hikaru-kun are such good
+friends.",,,
+500_ev4300.json,8,Dialog,Guest B,「クラスも一緒でしたわよね？　確かお席も近かったような……」,"You're in the same class too,
+aren't you? And I think your seats
+are close together...",,,
+500_ev4300.json,10,Dialog,Haruhi,「そうだね。今座ってるみたいな感じかな」,"That's right. Kind of like how
+we're sitting now.",,,
+500_ev4300.json,12,Dialog,Guest C,「まあ！　本当に仲がよろしいのね」,Oh my! You really are close.,,,
 500_ev4300.json,14,Dialog,Guest A,「少し妬けてしまいますわ」,I'm a little jealous.,,,
 500_ev4300.json,16,Dialog,Haruhi,「そうかな？」,Really?,,,
-500_ev4300.json,18,Dialog,Customer B,「私たちは光くんと馨くんの素晴らしきシンメトリーの世界には恐れ多くて入れませんもの」,"We're too scared to enter the
-wonderful symmetrical world of
-Hikaru-kun and Kaoru-kun.",,,
-500_ev4300.json,20,Dialog,Customer C,「ええ、ハルヒくんだからこそ入れるのかもしれませんわね」,"Yeah, maybe it's because it's
-Haruhiku.",,,
-500_ev4300.json,21,Dialog,Customer C,うーん、確かにガードは固そうだけど……結構単純だけどね、光と馨って。,"They seem guarded, but Hikaru
-and Kaoru are pretty simple.",,,
-500_ev4300.json,23,Dialog,Hikaru,「まあ、こいつは特別だからね〜」,"Well, he's special, you know?",,,
-500_ev4300.json,25,Dialog,Kaoru,「そうそう」,"Yeah, that's right",,,
-500_ev4300.json,27,Dialog,Hikaru & Kaoru,「だってハルヒはうちの養子だもんね、養子」,"Cause Haruhi's my adopted
-daughter, right, adoption?",,,
-500_ev4300.json,29,Dialog,Haruhi,「はあ……でも実の父が１人いるんですけど」,Ha... but I do have one real dad.,,,
-500_ev4300.json,31,Dialog,Hikaru & Kaoru,「ならハルヒのパパさんも含めて常陸院がバックアップすれば良いじゃん」,"Then just have Haruhiko's dad
-back up the Hitachiin too",,,
-500_ev4300.json,32,Dialog,Hikaru & Kaoru,そうゆう問題でもないと思うんだけど……。でも、２人があんまり真剣だから否定するのも忍びなくて。,"I don't see a problem... but
-they're so serious about it, I
-feel bad just brushing them off.",,,
+500_ev4300.json,18,Dialog,Guest B,「私たちは光くんと馨くんの素晴らしきシンメトリーの世界には恐れ多くて入れませんもの」,"We would never dare enter
+Hikaru-kun and Kaoru-kun's
+wonderful world of symmetry.",,,
+500_ev4300.json,20,Dialog,Guest C,「ええ、ハルヒくんだからこそ入れるのかもしれませんわね」,"Yes, perhaps only Haruhi-kun
+could get in.",,,
+500_ev4300.json,21,Dialog,Guest C,うーん、確かにガードは固そうだけど……結構単純だけどね、光と馨って。,"Hmm, their guard does look
+tight... but Hikaru and Kaoru
+are actually pretty simple.",,,
+500_ev4300.json,23,Dialog,Hikaru,「まあ、こいつは特別だからね〜」,"Well, this one's special!",,,
+500_ev4300.json,25,Dialog,Kaoru,「そうそう」,That's right.,,,
+500_ev4300.json,27,Dialog,Hikaru & Kaoru,「だってハルヒはうちの養子だもんね、養子」,"'Cause Haruhi is our adopted kid.
+Adopted.",,,
+500_ev4300.json,29,Dialog,Haruhi,「はあ……でも実の父が１人いるんですけど」,"Sigh... But I do have an actual
+father.",,,
+500_ev4300.json,31,Dialog,Hikaru & Kaoru,「ならハルヒのパパさんも含めて常陸院がバックアップすれば良いじゃん」,"Then the Hitachiin family can just
+back everyone up, Haruhi's dad
+included.",,,
+500_ev4300.json,32,Dialog,Hikaru & Kaoru,そうゆう問題でもないと思うんだけど……。でも、２人があんまり真剣だから否定するのも忍びなくて。,"I don't think that's the point...
+but they were so serious, I didn't
+have the heart to say no.",,,
 500_ev4300.json,33,Dialog,Hikaru & Kaoru,だから言ってしまった。,So I ended up saying it.,,,
-500_ev4300.json,35,Dialog,Haruhi,「……それも良いかもね」,......that might be good too,,,
+500_ev4300.json,35,Dialog,Haruhi,「……それも良いかもね」,...That might be nice.,,,
 500_ev4300.json,37,Dialog,Hikaru & Kaoru,「！！？」,!!??,,,
-500_ev4300.json,39,Dialog,Haruhi,「なーんて、冗談だよ。冗談」,"Jeez, just kidding. Just
-kidding.",,,
+500_ev4300.json,39,Dialog,Haruhi,「なーんて、冗談だよ。冗談」,Just kidding. Kidding.,,,

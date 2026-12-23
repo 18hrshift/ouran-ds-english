@@ -19,7 +19,7 @@ it's warm.",,,
 102_1_2.json,47,Dialog,Kaoru,「だって、光が昨日遅くまで付き合わせるか,"That's because Hikaru kept me up
 so late last night...",,,
 102_1_2.json,48,Dialog,Kaoru,ら……」,,,,
-102_1_2.json,54,Dialog,Hikaru,「僕のせいにするの？　馨だってあのとき……」,"You are blaming me? You were the
+102_1_2.json,54,Dialog,Hikaru,「僕のせいにするの？　馨だってあのとき……」,"You're blaming me? You were the
 one who, back then...",,,
 102_1_2.json,70,Dialog,Honey,「アイス、食べていいよね？」,Can I have ice cream?,,,
 102_1_2.json,75,Dialog,Mori,「……１８個目だ」,...That makes eighteen.,,,
@@ -35,8 +35,8 @@ height, though she'd get mad if
 I said so.",,,
 102_1_2.json,99,Dialog,Haruhi,あってお客さんのなかでもけっこう目立つ。,,,,
 102_1_2.json,100,Dialog,Haruhi,呼びかけたけど……、気づかなかったみたい。,"I called out to her, but... I
-guess she did not notice.",,,
-102_1_2.json,101,Dialog,Haruhi,まあ特に用があるわけじゃないし、いいや。,"Well, it is not like I needed
+guess she didn't notice.",,,
+102_1_2.json,101,Dialog,Haruhi,まあ特に用があるわけじゃないし、いいや。,"Well, it isn't like I needed
 anything from her. Never mind.",,,
 102_1_2.json,102,Dialog,Haruhi,あ、桜塚さんのテーブルが空いてるけど……、,"Oh, Sakurazuka-san's table is
 empty... What should I do?",,,
@@ -46,8 +46,8 @@ empty... What should I do?",,,
 102_1_2.json,118,Dialog,,桜塚さんのところへ行こう。,"I should go over to
 Sakurazuka-san.",,,
 102_1_2.json,126,Dialog,Haruhi,「いらっしゃい、桜塚さん」,"Welcome, Sakurazuka-san.",,,
-102_1_2.json,132,Dialog,Sakurazuka,「こんにちは、ハルヒ君。今日はお天気が良く,"Hello, Haruhi-kun. The weather
-is so nice today, is it not?",,,
+102_1_2.json,132,Dialog,Sakurazuka,「こんにちは、ハルヒ君。今日はお天気が良く,"Hello, Haruhi-kun. The weather's
+so nice today, isn't it?",,,
 102_1_2.json,133,Dialog,Sakurazuka,て気持ちいいね」,,,,
 102_1_2.json,135,Dialog,Haruhi,「天気がいいと、洗濯のしがいがあります」,"When the weather is nice, doing
 laundry feels worth the effort.",,,
@@ -56,9 +56,9 @@ laundry?",,,
 102_1_2.json,142,Dialog,Haruhi,「はい。父は仕事で忙しいものですから。自分,"Yes. Since my father is busy
 with work, I do what I can.",,,
 102_1_2.json,143,Dialog,Haruhi,にできることはしていますよ」,,,,
-102_1_2.json,148,Dialog,Sakurazuka,「偉いのね……、ハルヒ君って」,"You are so responsible...
+102_1_2.json,148,Dialog,Sakurazuka,「偉いのね……、ハルヒ君って」,"You're so responsible...
 Haruhi-kun.",,,
-102_1_2.json,149,Dialog,Sakurazuka,普通のことだと思うけど……。,"I think it is pretty normal,
+102_1_2.json,149,Dialog,Sakurazuka,普通のことだと思うけど……。,"I think it's pretty normal,
 though...",,,
 102_1_2.json,154,Dialog,Sakurazuka,「あの……。昨日のかたとハルヒ君って、,"Um... what is your relationship
 with the person who was here
@@ -70,7 +70,7 @@ you...",,,
 102_1_2.json,164,Dialog,Haruhi,「ああ、小百合のことですか。幼稚園が一緒だっ,"Oh, you mean Sayuri? We were in
 the same kindergarten!",,,
 102_1_2.json,165,Dialog,Haruhi,たんですよ」,,,,
-102_1_2.json,170,Dialog,Sakurazuka,「幼なじみ……、うらやましいなあ」,"Childhood friends... I am
+102_1_2.json,170,Dialog,Sakurazuka,「幼なじみ……、うらやましいなあ」,"Childhood friends... I'm
 jealous.",,,
 102_1_2.json,172,Dialog,Haruhi,「でも小百合とは、幼稚園を卒業したあとは会っ,"But I hadn't seen Sayuri since
 we graduated from kindergarten.",,,
@@ -79,17 +79,16 @@ we graduated from kindergarten.",,,
 name...",,,
 102_1_2.json,179,Dialog,Sakurazuka,そういうものなのかな……？,"Is that really such a big
 deal...?",,,
-102_1_2.json,187,Dialog,Sayuri,「こうしてお茶をしているおふたりのほうが、,"I am much more jealous of you
-two, sitting here having tea
-together.",,,
+102_1_2.json,187,Dialog,Sayuri,「こうしてお茶をしているおふたりのほうが、,"I'm much more jealous of you two,
+sitting here having tea together.",,,
 102_1_2.json,188,Dialog,Sayuri,ずっとうらやましいわよ」,,,,
 102_1_2.json,190,Dialog,Haruhi,「小百合……」,Sayuri...,,,
 102_1_2.json,203,Dialog,Sayuri,「こんにちは。私もお邪魔してよろしいかし,Hello. May I join you?,,,
 102_1_2.json,204,Dialog,Sayuri,ら？」,,,,
 102_1_2.json,209,Dialog,Sakurazuka,「え、ええ……。もちろん」,Y-Yes... of course.,,,
 102_1_2.json,211,Dialog,Haruhi,「自己紹介は――」,Let me introduce--,,,
-102_1_2.json,220,Dialog,Sayuri,「子どもじゃないんだから、自分でするわよ」,"I am not a child. I can
-introduce myself.",,,
+102_1_2.json,220,Dialog,Sayuri,「子どもじゃないんだから、自分でするわよ」,"I'm not a child. I can introduce
+myself.",,,
 102_1_2.json,222,Dialog,Haruhi,「そうだね」,Right.,,,
 102_1_2.json,223,Dialog,Haruhi,２人とも仲良くなれるといいな。,"I hope the two of them can get
 along.",,,
@@ -111,8 +110,8 @@ Terrible, right?",,,
 call you Haru-chan, Haruhi-kun?",,,
 102_1_2.json,265,Dialog,Sakurazuka,ルちゃんって呼ばれてたの？」,,,,
 102_1_2.json,270,Dialog,Sayuri,「……え？　そう、ですけど……」,"...Huh? Yes, they did...",,,
-102_1_2.json,275,Dialog,Sakurazuka,「めずらしいよね。男の子って、普通は『くん』,"That is unusual. Boys usually
-get called with",,,
+102_1_2.json,275,Dialog,Sakurazuka,「めずらしいよね。男の子って、普通は『くん』,"That's unusual. Boys usually get
+called with",,,
 102_1_2.json,276,Dialog,Sakurazuka,づけで呼ばれるのに」,"-kun, after all.",,,
 102_1_2.json,278,Dialog,Haruhi,「昔からハルちゃんって呼ばれて……」,"People have called me Haru-chan
 since I was little...",,,
@@ -139,14 +138,14 @@ for a bit.",,,
 102_1_2.json,317,Dialog,Sayuri,「女の子同士の秘密のおしゃべりなんだから、,"This is secret girl talk, so the
 ""boy"" has to leave us alone.",,,
 102_1_2.json,318,Dialog,Sayuri,『男の子』にはいなくなってもらわないとね」,,,,
-102_1_2.json,323,Dialog,Sakurazuka,「ハルヒ君には悪いけど、そういうことだか,"Sorry, Haruhi-kun, but that is
+102_1_2.json,323,Dialog,Sakurazuka,「ハルヒ君には悪いけど、そういうことだか,"Sorry, Haruhi-kun, but that's
 how it is...",,,
 102_1_2.json,324,Dialog,Sakurazuka,ら……」,,,,
 102_1_2.json,326,Dialog,Haruhi,「わかったよ。またね、桜塚さん、小百合」,"Got it. See you later,
 Sakurazuka-san, Sayuri.",,,
-102_1_2.json,329,Dialog,Haruhi,追い出されちゃったけど、２人が仲良くなって,"I got kicked out, but if it
-helps those two become friends,
-I guess that is fine.",,,
+102_1_2.json,329,Dialog,Haruhi,追い出されちゃったけど、２人が仲良くなって,"I got kicked out, but if it helps
+them become friends, I guess
+that's fine.",,,
 102_1_2.json,330,Dialog,Haruhi,くれるならいいかな。,,,,
 102_1_2.json,340,Dialog,Sakurazuka,「ねえ、幼稚園のころのハルヒ君のこと、お話,"Hey, would you tell me about
 Haruhi-kun back in kindergarten?",,,
@@ -157,8 +156,8 @@ best friends.",,,
 102_1_2.json,347,Dialog,Sayuri,友になるまで、ぜんぶね」,,,,
 102_1_2.json,353,Dialog,Sakurazuka,「親友……。素敵なひびきね」,"Best friends... That has such a
 lovely ring to it.",,,
-102_1_2.json,358,Dialog,Sayuri,「そんなことないわよ。幼稚園のころだったか,"It is not that impressive. We
-were in kindergarten, so we both
+102_1_2.json,358,Dialog,Sayuri,「そんなことないわよ。幼稚園のころだったか,"It isn't that impressive. We were
+in kindergarten, so we both
 forgot each other.",,,
 102_1_2.json,359,Dialog,Sayuri,ら、お互い忘れちゃってたし」,,,,
 102_1_2.json,361,Dialog,Haruhi,「うん、すっかりね」,Yeah. Completely.,,,
@@ -175,7 +174,7 @@ up.",,,
 back then?",,,
 102_1_2.json,384,Dialog,Sakurazuka,たの？」,,,,
 102_1_2.json,389,Dialog,Sayuri,「そうだけど……？」,They did...?,,,
-102_1_2.json,394,Dialog,Sakurazuka,「……めずらしいね。男の子って、普通は『く,"...That is unusual. Boys
+102_1_2.json,394,Dialog,Sakurazuka,「……めずらしいね。男の子って、普通は『く,"...That's unusual. Boys
 usually get called with -kun.",,,
 102_1_2.json,395,Dialog,Sakurazuka,ん』づけで呼ばれるのに」,,,,
 102_1_2.json,397,Dialog,Haruhi,「自分は――」,I--,,,
@@ -210,25 +209,25 @@ for a bit.",,,
 102_1_2.json,475,Dialog,Sayuri,「女の子同士の秘密のおしゃべりなんだから、,"This is secret girl talk, so the
 ""boy"" has to leave us alone.",,,
 102_1_2.json,476,Dialog,Sayuri,『男の子』にはいなくなってもらわないとね」,,,,
-102_1_2.json,481,Dialog,Sakurazuka,「ハルヒ君には悪いけど、そういうことだか,"Sorry, Haruhi-kun, but that is
+102_1_2.json,481,Dialog,Sakurazuka,「ハルヒ君には悪いけど、そういうことだか,"Sorry, Haruhi-kun, but that's
 how it is...",,,
 102_1_2.json,482,Dialog,Sakurazuka,ら……」,,,,
 102_1_2.json,484,Dialog,Haruhi,「わかったよ。またね、桜塚さん、小百合」,"Got it. See you later,
 Sakurazuka-san, Sayuri.",,,
-102_1_2.json,487,Dialog,Haruhi,追い出されちゃったけど、２人が仲良くなって,"I got kicked out, but if it
-helps those two become friends,
-I guess that is fine.",,,
+102_1_2.json,487,Dialog,Haruhi,追い出されちゃったけど、２人が仲良くなって,"I got kicked out, but if it helps
+them become friends, I guess
+that's fine.",,,
 102_1_2.json,488,Dialog,Haruhi,くれるならいいかな。,,,,
 102_1_2.json,495,Dialog,,洗い物でもしよう。今のうちからある程度片付,"I'll wash the dishes. Starting
 to clean up now makes things
 easier when we leave.",,,
 102_1_2.json,496,Dialog,,けを始めてると、帰りが楽になるんだよね。,,,,
-102_1_2.json,497,Dialog,,とりあえず、目の前のティーセットから――。,"For now, I will start with the
-tea set in front of me--",,,
+102_1_2.json,497,Dialog,,とりあえず、目の前のティーセットから――。,"For now, I'll start with the tea
+set in front of me--",,,
 102_1_2.json,504,Dialog,Mori,「……ハルヒ」,......Haruhi,,,
 102_1_2.json,509,Dialog,Haruhi,「モリ先輩、自分に何か？」,"Mori-senpai, did you need me?",,,
-102_1_2.json,511,Dialog,Mori,「片付けは俺がやろう」,I will handle the cleanup.,,,
-102_1_2.json,513,Dialog,Haruhi,「え？　そんなことは――」,Huh? You do not have to--,,,
+102_1_2.json,511,Dialog,Mori,「片付けは俺がやろう」,I'll handle the cleanup.,,,
+102_1_2.json,513,Dialog,Haruhi,「え？　そんなことは――」,Huh? You don't have to--,,,
 102_1_2.json,521,Dialog,Mori,「指名が入っている」,You have a request.,,,
 102_1_2.json,523,Dialog,Haruhi,「わかりました。それじゃあ、よろしくお願い,"Got it. Please take care of it
 then.",,,
@@ -243,10 +242,11 @@ called me.",,,
 the time I turned, Mori-senpai
 was gone.",,,
 102_1_2.json,536,Dialog,,はすでにモリ先輩の姿はない。,,,,
-102_1_2.json,537,Dialog,,……ま、なんとかなるか。,"...Well, I will manage somehow.",,,
-102_1_2.json,543,Dialog,,指名を入れてくれたのは、上賀茂椿さん。お姉,"Kamikamo Tsubaki nominated me.
-She's like an older sister, so
-she might forgive my mistakes...",,,
+102_1_2.json,537,Dialog,,……ま、なんとかなるか。,"...Well, I'll manage somehow.",,,
+102_1_2.json,543,Dialog,,指名を入れてくれたのは、上賀茂椿さん。お姉,"The one who requested me is
+Tsubaki Kamikamo-san. She's like
+an older sister, so she'd
+probably forgive a slip-up...",,,
 102_1_2.json,544,Dialog,,さんみたいな人だから、失敗しても許してくれ,,,,
 102_1_2.json,545,Dialog,,そうだけど……。,,,,
 102_1_2.json,546,Dialog,,失礼のないように、気をつけて接客しないとね。,"I still need to be careful and
@@ -258,8 +258,8 @@ mostly listen.",,,
 102_1_2.json,557,Dialog,,ればいいのか分からないから基本的には聞き役,,,,
 102_1_2.json,558,Dialog,,になっている。,,,,
 102_1_2.json,560,Dialog,Kamikamo,「――わたくし、驚いてしまいましたわ」,--I was quite surprised.,,,
-102_1_2.json,561,Dialog,Kamikamo,うん、機嫌は悪くなさそう。,"Okay, she does not seem to be in
-a bad mood.",,,
+102_1_2.json,561,Dialog,Kamikamo,うん、機嫌は悪くなさそう。,"Okay, she doesn't seem to be in a
+bad mood.",,,
 102_1_2.json,562,Dialog,Kamikamo,こういうときには、どんなふうに行動すればい,"How should I act in a situation
 like this?",,,
 102_1_2.json,563,Dialog,Kamikamo,いかな？,,,,
@@ -267,9 +267,9 @@ like this?",,,
 Kamikamo-san has been talking to
 me cheerfully.",,,
 102_1_2.json,566,Dialog,Kamikamo,しそうに話しかけてくれている。,,,,
-102_1_2.json,568,Dialog,Kamikamo,「――素敵ですわよね」,--Is that not lovely?,,,
-102_1_2.json,569,Dialog,Kamikamo,自分といえば、ほとんど聞き役に回ってるだけ,"As for me, I have mostly just
-been listening.",,,
+102_1_2.json,568,Dialog,Kamikamo,「――素敵ですわよね」,--Isn't that lovely?,,,
+102_1_2.json,569,Dialog,Kamikamo,自分といえば、ほとんど聞き役に回ってるだけ,"Me, I've mostly just been
+listening.",,,
 102_1_2.json,570,Dialog,Kamikamo,だし。,,,,
 102_1_2.json,571,Dialog,Kamikamo,何か行動しないと……。,I need to do something...,,,
 102_1_2.json,573,Dialog,Kamikamo,…………。,,,,
@@ -278,8 +278,8 @@ been listening.",,,
 102_1_2.json,577,Dialog,Kamikamo,上賀茂さん、元気がないみたいだけど……。何,"Kamikamo-san seems down... Did
 something happen?",,,
 102_1_2.json,578,Dialog,Kamikamo,かあったのかな。,,,,
-102_1_2.json,579,Dialog,Kamikamo,悩んでいるなら相談にのってあげられればいい,"If something is bothering her, I
-would like to help her talk it
+102_1_2.json,579,Dialog,Kamikamo,悩んでいるなら相談にのってあげられればいい,"If something is bothering her, I'd
+like to help her talk it
 through...",,,
 102_1_2.json,580,Dialog,Kamikamo,んだけど……。,,,,
 102_1_2.json,581,Dialog,Kamikamo,こんなときは、どうすればいいのかな？,"What should I do at a time like
@@ -290,7 +290,7 @@ this?",,,
 102_1_2.json,586,Dialog,,めずらしく上賀茂さんの機嫌が良くないみた,"Kamikamo-san seems unusually
 upset...",,,
 102_1_2.json,587,Dialog,,い……。,,,,
-102_1_2.json,589,Dialog,Kamikamo,「…………」,,,,
+102_1_2.json,589,Dialog,Kamikamo,「…………」,......,,,
 102_1_2.json,590,Dialog,Kamikamo,こういうときは、どうすればいいのかな……。,"What should I do at a time like
 this...?",,,
 102_1_2.json,592,Dialog,Kamikamo,いつも微笑んでる上賀茂さんだけど……。今日,"Kamikamo-san is always smiling,
@@ -302,9 +302,8 @@ energy.",,,
 102_1_2.json,597,Dialog,Kamikamo,こんなときは、どうすればいいのかな。,"What should I do at a time like
 this?",,,
 102_1_2.json,633,Dialog,,……こんな感じかな。,"...Something like that, I guess.",,,
-102_1_2.json,634,Dialog,,接客って難しいけど、ちょっとやりがいも感じ,"Serving customers is tough, but
-I'm starting to find it
-rewarding too!",,,
+102_1_2.json,634,Dialog,,接客って難しいけど、ちょっとやりがいも感じ,"Hosting is hard, but I'm starting
+to find it kind of rewarding.",,,
 102_1_2.json,635,Dialog,,るようになってきたな。,,,,
 102_1_2.json,640,Dialog,,失敗もしてないけど、成功もしていないってい,"I haven't failed, but I haven't
 succeeded either...",,,
@@ -325,9 +324,9 @@ requests.",,,
 Kaoru's place, I should decide
 which topic to bring up first.",,,
 102_1_2.json,659,Dialog,,げるかを決めてからにしたほうがいいよね。,,,,
-102_1_2.json,660,Dialog,,……まあ、絶対に手伝いに行かないと駄目って,"Well, you don't have to help if
-you don't want to, so maybe
-another time would be okay too.",,,
+102_1_2.json,660,Dialog,,……まあ、絶対に手伝いに行かないと駄目って,"Well, it's not like I absolutely
+have to help, so another time is
+probably fine too.",,,
 102_1_2.json,661,Dialog,,ことじゃないから、また今度にしてもいいと思,,,,
 102_1_2.json,662,Dialog,,うんだけど。,,,,
 102_1_2.json,663,Dialog,,どうしようかな？,What should I do?,,,
@@ -340,10 +339,10 @@ that busy.",,,
 102_1_2.json,682,Dialog,,忙しそうじゃないみたいだし。,,,,
 102_1_2.json,697,Dialog,Kaoru,「――光と離れるなんて、僕っ」,"--Being separated from Hikaru,
 I...",,,
-102_1_2.json,699,Dialog,Hikaru,「駄目だよ馨……。僕はお客様にお茶をお出し,"I cannot, Kaoru... I have to
-serve tea to our guest.",,,
+102_1_2.json,699,Dialog,Hikaru,「駄目だよ馨……。僕はお客様にお茶をお出し,"I can't, Kaoru... I have to serve
+tea to our guest.",,,
 102_1_2.json,700,Dialog,Hikaru,しなくてはいけないんだ」,,,,
-102_1_2.json,705,Dialog,Kaoru,「ひどいよ光……、僕を１人にしないで」,"That is cruel, Hikaru... Do not
+102_1_2.json,705,Dialog,Kaoru,「ひどいよ光……、僕を１人にしないで」,"That's cruel, Hikaru... Don't
 leave me alone.",,,
 102_1_2.json,710,Dialog,Hikaru,「――馨っ！」,--Kaoru!,,,
 102_1_2.json,714,Dialog,Hikaru,……。,,,,
@@ -351,7 +350,7 @@ leave me alone.",,,
 things up, so if I go over
 there, I'd just be a nuisance.",,,
 102_1_2.json,716,Dialog,Hikaru,魔になるんだよね、きっと。,,,,
-102_1_2.json,722,Dialog,,……光の話題を広げるようなヘルプに入ろう。,"...I will help by building on
+102_1_2.json,722,Dialog,,……光の話題を広げるようなヘルプに入ろう。,"...I'll help by building on
 Hikaru's topic.",,,
 102_1_2.json,724,Dialog,,話の邪魔をしないように、そっと――。失礼し,"Careful not to interrupt, I
 quietly say, ""Excuse me,"" and
@@ -368,14 +367,14 @@ once.",,,
 102_1_2.json,764,Dialog,Kurakano,「みなさんでお出かけすると、楽しそうだと思,"Would it not be fun for everyone
 to go out together?",,,
 102_1_2.json,765,Dialog,Kurakano,いません？」,,,,
-102_1_2.json,771,Dialog,Hikaru,「あ、それいいかも」,"Oh, that might work.",,,
+102_1_2.json,771,Dialog,Hikaru,「あ、それいいかも」,"Oh, that might be good.",,,
 102_1_2.json,776,Dialog,Kaoru,「それなら予約しないとね」,"Then we should make a
 reservation.",,,
-102_1_2.json,781,Dialog,Hikaru,「どうせなら、新しいアトラクションが入った,"If we are going, let us pick
+102_1_2.json,781,Dialog,Hikaru,「どうせなら、新しいアトラクションが入った,"If we're going, let's pick
 somewhere with a new attraction.",,,
 102_1_2.json,782,Dialog,Hikaru,ところを選んで行こう」,,,,
-102_1_2.json,783,Dialog,Hikaru,なんの話で盛り上がってるのか、具体的にはわ,"I do not know exactly what they
-are so excited about, but...",,,
+102_1_2.json,783,Dialog,Hikaru,なんの話で盛り上がってるのか、具体的にはわ,"I don't know exactly what they're
+so excited about, but...",,,
 102_1_2.json,784,Dialog,Hikaru,からないけど……。,,,,
 102_1_2.json,785,Dialog,Hikaru,『アトラクション』っていうところがヒントだ,"If ""attraction"" is the clue--",,,
 102_1_2.json,786,Dialog,Hikaru,とすれば――。,,,,
@@ -389,7 +388,7 @@ too?",,,
 102_1_2.json,831,Dialog,Haruhi,新しいアトラクションが入ったばっかりの」,"The one that just got a new
 attraction.",,,
 102_1_2.json,842,Dialog,Kaoru,「ガンアクションと、ホーンテッドランドがお,"I heard Gun Action and Haunted
-House are supposed to be fun!",,,
+Land are supposed to be fun.",,,
 102_1_2.json,843,Dialog,Kaoru,もしろいらしいよね」,,,,
 102_1_2.json,853,Dialog,Kurakano,「わたくし、ホーンテッドランドに行ってみたい,I'd like to go to Haunted Land.,,,
 102_1_2.json,854,Dialog,Kurakano,な」,,,,
@@ -397,32 +396,31 @@ House are supposed to be fun!",,,
 you have to wait around three
 hours to get in--",,,
 102_1_2.json,857,Dialog,Haruhi,らい待たないと入れないって――」,,,,
-102_1_2.json,870,Dialog,Hikaru & Kaoru,「あ、貸し切りにするから大丈夫」,"Oh, we will rent the place out,
-so it is fine.",,,
+102_1_2.json,870,Dialog,Hikaru & Kaoru,「あ、貸し切りにするから大丈夫」,"Oh, we'll rent the whole place, so
+it's fine.",,,
 102_1_2.json,872,Dialog,Haruhi,「へえ、そうなんだ……」,Oh. Is that so...,,,
-102_1_2.json,873,Dialog,Haruhi,こういうところが、ついていけないんだよ,"This is exactly why I can't keep
-up...!",,,
+102_1_2.json,873,Dialog,Haruhi,こういうところが、ついていけないんだよ,"This is exactly the kind of thing I
+can't keep up with...",,,
 102_1_2.json,874,Dialog,Haruhi,ね……。,,,,
-102_1_2.json,882,Dialog,Hikaru & Kaoru,「それじゃ、あとは任せるから」,"Then we will leave the rest to
-you.",,,
+102_1_2.json,882,Dialog,Hikaru & Kaoru,「それじゃ、あとは任せるから」,Then we'll leave the rest to you.,,,
 102_1_2.json,884,Dialog,Haruhi,「うん、わかった」,"Yeah, got it.",,,
 102_1_2.json,887,Dialog,Haruhi,話がうまく広がったところで、光と馨は別のテー,"Once our conversation got going
 well, Hikaru and Kaoru went over
 to another table.",,,
 102_1_2.json,888,Dialog,Haruhi,ブルに向かった。,,,,
-102_1_2.json,889,Dialog,Haruhi,ヘルプは成功したけど、ここからの接客も頑張,"The help worked, but I still
-need to do my best from here!",,,
+102_1_2.json,889,Dialog,Haruhi,ヘルプは成功したけど、ここからの接客も頑張,"The help worked, but I still need
+to do my best from here.",,,
 102_1_2.json,890,Dialog,Haruhi,らないとね。,,,,
 102_1_2.json,916,Dialog,Hikaru,「ハルヒ、おまえなあ」,"Haruhi, you're something else.",,,
 102_1_2.json,918,Dialog,Haruhi,「……あれ？」,......huh?,,,
 102_1_2.json,926,Dialog,Kaoru,「僕らの話題は、アミューズメントパークのこ,Our topic is amusement parks.,,,
 102_1_2.json,927,Dialog,Kaoru,とだよ」,,,,
 102_1_2.json,929,Dialog,Haruhi,「ごめん、勘違いしちゃってた……」,"Sorry, I got the wrong idea...",,,
-102_1_2.json,938,Dialog,Hikaru,「罰ゲームとして、ハルヒには『クレイジーラ,"As punishment, my princess has
-to ride 'Crazy Ride.'",,,
+102_1_2.json,938,Dialog,Hikaru,「罰ゲームとして、ハルヒには『クレイジーラ,"As a penalty, Haruhi has to ride
+the 'Crazy Ride.'",,,
 102_1_2.json,939,Dialog,Hikaru,イド』に乗ってもらわないとね」,,,,
 102_1_2.json,945,Dialog,Kaoru,「光っ……、それは――」,Hikaru... that is--,,,
-102_1_2.json,954,Dialog,Kurakano,「………………」,,,,
+102_1_2.json,954,Dialog,Kurakano,「………………」,......,,,
 102_1_2.json,955,Dialog,Kurakano,馨と倉賀野さんの様子を見る限り、とんでもな,"Judging by Kaoru and
 Kurakano-san's reactions, it
 must be some ridiculous ride...",,,
@@ -430,24 +428,23 @@ must be some ridiculous ride...",,,
 102_1_2.json,959,Dialog,Haruhi,「ニュースで、３時間くらい待たないと入れな,"The news said you have to wait
 around three hours to get in--",,,
 102_1_2.json,960,Dialog,Haruhi,いって――」,,,,
-102_1_2.json,972,Dialog,Hikaru & Kaoru,「あ、貸し切りにするから大丈夫」,"Oh, we will rent the place out,
-so it is fine.",,,
+102_1_2.json,972,Dialog,Hikaru & Kaoru,「あ、貸し切りにするから大丈夫」,"Oh, we'll rent the whole place, so
+it's fine.",,,
 102_1_2.json,974,Dialog,Haruhi,「そうなんだ……」,Oh. Is that so...,,,
 102_1_2.json,984,Dialog,Kurakano,「ハルヒ君。わたくし、ホーンテッドランドに行っ,"Haruhi-kun. I want to go to
 Haunted Land!",,,
 102_1_2.json,985,Dialog,Kurakano,てみたいな」,,,,
-102_1_2.json,987,Dialog,Haruhi,「ええ、お付き合いしますよ」,Of course. I will go with you.,,,
+102_1_2.json,987,Dialog,Haruhi,「ええ、お付き合いしますよ」,Of course. I'll go with you.,,,
 102_1_2.json,992,Dialog,Kurakano,「ありがとう」,Thank you.,,,
-102_1_2.json,1005,Dialog,Hikaru & Kaoru,「それじゃあ、あとは任せるから」,"Then we will leave the rest to
-you.",,,
+102_1_2.json,1005,Dialog,Hikaru & Kaoru,「それじゃあ、あとは任せるから」,Then we'll leave the rest to you.,,,
 102_1_2.json,1008,Dialog,Hikaru & Kaoru,話がうまく広がったところで、光と馨は別のテー,"Once our conversation was going
 well, Hikaru and Kaoru went to
 another table.",,,
 102_1_2.json,1009,Dialog,Hikaru & Kaoru,ブルに向かった。,,,,
-102_1_2.json,1010,Dialog,Hikaru & Kaoru,ヘルプは失敗しちゃったけど、ここからの接客,"The assist failed, but I've got
-to do my best from here on out!",,,
+102_1_2.json,1010,Dialog,Hikaru & Kaoru,ヘルプは失敗しちゃったけど、ここからの接客,"The help didn't work out, but I've
+got to do my best from here on.",,,
 102_1_2.json,1011,Dialog,Hikaru & Kaoru,は頑張らないとね。,,,,
-102_1_2.json,1017,Dialog,,……馨の話題を広げるようなヘルプに入ろう。,"...I will help by building on
+102_1_2.json,1017,Dialog,,……馨の話題を広げるようなヘルプに入ろう。,"...I'll help by building on
 Kaoru's topic.",,,
 102_1_2.json,1019,Dialog,,話の邪魔をしないように、そっと――。失礼し,"Careful not to interrupt, I
 quietly say, ""Excuse me,"" and
@@ -459,12 +456,12 @@ join the table.",,,
 like we should add one more
 kind.",,,
 102_1_2.json,1047,Dialog,Hikaru,やしたほうがいいみたいなんだよね」,,,,
-102_1_2.json,1052,Dialog,Kaoru,「効果があるのかどうかなんて、ぜんぜん実感,"I cannot really tell whether
-they work at all, though.",,,
+102_1_2.json,1052,Dialog,Kaoru,「効果があるのかどうかなんて、ぜんぜん実感,"I can't really tell whether they
+work at all, though.",,,
 102_1_2.json,1053,Dialog,Kaoru,できないんだけどさ」,,,,
 102_1_2.json,1058,Dialog,Kurakano,「そうですか？　私は――」,Really? I--,,,
-102_1_2.json,1065,Dialog,,なんの話で盛り上がってるのか、具体的にはわ,"I do not know exactly what they
-are so excited about, but...",,,
+102_1_2.json,1065,Dialog,,なんの話で盛り上がってるのか、具体的にはわ,"I don't know exactly what they're
+so excited about, but...",,,
 102_1_2.json,1066,Dialog,,からないけど……。,,,,
 102_1_2.json,1067,Dialog,,『バランス』と『効果』っていうところがヒン,"If ""balance"" and ""effect"" are
 the clues--",,,
@@ -472,22 +469,22 @@ the clues--",,,
 102_1_2.json,1094,Dialog,Haruhi,「みんな飲んでいるんですね、サプリメント」,"Everyone takes supplements,
 huh?",,,
 102_1_2.json,1100,Dialog,Kaoru,「ハルヒは？」,"What about you, Haruhi?",,,
-102_1_2.json,1102,Dialog,Haruhi,「気になるけど、飲んでないよ。必要なさそう,"I'm curious, but I don't drink
-any. I don't think I need them.",,,
+102_1_2.json,1102,Dialog,Haruhi,「気になるけど、飲んでないよ。必要なさそう,"I'm curious, but I don't take any.
+I don't think I need them.",,,
 102_1_2.json,1103,Dialog,Haruhi,だし」,,,,
 102_1_2.json,1112,Dialog,Hikaru,「今度、僕らのわけてあげようか？」,"Want us to share ours with you
 sometime?",,,
 102_1_2.json,1114,Dialog,Haruhi,「いらない。だって、飲み続けないと駄目なん,"No thanks. You have to keep
 taking them, right?",,,
 102_1_2.json,1115,Dialog,Haruhi,でしょ？」,,,,
-102_1_2.json,1123,Dialog,Kaoru,「大丈夫、僕らがずっとわけてあげるから」,"It is fine. We will keep sharing
-ours with you.",,,
-102_1_2.json,1125,Dialog,Haruhi,「そういう問題じゃなくて、毎日ずっと飲むな,"That is not the problem. Taking
-them every single day sounds
-like a pain.",,,
+102_1_2.json,1123,Dialog,Kaoru,「大丈夫、僕らがずっとわけてあげるから」,"It's fine. We'll keep sharing ours
+with you.",,,
+102_1_2.json,1125,Dialog,Haruhi,「そういう問題じゃなくて、毎日ずっと飲むな,"That isn't the problem. Taking
+them every single day sounds like
+a pain.",,,
 102_1_2.json,1126,Dialog,Haruhi,んて面倒だから」,,,,
-102_1_2.json,1134,Dialog,Hikaru & Kaoru,「協調性ゼロだね」,You have zero group spirit.,,,
-102_1_2.json,1136,Dialog,Haruhi,「サプリメントなんて、みんなが飲んでるからっ,"Supplements are not something
+102_1_2.json,1134,Dialog,Hikaru & Kaoru,「協調性ゼロだね」,"Zero team spirit, huh.",,,
+102_1_2.json,1136,Dialog,Haruhi,「サプリメントなんて、みんなが飲んでるからっ,"Supplements aren't something
 you take just because everyone
 else is taking them, right?",,,
 102_1_2.json,1137,Dialog,Haruhi,て飲むものじゃないでしょ？」,,,,
@@ -498,49 +495,47 @@ mine...",,,
 from a doctor, so it's different
 from Hikaru and Kaoru.",,,
 102_1_2.json,1150,Dialog,Haruhi,光たちとは違いますよ」,,,,
-102_1_2.json,1163,Dialog,Hikaru & Kaoru,「じゃ、あとは任せるから」,"Then we will leave the rest to
-you.",,,
+102_1_2.json,1163,Dialog,Hikaru & Kaoru,「じゃ、あとは任せるから」,Then we'll leave the rest to you.,,,
 102_1_2.json,1165,Dialog,Haruhi,「うん、わかった」,"Yeah, got it.",,,
 102_1_2.json,1168,Dialog,Haruhi,話がうまく広がったところで、光と馨は別のテー,"Once our conversation was going
 well, Hikaru and Kaoru went over
 to another table.",,,
 102_1_2.json,1169,Dialog,Haruhi,ブルに向かった。,,,,
-102_1_2.json,1170,Dialog,Haruhi,ヘルプは成功したけど、ここからの接客も頑張,"The help worked, but I still
-need to do my best from here!",,,
+102_1_2.json,1170,Dialog,Haruhi,ヘルプは成功したけど、ここからの接客も頑張,"The help worked, but I still need
+to do my best from here.",,,
 102_1_2.json,1171,Dialog,Haruhi,らないとね。,,,,
-102_1_2.json,1194,Dialog,Kaoru,「ハルヒって、サプリメントに興味ないの？」,"Haruhi, are you not interested
-in supplements?",,,
+102_1_2.json,1194,Dialog,Kaoru,「ハルヒって、サプリメントに興味ないの？」,"Haruhi, aren't you interested in
+supplements?",,,
 102_1_2.json,1196,Dialog,Haruhi,「サプリメント？」,Supplements?,,,
 102_1_2.json,1201,Dialog,Kurakano,「わたくしたち、今飲んでるサプリメントのお話,"We were talking about the
-supplements we are taking now.",,,
+supplements we're taking now.",,,
 102_1_2.json,1202,Dialog,Kurakano,をしてたのよ」,,,,
 102_1_2.json,1207,Dialog,Haruhi,「あ……、すみません」,Ah... sorry.,,,
 102_1_2.json,1208,Dialog,Haruhi,ぜんぜん関係のない話題を選んじゃった……。,"I picked a completely unrelated
 topic...",,,
-102_1_2.json,1217,Dialog,Hikaru,「今度、わけてあげるから飲んでみなよ」,"I will share some with you next
-time, so try them.",,,
+102_1_2.json,1217,Dialog,Hikaru,「今度、わけてあげるから飲んでみなよ」,"I'll share some with you next time,
+so try them.",,,
 102_1_2.json,1219,Dialog,Haruhi,「うん、ありがと」,"Yeah, thanks.",,,
 102_1_2.json,1224,Dialog,Kurakano,「それなら、わたくしのサプリメントも……」,"In that case, please try my
 supplements too...",,,
-102_1_2.json,1226,Dialog,Haruhi,「え？　悪いですよ」,Huh? I could not impose.,,,
-102_1_2.json,1231,Dialog,Hikaru,「せっかく倉賀野姫がわけてくれるって言うん,"Kurakano-hime is kindly offering
-to share, so--",,,
+102_1_2.json,1226,Dialog,Haruhi,「え？　悪いですよ」,Huh? I couldn't impose.,,,
+102_1_2.json,1231,Dialog,Hikaru,「せっかく倉賀野姫がわけてくれるって言うん,"Since Princess Kurakano is kind
+enough to share--",,,
 102_1_2.json,1232,Dialog,Hikaru,だから――」,,,,
 102_1_2.json,1237,Dialog,Kaoru,「もらっておけば？」,Why not accept?,,,
 102_1_2.json,1238,Dialog,Kaoru,……みんなに言われてるのに断ったりしたら、,"...If they're all asking me,
 refusing might be rude.",,,
 102_1_2.json,1239,Dialog,Kaoru,失礼かもしれないなあ。,,,,
-102_1_2.json,1241,Dialog,Haruhi,「それじゃあ、お言葉に甘えて」,Then I will take you up on that.,,,
-102_1_2.json,1247,Dialog,Kurakano,「……良かった」,...I am glad.,,,
-102_1_2.json,1255,Dialog,Hikaru & Kaoru,「それじゃあ、あとは任せるから」,"Then we will leave the rest to
-you.",,,
+102_1_2.json,1241,Dialog,Haruhi,「それじゃあ、お言葉に甘えて」,Then I'll take you up on that.,,,
+102_1_2.json,1247,Dialog,Kurakano,「……良かった」,...I'm glad.,,,
+102_1_2.json,1255,Dialog,Hikaru & Kaoru,「それじゃあ、あとは任せるから」,Then we'll leave the rest to you.,,,
 102_1_2.json,1257,Dialog,Haruhi,「うん、わかった」,"Yeah, got it.",,,
 102_1_2.json,1261,Dialog,Haruhi,話がうまく広がったところで、光と馨は別のテー,"Once our conversation was going
 well, Hikaru and Kaoru went to
 another table.",,,
 102_1_2.json,1262,Dialog,Haruhi,ブルに向かった。,,,,
-102_1_2.json,1263,Dialog,Haruhi,ヘルプは失敗しちゃったけど、ここからの接客,"The assist failed, but I've got
-to do my best from here on out!",,,
+102_1_2.json,1263,Dialog,Haruhi,ヘルプは失敗しちゃったけど、ここからの接客,"The help didn't work out, but I've
+got to do my best from here on.",,,
 102_1_2.json,1264,Dialog,,は頑張らないとね。,,,,
 102_1_2.json,1277,Dialog,Sayuri,「ねえハルちゃん。あの話なんだけど……、進,"Hey, Haru-chan. About that
 matter... is it moving along?",,,
@@ -550,22 +545,21 @@ so should we call everyone over
 and talk it through?",,,
 102_1_2.json,1281,Dialog,Haruhi,みんなで相談しようか？」,,,,
 102_1_2.json,1286,Dialog,Sayuri,「私も、一緒に行っていいよね？」,"I can come with you, right?",,,
-102_1_2.json,1288,Dialog,Haruhi,「うん、行こう」,"Yeah, let us go.",,,
+102_1_2.json,1288,Dialog,Haruhi,「うん、行こう」,"Yeah, let's go.",,,
 102_1_2.json,1308,Dialog,Tamaki,「ハルヒー！　今日の部活動はどうだった？」,Haruhi! How was club today?,,,
-102_1_2.json,1310,Dialog,Haruhi,「そんなことよりも、プロデュースの話を進め,"More importantly, let us move
+102_1_2.json,1310,Dialog,Haruhi,「そんなことよりも、プロデュースの話を進め,"More importantly, let's move
 forward with the production
 plan.",,,
 102_1_2.json,1311,Dialog,Haruhi,ましょう」,,,,
 102_1_2.json,1324,Dialog,Kyoya,「そういえば、ハルヒは俺たちを選んでたな」,"Come to think of it, Haruhi
 chose us.",,,
-102_1_2.json,1326,Dialog,Sayuri,「よろしくお願いします」,Thank you for helping.,,,
-102_1_2.json,1331,Dialog,Tamaki,「では、場所を変えよう。乙女の悩みは、バラ,"Then let us change locations. A
+102_1_2.json,1326,Dialog,Sayuri,「よろしくお願いします」,Thank you very much.,,,
+102_1_2.json,1331,Dialog,Tamaki,「では、場所を変えよう。乙女の悩みは、バラ,"Then let's change locations. A
 maiden's troubles belong in the
 rose garden.",,,
 102_1_2.json,1332,Dialog,Tamaki,園にて」,,,,
-102_1_2.json,1342,Dialog,Tamaki,「小百合姫に伺いたいことがあるのですが……」,"Princess Sayuri, there is
-something I would like to ask
-you...",,,
+102_1_2.json,1342,Dialog,Tamaki,「小百合姫に伺いたいことがあるのですが……」,"Princess Sayuri, there's
+something I'd like to ask you...",,,
 102_1_2.json,1350,Dialog,Sayuri,「何でしょう？」,What is it?,,,
 102_1_2.json,1353,Dialog,Tamaki,「ハ、ハルヒの、よ、幼稚園の頃の話など、し,"I-I was hoping you could tell us
 about Haruhi back in
@@ -577,7 +571,7 @@ kindergarten...",,,
 but an even smaller Haruhi...",,,
 102_1_2.json,1377,Dialog,Tamaki,ミニチュアなハルヒ……」,,,,
 102_1_2.json,1380,Dialog,Tamaki,……ダメだ、この人。,...This guy is hopeless.,,,
-102_1_2.json,1387,Dialog,Kyoya,「バカはほっといて行くぞ、ハルヒ」,"Leave the fool alone. We are
+102_1_2.json,1387,Dialog,Kyoya,「バカはほっといて行くぞ、ハルヒ」,"Leave the fool alone. We're
 going, Haruhi.",,,
 102_1_2.json,1395,Dialog,Sayuri,「ふふ……」,Hehe...,,,
 102_1_2.json,1397,Dialog,Haruhi,「どうしたの？　小百合」,"What is it, Sayuri?",,,
@@ -585,7 +579,7 @@ going, Haruhi.",,,
 everyone adores Haru-chan in the
 Host Club...",,,
 102_1_2.json,1406,Dialog,Sayuri,いがられているんだなあって」,,,,
-102_1_2.json,1407,Dialog,Sayuri,……第三者からだとそう見えるんだ。,"...So that is how it looks from
+102_1_2.json,1407,Dialog,Sayuri,……第三者からだとそう見えるんだ。,"...So that's how it looks from
 the outside.",,,
 102_1_2.json,1416,Dialog,Tamaki,「さて、我がチームの方針だが……」,"Now, as for our team's plan...",,,
 102_1_2.json,1417,Dialog,Tamaki,環先輩の様子が変わった。,"Tamaki-senpai's demeanor
@@ -604,7 +598,7 @@ pounding of fear for the
 fluttering of love...",,,
 102_1_2.json,1439,Dialog,???,のときめきを錯覚させる……」,,,,
 102_1_2.json,1444,Dialog,???,あれ？　この声は……。,Huh? That voice...,,,
-102_1_2.json,1452,Dialog,Nekozawa,「ベルゼネフが……、いい案だと」,"Belzenef says... it is a fine
+102_1_2.json,1452,Dialog,Nekozawa,「ベルゼネフが……、いい案だと」,"Beelzenef says... it's a fine
 idea.",,,
 102_1_2.json,1460,Dialog,Tamaki,「ひっ！！」,Eek!!,,,
 102_1_2.json,1461,Dialog,Tamaki,猫澤先輩……、いつからここにいたんだろう。,"Nekozawa-senpai... how long
@@ -612,24 +606,23 @@ has he been here?",,,
 102_1_2.json,1469,Dialog,Kyoya,「却下だな」,Rejected.,,,
 102_1_2.json,1475,Dialog,Tamaki,「な、何が問題だというのだ？」,W-What is the problem?,,,
 102_1_2.json,1480,Dialog,Kyoya,「すべてだ」,Everything.,,,
-102_1_2.json,1486,Dialog,Tamaki,「…………」,,,,
+102_1_2.json,1486,Dialog,Tamaki,「…………」,......,,,
 102_1_2.json,1491,Dialog,Haruhi,「一刀両断ですね……」,That was ruthless...,,,
 102_1_2.json,1498,Dialog,Kyoya,「甘い顔をすると、つけあがるからな」,"If you go easy on him, he will
 get carried away.",,,
 102_1_2.json,1499,Dialog,Kyoya,それは、鏡夜先輩の言う通りなんだよね。,"Kyoya-senpai is right about
 that.",,,
 102_1_2.json,1507,Dialog,Tamaki,「ハ、ハルヒは？　ハルヒはどう思うのだ！？」,"H-Haruhi? What does Haruhi
-think!?",,,
+think?!",,,
 102_1_2.json,1508,Dialog,Tamaki,環先輩の提案に自分は……。,"As for Tamaki-senpai's
 suggestion, I...",,,
 102_1_2.json,1509,Choice,Tamaki,いいかもしれませんね,It might be good,,,
-102_1_2.json,1510,Choice,Tamaki,それはダメですよ,That will not work,,,
+102_1_2.json,1510,Choice,Tamaki,それはダメですよ,That won't work,,,
 102_1_2.json,1524,Dialog,Haruhi,「環先輩のアイディアは、いいかもしれません,"Tamaki-senpai's idea might be
 good.",,,
 102_1_2.json,1525,Dialog,Haruhi,ね」,,,,
-102_1_2.json,1532,Dialog,Tamaki,「ハ〜ルヒ！　ハルヒはいい子だな！！」,"Haruhi! You are such a good
-girl!!",,,
-102_1_2.json,1534,Dialog,Haruhi,「…………」,,,,
+102_1_2.json,1532,Dialog,Tamaki,「ハ〜ルヒ！　ハルヒはいい子だな！！」,Haruhi! You're such a good girl!!,,,
+102_1_2.json,1534,Dialog,Haruhi,「…………」,......,,,
 102_1_2.json,1542,Dialog,Kyoya,「……だが、どうやって彼をお化け屋敷に連れ,"...But how do you plan to lure
 him into a haunted house?",,,
 102_1_2.json,1543,Dialog,Kyoya,出すんだ？」,,,,
@@ -637,27 +630,27 @@ him into a haunted house?",,,
 attraction hosted by the Host
 Club...",,,
 102_1_2.json,1552,Dialog,Tamaki,ンとして……」,,,,
-102_1_2.json,1557,Dialog,Kyoya,「招待したところで、来るとは限らないだろう」,"Even if you invite him, there is
-no guarantee he will come.",,,
+102_1_2.json,1557,Dialog,Kyoya,「招待したところで、来るとは限らないだろう」,"Even if you invite him, there's no
+guarantee he will come.",,,
 102_1_2.json,1559,Dialog,Kyoya,「第一この季節に、そんなイベントが上手くい,"Besides, do you really think
 that kind of event will work in
 this season?",,,
 102_1_2.json,1560,Dialog,Kyoya,くと思うのか？」,,,,
-102_1_2.json,1565,Dialog,Tamaki,「…………」,,,,
+102_1_2.json,1565,Dialog,Tamaki,「…………」,......,,,
 102_1_2.json,1573,Dialog,Sayuri,「春にお化け屋敷ってちがうかな」,"Is a haunted house in spring
 kind of off?",,,
-102_1_2.json,1574,Dialog,Sayuri,……そっか。確かに季節はずれっていうのは,"...Right. It is definitely out
-of season.",,,
+102_1_2.json,1574,Dialog,Sayuri,……そっか。確かに季節はずれっていうのは,"...Right. It's definitely out of
+season.",,,
 102_1_2.json,1575,Dialog,Sayuri,あるよね。,,,,
-102_1_2.json,1582,Dialog,Haruhi,「……残念ですけど、お化け屋敷はやめましょ,"...Sorry, but let us drop the
+102_1_2.json,1582,Dialog,Haruhi,「……残念ですけど、お化け屋敷はやめましょ,"...Sorry, but let's drop the
 haunted house. All right,
 Tamaki-senpai?",,,
 102_1_2.json,1583,Dialog,Haruhi,う。いいですね？　環先輩」,,,,
 102_1_2.json,1588,Dialog,Tamaki,「……ハルヒが、そう言うなら」,"...If you say so, Haruhi.",,,
-102_1_2.json,1590,Dialog,Tamaki,高校生にもなって、いじけないで欲しい……。,"I wish he would not sulk like
-that as a high schooler...",,,
-102_1_2.json,1598,Dialog,Haruhi,「それは駄目ですよ」,That will not work.,,,
-102_1_2.json,1607,Dialog,Tamaki,「なっ、なぜ！？」,W-Why!?,,,
+102_1_2.json,1590,Dialog,Tamaki,高校生にもなって、いじけないで欲しい……。,"I wish he wouldn't sulk like that as
+a high schooler...",,,
+102_1_2.json,1598,Dialog,Haruhi,「それは駄目ですよ」,That won't work.,,,
+102_1_2.json,1607,Dialog,Tamaki,「なっ、なぜ！？」,W-Why?!,,,
 102_1_2.json,1609,Dialog,Haruhi,「春にお化け屋敷なんて不自然ですよ」,"A haunted house in spring is
 unnatural.",,,
 102_1_2.json,1620,Dialog,Sayuri,「私もハルちゃんの言う通りだと思う」,I think Haru-chan is right too.,,,
@@ -668,9 +661,9 @@ unnatural.",,,
 Haruhi won't take my side...",,,
 102_1_2.json,1647,Dialog,Tamaki,ルヒが俺の味方をしてくれないから……」,,,,
 102_1_2.json,1649,Dialog,Haruhi,「あー、そうですか」,"Oh, is that so.",,,
-102_1_2.json,1662,Dialog,Nekozawa,「こっ、これは！　ベルゼネフが……」,Th-This is! Belzenef is...,,,
-102_1_2.json,1670,Dialog,Tamaki,「ベ、ベルゼネフがっ！？」,B-Belzenef is!?,,,
-102_1_2.json,1676,Dialog,Nekozawa,「悲しんでいます……」,He is grieving...,,,
+102_1_2.json,1662,Dialog,Nekozawa,「こっ、これは！　ベルゼネフが……」,Th-This is! Beelzenef is...,,,
+102_1_2.json,1670,Dialog,Tamaki,「ベ、ベルゼネフがっ！？」,B-Beelzenef is?!,,,
+102_1_2.json,1676,Dialog,Nekozawa,「悲しんでいます……」,He's grieving...,,,
 102_1_2.json,1678,Dialog,Nekozawa,猫澤先輩はがっくり肩を落とすと、足音をたて,"Nekozawa-senpai slumped his
 shoulders, then walked away
 silently without making a sound.",,,
@@ -681,9 +674,9 @@ silently without making a sound.",,,
 cough, then stared intently at
 us.",,,
 102_1_2.json,1690,Dialog,,分たちをじっと見つめる。,,,,
-102_1_2.json,1695,Dialog,Tamaki,「血の涙を流す思いで、お化け屋敷はあきらめ,"With tears of blood, I'll
-abandon the haunted
-house--Princess Sayuri!",,,
+102_1_2.json,1695,Dialog,Tamaki,「血の涙を流す思いで、お化け屋敷はあきらめ,"With tears of blood, I give up the
+haunted house--but Princess
+Sayuri!",,,
 102_1_2.json,1696,Dialog,Tamaki,るが――、小百合姫」,,,,
 102_1_2.json,1704,Dialog,Sayuri,「は、はいっ」,Y-Yes!,,,
 102_1_2.json,1709,Dialog,Tamaki,「愛しの彼の好きなものは、ご存知ではありま,"Do you know anything your
@@ -738,25 +731,25 @@ thoroughly fed up.",,,
 102_1_2.json,1815,Dialog,Kyoya,つく。,,,,
 102_1_2.json,1816,Dialog,Kyoya,環先輩の考えた新しいアイディアは、お化け屋,"Tamaki-senpai's new idea fused a
 haunted house with Japanese
-sweets... ""Wagashi Manor.""",,,
+sweets... the 'Wagashi
+Mansion.'",,,
 102_1_2.json,1817,Dialog,Kyoya,敷と和菓子を融合させた……、『和菓子屋敷』。,,,,
 102_1_2.json,1818,Dialog,Kyoya,#Color[7]#Scale[1.8]お化け＝和菓子？,#Color[7]#Scale[1.8]Ghosts=wagashi?,,,
 102_1_2.json,1819,Dialog,Kyoya,…………意味不明です。,...It makes no sense.,,,
 102_1_2.json,1829,Dialog,Tamaki,「おもしろそうだと思うのだが……」,I think it sounds fun...,,,
-102_1_2.json,1831,Dialog,Haruhi,「自分のほうを見ないでください」,Please do not look at me.,,,
-102_1_2.json,1839,Dialog,Tamaki,「ハルちゃん、冷たい」,"Haru-chan, you are so cold.",,,
-102_1_2.json,1840,Dialog,Tamaki,そういう問題じゃないと思いますけどね……。,"I do not think that is the
-issue...",,,
-102_1_2.json,1848,Dialog,Kyoya,「今日はこれぐらいで切り上げておこう。あま,"Let us stop here for today. We
-cannot leave the club
-unattended too long.",,,
+102_1_2.json,1831,Dialog,Haruhi,「自分のほうを見ないでください」,Please don't look at me.,,,
+102_1_2.json,1839,Dialog,Tamaki,「ハルちゃん、冷たい」,"Haru-chan, you're so cold.",,,
+102_1_2.json,1840,Dialog,Tamaki,そういう問題じゃないと思いますけどね……。,I don't think that's the issue...,,,
+102_1_2.json,1848,Dialog,Kyoya,「今日はこれぐらいで切り上げておこう。あま,"Let's stop here for today. We
+can't leave the club unattended
+too long.",,,
 102_1_2.json,1849,Dialog,Kyoya,り部をあけるわけにもいかないからな」,,,,
-102_1_2.json,1854,Dialog,Tamaki,「では、戻るとするか」,Then let us head back.,,,
-102_1_2.json,1872,Dialog,Hikaru & Kaoru,「あれハルヒ、どうしたの？」,"Huh, Haruhi? What is up?",,,
+102_1_2.json,1854,Dialog,Tamaki,「では、戻るとするか」,Then let's head back.,,,
+102_1_2.json,1872,Dialog,Hikaru & Kaoru,「あれハルヒ、どうしたの？」,"Huh, Haruhi? What's up?",,,
 102_1_2.json,1880,Dialog,Haruhi,「例のプロデュース案のこと」,About that production plan.,,,
-102_1_2.json,1889,Dialog,Sayuri,「よろしくお願いします」,Thank you for helping.,,,
+102_1_2.json,1889,Dialog,Sayuri,「よろしくお願いします」,Thank you very much.,,,
 102_1_2.json,1894,Dialog,Hikaru,「じゃあ、場所かえる？」,Then want to change locations?,,,
-102_1_2.json,1899,Dialog,Kaoru,「向こうに行こっか」,Let us go over there.,,,
+102_1_2.json,1899,Dialog,Kaoru,「向こうに行こっか」,Let's go over there.,,,
 102_1_2.json,1905,Dialog,Haruhi,「ところで、２人は何かアイディアはある？」,"By the way, do you two have any
 ideas?",,,
 102_1_2.json,1917,Dialog,Hikaru & Kaoru,「ぜーんぜん、ちっとも」,Nope. None at all.,,,
@@ -768,8 +761,8 @@ motivated.",,,
 102_1_2.json,1922,Dialog,Haruhi,だけど？」,,,,
 102_1_2.json,1927,Dialog,Hikaru,「そりゃあ」,"Well, yeah.",,,
 102_1_2.json,1932,Dialog,Kaoru,「ハルヒが――」,Because Haruhi--,,,
-102_1_2.json,1940,Dialog,Hikaru & Kaoru,「ピンチならしかたないよねー」,"If you are in trouble, we have
-to help.",,,
+102_1_2.json,1940,Dialog,Hikaru & Kaoru,「ピンチならしかたないよねー」,"If you're in trouble, we have to
+help.",,,
 102_1_2.json,1949,Dialog,Sayuri,「ふふ……」,Hehe...,,,
 102_1_2.json,1951,Dialog,Haruhi,「どうしたの？　小百合」,"What is it, Sayuri?",,,
 102_1_2.json,1959,Dialog,Sayuri,「ううん、ただ、ハルちゃんがホスト部でかわ,"No, I was just thinking how much
@@ -781,54 +774,55 @@ accurate...",,,
 102_1_2.json,1975,Dialog,Hikaru,「結局、小百合姫は何でそいつのことをそこま,"So, Princess Sayuri, why do you
 care about him so much?",,,
 102_1_2.json,1976,Dialog,Hikaru,で想ってるの？」,,,,
-102_1_2.json,1981,Dialog,Sayuri,「初めて会ったパーティーで、ぼんやりしてる,"At our first party, you offered
-me sweets even though I was
-zoning out... That's so kind...",,,
+102_1_2.json,1981,Dialog,Sayuri,「初めて会ったパーティーで、ぼんやりしてる,"At the party where we first met, I
+was spacing out and he offered
+me Japanese sweets... That
+kindness of his...",,,
 102_1_2.json,1982,Dialog,Sayuri,私に和菓子をすすめてくれて……。そんな優し,,,,
 102_1_2.json,1983,Dialog,Sayuri,いところが……」,,,,
 102_1_2.json,1992,Dialog,Kaoru,「へえ、和菓子ねえ」,"Oh, Japanese sweets.",,,
 102_1_2.json,1997,Dialog,Sayuri,「ええ。彼、和菓子が好きなんです」,Yes. He likes Japanese sweets.,,,
 102_1_2.json,2002,Dialog,Haruhi,「甘党なのはわかったけど、これだけじゃどう,"So he likes sweets, but that
-alone does not give us much to
+alone doesn't give us much to
 work with. Anything else?",,,
 102_1_2.json,2003,Dialog,Haruhi,にもならないね。……他に何かないかな？」,,,,
 102_1_2.json,2012,Dialog,Hikaru,「それじゃあ、ダンスパーティーなんかどう？,Then how about a dance party?,,,
 102_1_2.json,2013,Dialog,Hikaru,で、盛り上がったところで告白！！」,"And when things are at their
 peak, she confesses!!",,,
-102_1_2.json,2019,Dialog,Kaoru,「和菓子が好きな地味な人には逆効果じゃない？,"Would that not backfire on
-someone quiet who likes Japanese
-sweets?",,,
+102_1_2.json,2019,Dialog,Kaoru,「和菓子が好きな地味な人には逆効果じゃない？,"Wouldn't that backfire on a plain
+guy who likes Japanese sweets?",,,
 102_1_2.json,2020,Dialog,Kaoru,僕は、ラブレターがいいと思うな」,"I think a love letter would be
 better.",,,
 102_1_2.json,2025,Dialog,Hikaru,「そんなのよりダンスのほうがいいに決まって,"Dancing is obviously better than
-that! Kaoru, you really do not
+that! Kaoru, you really don't
 understand atmosphere.",,,
 102_1_2.json,2026,Dialog,Hikaru,んじゃん！　馨は雰囲気の良さがわかってない,,,,
 102_1_2.json,2027,Dialog,Hikaru,よね！」,,,,
 102_1_2.json,2032,Dialog,Kaoru,「それだったらラブレターのほうが雰囲気ある,"If atmosphere matters, a love
 letter has more of it.",,,
 102_1_2.json,2033,Dialog,Kaoru,よ」,,,,
-102_1_2.json,2041,Dialog,Hikaru,「今どきラブレターだって？　ぷっ……、笑え,"A love letter in this day and
-age? Pfft... that is hilarious.
-Right, Haruhi?",,,
+102_1_2.json,2041,Dialog,Hikaru,「今どきラブレターだって？　ぷっ……、笑え,"A love letter in this day and age?
+Pfft... that's hilarious. Right,
+Haruhi?",,,
 102_1_2.json,2042,Dialog,Hikaru,るね。な、ハルヒ？」,,,,
 102_1_2.json,2044,Dialog,Haruhi,「……え？」,...Huh?,,,
 102_1_2.json,2056,Dialog,Kaoru,「ダンスパーティーなんて、ちょっと騒ぐだけ,"A dance party is just noisy
 fooling around. Right, Haruhi?",,,
 102_1_2.json,2057,Dialog,Kaoru,のお遊びじゃん。ね、ハルヒ？」,,,,
 102_1_2.json,2059,Dialog,Haruhi,「……え？」,...Huh?,,,
-102_1_2.json,2073,Dialog,Hikaru & Kaoru,「僕らのどっちを選ぶの！？」,Which one of us do you choose!?,,,
+102_1_2.json,2073,Dialog,Hikaru & Kaoru,「僕らのどっちを選ぶの！？」,Which one of us do you choose?!,,,
 102_1_2.json,2074,Dialog,Hikaru & Kaoru,……うーん。,...Hmm.,,,
 102_1_2.json,2075,Choice,Hikaru & Kaoru,光のほうかな,Pick Hikaru,,,
 102_1_2.json,2076,Choice,Hikaru & Kaoru,馨のほうかな,Pick Kaoru,,,
-102_1_2.json,2090,Dialog,Haruhi,「光のほうかなあ。ホスト部主催のパーティー,"Maybe it's Hikaru. The Host
-Club's hosting, so we can do
-lots.",,,
+102_1_2.json,2090,Dialog,Haruhi,「光のほうかなあ。ホスト部主催のパーティー,"I'd go with Hikaru. With a Host Club
+party, we could do all sorts of
+things.",,,
 102_1_2.json,2091,Dialog,Haruhi,ならいろいろできると思うし」,,,,
-102_1_2.json,2105,Dialog,Hikaru,「やっぱりハルヒもそう思うだろ？　決まりだ,"I knew you would think so too,
-Haruhi. It is settled!",,,
+102_1_2.json,2105,Dialog,Hikaru,「やっぱりハルヒもそう思うだろ？　決まりだ,"I knew you'd think so too, Haruhi.
+It's settled!",,,
 102_1_2.json,2106,Dialog,Hikaru,ね！」,,,,
-102_1_2.json,2111,Dialog,Kaoru,「……どうせ、僕なんて」,...It is not like I matter.,,,
+102_1_2.json,2111,Dialog,Kaoru,「……どうせ、僕なんて」,"...Not like my opinion counts
+anyway.",,,
 102_1_2.json,2113,Dialog,Haruhi,「ラブレターも良かったと思うけど、今回はに,"I think love letters are nice
 too, but let's do a lively party
 this time! How about it, Kaoru?",,,
@@ -838,20 +832,21 @@ boring love letter idea.",,,
 102_1_2.json,2123,Dialog,Hikaru,ディア捨てちゃってさ」,,,,
 102_1_2.json,2128,Dialog,Kaoru,「……つまんないってどういうこと？」,"...What do you mean, boring?",,,
 102_1_2.json,2133,Dialog,Hikaru,「考えてたことぜんぶ」,Everything about it.,,,
-102_1_2.json,2138,Dialog,Kaoru,「それ、どういうこと？」,What is that supposed to mean?,,,
-102_1_2.json,2143,Dialog,Hikaru,「馨は日本語もわかんないの？」,"Kaoru, do you not even
+102_1_2.json,2138,Dialog,Kaoru,「それ、どういうこと？」,What does that mean?,,,
+102_1_2.json,2143,Dialog,Hikaru,「馨は日本語もわかんないの？」,"Kaoru, can't you even
 understand Japanese?",,,
 102_1_2.json,2152,Dialog,Sayuri,「あ、あの……、２人とも……」,U-Um... you two...,,,
 102_1_2.json,2154,Dialog,Haruhi,「……始まっちゃった」,...Here they go.,,,
-102_1_2.json,2163,Dialog,Haruhi,「馨のほうかな。手紙なら、気持ちも伝えやす,"Maybe Kaoru. It might be easier
-to convey my feelings with a
-letter.",,,
+102_1_2.json,2163,Dialog,Haruhi,「馨のほうかな。手紙なら、気持ちも伝えやす,"I'd go with Kaoru. A letter makes
+it easier to get your feelings
+across.",,,
 102_1_2.json,2164,Dialog,Haruhi,いと思うし」,,,,
 102_1_2.json,2177,Dialog,Kaoru,「ハルヒもそう思うでしょ？　決まりだね」,"You think so too, right, Haruhi?
-It is settled.",,,
-102_1_2.json,2182,Dialog,Hikaru,「……どうせ、僕なんて」,...It is not like I matter.,,,
+It's settled.",,,
+102_1_2.json,2182,Dialog,Hikaru,「……どうせ、僕なんて」,"...Not like my opinion counts
+anyway.",,,
 102_1_2.json,2184,Dialog,Haruhi,「パーティーも良かったけど、今回はラブレ,"The party idea was good too, but
-this time let us go with a love
+this time let's go with a love
 letter.",,,
 102_1_2.json,2185,Dialog,Haruhi,ターでいこうよ」,,,,
 102_1_2.json,2194,Dialog,Kaoru,「そうそう、何でも盛り上げれば解決なんて、,"Exactly. Thinking everything
@@ -860,32 +855,33 @@ beyond childish.",,,
 102_1_2.json,2195,Dialog,Kaoru,ガキっぽいにもほどがあるよ」,,,,
 102_1_2.json,2200,Dialog,Hikaru,「……ガキっぽいってどういうこと」,"...What do you mean, childish?",,,
 102_1_2.json,2205,Dialog,Kaoru,「そのままの意味だけど？」,Exactly what it sounds like.,,,
-102_1_2.json,2210,Dialog,Hikaru,「どういうことだよ！」,What is that supposed to mean!?,,,
-102_1_2.json,2215,Dialog,Kaoru,「それくらいわかんないの？」,You cannot even figure that out?,,,
+102_1_2.json,2210,Dialog,Hikaru,「どういうことだよ！」,What is that supposed to mean?!,,,
+102_1_2.json,2215,Dialog,Kaoru,「それくらいわかんないの？」,You can't even figure that out?,,,
 102_1_2.json,2224,Dialog,Sayuri,「あ、あの……、２人とも……」,U-Um... you two...,,,
 102_1_2.json,2226,Dialog,Haruhi,「……始まっちゃった」,...Here they go.,,,
 102_1_2.json,2243,Dialog,Hikaru,「だいたい馨はいつだって……！」,"For starters, Kaoru, you
 always...!",,,
 102_1_2.json,2245,Dialog,Kaoru,「そんなこと言うけど、光だって……！」,"You say that, but Hikaru,
 you...!",,,
-102_1_2.json,2254,Dialog,Sayuri,「あ、あの、私のことでケンカなんて……」,"U-Um, please do not fight over
+102_1_2.json,2254,Dialog,Sayuri,「あ、あの、私のことでケンカなんて……」,"U-Um, please don't fight over
 me...",,,
 102_1_2.json,2257,Dialog,Haruhi,「２人とも！　ケンカなんてやめなよ！　小百,"Both of you! Stop fighting!
 Sayuri is upset too--",,,
 102_1_2.json,2258,Dialog,Haruhi,合だって困ってる――」,,,,
 102_1_2.json,2270,Dialog,Hikaru & Kaoru,「ハルヒも困ってるの？」,"Are you upset too, Haruhi?",,,
 102_1_2.json,2272,Dialog,Haruhi,「う……」,Urk...,,,
-102_1_2.json,2277,Dialog,Hikaru,「僕が馨のこと嫌いになるって思った？」,"Did you think I would start
-hating Kaoru?",,,
+102_1_2.json,2277,Dialog,Hikaru,「僕が馨のこと嫌いになるって思った？」,"Did you think I'd come to hate
+you, Kaoru?",,,
 102_1_2.json,2279,Dialog,Kaoru,「ううん。僕は自分のことが嫌いになれても、,"No. Even if I could hate myself,
-I couldn't hate Hikaru.",,,
+there's no way I could ever hate
+you, Hikaru.",,,
 102_1_2.json,2280,Dialog,Kaoru,光のことは嫌いになれるわけないから」,,,,
 102_1_2.json,2282,Dialog,Hikaru,「……僕もだよ、馨」,"...Me too, Kaoru.",,,
 102_1_2.json,2284,Dialog,Kaoru,「光っ……」,Hikaru...,,,
 102_1_2.json,2287,Dialog,Hikaru & Kaoru,「ひっかかったね」,Got you.,,,
 102_1_2.json,2289,Dialog,Sayuri,「あ、あの……、これって……」,U-Um... was that...?,,,
-102_1_2.json,2291,Dialog,Haruhi,「気にしなくていいから」,Do not worry about it.,,,
-102_1_2.json,2292,Dialog,Haruhi,真面目に考えてくれてると思った自分がバカだっ,"I was stupid for thinking they
+102_1_2.json,2291,Dialog,Haruhi,「気にしなくていいから」,Don't worry about it.,,,
+102_1_2.json,2292,Dialog,Haruhi,真面目に考えてくれてると思った自分がバカだっ,"I was an idiot for thinking they
 were taking this seriously...",,,
 102_1_2.json,2293,Dialog,Haruhi,た……。,,,,
 102_1_2.json,2301,Dialog,Renge,「素晴らしいですわっ！」,Splendid!,,,
@@ -918,18 +914,18 @@ Ta-ta for now!",,,
 102_1_2.json,2370,Dialog,,……。,,,,
 102_1_2.json,2371,Dialog,,れんげちゃん、何しに来たんだろう。,"What did Renge-chan come here
 for?",,,
-102_1_2.json,2385,Dialog,Honey,「あ、ハルちゃんとサユちゃんだ」,"Oh, it is Haru-chan and
+102_1_2.json,2385,Dialog,Honey,「あ、ハルちゃんとサユちゃんだ」,"Oh, it's Haru-chan and
 Sayu-chan!",,,
 102_1_2.json,2398,Dialog,Mori,「……どうした」,...What is it?,,,
 102_1_2.json,2400,Dialog,Haruhi,「小百合のこと、そろそろ相談したいんですけ,"I want to talk to you about
 Sayuri...",,,
 102_1_2.json,2401,Dialog,Haruhi,ど……」,,,,
-102_1_2.json,2403,Dialog,Sayuri,「よろしくお願いします」,Thank you for helping.,,,
+102_1_2.json,2403,Dialog,Sayuri,「よろしくお願いします」,Thank you very much.,,,
 102_1_2.json,2409,Dialog,Honey,「僕たちにまかせて！　ハルちゃんのお友だち,"Leave it to us! It's for
 Haru-chan's friend, right,
 Takashi?",,,
 102_1_2.json,2410,Dialog,Honey,のためだもんね、崇？」,,,,
-102_1_2.json,2415,Dialog,Mori,「……ああ、そうだな」,"...Yeah, that is right.",,,
+102_1_2.json,2415,Dialog,Mori,「……ああ、そうだな」,"...Yeah, that's right.",,,
 102_1_2.json,2424,Dialog,Sayuri,「ふふ……」,Hehe...,,,
 102_1_2.json,2426,Dialog,Haruhi,「どうしたの？　小百合」,"What is it, Sayuri?",,,
 102_1_2.json,2434,Dialog,Sayuri,「ううん、ただ、ハルちゃんがホスト部でかわ,"No, I was just thinking how much
@@ -940,8 +936,8 @@ the Host Club...",,,
 102_1_2.json,2449,Dialog,Honey,「ね、崇。あのおっきいアイス持ってきて」,"Hey, Takashi. Bring that huge
 ice cream over.",,,
 102_1_2.json,2454,Dialog,Mori,「……ここにか？」,...Here?,,,
-102_1_2.json,2460,Dialog,Honey,「うん！　アイスを食べながら、みんなで考え,"Yeah! Let us all think while we
-eat ice cream, okay?",,,
+102_1_2.json,2460,Dialog,Honey,「うん！　アイスを食べながら、みんなで考え,"Yeah! Let's all think while we eat
+ice cream, okay?",,,
 102_1_2.json,2461,Dialog,Honey,よ？」,,,,
 102_1_2.json,2466,Dialog,Mori,「……ダメだ、光邦」,"...No, Mitsukuni.",,,
 102_1_2.json,2470,Dialog,Mori,モリ先輩がハニー先輩の言うことをきかないな,"It's rare for Mori-senpai to
@@ -952,10 +948,10 @@ ignore Honey-senpai...",,,
 would be better if no outsiders
 heard this.",,,
 102_1_2.json,2482,Dialog,Mori,ないほうがいいだろう」,,,,
-102_1_2.json,2487,Dialog,Honey,「だいじょうぶ！　みんな聞いてないもん」,It is fine! Nobody is listening.,,,
-102_1_2.json,2492,Dialog,Honey,「ね、ハルちゃんだって、アイス食べながらが,"Right? Haru-chan, you would
-rather talk while eating ice
-cream too, right?",,,
+102_1_2.json,2487,Dialog,Honey,「だいじょうぶ！　みんな聞いてないもん」,It's fine! Nobody's listening.,,,
+102_1_2.json,2492,Dialog,Honey,「ね、ハルちゃんだって、アイス食べながらが,"Right, Haru-chan? You'd rather
+talk while eating ice cream too,
+right?",,,
 102_1_2.json,2493,Dialog,Honey,いいよね？」,,,,
 102_1_2.json,2494,Dialog,Honey,うーん……、どっちの意見に賛成しようかな。,"Hmm... Which opinion should I
 agree with?",,,
@@ -968,8 +964,8 @@ for your brain too.",,,
 102_1_2.json,2518,Dialog,Honey,ハニー先輩、すっかりごきげんだなあ。,"Honey-senpai is in a great mood
 now.",,,
 102_1_2.json,2520,Dialog,Haruhi,「でもハニー先輩、もし誰かに聞かれてウワサ,"But Honey-senpai, if someone
-asks and starts a rumor, that'd
-be bad, right?",,,
+overheard and it turned into a
+rumor, that'd be bad, right?",,,
 102_1_2.json,2521,Dialog,Haruhi,になったりしたら、困りますね？」,,,,
 102_1_2.json,2526,Dialog,Honey,「……あ、そっか」,"...Oh, right.",,,
 102_1_2.json,2536,Dialog,Haruhi,「もしここで誰かに聞かれてウワサになったり,"If anyone overhears us, rumors
@@ -977,18 +973,18 @@ might spread. Shall we change
 locations?",,,
 102_1_2.json,2537,Dialog,Haruhi,したら困りますから、場所は変えませんか？」,,,,
 102_1_2.json,2542,Dialog,Honey,「でもぉ、僕……、アイス食べたいよう」,But I... wanna eat ice cream.,,,
-102_1_2.json,2548,Dialog,Mori,「……ハルヒのためだ」,...It is for Haruhi.,,,
-102_1_2.json,2553,Dialog,Honey,「ハルちゃんのためなら、がまん、する……」,"If it is for Haru-chan, I will
-hold back...",,,
-102_1_2.json,2554,Dialog,Honey,小百合のためなんだけど……。,"It is for Sayuri, though...",,,
-102_1_2.json,2567,Dialog,Sayuri,「……じゃあ、別の場所でお話するの？」,"...Then we are going to talk
+102_1_2.json,2548,Dialog,Mori,「……ハルヒのためだ」,...It's for Haruhi.,,,
+102_1_2.json,2553,Dialog,Honey,「ハルちゃんのためなら、がまん、する……」,"If it's for Haru-chan, I'll hold
+back...",,,
+102_1_2.json,2554,Dialog,Honey,小百合のためなんだけど……。,"It's for Sayuri, though...",,,
+102_1_2.json,2567,Dialog,Sayuri,「……じゃあ、別の場所でお話するの？」,"...Then we're going to talk
 somewhere else?",,,
 102_1_2.json,2569,Dialog,Haruhi,「そうだね、どこに行こっか」,Right. Where should we go?,,,
 102_1_2.json,2572,Dialog,???,「おーっほっほっほ！」,O-hohoho!,,,
 102_1_2.json,2573,Dialog,???,……この声は。,...That voice.,,,
 102_1_2.json,2580,Dialog,Renge,「みなさん、お集まりでなんのご相談かしら」,"Everyone gathered together?
 What might you be discussing?",,,
-102_1_2.json,2593,Dialog,Mori,「行くぞ」,We are going.,,,
+102_1_2.json,2593,Dialog,Mori,「行くぞ」,We're going.,,,
 102_1_2.json,2603,Dialog,Haruhi,「あっ、モリ先輩」,"Ah, Mori-senpai.",,,
 102_1_2.json,2611,Dialog,Renge,「え？」,Huh?,,,
 102_1_2.json,2613,Dialog,Haruhi,「ごめんね、れんげちゃん」,"Sorry, Renge-chan.",,,
@@ -997,9 +993,9 @@ What might you be discussing?",,,
 102_1_2.json,2635,Dialog,Renge,「えええ？」,Whaaat?,,,
 102_1_2.json,2638,Dialog,Renge,廊下に出ると、モリ先輩とハニー先輩が待って,"When we stepped out into the
 hall, Mori-senpai and
-Honey-senpai were waiting!",,,
+Honey-senpai were waiting.",,,
 102_1_2.json,2639,Dialog,Renge,いた。,,,,
-102_1_2.json,2651,Dialog,Mori,「……食堂に行こう」,...Let us go to the cafeteria.,,,
+102_1_2.json,2651,Dialog,Mori,「……食堂に行こう」,...Let's go to the cafeteria.,,,
 102_1_2.json,2656,Dialog,Honey,「え？」,Huh?,,,
 102_1_2.json,2661,Dialog,Mori,「この時間なら誰にも聞かれないだろう。アイ,"At this hour, no one should
 overhear us. You can eat ice
@@ -1007,15 +1003,15 @@ cream too.",,,
 102_1_2.json,2662,Dialog,Mori,スも食べられる」,,,,
 102_1_2.json,2668,Dialog,Honey,「……そっか。ありがと崇！」,"...Oh, right. Thanks, Takashi!",,,
 102_1_2.json,2673,Dialog,Mori,「……ああ」,...Yeah.,,,
-102_1_2.json,2678,Dialog,Haruhi,「モリ先輩は、やっぱりハニー先輩に甘いんで,"You're still so soft on
-Honey-senpai, Mori-senpai.",,,
+102_1_2.json,2678,Dialog,Haruhi,「モリ先輩は、やっぱりハニー先輩に甘いんで,"Mori-senpai, you really are soft
+on Honey-senpai.",,,
 102_1_2.json,2679,Dialog,Haruhi,すね」,,,,
-102_1_2.json,2685,Dialog,Honey,「ハルちゃんちがうよ、あまいのはアイスのほ,"No, Haru-chan. The ice cream is
-what is sweet!",,,
+102_1_2.json,2685,Dialog,Honey,「ハルちゃんちがうよ、あまいのはアイスのほ,"No, Haru-chan. The ice cream's
+the sweet one!",,,
 102_1_2.json,2686,Dialog,Honey,うだよ」,,,,
 102_1_2.json,2695,Dialog,Sayuri,「……ふふ」,...Hehe.,,,
 102_1_2.json,2701,Dialog,Sayuri,……。,,,,
-102_1_2.json,2709,Dialog,Honey,「おなか、いっぱい」,I am full.,,,
+102_1_2.json,2709,Dialog,Honey,「おなか、いっぱい」,I'm full.,,,
 102_1_2.json,2711,Dialog,Honey,小百合と自分も甘いものを食べながら、いろん,"Sayuri and I chatted over some
 sweets about all kinds of stuff.",,,
 102_1_2.json,2712,Dialog,Honey,なことを話した。,,,,
@@ -1023,7 +1019,7 @@ sweets about all kinds of stuff.",,,
 sweets and how nice he was to
 Sayuri.",,,
 102_1_2.json,2714,Dialog,Honey,にとても優しくしてくれたこととか。,,,,
-102_1_2.json,2715,Dialog,Honey,でも、いい案は思いつかなかった。,"But we could not think of a good
+102_1_2.json,2715,Dialog,Honey,でも、いい案は思いつかなかった。,"But we couldn't think of a good
 idea.",,,
 102_1_2.json,2722,Dialog,Mori,「……そろそろ戻ったほうがいい」,...We should head back soon.,,,
 102_1_2.json,2724,Dialog,Haruhi,「あ、そうですね」,"Ah, right.",,,
@@ -1031,16 +1027,16 @@ idea.",,,
 me notice the time. We should
 stop here for today.",,,
 102_1_2.json,2726,Dialog,Haruhi,今日はこれくらいにしておこう。,,,,
-102_1_2.json,2739,Dialog,Honey,「ハルちゃんもサユちゃんも、また明日、がん,"Haru-chan, Sayu-chan, let us all
+102_1_2.json,2739,Dialog,Honey,「ハルちゃんもサユちゃんも、また明日、がん,"Haru-chan, Sayu-chan, let's all
 do our best again tomorrow!",,,
 102_1_2.json,2740,Dialog,Honey,ばろーね！」,,,,
 102_1_2.json,2745,Dialog,Sayuri,「はい」,Yes.,,,
 102_1_2.json,2753,Dialog,,…………。,,,,
-102_1_2.json,2754,Dialog,,いい案はでなかったなあ。,"We did not come up with a good
+102_1_2.json,2754,Dialog,,いい案はでなかったなあ。,"We didn't come up with a good
 idea.",,,
 102_1_2.json,2755,Dialog,,……がんばらないと。,...I have to keep trying.,,,
 102_1_2.json,2756,Dialog,,そうだ。パソコンのチェックを忘れないように,"Oh, right. I need to remember to
 check the computer.",,,
 102_1_2.json,2757,Dialog,,しないと。,,,,
-102_1_2.json,2759,Dialog,,さてと、それじゃあ寝ようかな……。,"Well then, I guess I will go to
+102_1_2.json,2759,Dialog,,さてと、それじゃあ寝ようかな……。,"Well then, I guess I'll go to
 sleep...",,,

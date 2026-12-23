@@ -1,30 +1,34 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-521_ev3020.json,2,Dialog,Kaoru,「僕らの考え方は、やっぱり他人には理解でき,"That's why our way of thinking is
-impossible for others to
+521_ev3020.json,2,Dialog,Kaoru,「僕らの考え方は、やっぱり他人には理解でき,"Our way of thinking really is
+impossible for other people to
 understand.",,,
 521_ev3020.json,3,Dialog,Kaoru,ないんだよ」,,,,
-521_ev3020.json,5,Dialog,Hikaru,「大丈夫だよ、馨。僕がいるだろ……」,"It's okay, Masato. I'm here...",,,
+521_ev3020.json,5,Dialog,Hikaru,「大丈夫だよ、馨。僕がいるだろ……」,"It's okay, Kaoru. I'm here...",,,
 521_ev3020.json,7,Dialog,Kaoru,「そうだね、僕は光がいてくれるだけで、他に,"That's right, as long as Hikaru is
 with me, I don't need anything
 else.",,,
 521_ev3020.json,8,Dialog,Kaoru,は何もいらない」,,,,
-521_ev3020.json,10,Dialog,Hikaru,「僕もだよ、馨」,"I do too, Kaoru.",,,
-521_ev3020.json,11,Dialog,Hikaru,……禁断の兄弟愛なのはいいけど、自分の前で,"...I'm fine with forbidden
-brotherly love, but I don't want
-to see it up close.",,,
+521_ev3020.json,10,Dialog,Hikaru,「僕もだよ、馨」,"Same here, Kaoru.",,,
+521_ev3020.json,11,Dialog,Hikaru,……禁断の兄弟愛なのはいいけど、自分の前で,"...I don't mind the forbidden
+brotherly love act, but I wish
+they wouldn't do it right in front
+of me.",,,
 521_ev3020.json,12,Dialog,Hikaru,展開されても困るんだけどなあ。,,,,
-521_ev3020.json,13,Dialog,Hikaru,もう少しやわらかく否定すれば良かったか,"Maybe I should've been
-softer... But if I don't back you
-up now, things will never change.",,,
+521_ev3020.json,13,Dialog,Hikaru,もう少しやわらかく否定すれば良かったか,"Maybe I should've turned them
+down more gently... For now I'd
+better smooth things over, or
+this'll go on forever.",,,
 521_ev3020.json,14,Dialog,Hikaru,な……。とりあえず、フォローだけはしておか,,,,
 521_ev3020.json,15,Dialog,Hikaru,ないと、いつまでたってもこのままだし。,,,,
-521_ev3020.json,17,Dialog,Hikaru & Kaoru,「僕らのなかへ入ってくるんだね……」,You're coming inside us...,,,
-521_ev3020.json,21,Dialog,Haruhi,「三角関係の設定はイヤだけど……、ごめんね。,"I don't like love triangles... but
-sorry.",,,
-521_ev3020.json,22,Dialog,Haruhi,さっきは」,Just now,,,
+521_ev3020.json,17,Dialog,Hikaru & Kaoru,「僕らのなかへ入ってくるんだね……」,"So you're coming into our
+world...",,,
+521_ev3020.json,21,Dialog,Haruhi,「三角関係の設定はイヤだけど……、ごめんね。,"I don't want to do the
+love-triangle setup... but I'm
+sorry",,,
+521_ev3020.json,22,Dialog,Haruhi,さっきは」,about earlier.,,,
 521_ev3020.json,24,Dialog,Kaoru,「どうしてあやまるの」,Why are you apologizing?,,,
-521_ev3020.json,26,Dialog,Haruhi,「２人とも一生懸命考えてくれた案なのに、,"Both of you came up with such
-thoughtful ideas, but I just kept
-turning them down...",,,
+521_ev3020.json,26,Dialog,Haruhi,「２人とも一生懸命考えてくれた案なのに、,"You both worked hard to come up
+with ideas, and all I did was shoot
+them down.",,,
 521_ev3020.json,27,Dialog,Haruhi,否定ばっかりしちゃったから」,,,,
 521_ev3020.json,29,Dialog,Hikaru,「なんだ、自覚あるんじゃん」,"Oh, so you're aware of it.",,,

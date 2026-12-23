@@ -1,18 +1,19 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-527_ev3080.json,4,Dialog,Hikaru,「じゃーん！　発信機能付のレコーダー！！」,"Ta-da! A recorder with a built-in
-transmitter!!",,,
+527_ev3080.json,4,Dialog,Hikaru,「じゃーん！　発信機能付のレコーダー！！」,"Ta-da! A recorder with a tracking
+function!!",,,
 527_ev3080.json,6,Dialog,Haruhi,「何、それ？」,What's that?,,,
-527_ev3080.json,8,Dialog,Hikaru,「……発信機がついてて、音声が録音できる機,"...It's got a transmitter and can
-record audio. A detective's tool
-with a handle.",,,
+527_ev3080.json,8,Dialog,Hikaru,「……発信機がついてて、音声が録音できる機,"...A detective gadget with a
+tracker and voice recorder built
+in.",,,
 527_ev3080.json,9,Dialog,Hikaru,能のついた探偵用の道具」,,,,
 527_ev3080.json,11,Dialog,Haruhi,「それって……」,That's...,,,
-527_ev3080.json,13,Dialog,Hikaru,「さっきの会話が、ぜんぶ録音できてるってワ,"I recorded all of our
-conversation just now!",,,
+527_ev3080.json,13,Dialog,Hikaru,「さっきの会話が、ぜんぶ録音できてるってワ,"Everything those guys said just
+now got recorded.",,,
 527_ev3080.json,14,Dialog,Hikaru,ケ」,,,,
-527_ev3080.json,15,Dialog,Hikaru,……なんだ、そういうことだったんだ。,...so that's what you meant.,,,
+527_ev3080.json,15,Dialog,Hikaru,……なんだ、そういうことだったんだ。,"...Oh, so that's what was going
+on.",,,
 527_ev3080.json,16,Dialog,Hikaru,…………。,,,,
-527_ev3080.json,18,Dialog,Haruhi,「それなら、もっと決定的な場面まで引っ張れ,"It would have been better to drag
-it out until a more decisive
-moment.",,,
+527_ev3080.json,18,Dialog,Haruhi,「それなら、もっと決定的な場面まで引っ張れ,"Then you should have waited until
+they did something more
+incriminating.",,,
 527_ev3080.json,19,Dialog,Haruhi,ば良かったのに」,,,,

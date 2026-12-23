@@ -1,6 +1,8 @@
-# Building revision 5 locally
+# Building locally
 
-The player package is `ouran-english-beta1-20261029-r5.zip` on GitHub Releases.
+The current player package is `ouran-english-beta1-20261217-r9-1.zip` on GitHub
+Releases. The recorded command below is from revision 5; later revisions use the
+same builder with more options (`python tools/build_candidate.py --help`).
 Use the original dialogue font. The older narrow-font builds are historical.
 
 ## Requirements

@@ -1,86 +1,90 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
 515_ev2060.json,2,Dialog,Haruhi,「……おいしいですか？」,...Is it good?,,,
-515_ev2060.json,4,Dialog,Kyoya,「口には合わないが、食べられないこともない,"It doesn't taste great, but I
-guess it's not bad.",,,
+515_ev2060.json,4,Dialog,Kyoya,「口には合わないが、食べられないこともない,"It's not to my taste, but it isn't
+inedible.",,,
 515_ev2060.json,5,Dialog,Kyoya,な」,,,,
-515_ev2060.json,6,Dialog,Kyoya,あ、やっぱり……。でも食べられるならいいよ,"Ah, I knew it... But if they're
-edible, that's okay, right?",,,
+515_ev2060.json,6,Dialog,Kyoya,あ、やっぱり……。でも食べられるならいいよ,"Ah, I figured... But as long as
+he can eat it, that's fine.",,,
 515_ev2060.json,7,Dialog,Kyoya,ね。,,,,
-515_ev2060.json,9,Dialog,Kyoya,「おまえは、そのサラダだけで足りるのか？」,"Are you gonna be okay on just
-that salad?",,,
-515_ev2060.json,11,Dialog,Haruhi,「はい、自分は食べてきてますから」,"Yeah, I've already eaten.",,,
-515_ev2060.json,12,Dialog,Haruhi,そういう訳で、新発売のサラダを選んだんだけ,"I picked the new salad... Turns
-out teriyaki chicken goes
-surprisingly well with it!",,,
+515_ev2060.json,9,Dialog,Kyoya,「おまえは、そのサラダだけで足りるのか？」,Is that salad enough for you?,,,
+515_ev2060.json,11,Dialog,Haruhi,「はい、自分は食べてきてますから」,"Yes, I already ate before I came.",,,
+515_ev2060.json,12,Dialog,Haruhi,そういう訳で、新発売のサラダを選んだんだけ,"That's why I picked the new
+salad... and it's really good.
+Teriyaki chicken and salad go
+surprisingly well together.",,,
 515_ev2060.json,13,Dialog,Haruhi,ど……。これがおいしい。照り焼きチキンとサ,,,,
 515_ev2060.json,14,Dialog,Haruhi,ラダって意外に合う。,,,,
-515_ev2060.json,15,Dialog,Haruhi,簡単そうだから、今度お父さんにも作ってあげ,"It looks easy, so maybe I'll make
-some for Dad next time!",,,
+515_ev2060.json,15,Dialog,Haruhi,簡単そうだから、今度お父さんにも作ってあげ,"It looks easy, so maybe I'll make it
+for Dad sometime.",,,
 515_ev2060.json,16,Dialog,Haruhi,ようかな。,,,,
-515_ev2060.json,18,Dialog,Kyoya,「…………」,,,,
-515_ev2060.json,19,Dialog,Kyoya,あれ？　……鏡夜先輩がじっと見てる？,"Huh? ...Is Kyoya-senpai staring
-at me?",,,
-515_ev2060.json,20,Dialog,Kyoya,視線の先は……、サラダ。たった今チキンとサ,"He's eyeing the salad... or my
-fork, which just speared chicken
-and vegetables...",,,
+515_ev2060.json,18,Dialog,Kyoya,「…………」,......,,,
+515_ev2060.json,19,Dialog,Kyoya,あれ？　……鏡夜先輩がじっと見てる？,"Huh? ...Is Kyoya-senpai
+staring?",,,
+515_ev2060.json,20,Dialog,Kyoya,視線の先は……、サラダ。たった今チキンとサ,"He's looking at... the salad. Or
+maybe at my fork, which just
+speared some chicken and
+salad...",,,
 515_ev2060.json,21,Dialog,Kyoya,ラダを突き刺した、自分のフォークみたいだけ,,,,
 515_ev2060.json,22,Dialog,Kyoya,ど……。,,,,
-515_ev2060.json,26,Dialog,Kyoya,「お、おい……」,Oi... hey...,,,
+515_ev2060.json,26,Dialog,Kyoya,「お、おい……」,H-Hey...,,,
 515_ev2060.json,28,Dialog,Haruhi,「良かったら、どうぞ？」,Want some?,,,
-515_ev2060.json,29,Dialog,Haruhi,チキンとサラダを突き刺したフォークを、先輩,"I aim the fork with chicken and
-salad at Senior's mouth.",,,
+515_ev2060.json,29,Dialog,Haruhi,チキンとサラダを突き刺したフォークを、先輩,"I held my fork with the chicken and
+salad up to his mouth.",,,
 515_ev2060.json,30,Dialog,Haruhi,の口元へと向けてみる。,,,,
-515_ev2060.json,32,Dialog,Kyoya,「…………」,,,,
-515_ev2060.json,33,Dialog,Kyoya,あれ、いらないのかな？,"Oh, do you not need that?",,,
-515_ev2060.json,34,Dialog,Kyoya,あ、そうか……。こういうのは、別のお皿に取,"Oh, I see... You're supposed to
-put this on a different plate.",,,
+515_ev2060.json,32,Dialog,Kyoya,「…………」,......,,,
+515_ev2060.json,33,Dialog,Kyoya,あれ、いらないのかな？,"Huh, he doesn't want it?",,,
+515_ev2060.json,34,Dialog,Kyoya,あ、そうか……。こういうのは、別のお皿に取,"Oh, right... With this sort of
+thing, you have to put it on a
+separate plate.",,,
 515_ev2060.json,35,Dialog,Kyoya,り分けないとダメなんだ。,,,,
-515_ev2060.json,37,Dialog,Haruhi,「すみません、つい」,"Sorry, I couldn't help myself.",,,
-515_ev2060.json,40,Dialog,Kyoya,「…………」,,,,
-515_ev2060.json,41,Dialog,Kyoya,手を引こうとしたとき、鏡夜先輩が食べてくれ,"When I reached for your hand,
-Kyoya-senpai ate it instead!",,,
+515_ev2060.json,37,Dialog,Haruhi,「すみません、つい」,"Sorry, I didn't think.",,,
+515_ev2060.json,40,Dialog,Kyoya,「…………」,......,,,
+515_ev2060.json,41,Dialog,Kyoya,手を引こうとしたとき、鏡夜先輩が食べてくれ,"Just as I started to pull my hand
+back, Kyoya-senpai ate it.",,,
 515_ev2060.json,42,Dialog,Kyoya,た。,,,,
-515_ev2060.json,45,Dialog,Kyoya,「なんだ？　こんなところで周りの目を気にし,"What's up? Worrying about what
-others think here doesn't make
-sense.",,,
+515_ev2060.json,45,Dialog,Kyoya,「なんだ？　こんなところで周りの目を気にし,"What? There's no point worrying
+about what people think in a place
+like this.",,,
 515_ev2060.json,46,Dialog,Kyoya,ても意味がないだろう」,,,,
-515_ev2060.json,49,Dialog,Kyoya,「……まあ、いきなりフォークを突き出された,"Well, to be honest, I was a bit
-startled when he suddenly thrust
-a fork at me.",,,
+515_ev2060.json,49,Dialog,Kyoya,「……まあ、いきなりフォークを突き出された,"...Though I was a little
+surprised when you suddenly
+stuck a fork in my face.",,,
 515_ev2060.json,50,Dialog,Kyoya,ときは、多少おどろいたが」,,,,
-515_ev2060.json,52,Dialog,Haruhi,「お行儀が悪くてすみませんね。サラダを見て,"Sorry for my bad manners. I
-thought you wanted the salad
-since you were looking at it.",,,
+515_ev2060.json,52,Dialog,Haruhi,「お行儀が悪くてすみませんね。サラダを見て,"Sorry for my bad manners. You
+were looking at the salad, so I
+thought you wanted some.",,,
 515_ev2060.json,53,Dialog,Haruhi,たから、食べたいのかなって思ったんです」,,,,
 515_ev2060.json,55,Dialog,Kyoya,「いや……、おまえ、サラダにドレッシングを,"No... You put dressing on your
-salad...",,,
+salad, didn't you?",,,
 515_ev2060.json,56,Dialog,Kyoya,かけていただろう」,,,,
-515_ev2060.json,58,Dialog,Haruhi,「かけましたけど？」,Did I call you?,,,
-515_ev2060.json,59,Dialog,Haruhi,サラダについてきたし。そういうものだと思っ,"I got a salad too. I thought that
-was how it would be...",,,
+515_ev2060.json,58,Dialog,Haruhi,「かけましたけど？」,I did. Why?,,,
+515_ev2060.json,59,Dialog,Haruhi,サラダについてきたし。そういうものだと思っ,"It came with the salad. I thought
+that's what you're supposed to
+do...",,,
 515_ev2060.json,60,Dialog,Haruhi,てたから……。,,,,
-515_ev2060.json,62,Dialog,Kyoya,「フレンチドレッシングをかけたサラダに、和,"How about salad with French
-dressing and Japanese-style
-grilled teriyaki chicken?",,,
+515_ev2060.json,62,Dialog,Kyoya,「フレンチドレッシングをかけたサラダに、和,"I was only wondering how
+Japanese-style teriyaki chicken
+would go with a salad in French
+dressing.",,,
 515_ev2060.json,63,Dialog,Kyoya,風の照り焼きチキンの組み合わせはどうなのか,,,,
 515_ev2060.json,64,Dialog,Kyoya,と思っただけだ」,,,,
-515_ev2060.json,65,Dialog,Kyoya,…………そんなことを考えてたんですか。それ,"...You were thinking that? You
-could've asked. But I got to eat
-it, so it's good.",,,
+515_ev2060.json,65,Dialog,Kyoya,…………そんなことを考えてたんですか。それ,"......That's what he was
+thinking? He could have just
+asked. But he got to eat it in the
+end, so it worked out.",,,
 515_ev2060.json,66,Dialog,Kyoya,なら聞いてくれれば良かったのに。でも、結局,,,,
 515_ev2060.json,67,Dialog,Kyoya,は食べれたんだし、良かったんだよね。,,,,
-515_ev2060.json,69,Dialog,Haruhi,「どうでした？　お味は」,How was it? How did it taste?,,,
-515_ev2060.json,71,Dialog,Kyoya,「ドレッシングとのバランスが悪いな、かけす,"The dressing's out of balance.
-Too much. But the combination
-isn't bad.",,,
+515_ev2060.json,69,Dialog,Haruhi,「どうでした？　お味は」,So? How did it taste?,,,
+515_ev2060.json,71,Dialog,Kyoya,「ドレッシングとのバランスが悪いな、かけす,"The dressing is out of balance.
+Too much of it. But as a
+combination, it's not bad.",,,
 515_ev2060.json,72,Dialog,Kyoya,ぎだ。だが、組み合わせとしては悪くない」,,,,
-515_ev2060.json,74,Dialog,Haruhi,「そうですか」,"Oh, really?",,,
-515_ev2060.json,76,Dialog,Kyoya,「……笑うところか？　……おい、そろそろ行,"...Is this something to laugh
-about? ...Come on, we should
-get going.",,,
+515_ev2060.json,74,Dialog,Haruhi,「そうですか」,I see.,,,
+515_ev2060.json,76,Dialog,Kyoya,「……笑うところか？　……おい、そろそろ行,"...Is that funny? ...Hey, it's
+time to go.",,,
 515_ev2060.json,77,Dialog,Kyoya,くぞ」,,,,
-515_ev2060.json,79,Dialog,Haruhi,「はい、わかってます」,"Yeah, I get it.",,,
-515_ev2060.json,80,Dialog,Haruhi,残りのサラダを口に運びながら、いつも通りの,"Shoveling the rest of my salad, I
-kept my usual posture as I stared
-at Kyo-senpai's face.",,,
+515_ev2060.json,79,Dialog,Haruhi,「はい、わかってます」,"Yes, I know.",,,
+515_ev2060.json,80,Dialog,Haruhi,残りのサラダを口に運びながら、いつも通りの,"Eating the rest of my salad, I
+looked at Kyoya-senpai's face,
+composed as always.",,,
 515_ev2060.json,81,Dialog,Haruhi,姿勢を崩さない鏡夜先輩の顔を見つめた。,,,,

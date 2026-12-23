@@ -1,43 +1,44 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-550_ev6010.json,2,Dialog,Mori,「…………」,,,,
-550_ev6010.json,3,Dialog,Mori,モリ先輩は壁にヒジをつくと、少し屈むように,"Mori-senpai leans in, elbows on
-the wall, bringing his face close
-to yours.",,,
+550_ev6010.json,2,Dialog,Mori,「…………」,......,,,
+550_ev6010.json,3,Dialog,Mori,モリ先輩は壁にヒジをつくと、少し屈むように,"Mori-senpai put his elbow against
+the wall and leaned down,
+bringing his face close to mine.",,,
 550_ev6010.json,4,Dialog,Mori,して自分に顔を近づける。,,,,
 550_ev6010.json,6,Dialog,Haruhi,「あのー……」,Um...,,,
-550_ev6010.json,7,Dialog,Haruhi,モリ先輩が何をしたいのか、ちっとも分からな,"I have no idea what Mori-senpai
-wants...",,,
+550_ev6010.json,7,Dialog,Haruhi,モリ先輩が何をしたいのか、ちっとも分からな,"I have no idea what Mori-senpai is
+trying to do...",,,
 550_ev6010.json,8,Dialog,Haruhi,いんですけど……。,,,,
-550_ev6010.json,10,Dialog,Haruhi,「自分は、何かすればいいんでしょうか？」,Should I do something?,,,
+550_ev6010.json,10,Dialog,Haruhi,「自分は、何かすればいいんでしょうか？」,Am I supposed to do something?,,,
 550_ev6010.json,12,Dialog,Mori,「……怖く、ないか」,...Aren't you scared?,,,
-550_ev6010.json,14,Dialog,Haruhi,「はあ、別に……」,"Hmph, whatever...",,,
-550_ev6010.json,16,Dialog,Mori,「…………」,,,,
-550_ev6010.json,17,Dialog,Mori,……モリ先輩は自分を怖がらせてどうしたいん,"...what do you want by scaring
-me, Mori-senpai? Besides, I'm not
-even sure what to do.",,,
+550_ev6010.json,14,Dialog,Haruhi,「はあ、別に……」,"Um, not really...",,,
+550_ev6010.json,16,Dialog,Mori,「…………」,......,,,
+550_ev6010.json,17,Dialog,Mori,……モリ先輩は自分を怖がらせてどうしたいん,"...What does Mori-senpai want by
+scaring me? And I don't really
+know what I'm supposed to do...",,,
 550_ev6010.json,18,Dialog,Mori,だろう。それに、何をすればいいのかもよく分,,,,
 550_ev6010.json,19,Dialog,Mori,からないし。,,,,
-550_ev6010.json,20,Dialog,Mori,――あ。もしかして、小百合を強引に誘ったと,"Oh. Will they make Majima-kun
-rescue Sayuri after dragging her
-here?",,,
+550_ev6010.json,20,Dialog,Mori,――あ。もしかして、小百合を強引に誘ったと,"--Oh. Maybe he's planning for
+Majima-kun to rescue Sayuri from
+someone pushy coming on to her.",,,
 550_ev6010.json,21,Dialog,Mori,ころを真嶋君に助け出させようとするつもりじゃ,,,,
 550_ev6010.json,22,Dialog,Mori,ないのかな。,,,,
-550_ev6010.json,23,Dialog,,このあいだ見たドラマの展開だけど、そんな気,"That drama I saw the other day
-felt so pretentious... Maybe
-even Mori-senpai watched it!",,,
+550_ev6010.json,23,Dialog,,このあいだ見たドラマの展開だけど、そんな気,"That's how a drama I saw the other
+day went, so I have a feeling.
+Maybe Mori-senpai watched it too.",,,
 550_ev6010.json,24,Dialog,,がする。もしかしたらモリ先輩も見てたのかも。,,,,
-550_ev6010.json,25,Dialog,,とりあえず、この体勢から――。,"For now, from this position--.",,,
+550_ev6010.json,25,Dialog,,とりあえず、この体勢から――。,"For now, from this position--",,,
 550_ev6010.json,27,Dialog,Mori,「やはり、俺では駄目か……」,"I guess I'm not good enough after
 all...",,,
-550_ev6010.json,29,Dialog,Haruhi,「駄目じゃないとは思いますけど、モリ先輩っ,"I don't think it's impossible, but
-Mori-senpai is so big... and he
-looks really strong--",,,
+550_ev6010.json,29,Dialog,Haruhi,「駄目じゃないとは思いますけど、モリ先輩っ,"I don't think you're no good, but
+you're so big, Mori-senpai...
+And, well, you look strong, so--",,,
 550_ev6010.json,30,Dialog,Haruhi,て大きくて……。その、強そうだから――」,,,,
-550_ev6010.json,33,Dialog,Haruhi,「ドラマみたいな展開を期待しても、失敗する,"Even if you expect a drama-like
-turn of events, it might fail.",,,
+550_ev6010.json,33,Dialog,Haruhi,「ドラマみたいな展開を期待しても、失敗する,"Even if you hope for a
+drama-style turn of events, it
+might fail, you know?",,,
 550_ev6010.json,34,Dialog,Haruhi,かもしれませんよ？」,,,,
-550_ev6010.json,37,Dialog,Mori,「そういうものなのか」,That's just how it is.,,,
+550_ev6010.json,37,Dialog,Mori,「そういうものなのか」,Is that how it is?,,,
 550_ev6010.json,39,Dialog,Haruhi,「それにこんなやり方は、モリ先輩には似合い,"Besides, this kind of approach
 doesn't suit you, Mori-senpai.",,,
 550_ev6010.json,40,Dialog,Haruhi,ませんよ」,,,,
-550_ev6010.json,42,Dialog,Mori,「……そうか」,"...oh, really?",,,
+550_ev6010.json,42,Dialog,Mori,「……そうか」,...I see.,,,

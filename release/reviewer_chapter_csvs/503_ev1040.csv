@@ -1,18 +1,20 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-503_ev1040.json,3,Dialog,Haruhi,「あ、れ……、先輩？」,"Ah, hey... senpai?",,,
-503_ev1040.json,4,Dialog,Haruhi,ギュッと閉じていた目を開けると、環先輩の笑,"I opened my tightly shut eyes to
-see Senpai's smile peeking at me.",,,
+503_ev1040.json,3,Dialog,Haruhi,「あ、れ……、先輩？」,Huh... Senpai?,,,
+503_ev1040.json,4,Dialog,Haruhi,ギュッと閉じていた目を開けると、環先輩の笑,"When I opened my tightly shut
+eyes, Tamaki-senpai's smiling
+face was looking down at me.",,,
 503_ev1040.json,5,Dialog,Haruhi,顔が自分をのぞき込んでいた。,,,,
 503_ev1040.json,8,Dialog,Tamaki,「間に合った……」,Made it...,,,
-503_ev1040.json,9,Dialog,Tamaki,自分は、環先輩にしっかりと抱きとめられてい,I was held tightly by Tama-chan.,,,
+503_ev1040.json,9,Dialog,Tamaki,自分は、環先輩にしっかりと抱きとめられてい,"Tamaki-senpai had caught me
+safely in his arms.",,,
 503_ev1040.json,10,Dialog,Tamaki,た。,,,,
-503_ev1040.json,12,Dialog,Haruhi,「ありがとうございます……」,Thanks a lot...,,,
+503_ev1040.json,12,Dialog,Haruhi,「ありがとうございます……」,Thank you...,,,
 503_ev1040.json,14,Dialog,Tamaki,「大丈夫か？　どこか、痛いところは？」,You okay? Anywhere hurt?,,,
-503_ev1040.json,16,Dialog,Haruhi,「ありません、平気ですよ。この子もね」,"I'm fine, really. This kid's okay
+503_ev1040.json,16,Dialog,Haruhi,「ありません、平気ですよ。この子もね」,"No, I'm fine. This little one is
 too.",,,
-503_ev1040.json,18,Dialog,Haruhi,にゃー。,meow.,,,
-503_ev1040.json,19,Dialog,Haruhi,自分の腕のなかで、ネコが声を上げる。自分が,"The cat meows in my arms, no
-longer trying to escape once it
-realizes it's been saved.",,,
+503_ev1040.json,18,Dialog,Haruhi,にゃー。,*Meow.*,,,
+503_ev1040.json,19,Dialog,Haruhi,自分の腕のなかで、ネコが声を上げる。自分が,"The cat mews in my arms. Maybe it
+understands it was rescued--it
+doesn't try to run anymore.",,,
 503_ev1040.json,20,Dialog,Haruhi,助けられたとわかるのか、もう逃げようとはし,,,,
 503_ev1040.json,21,Dialog,Haruhi,なかった。,,,,

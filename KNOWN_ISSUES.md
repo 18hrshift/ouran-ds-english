@@ -1,4 +1,4 @@
-# Beta 1 revision 9 known limits
+# Beta 1 revision 9.1 known limits
 
 - Full routes/endings, other-emulator, hardware, and mobile-browser coverage
   remain incomplete. One existing battery-save check covers Prologue only.

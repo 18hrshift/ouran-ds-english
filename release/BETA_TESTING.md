@@ -1,6 +1,6 @@
-# Beta 1 revision 9 testing
+# Beta 1 revision 9.1 testing
 
-Build: `ouran-english-beta1-20261201-r9`. Report results through
+Build: `ouran-english-beta1-20261217-r9-1`. Report results through
 https://github.com/18hrshift/ouran-ds-english/issues/new/choose .
 Include build, emulator/browser version or hardware, route/chapter/day,
 reproduction steps, and screenshots where helpful. Report successful runs too.
@@ -51,5 +51,5 @@ Clip 06's appearance was owner-approved; this is not full listening coverage.
 Treat reproducible crashes, progression blockers, save loss, incorrect output
 hashes, and unusable downloads as urgent. Record translation/timing corrections
 separately with their exact location. Retest fixes in a new revision; preserve
-revision 9 and its checksum for comparison. Full coverage and contextual review
+revision 9.1 and its checksum for comparison. Full coverage and contextual review
 are required before claiming a fully reviewed 1.0.

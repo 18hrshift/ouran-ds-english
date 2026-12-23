@@ -1,32 +1,33 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-507_ev1080.json,1,Dialog,,環先輩が心配そうな表情で、そっと右腕をとっ,"Senpai looks worried and gently
-rolls up my sleeve.",,,
+507_ev1080.json,1,Dialog,,環先輩が心配そうな表情で、そっと右腕をとっ,"With a worried look,
+Tamaki-senpai gently took my
+right arm and rolled up the
+sleeve.",,,
 507_ev1080.json,2,Dialog,,て袖をまくった。,,,,
-507_ev1080.json,4,Dialog,Tamaki,「大丈夫か……、ハルヒ」,You okay... Haruhi?,,,
-507_ev1080.json,6,Dialog,Haruhi,「平気ですよ。すぐに治ります」,I'm fine. It'll be better soon.,,,
-507_ev1080.json,7,Dialog,Haruhi,別に折れてるわけじゃないし。,"I'm not breaking down or
-anything.",,,
-507_ev1080.json,9,Dialog,Tamaki,「何が平気なものか！　こんなに赤くなっ,"What are you so calm about!?
-You're all red like this!",,,
+507_ev1080.json,4,Dialog,Tamaki,「大丈夫か……、ハルヒ」,Are you all right... Haruhi?,,,
+507_ev1080.json,6,Dialog,Haruhi,「平気ですよ。すぐに治ります」,I'm fine. It'll heal right away.,,,
+507_ev1080.json,7,Dialog,Haruhi,別に折れてるわけじゃないし。,It's not like it's broken.,,,
+507_ev1080.json,9,Dialog,Tamaki,「何が平気なものか！　こんなに赤くなっ,"How can you say you're fine?! It's
+this red...",,,
 507_ev1080.json,10,Dialog,Tamaki,て……」,,,,
-507_ev1080.json,12,Dialog,Tamaki,「俺がもっと早く駆けつけていれば、こんなこ,"If I'd arrived earlier, this never
-would've happened... But...",,,
+507_ev1080.json,12,Dialog,Tamaki,「俺がもっと早く駆けつけていれば、こんなこ,"If only I'd gotten here sooner,
+this wouldn't have...",,,
 507_ev1080.json,13,Dialog,Tamaki,とには……」,,,,
-507_ev1080.json,15,Dialog,Haruhi,「そんなことありませんよ」,It's not like that at all.,,,
-507_ev1080.json,17,Dialog,Tamaki,「――いや、これは大問題だ。責任をとらねば」,"--No, this is a big problem. I have
-to take responsibility.",,,
-507_ev1080.json,18,Dialog,Tamaki,責任をとるって、そんなおおげさな……。,"Taking responsibility isn't such a
-big deal...",,,
-507_ev1080.json,20,Dialog,Haruhi,「そんな顔、しないでください」,Don't make that face.,,,
-507_ev1080.json,21,Dialog,Haruhi,泣きそうな顔の先輩に手を伸ばす……。,"Reaching out to my senior who
-looks like she's about to cry...",,,
-507_ev1080.json,23,Dialog,Tamaki,「もう……、誰にも傷つけさせない……」,"I won't let anyone hurt him
-again...",,,
-507_ev1080.json,26,Dialog,Tamaki,「ハルヒがお嫁にいけなくなったら、俺が責任,"If Haruhi can't get married, I'll
-take full responsibility!",,,
+507_ev1080.json,15,Dialog,Haruhi,「そんなことありませんよ」,That's not true.,,,
+507_ev1080.json,17,Dialog,Tamaki,「――いや、これは大問題だ。責任をとらねば」,"--No, this is a serious matter. I
+must take responsibility.",,,
+507_ev1080.json,18,Dialog,Tamaki,責任をとるって、そんなおおげさな……。,"Take responsibility? That's going
+overboard...",,,
+507_ev1080.json,20,Dialog,Haruhi,「そんな顔、しないでください」,Please don't make that face.,,,
+507_ev1080.json,21,Dialog,Haruhi,泣きそうな顔の先輩に手を伸ばす……。,"I reach out to Senpai, who looks
+like he's about to cry...",,,
+507_ev1080.json,23,Dialog,Tamaki,「もう……、誰にも傷つけさせない……」,"Never again... will I let anyone
+hurt you...",,,
+507_ev1080.json,26,Dialog,Tamaki,「ハルヒがお嫁にいけなくなったら、俺が責任,"If no one will marry you because
+of this, I'll take responsibility.",,,
 507_ev1080.json,27,Dialog,Tamaki,をとるよ」,,,,
-507_ev1080.json,28,Dialog,Tamaki,責任って……、自分と結婚するってこと！？,"Responsibility is... marrying
-yourself!?",,,
-507_ev1080.json,30,Dialog,Haruhi,「と、とらなくていいです！」,N-no need to catch me!,,,
-507_ev1080.json,31,Dialog,Haruhi,……まったく、何を言い出すかと思えば。,"...I was wondering what he'd
-come up with this time.",,,
+507_ev1080.json,28,Dialog,Tamaki,責任って……、自分と結婚するってこと！？,"Responsibility... he means
+marrying me?!",,,
+507_ev1080.json,30,Dialog,Haruhi,「と、とらなくていいです！」,Y-You don't have to take it!,,,
+507_ev1080.json,31,Dialog,Haruhi,……まったく、何を言い出すかと思えば。,"...Honestly, the things he
+comes out with.",,,

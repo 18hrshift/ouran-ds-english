@@ -6,8 +6,9 @@
 seems repayment is proceeding
 smoothly.",,,
 111_3_1.json,29,Dialog,Haruhi,「そうみたいですね」,"It looks that way, yes.",,,
-111_3_1.json,30,Dialog,Haruhi,パソコンをチェックしてるからわかってること,"I already knew, but it's nice to
-be told anyway!",,,
+111_3_1.json,30,Dialog,Haruhi,パソコンをチェックしてるからわかってること,"I already know from checking the
+computer, but it's still nice to
+hear it.",,,
 111_3_1.json,31,Dialog,Haruhi,だけど、改めて言われるとちょっとうれしい。,,,,
 111_3_1.json,39,Dialog,Kyoya,「この調子なら、全額返済も可能だろう」,"At this rate, paying it off in
 full should be possible.",,,
@@ -19,19 +20,19 @@ though.",,,
 It is not as if any money is
 actually changing hands.",,,
 111_3_1.json,51,Dialog,Kyoya,やり取りをしているわけじゃないからな」,,,,
-111_3_1.json,53,Dialog,Kyoya,「とにかく。今の調子で進められれば、借金返,"If we keep this up, paying off
-debts is possible... And I'm
-looking forward to the prize!",,,
+111_3_1.json,53,Dialog,Kyoya,「とにかく。今の調子で進められれば、借金返,"Anyway. At this pace, paying off
+the debt isn't just a dream.
+...Oh, and look forward to the
+'prize.'",,,
 111_3_1.json,54,Dialog,Kyoya,済も夢じゃない。……ああ『賞品』も楽しみに,,,,
 111_3_1.json,55,Dialog,Kyoya,な」,,,,
-111_3_1.json,57,Dialog,Haruhi,「『賞品』って何ですか？」,What is this 'prize'?,,,
-111_3_1.json,63,Dialog,Kyoya,「お楽しみだ」,You will find out.,,,
+111_3_1.json,57,Dialog,Haruhi,「『賞品』って何ですか？」,What 'prize'?,,,
+111_3_1.json,63,Dialog,Kyoya,「お楽しみだ」,It's a surprise.,,,
 111_3_1.json,65,Dialog,Kyoya,そう言うと、鏡夜先輩は背を向けて歩いていっ,"With that, Kyoya-senpai turned
 his back and walked away.",,,
 111_3_1.json,66,Dialog,Kyoya,た。,,,,
-111_3_1.json,67,Dialog,Kyoya,どんな『賞品』なのか教えてくれると、目標に,"If he would tell me what kind of
-'prize' it is, I could use it as
-a goal.",,,
+111_3_1.json,67,Dialog,Kyoya,どんな『賞品』なのか教えてくれると、目標に,"If he'd tell me what kind of 'prize'
+it is, I could use it as a goal...",,,
 111_3_1.json,68,Dialog,Kyoya,できるんだけどなあ。,,,,
 111_3_1.json,79,Dialog,Kyoya,「……ハルヒ」,...Haruhi.,,,
 111_3_1.json,81,Dialog,Haruhi,「何ですか、鏡夜先輩？」,"What is it, Kyoya-senpai?",,,
@@ -44,43 +45,42 @@ fallen behind.",,,
 more meaningless than 'effort'
 that does not lead to 'results.'",,,
 111_3_1.json,98,Dialog,Kyoya,のないものはないと思うがな」,,,,
-111_3_1.json,99,Dialog,Kyoya,……鏡夜先輩の言う通りなんだけど、改めてそ,"...Kyoya-senpai is right, but
-having it said to me again like
-that is rough.",,,
+111_3_1.json,99,Dialog,Kyoya,……鏡夜先輩の言う通りなんだけど、改めてそ,"...Kyoya-senpai's right, but it
+stings to hear it put like that.",,,
 111_3_1.json,100,Dialog,Kyoya,う言われるときついなあ。,,,,
-111_3_1.json,108,Dialog,Kyoya,「だが、取り返しがつかないわけじゃない。結,"However, it is not beyond
-recovery. Make an effort that
-leads to results.",,,
+111_3_1.json,108,Dialog,Kyoya,「だが、取り返しがつかないわけじゃない。結,"However, it's not beyond
+recovery. Make the kind of
+effort that leads to results.",,,
 111_3_1.json,109,Dialog,Kyoya,果に結びつくように、努力をすることだな」,,,,
 111_3_1.json,111,Dialog,Haruhi,「はい、できるだけ頑張ってみます」,Yes. I will do my best.,,,
-111_3_1.json,116,Dialog,Kyoya,「最初に言ってあるが、返済できれば『賞品』,"I told you at the start, but if
-you can pay it back, there will
-be a 'prize'.",,,
-111_3_1.json,117,Dialog,Kyoya,も出すからな」,I will give you that as well.,,,
-111_3_1.json,119,Dialog,Haruhi,「『賞品』って何ですか？」,What is this 'prize'?,,,
-111_3_1.json,128,Dialog,Kyoya,「お楽しみだ」,You will find out.,,,
+111_3_1.json,116,Dialog,Kyoya,「最初に言ってあるが、返済できれば『賞品』,"As I said at the start, if you pay it
+off, there'll be a 'prize'",,,
+111_3_1.json,117,Dialog,Kyoya,も出すからな」,"for you, too.",,,
+111_3_1.json,119,Dialog,Haruhi,「『賞品』って何ですか？」,What 'prize'?,,,
+111_3_1.json,128,Dialog,Kyoya,「お楽しみだ」,It's a surprise.,,,
 111_3_1.json,130,Dialog,Haruhi,「はあ……、そうですか」,Oh... I see.,,,
-111_3_1.json,131,Dialog,Haruhi,どんな『賞品』なのか教えてくれると、目標に,"If he would tell me what kind of
-'prize' it is, I could use it as
-a goal.",,,
+111_3_1.json,131,Dialog,Haruhi,どんな『賞品』なのか教えてくれると、目標に,"If he'd tell me what kind of 'prize'
+it is, I could use it as a goal...",,,
 111_3_1.json,132,Dialog,Haruhi,できるんだけどなあ。,,,,
 111_3_1.json,137,Dialog,Kyoya,「しっかりやるんだな」,See that you do it properly.,,,
-111_3_1.json,139,Dialog,Kyoya,そう言うと、鏡夜先輩は暇そうにしている光た,"Saying that, Kyoya-senpai
-walked over to where Hikaru and
-co. seemed idle.",,,
+111_3_1.json,139,Dialog,Kyoya,そう言うと、鏡夜先輩は暇そうにしている光た,"With that, Kyoya-senpai walked
+over to Hikaru and Kaoru, who
+looked bored.",,,
 111_3_1.json,140,Dialog,Kyoya,ちのところへ歩いていった。,,,,
 111_3_1.json,141,Dialog,Kyoya,……返済できるかどうかはわからないけど、も,"...I don't know if I can pay it
 off, but maybe I'll try a bit
 harder.",,,
 111_3_1.json,142,Dialog,Kyoya,う少し頑張ってみようかな。,,,,
-111_3_1.json,148,Dialog,,営業開始から時間がたっていないせいか、まだ,"It's still early; no customers
+111_3_1.json,148,Dialog,,営業開始から時間がたっていないせいか、まだ,"Maybe because the club just
+opened, there are no guests
 yet.",,,
 111_3_1.json,149,Dialog,,お客さんの姿はない。,,,,
-111_3_1.json,150,Dialog,,最近は変に忙しかったから、たまにはこうして,"I've been busy lately, so taking
-it easy like this feels nice.",,,
+111_3_1.json,150,Dialog,,最近は変に忙しかったから、たまにはこうして,"Things have been oddly hectic
+lately, so it's nice to take it easy
+like this once in a while.",,,
 111_3_1.json,151,Dialog,,のんびり過ごすのもいいと思う。,,,,
-111_3_1.json,152,Dialog,,……今日はまだ時間もあるし、誰かに声をかけ,"...I still have some time today.
-Maybe I'll go talk to someone?",,,
+111_3_1.json,152,Dialog,,……今日はまだ時間もあるし、誰かに声をかけ,"...There's still time today.
+Maybe I'll talk to someone?",,,
 111_3_1.json,153,Dialog,,てみようかな？,,,,
 111_3_1.json,154,Choice,,環先輩,Tamaki-senpai,,,
 111_3_1.json,155,Choice,,鏡夜先輩,Kyoya-senpai,,,
@@ -88,10 +88,9 @@ Maybe I'll go talk to someone?",,,
 111_3_1.json,157,Choice,,馨,Kaoru,,,
 111_3_1.json,158,Choice,,ハニー先輩,Honey-senpai,,,
 111_3_1.json,159,Choice,,モリ先輩,Mori-senpai,,,
-111_3_1.json,179,Dialog,,環先輩に声をかけてみよう。,"I think I will try talking to
-Tamaki-senpai.",,,
-111_3_1.json,180,Dialog,,部室を眺めてるだけで、忙しくなさそうだし。,"He is only looking around the
-clubroom, so he does not seem
+111_3_1.json,179,Dialog,,環先輩に声をかけてみよう。,I'll talk to Tamaki-senpai.,,,
+111_3_1.json,180,Dialog,,部室を眺めてるだけで、忙しくなさそうだし。,"He's just gazing around the
+clubroom, so he doesn't seem
 busy.",,,
 111_3_1.json,188,Dialog,Haruhi,「環先輩」,Tamaki-senpai.,,,
 111_3_1.json,197,Dialog,Tamaki,「おお、ハルヒ！　いいところに来てくれた。,"Oh, Haruhi! You have come at the
@@ -102,80 +101,82 @@ opinion, Haruhi.",,,
 111_3_1.json,208,Dialog,Tamaki,「ああ、そうだ」,"Yes, precisely.",,,
 111_3_1.json,209,Dialog,Tamaki,うむ、と環先輩は大げさにうなずく。,"Mm-hmm, Tamaki-senpai says,
 nodding dramatically.",,,
-111_3_1.json,214,Dialog,Tamaki,「部室の内装に、手を入れてはどうかと考えて,"I have been considering whether
-we ought to make improvements to
+111_3_1.json,214,Dialog,Tamaki,「部室の内装に、手を入れてはどうかと考えて,"I've been thinking we should redo
 the clubroom's interior.",,,
 111_3_1.json,215,Dialog,Tamaki,いるのだ」,,,,
 111_3_1.json,217,Dialog,Haruhi,「へえ、どんなふうにですか？」,Oh. What kind of improvements?,,,
 111_3_1.json,227,Dialog,Tamaki,「ふふふ、そこまで言うなら聞かせよう！！」,"Heh heh heh. If you insist, then
 I shall tell you!!",,,
-111_3_1.json,229,Dialog,Haruhi,「いえ、別にどうしても聞きたいわけでは……」,"No, I would not say I absolutely
-have to hear it...",,,
-111_3_1.json,239,Dialog,Tamaki,「部室の南側には壮大な滝を！　そして中央に,"Grand waterfall to south!
-Merry-go-round center!! Haunted
-house too!!!",,,
+111_3_1.json,229,Dialog,Haruhi,「いえ、別にどうしても聞きたいわけでは……」,"No, it's not like I'm dying to hear
+it...",,,
+111_3_1.json,239,Dialog,Tamaki,「部室の南側には壮大な滝を！　そして中央に,"A magnificent waterfall on the
+south side of the room! A
+merry-go-round in the center!!
+And a haunted house!!",,,
 111_3_1.json,240,Dialog,Tamaki,はメリーゴーランドを！！　さらにはお化け屋,,,,
 111_3_1.json,241,Dialog,Tamaki,敷を！！」,,,,
-111_3_1.json,244,Dialog,Tamaki,「滝のマイナスイオンでリラックス！　メリー,"Relax with waterfall ions! A
-carousel brings you closer... A
-ghost encounter sparks love--",,,
+111_3_1.json,244,Dialog,Tamaki,「滝のマイナスイオンでリラックス！　メリー,"Relax in the waterfall's negative
+ions! Grow closer on the
+merry-go-round... and find love
+in an encounter with ghosts--",,,
 111_3_1.json,245,Dialog,Tamaki,ゴーランドで２人の距離は近づき……、お化け,,,,
 111_3_1.json,246,Dialog,Tamaki,との遭遇で、愛が生まれる――」,,,,
 111_3_1.json,247,Dialog,Tamaki,…………。,,,,
-111_3_1.json,249,Dialog,Tamaki,この人は、ホスト部をどうしたいんだろう。,"What does this person want to do
-with the Host Club?",,,
-111_3_1.json,255,Dialog,Tamaki,「なかなかに素晴らしい案だと思うのだが……、,"I think it is quite a splendid
-plan... What do you think, nya?",,,
+111_3_1.json,249,Dialog,Tamaki,この人は、ホスト部をどうしたいんだろう。,"What does this guy want to turn
+the Host Club into?",,,
+111_3_1.json,255,Dialog,Tamaki,「なかなかに素晴らしい案だと思うのだが……、,"I think it's a rather splendid
+plan... What do you think? Meow?",,,
 111_3_1.json,256,Dialog,Tamaki,どうかにゃ？」,,,,
-111_3_1.json,258,Dialog,Haruhi,「部室に滝なんて作ったら、うるさくてお客さ,"A waterfall would be too noisy
-to talk to customers! Besides,
-this isn't an amusement park--",,,
+111_3_1.json,258,Dialog,Haruhi,「部室に滝なんて作ったら、うるさくてお客さ,"If you put a waterfall in here, it'd
+be too loud to talk with the
+guests. Besides, this isn't an
+amusement park--",,,
 111_3_1.json,259,Dialog,Haruhi,んとお話できませんよ。それに、遊園地じゃな,,,,
 111_3_1.json,260,Dialog,Haruhi,いんですから――」,,,,
-111_3_1.json,266,Dialog,Haruhi,「メリーゴーランドもお化け屋敷も必要ありま,"We do not need a merry-go-round
-or a haunted house. Or a roller
-coaster, while we are at it.",,,
+111_3_1.json,266,Dialog,Haruhi,「メリーゴーランドもお化け屋敷も必要ありま,"We don't need a merry-go-round or
+a haunted house. Or a roller
+coaster, while we're at it.",,,
 111_3_1.json,267,Dialog,Haruhi,せん。ついでにジェットコースターも」,,,,
-111_3_1.json,271,Dialog,Haruhi,#Scale[1.4]ガーーーーーーーーーン！,#Scale[1.4]Gaaaaaaaaaaaaaah!,,,
-111_3_1.json,276,Dialog,Tamaki,「き、昨日、寝ないで考えたのに……。ジェッ,"A-After I stayed up all night
-thinking about it yesterday...
-Even the roller coaster...",,,
+111_3_1.json,271,Dialog,Haruhi,#Scale[1.4]ガーーーーーーーーーン！,#Scale[1.4]*GONNNNNNNNG!*,,,
+111_3_1.json,276,Dialog,Tamaki,「き、昨日、寝ないで考えたのに……。ジェッ,"B-But I stayed up all night thinking
+about it... Even the roller
+coaster...",,,
 111_3_1.json,277,Dialog,Tamaki,トコースターも……」,,,,
-111_3_1.json,278,Dialog,Tamaki,自分がそうですねって返事をしてたら、ジェッ,"So if I'd said yes, he was going
-to add a roller coaster too!",,,
+111_3_1.json,278,Dialog,Tamaki,自分がそうですねって返事をしてたら、ジェッ,"So if I'd said yes, he was going to
+add a roller coaster too.",,,
 111_3_1.json,279,Dialog,Tamaki,トコースターも加えるつもりだったんですね。,,,,
 111_3_1.json,280,Dialog,Tamaki,…………まったく。,............Honestly.,,,
 111_3_1.json,283,Dialog,Haruhi,「……自分は、好きですよ」,"...I like it, personally.",,,
 111_3_1.json,289,Dialog,Tamaki,「え？」,Huh?,,,
-111_3_1.json,291,Dialog,Haruhi,「部室、けっこう気に入ってるんです」,"I am pretty fond of the
-clubroom.",,,
+111_3_1.json,291,Dialog,Haruhi,「部室、けっこう気に入ってるんです」,"I'm actually pretty fond of the
+clubroom as it is.",,,
 111_3_1.json,292,Dialog,Haruhi,それに、ここで『はい』なんて言ったら……。,"Besides, if I said 'yes' here...",,,
-111_3_1.json,293,Dialog,Haruhi,ドアを開けるたびに、部室が別世界になったり,"Every time I open the door, the
-clubroom could be a different
-world.",,,
+111_3_1.json,293,Dialog,Haruhi,ドアを開けるたびに、部室が別世界になったり,"Every time I opened the door, the
+clubroom might be a whole
+different world.",,,
 111_3_1.json,294,Dialog,Haruhi,しかねない。,,,,
 111_3_1.json,303,Dialog,Tamaki,「そうか、ハルヒはここが好きか……」,"I see. So you like it here,
 Haruhi...",,,
 111_3_1.json,305,Dialog,Haruhi,「はい、気に入ってますよ」,"Yes, I do like it.",,,
-111_3_1.json,314,Dialog,Tamaki,「よし！　じゃあこのままだ！　誰も部室に手,"Alright then! It stays just as
-it is! Nobody can change a thing
-here! Forever!!",,,
+111_3_1.json,314,Dialog,Tamaki,「よし！　じゃあこのままだ！　誰も部室に手,"All right! Then it stays as it is! No
+one may lay a finger on this room!
+It shall stay like this forever!!",,,
 111_3_1.json,315,Dialog,Tamaki,を加えることは許さん！　ここは永遠にこのま,,,,
 111_3_1.json,316,Dialog,Tamaki,まだーーー！！」,,,,
 111_3_1.json,318,Dialog,Haruhi,「そ、そうですね……。あはは……」,"Y-yes, I suppose so...
 Ahaha...",,,
-111_3_1.json,320,Dialog,Haruhi,永遠はさすがに大げさだけど、部室はこのまま,"Forever is a bit dramatic, but
-the clubroom is more relaxing
-this way.",,,
+111_3_1.json,320,Dialog,Haruhi,永遠はさすがに大げさだけど、部室はこのまま,"'Forever' is a bit much, but the
+clubroom's more relaxing like
+this.",,,
 111_3_1.json,321,Dialog,Haruhi,のほうが落ち着くし。,,,,
-111_3_1.json,322,Dialog,Haruhi,環先輩に話しかけておいて良かった。,"I am glad I talked to
-Tamaki-senpai.",,,
-111_3_1.json,329,Dialog,,鏡夜先輩に話しかけようと思ったけど……。,"I thought I would talk to
+111_3_1.json,322,Dialog,Haruhi,環先輩に話しかけておいて良かった。,I'm glad I talked to Tamaki-senpai.,,,
+111_3_1.json,329,Dialog,,鏡夜先輩に話しかけようと思ったけど……。,"I was going to talk to
 Kyoya-senpai, but...",,,
-111_3_1.json,330,Dialog,,携帯電話をじっとにらんで難しい顔をしてる。,"He is glaring at his cell phone
-with a difficult expression.",,,
-111_3_1.json,331,Dialog,,……話しかけにくいというか、話しかけていい,"...It's hard to approach him, or
-maybe I shouldn't even try.",,,
+111_3_1.json,330,Dialog,,携帯電話をじっとにらんで難しい顔をしてる。,"He's frowning hard at his cell
+phone.",,,
+111_3_1.json,331,Dialog,,……話しかけにくいというか、話しかけていい,"...He's hard to
+approach--should I even talk to
+him?",,,
 111_3_1.json,332,Dialog,,のかな。,,,,
 111_3_1.json,333,Dialog,,迷っていると、鏡夜先輩が顔を上げてこちらを,"As I hesitated, Kyoya-senpai
 raised his head and looked at
@@ -186,90 +187,90 @@ something from me?",,,
 111_3_1.json,344,Dialog,Haruhi,「あ、いえ……、鏡夜先輩はどうかしたんです,"Oh, no... Is something wrong,
 Kyoya-senpai?",,,
 111_3_1.json,345,Dialog,Haruhi,か？」,,,,
-111_3_1.json,351,Dialog,Kyoya,「……質問に質問で返すな」,"...Do not answer a question with
+111_3_1.json,351,Dialog,Kyoya,「……質問に質問で返すな」,"...Don't answer a question with
 a question.",,,
 111_3_1.json,352,Dialog,Kyoya,そう言いながら、鏡夜先輩は携帯電話をポケッ,"As he said that, Kyoya-senpai
 put his cell phone into his
 pocket.",,,
 111_3_1.json,353,Dialog,Kyoya,トにしまった。,,,,
 111_3_1.json,361,Dialog,Kyoya,「それで？」,Well?,,,
-111_3_1.json,363,Dialog,Haruhi,「自分はただ、鏡夜先輩の様子が気になっただ,"I was just a little concerned
-about how you looked,
-Kyoya-senpai...",,,
+111_3_1.json,363,Dialog,Haruhi,「自分はただ、鏡夜先輩の様子が気になっただ,"I was just a little worried about
+you, Kyoya-senpai...",,,
 111_3_1.json,364,Dialog,Haruhi,けで……」,,,,
-111_3_1.json,365,Dialog,Haruhi,あんなに難しい顔をして携帯電話を見てたら、,"Anyone'd wonder seeing you so
-serious on your phone.
-...Guess something came up
-again.",,,
+111_3_1.json,365,Dialog,Haruhi,あんなに難しい顔をして携帯電話を見てたら、,"Anyone would wonder, seeing you
+frown at your phone like that.
+...I thought something
+happened again.",,,
 111_3_1.json,366,Dialog,Haruhi,誰だって気になると思うけど。……また何かあっ,,,,
 111_3_1.json,367,Dialog,Haruhi,たのかなって。,,,,
 111_3_1.json,372,Dialog,Kyoya,「別に。特に何もないが」,"Not at all. Nothing in
 particular.",,,
 111_3_1.json,374,Dialog,Haruhi,「そ、そうですか……」,I-Is that so...,,,
-111_3_1.json,379,Dialog,Kyoya,「それにもし何かあったとしても、お前が気に,"And even if something had
-happened, it would not be any
-concern of yours.",,,
+111_3_1.json,379,Dialog,Kyoya,「それにもし何かあったとしても、お前が気に,"And even if something had, it's
+none of your concern.",,,
 111_3_1.json,380,Dialog,Kyoya,することじゃない」,,,,
-111_3_1.json,382,Dialog,Haruhi,「そうですよね……。失礼しました」,Right... Excuse me.,,,
-111_3_1.json,384,Dialog,Haruhi,余計な心配だったみたいだけど、あんな顔して,"Seems like unnecessary
-worry... But with that face, how
-could I not be concerned...?",,,
+111_3_1.json,382,Dialog,Haruhi,「そうですよね……。失礼しました」,"Of course... Sorry to bother
+you.",,,
+111_3_1.json,384,Dialog,Haruhi,余計な心配だったみたいだけど、あんな顔して,"It seems I worried for nothing,
+but how could I not, with a face
+like that...",,,
 111_3_1.json,385,Dialog,Haruhi,たら気になるよね……。,,,,
-111_3_1.json,392,Dialog,,光に話しかけようと思ったら、ちょうど馨に何,"I was going to talk to Hikaru,
-but he said something to Kaoru
+111_3_1.json,392,Dialog,,光に話しかけようと思ったら、ちょうど馨に何,"I was going to talk to Hikaru, but
+he just said something to Kaoru
 and left the room.",,,
 111_3_1.json,393,Dialog,,かを言って、部室を出て行ってしまった。,,,,
-111_3_1.json,394,Dialog,,……どこに行くんだろ？,...I wonder where he is going?,,,
+111_3_1.json,394,Dialog,,……どこに行くんだろ？,...Where's he going?,,,
 111_3_1.json,397,Dialog,Haruhi,「光、どこに行くの？」,"Hikaru, where are you going?",,,
 111_3_1.json,405,Dialog,Hikaru,「ん、教室。ゲーム忘れてきたからさ」,"Hm? The classroom. I forgot my
 game there.",,,
-111_3_1.json,407,Dialog,Haruhi,「そんなの帰るときでいいんじゃない？」,"Could you not get that when you
-go home?",,,
-111_3_1.json,416,Dialog,Hikaru,「僕らは今遊びたいの。――あ、そうだ。ハル,"We wanna play now! --Hey,
-Haruhi, you in? It'll be just
-the three of us with Kaoru!",,,
+111_3_1.json,407,Dialog,Haruhi,「そんなの帰るときでいいんじゃない？」,"Can't you get it when you go
+home?",,,
+111_3_1.json,416,Dialog,Hikaru,「僕らは今遊びたいの。――あ、そうだ。ハル,"We wanna play now. --Oh, I know.
+Haruhi, wanna play too? The
+three of us, with Kaoru.",,,
 111_3_1.json,417,Dialog,Hikaru,ヒも一緒にやんない？　馨と３人で」,,,,
-111_3_1.json,419,Dialog,Haruhi,「興味ないからいい」,"I am not interested, so no.",,,
-111_3_1.json,425,Dialog,Hikaru,「おまえなあ……、ちょっとくらい考えるとか,"Come on... Could you at least
-think it over or agonize for a
-second before answering?",,,
+111_3_1.json,419,Dialog,Haruhi,「興味ないからいい」,"Not interested, so no thanks.",,,
+111_3_1.json,425,Dialog,Hikaru,「おまえなあ……、ちょっとくらい考えるとか,"Seriously... At least pretend to
+think about it before you
+answer.",,,
 111_3_1.json,426,Dialog,Hikaru,悩むとかしてから答えろよ」,,,,
 111_3_1.json,427,Dialog,Hikaru,光は大げさなため息をつく。,"Hikaru lets out an exaggerated
 sigh.",,,
-111_3_1.json,429,Dialog,Haruhi,「何で？　興味ないのに付き合ったら光に失礼,"Why? It'd be rude to you if I
-tagged along even though I'm not
-interested.",,,
+111_3_1.json,429,Dialog,Haruhi,「何で？　興味ないのに付き合ったら光に失礼,"Why? If I played when I'm not
+interested, that'd be rude to
+you, Hikaru.",,,
 111_3_1.json,430,Dialog,Haruhi,じゃん」,,,,
-111_3_1.json,435,Dialog,Hikaru,「…………」,,,,
-111_3_1.json,437,Dialog,Haruhi,「どうかしたの？」,Something wrong?,,,
-111_3_1.json,445,Dialog,Hikaru,「ま、いいけど。……じゃあ、ちょっと行って,"Well, that's fine... Then I'll
-be back in a bit!",,,
+111_3_1.json,435,Dialog,Hikaru,「…………」,......,,,
+111_3_1.json,437,Dialog,Haruhi,「どうかしたの？」,What's wrong?,,,
+111_3_1.json,445,Dialog,Hikaru,「ま、いいけど。……じゃあ、ちょっと行って,"Well, whatever... Okay, I'll be
+right back.",,,
 111_3_1.json,446,Dialog,Hikaru,くるから」,,,,
 111_3_1.json,448,Dialog,Haruhi,「うん、いってらっしゃい」,"Okay, see you later.",,,
-111_3_1.json,450,Dialog,Haruhi,手をふると、光はもう１度ため息をついてから,"When I waved, Hikaru sighed
-again and walked off.",,,
+111_3_1.json,450,Dialog,Haruhi,手をふると、光はもう１度ため息をついてから,"When I waved, Hikaru sighed once
+more and walked off.",,,
 111_3_1.json,451,Dialog,Haruhi,歩いていった。,,,,
 111_3_1.json,452,Dialog,Haruhi,…………。,,,,
 111_3_1.json,453,Dialog,Haruhi,光が帰ってきたら、ちょっとだけゲームに付き,"When Hikaru gets back, maybe
 I'll play his game with him for
 a bit...",,,
 111_3_1.json,454,Dialog,Haruhi,合ってみようかな……。,,,,
-111_3_1.json,460,Dialog,,馨に話しかけてみよう。インスタントコーヒー,"Talk to Kaoru. He seems to be
-pondering which instant coffee
-to choose.",,,
+111_3_1.json,460,Dialog,,馨に話しかけてみよう。インスタントコーヒー,"I'll talk to Kaoru. He just seems
+to be deciding which instant
+coffee to pick.",,,
 111_3_1.json,461,Dialog,,を、どれにしようか迷ってるだけみたいだし。,,,,
-111_3_1.json,469,Dialog,Haruhi,「真剣に選んでるね」,You are choosing very seriously.,,,
-111_3_1.json,473,Dialog,Haruhi,声をかけると、馨はまあねと笑う。,"When I speak to him, Kaoru
-smiles and says, sort of.",,,
+111_3_1.json,469,Dialog,Haruhi,「真剣に選んでるね」,You're choosing very seriously.,,,
+111_3_1.json,473,Dialog,Haruhi,声をかけると、馨はまあねと笑う。,"When I speak to him, Kaoru laughs
+and says, 'Sort of.'",,,
 111_3_1.json,481,Dialog,Kaoru,「どれもあんまり違いがないから、ビンの絵柄,"They're all pretty much the
-same, so I was going to decide
-based on the jar's design!",,,
+same, so I was about to pick by
+the label design.",,,
 111_3_1.json,482,Dialog,Kaoru,で決めようとしてたところ」,,,,
-111_3_1.json,484,Dialog,Haruhi,「それなら、無理して飲むことないんじゃない,"Then you do not have to force
-yourself to drink it, do you?",,,
+111_3_1.json,484,Dialog,Haruhi,「それなら、無理して飲むことないんじゃない,"Then why force yourself to drink
+it?",,,
 111_3_1.json,485,Dialog,Haruhi,の？」,,,,
-111_3_1.json,486,Dialog,Haruhi,部室には、高くていい豆もあるし、挽（ひ）く,"The club room has good beans and
-time to grind them!",,,
+111_3_1.json,486,Dialog,Haruhi,部室には、高くていい豆もあるし、挽（ひ）く,"The clubroom has expensive,
+good beans, and there's time to
+grind them.",,,
 111_3_1.json,487,Dialog,Haruhi,時間だってあるんだし。,,,,
 111_3_1.json,495,Dialog,Kaoru,「それが……。まったくコクなんてないんだけ,"The thing is... it has no
 richness at all, but somehow it
@@ -285,47 +286,45 @@ like?",,,
 coffee I drink at home.",,,
 111_3_1.json,516,Dialog,Kaoru,「僕もそれにしようと思ってたんだ」,"I was thinking of choosing that
 one too.",,,
-111_3_1.json,518,Dialog,Haruhi,「そうなんだ。でも、馨の口に合うかはわから,"Really? But I don't know if
-it'll suit you, Kaoru!",,,
+111_3_1.json,518,Dialog,Haruhi,「そうなんだ。でも、馨の口に合うかはわから,"Really? But I don't know if it'll
+suit your taste, Kaoru.",,,
 111_3_1.json,519,Dialog,Haruhi,ないよ？」,,,,
-111_3_1.json,524,Dialog,Kaoru,「どれも似たような味だから大丈夫だよ。じゃ,"They all taste about the same,
-so it'll be fine. Now then, I'm
-counting on you.",,,
+111_3_1.json,524,Dialog,Kaoru,「どれも似たような味だから大丈夫だよ。じゃ,"They all taste about the same, so
+it'll be fine. Okay, I'm counting
+on you.",,,
 111_3_1.json,525,Dialog,Kaoru,あ、お願いね」,,,,
-111_3_1.json,527,Dialog,Haruhi,「え？　何を？」,Huh? What do you mean by that?,,,
+111_3_1.json,527,Dialog,Haruhi,「え？　何を？」,Huh? Counting on me for what?,,,
 111_3_1.json,535,Dialog,Kaoru,「庶民コーヒー作って」,Make some commoner's coffee.,,,
-111_3_1.json,537,Dialog,Haruhi,「……何でそうなるの？」,......Why does that follow?,,,
+111_3_1.json,537,Dialog,Haruhi,「……何でそうなるの？」,...How did it come to this?,,,
 111_3_1.json,538,Dialog,Haruhi,まったく。……こういうところは、光と一緒な,"Honestly... When it comes to
 things like this, he's just like
 Hikaru.",,,
 111_3_1.json,539,Dialog,Haruhi,んだから。,,,,
 111_3_1.json,546,Dialog,,ハニー先輩に声をかけてみよう。ケーキを眺め,"I'll talk to Honey-senpai. He's
-just been staring at the cake.",,,
+just staring at the cake.",,,
 111_3_1.json,547,Dialog,,てるだけだしね。,,,,
 111_3_1.json,555,Dialog,Haruhi,「ハニー先輩、どうしたんですか？」,"Honey-senpai, what's wrong?",,,
-111_3_1.json,560,Dialog,Haruhi,話しかけると、ハニー先輩は悲しそうな目で,"When I spoke to him,
-Honey-senpai looked at me with
-sad eyes.",,,
+111_3_1.json,560,Dialog,Haruhi,話しかけると、ハニー先輩は悲しそうな目で,"When I spoke to him, Honey-senpai
+just gazed at me with sad eyes.",,,
 111_3_1.json,561,Dialog,Haruhi,自分をじっと見つめる。,,,,
 111_3_1.json,562,Dialog,,……。,,,,
 111_3_1.json,564,Dialog,Haruhi,「あの……、何かあったんですか？」,Um... did something happen?,,,
-111_3_1.json,565,Dialog,Haruhi,じっと見つめられるだけだと、なんにもわから,"If you just stare at me like
-that, I have no idea what's
-going on...",,,
+111_3_1.json,565,Dialog,Haruhi,じっと見つめられるだけだと、なんにもわから,"Just staring at me doesn't tell me
+anything...",,,
 111_3_1.json,566,Dialog,Haruhi,ないんですけど……。,,,,
-111_3_1.json,574,Dialog,Honey,「あのね、このケーキは、みんなが来るまで食,"You see, this cake -- we can't
-eat it until everyone's here.
-...I wonder why.",,,
+111_3_1.json,574,Dialog,Honey,「あのね、このケーキは、みんなが来るまで食,"You see, I'm not allowed to eat
+this cake until everyone gets
+here. ...I wonder why.",,,
 111_3_1.json,575,Dialog,Honey,べちゃダメなの。……どうしてかなあ」,,,,
 111_3_1.json,577,Dialog,Haruhi,「もう少しのガマンですよ、ハニー先輩」,"Just hang in there a little
 longer, Honey-senpai.",,,
-111_3_1.json,582,Dialog,Honey,「どうしてガマンするの？　僕、何か嫌われる,"Why am I holding back? Did I do
-something to make you hate
+111_3_1.json,582,Dialog,Honey,「どうしてガマンするの？　僕、何か嫌われる,"Why do I have to wait? Did I do
+something to make everyone hate
 me...?",,,
 111_3_1.json,583,Dialog,Honey,ようなことしたかなあ……」,,,,
-111_3_1.json,585,Dialog,Haruhi,「いえ、そんなことは……。ほら、ガマンした,"No, that's not it at all... You
-know how they say things taste
-better if you wait?",,,
+111_3_1.json,585,Dialog,Haruhi,「いえ、そんなことは……。ほら、ガマンした,"No, it's not that... You know
+how they say things taste better
+if you wait for them?",,,
 111_3_1.json,586,Dialog,Haruhi,ほうがおいしくなるって言うじゃないですか」,,,,
 111_3_1.json,594,Dialog,Honey,「どうしてガマンするとおいしくなるの？」,"Why does it taste better if you
 wait?",,,
@@ -334,7 +333,7 @@ hungry...?",,,
 111_3_1.json,597,Dialog,Haruhi,ら……？」,,,,
 111_3_1.json,605,Dialog,Honey,「どうしてお腹が空くとおいしくなるの？」,"Why does food taste better when
 you're hungry?",,,
-111_3_1.json,607,Dialog,Haruhi,「…………」,,,,
+111_3_1.json,607,Dialog,Haruhi,「…………」,......,,,
 111_3_1.json,608,Dialog,Haruhi,どうしよう……。どう言えばハニー先輩に、納,"What should I do...? I don't
 know what to say to convince
 Honey-senpai.",,,
@@ -347,17 +346,17 @@ when you're full, you know?",,,
 really have a separate stomach
 for sweets...",,,
 111_3_1.json,617,Dialog,Honey,がする……。,,,,
-111_3_1.json,625,Dialog,Honey,「ねえねえハルちゃん。それなのに、どうして,"Hey, hey, Haru-chan. But then,
-why are you holding back?",,,
+111_3_1.json,625,Dialog,Honey,「ねえねえハルちゃん。それなのに、どうして,"Hey, hey, Haru-chan. Then why
+do I have to wait?",,,
 111_3_1.json,626,Dialog,Honey,ガマンするの？」,,,,
-111_3_1.json,628,Dialog,Haruhi,「…………」,,,,
+111_3_1.json,628,Dialog,Haruhi,「…………」,......,,,
 111_3_1.json,637,Dialog,Honey,「どうして？　どうして？」,Why? Why?,,,
-111_3_1.json,638,Dialog,Honey,……天国のお母さん。自分はどう答えればいい,"...Mom in heaven. What should I
-answer?",,,
+111_3_1.json,638,Dialog,Honey,……天国のお母さん。自分はどう答えればいい,"...Mom in heaven. How am I
+supposed to answer this...?",,,
 111_3_1.json,639,Dialog,Honey,んでしょうか……。,,,,
-111_3_1.json,646,Dialog,,モリ先輩に声をかけてみよう。さっきからずっ,"I'll talk to Mori-senpai. He's
-been staring out the window all
-along.",,,
+111_3_1.json,646,Dialog,,モリ先輩に声をかけてみよう。さっきからずっ,"I'll talk to Mori-senpai. He's been
+staring out the window this whole
+time.",,,
 111_3_1.json,647,Dialog,,と窓の外を見てるだけだし。,,,,
 111_3_1.json,655,Dialog,Haruhi,「何か気になるものでも見えますか？」,"Is there something out there
 catching your eye?",,,
@@ -367,34 +366,35 @@ catching your eye?",,,
 was looking, a bright red car
 drove by.",,,
 111_3_1.json,666,Dialog,Haruhi,赤な車が１台走っていった。,,,,
-111_3_1.json,667,Dialog,Haruhi,あ、真っ赤な車っていえば――。,"Oh, speaking of red cars--.",,,
+111_3_1.json,667,Dialog,Haruhi,あ、真っ赤な車っていえば――。,"Oh, speaking of red cars--",,,
 111_3_1.json,669,Dialog,Haruhi,「同じメーカーの赤い車を１日１００台見ると、,"There's a rumor that seeing 100
 red cars from the same maker in
 one day grants any wish.",,,
 111_3_1.json,670,Dialog,Haruhi,どんな願いもかなうっていうウワサがありまし,,,,
 111_3_1.json,671,Dialog,Haruhi,たね」,,,,
 111_3_1.json,679,Dialog,Mori,「ハルヒ、おまえはだまされている」,"Haruhi, you're being fooled.",,,
-111_3_1.json,681,Dialog,Haruhi,「……あの、本気で信じてるわけじゃないんで,"...Well, I don't really believe
-it, but...",,,
+111_3_1.json,681,Dialog,Haruhi,「……あの、本気で信じてるわけじゃないんで,"...Um, it's not like I seriously
+believe it.",,,
 111_3_1.json,682,Dialog,Haruhi,すけど」,,,,
-111_3_1.json,683,Dialog,Haruhi,そんなに本気で心配することでもないし。,"It's not really something worth
-worrying about.",,,
+111_3_1.json,683,Dialog,Haruhi,そんなに本気で心配することでもないし。,"There's no need to worry about it
+that much.",,,
 111_3_1.json,687,Dialog,Haruhi,……。,,,,
-111_3_1.json,688,Dialog,,あれから１０分くらい、都市伝説の話をして説,"I spent ten minutes explaining
-urban legends, but Mori-senpai
-didn't get it at all.",,,
+111_3_1.json,688,Dialog,,あれから１０分くらい、都市伝説の話をして説,"For about ten minutes after
+that, I tried explaining urban
+legends, but Mori-senpai didn't
+get it at all.",,,
 111_3_1.json,689,Dialog,,明してみたけど、モリ先輩にはぜんぜんわかっ,,,,
 111_3_1.json,690,Dialog,,てもらえなかった。,,,,
 111_3_1.json,691,Dialog,,ああいう話って、みんな知ってるわけじゃない,"I guess not everyone knows about
 that kind of stuff.",,,
 111_3_1.json,692,Dialog,,んだなあ。,,,,
 111_3_1.json,699,Dialog,,…………。,,,,
-111_3_1.json,700,Dialog,,あっという間に忙しくなって、環先輩たちは指,"Things got busy fast. The Host
-Club members were called to sit
-at tables.",,,
+111_3_1.json,700,Dialog,,あっという間に忙しくなって、環先輩たちは指,"Before I knew it, things got
+busy, and Tamaki-senpai and the
+others were requested and
+seated at their tables.",,,
 111_3_1.json,701,Dialog,,名を受けてテーブルについている。,,,,
-111_3_1.json,702,Dialog,,…………自分は、どうしようかな。,"...........What should I do, I
-wonder.",,,
+111_3_1.json,702,Dialog,,…………自分は、どうしようかな。,...What should I do?,,,
 111_3_1.json,703,Choice,,倉賀野さん,Kurakano-san,,,
 111_3_1.json,704,Choice,,桜塚さん,Sakurazuka-san,,,
 111_3_1.json,705,Choice,,上賀茂さん,Kamikamo-san,,,
@@ -403,33 +403,33 @@ wonder.",,,
 111_3_1.json,735,Dialog,Kurakano,「ハルヒ君、先週のお手紙のことですけど……」,"Haruhi-kun, about that letter
 from last week...",,,
 111_3_1.json,736,Dialog,Kurakano,そういえば、何の説明もしてなかったんだっけ。,"Come to think of it, I never
-actually explained that, did I?",,,
-111_3_1.json,738,Dialog,Haruhi,「あれは、ただの招待状だったんですよ」,"That was just an invitation,
-that's all.",,,
+explained it to her, did I?",,,
+111_3_1.json,738,Dialog,Haruhi,「あれは、ただの招待状だったんですよ」,That was just an invitation.,,,
 111_3_1.json,743,Dialog,Kurakano,「そう……、でしたの？」,Oh... was it?,,,
 111_3_1.json,747,Dialog,Kurakano,心配そうだった倉賀野さんの表情が、笑顔に変,"Kurakano-san's worried
 expression turns into a smile.",,,
 111_3_1.json,748,Dialog,Kurakano,わる。,,,,
-111_3_1.json,749,Dialog,Kurakano,心配かけちゃってたみたいだから、今日は楽し,"I can't let you worry like that,
-so have fun today!",,,
+111_3_1.json,749,Dialog,Kurakano,心配かけちゃってたみたいだから、今日は楽し,"I must have worried her, so I need
+to make sure she enjoys herself
+today.",,,
 111_3_1.json,750,Dialog,,んでもらわないとね。,,,,
 111_3_1.json,760,Dialog,,…………。,,,,
-111_3_1.json,761,Dialog,,倉賀野さんのテーブルについて、どんな話をす,"Sitting at Kurakano-san's table,
-not knowing what to talk about,
-I basically just listen.",,,
+111_3_1.json,761,Dialog,,倉賀野さんのテーブルについて、どんな話をす,"At Kurakano-san's table, I don't
+really know what to talk about,
+so I mostly just listen.",,,
 111_3_1.json,762,Dialog,,ればいいのか分からないから基本的には聞き役,,,,
 111_3_1.json,763,Dialog,,になっている。,,,,
 111_3_1.json,765,Dialog,Kurakano,「――と、思うんだけどハルヒ君はどうかな？」,"--Or so I think, but what do you
 think, Haruhi-kun?",,,
 111_3_1.json,766,Dialog,Kurakano,機嫌は悪くなさそうだけど――。,"She doesn't seem to be in a bad
-mood, but--.",,,
+mood, but--",,,
 111_3_1.json,767,Dialog,Kurakano,こんなときは、どうすればいいんだっけ？,"What am I supposed to do in a
 situation like this?",,,
 111_3_1.json,769,Dialog,Kurakano,…………。,,,,
 111_3_1.json,771,Dialog,Kurakano,「それでね――」,"So, here's the thing--",,,
-111_3_1.json,772,Dialog,Kurakano,テーブルについてから、倉賀野さんはずっと楽,"Ever since we sat down,
-Kurakano-san has been chatting
-cheerfully with me.",,,
+111_3_1.json,772,Dialog,Kurakano,テーブルについてから、倉賀野さんはずっと楽,"Ever since I sat down,
+Kurakano-san has been talking to
+me cheerfully.",,,
 111_3_1.json,773,Dialog,Kurakano,しそうに話しかけてくれている。,,,,
 111_3_1.json,774,Dialog,Kurakano,とはいえ、このままずっとお話してもらってい,"Still, it feels kind of bad to
 just keep letting her talk the
@@ -437,10 +437,11 @@ whole time.",,,
 111_3_1.json,775,Dialog,Kurakano,るのも悪いような気がする。,,,,
 111_3_1.json,776,Dialog,Kurakano,こんなときは、どうすればいいんだっけ？,"What am I supposed to do in a
 situation like this?",,,
-111_3_1.json,779,Dialog,Kurakano,「…………」,,,,
-111_3_1.json,780,Dialog,Kurakano,なんだか倉賀野さんの表情が少し暗い。何か悩,"Kurakano-san looks gloomy and
-occasionally lets out a small
-sigh.",,,
+111_3_1.json,779,Dialog,Kurakano,「…………」,......,,,
+111_3_1.json,780,Dialog,Kurakano,なんだか倉賀野さんの表情が少し暗い。何か悩,"Kurakano-san looks a little
+gloomy. Is something troubling
+her? Every so often she lets out
+a small sigh.",,,
 111_3_1.json,781,Dialog,Kurakano,み事があるのか、ときおり小さなため息をつい,,,,
 111_3_1.json,782,Dialog,Kurakano,ている。,,,,
 111_3_1.json,783,Dialog,Kurakano,こんなときは、どうすればいいかな？,"What should I do at a time like
@@ -466,18 +467,18 @@ Haruhi-kun.",,,
 111_3_1.json,835,Dialog,Kurakano,す」,,,,
 111_3_1.json,837,Dialog,Haruhi,「自分も楽しいですよ」,I'm having fun too.,,,
 111_3_1.json,843,Dialog,Kurakano,「本当？　うれしい……」,Really? I'm so glad...,,,
-111_3_1.json,844,Dialog,Kurakano,うん、うまく接客できて良かった。,"Good, seems like I handled the
-customer well.",,,
-111_3_1.json,849,Dialog,Kurakano,……良くも悪くもないって感じかな。,"...Guess it was neither good nor
-bad.",,,
-111_3_1.json,850,Dialog,,次はもう少し楽しんでもらえるように、頑張ら,"I've gotta step it up so you
-have more fun next time!",,,
+111_3_1.json,844,Dialog,Kurakano,うん、うまく接客できて良かった。,"Good, I managed to entertain her
+well.",,,
+111_3_1.json,849,Dialog,Kurakano,……良くも悪くもないって感じかな。,"...I guess it was neither good
+nor bad.",,,
+111_3_1.json,850,Dialog,,次はもう少し楽しんでもらえるように、頑張ら,"Next time I need to try harder so
+she has more fun.",,,
 111_3_1.json,851,Dialog,,ないとダメだなあ。,,,,
 111_3_1.json,856,Dialog,,…………。,,,,
 111_3_1.json,857,Dialog,,……失敗しちゃった。,...I messed up.,,,
-111_3_1.json,858,Dialog,,これからは、よく考えて行動を選ばないと……。,"From now on, I need to think
-things through before I act...",,,
-111_3_1.json,872,Dialog,Haruhi,「いらっしゃいませ」,Welcome!,,,
+111_3_1.json,858,Dialog,,これからは、よく考えて行動を選ばないと……。,"From now on, I need to think more
+carefully about what I do...",,,
+111_3_1.json,872,Dialog,Haruhi,「いらっしゃいませ」,Welcome.,,,
 111_3_1.json,877,Dialog,Sakurazuka,「ハルヒ君、先週の手紙のことだけど……」,"Haruhi-kun, about that letter
 from last week...",,,
 111_3_1.json,878,Dialog,Sakurazuka,桜塚さんは、少し元気がないみたいに見える。,"Sakurazuka-san looks a little
@@ -492,39 +493,37 @@ invitation... but...",,,
 111_3_1.json,894,Dialog,Sakurazuka,心配そうだった桜塚さんの表情が、笑顔に変わ,"Sakurazuka-san's worried
 expression turns into a smile.",,,
 111_3_1.json,895,Dialog,Sakurazuka,る。,,,,
-111_3_1.json,905,Dialog,,テーブルについて、桜塚さんとのんびり話を続,"I sit at the table and continue
-chatting leisurely with
-Sakurazuka-san.",,,
+111_3_1.json,905,Dialog,,テーブルについて、桜塚さんとのんびり話を続,"I sat down at Sakurazuka-san's
+table, and we chatted at a
+leisurely pace.",,,
 111_3_1.json,906,Dialog,,ける。,,,,
 111_3_1.json,907,Dialog,,……。,,,,
 111_3_1.json,909,Dialog,Sakurazuka,「そういうの、いいわね」,That sort of thing is nice.,,,
-111_3_1.json,910,Dialog,Sakurazuka,うん、機嫌は悪くなさそう。,"Okay, she does not seem to be in
-a bad mood.",,,
+111_3_1.json,910,Dialog,Sakurazuka,うん、機嫌は悪くなさそう。,"Okay, she doesn't seem to be in a
+bad mood.",,,
 111_3_1.json,911,Dialog,Sakurazuka,こういうときには、どんなふうに行動すればい,"How should I act in a situation
 like this?",,,
 111_3_1.json,912,Dialog,Sakurazuka,いかな？,,,,
 111_3_1.json,914,Dialog,Sakurazuka,テーブルについてから、桜塚さんはずっと楽し,"Ever since I sat down,
-Sakurazuka-san has been
-chatting with me cheerfully!",,,
+Sakurazuka-san has been talking
+to me cheerfully.",,,
 111_3_1.json,915,Dialog,Sakurazuka,そうに話しかけてくれている。,,,,
-111_3_1.json,917,Dialog,Sakurazuka,「やっぱりそうよね、わたしもそうじゃないかっ,"That is true. I was thinking the
-same thing.",,,
+111_3_1.json,917,Dialog,Sakurazuka,「やっぱりそうよね、わたしもそうじゃないかっ,Right? I thought so too.,,,
 111_3_1.json,918,Dialog,Sakurazuka,て思ってたから」,,,,
-111_3_1.json,919,Dialog,Sakurazuka,自分といえば、ほとんど聞き役に回ってるだけ,"As for me, I have mostly just
-been listening.",,,
+111_3_1.json,919,Dialog,Sakurazuka,自分といえば、ほとんど聞き役に回ってるだけ,"Me, I've mostly just been
+listening.",,,
 111_3_1.json,920,Dialog,Sakurazuka,だし。,,,,
 111_3_1.json,921,Dialog,Sakurazuka,何か行動しないと……。,I need to do something...,,,
 111_3_1.json,923,Dialog,Sakurazuka,……。,,,,
 111_3_1.json,925,Dialog,Sakurazuka,「……はあ」,...Haah.,,,
-111_3_1.json,926,Dialog,Sakurazuka,どうしたんだろう？ 　何か困ったことでもあっ,"What is wrong? Did something
-happen that is troubling her?",,,
+111_3_1.json,926,Dialog,Sakurazuka,どうしたんだろう？ 　何か困ったことでもあっ,"What's wrong? Is something
+troubling her?",,,
 111_3_1.json,927,Dialog,Sakurazuka,たのかな。,,,,
 111_3_1.json,928,Dialog,Sakurazuka,こういうときは、どうすればいいのかな……。,"What should I do at a time like
 this...?",,,
 111_3_1.json,930,Dialog,Sakurazuka,……。,,,,
-111_3_1.json,931,Dialog,Sakurazuka,どうしたんだろう、さっきからずっと桜塚さん,"What is wrong? Sakurazuka-san
-has been quiet this whole
-time...",,,
+111_3_1.json,931,Dialog,Sakurazuka,どうしたんだろう、さっきからずっと桜塚さん,"What's wrong? Sakurazuka-san
+has been quiet this whole time...",,,
 111_3_1.json,932,Dialog,,が黙ったまま……。,,,,
 111_3_1.json,933,Dialog,,もしかして、何か嫌なことがあって機嫌が悪い,"Maybe something unpleasant
 happened and put her in a bad
@@ -537,8 +536,8 @@ cheerful, but today that cheer
 is nowhere to be found.",,,
 111_3_1.json,938,Dialog,,がどこにもない。,,,,
 111_3_1.json,939,Dialog,,話しかけてみても――。,Even when I try talking to her--,,,
-111_3_1.json,941,Dialog,Sakurazuka,「…………」,,,,
-111_3_1.json,942,Dialog,Sakurazuka,完全に上の空だし。,She is completely distracted.,,,
+111_3_1.json,941,Dialog,Sakurazuka,「…………」,......,,,
+111_3_1.json,942,Dialog,Sakurazuka,完全に上の空だし。,She's completely distracted.,,,
 111_3_1.json,943,Dialog,Sakurazuka,…………。,,,,
 111_3_1.json,944,Dialog,Sakurazuka,こんなときは、どうすればいいのかな。,"What should I do in a time like
 this, I wonder.",,,
@@ -550,13 +549,13 @@ than usual today.",,,
 with you, Haruhi-kun.",,,
 111_3_1.json,989,Dialog,Sakurazuka,とっても楽しいわ」,,,,
 111_3_1.json,991,Dialog,Haruhi,「そう言ってもらえると、自分もうれしいです」,I'm happy to hear you say that.,,,
-111_3_1.json,992,Dialog,Haruhi,うまく接客できたみたいで良かった。,"Glad it seems like I handled the
-customer service well.",,,
-111_3_1.json,997,Dialog,Haruhi,……良くも悪くもないって感じかな。,"...Guess it was neither good nor
-bad.",,,
-111_3_1.json,998,Dialog,,次はもう少し楽しんでもらえるように、考えて,"I guess I have to think this
-through more so that next time
-she enjoys herself a bit more.",,,
+111_3_1.json,992,Dialog,Haruhi,うまく接客できたみたいで良かった。,"Good, it seems I entertained her
+well.",,,
+111_3_1.json,997,Dialog,Haruhi,……良くも悪くもないって感じかな。,"...I guess it was neither good
+nor bad.",,,
+111_3_1.json,998,Dialog,,次はもう少し楽しんでもらえるように、考えて,"Next time I need to think more
+about what I do, so she enjoys
+herself more.",,,
 111_3_1.json,999,Dialog,,行動しないとダメだなあ。,,,,
 111_3_1.json,1004,Dialog,,…………。,,,,
 111_3_1.json,1005,Dialog,,……失敗しちゃった。桜塚さん、気を悪くし,"...I messed up. Did I upset
@@ -564,21 +563,19 @@ Sakurazuka-san...?",,,
 111_3_1.json,1006,Dialog,,ちゃったかな……？,,,,
 111_3_1.json,1007,Dialog,,次からは、もっと気をつけて行動しないと……。,"From now on, I need to be more
 careful about how I act...",,,
-111_3_1.json,1021,Dialog,Haruhi,「いらっしゃいませ」,Welcome!,,,
+111_3_1.json,1021,Dialog,Haruhi,「いらっしゃいませ」,Welcome.,,,
 111_3_1.json,1026,Dialog,Kamikamo,「あの、先週の手紙のことですけれど。男性か,"Um, about that letter from last
 week. Is it true that it was
 sent by a man?",,,
 111_3_1.json,1027,Dialog,Kamikamo,らの手紙だったというお話は本当ですの？」,,,,
-111_3_1.json,1029,Dialog,Haruhi,「出した人は男の人だと思いますけど、あれは,"I think whoever sent it was a
-man, but it was just an
-invitation, that's all.",,,
+111_3_1.json,1029,Dialog,Haruhi,「出した人は男の人だと思いますけど、あれは,"I think the sender was a guy, but
+it was just an invitation.",,,
 111_3_1.json,1030,Dialog,Haruhi,ただの招待状でしたから」,,,,
 111_3_1.json,1035,Dialog,Kamikamo,「そうでしたの？」,"Oh, really?",,,
-111_3_1.json,1037,Dialog,Haruhi,「はい、ご心配をおかけしました」,"Yes, sorry to make you worry.",,,
-111_3_1.json,1042,Dialog,Kamikamo,「……良かった」,...I am glad.,,,
-111_3_1.json,1043,Dialog,Kamikamo,何が良かったのかはわからないけど、上賀茂さ,"I don't know what made her
-happy, but Kamikamo-san smiled
-brightly.",,,
+111_3_1.json,1037,Dialog,Haruhi,「はい、ご心配をおかけしました」,Yes. Sorry for worrying you.,,,
+111_3_1.json,1042,Dialog,Kamikamo,「……良かった」,...I'm glad.,,,
+111_3_1.json,1043,Dialog,Kamikamo,何が良かったのかはわからないけど、上賀茂さ,"I'm not sure what pleased her,
+but Kamikamo-san smiled brightly.",,,
 111_3_1.json,1044,Dialog,Kamikamo,んはにっこり笑みを浮かべた。,,,,
 111_3_1.json,1045,Dialog,Kamikamo,さ、きちんと接客しないと……。,"Well, I'd better serve her
 properly...",,,
@@ -589,18 +586,18 @@ mostly listen.",,,
 111_3_1.json,1057,Dialog,,ればいいのか分からないから基本的には聞き役,,,,
 111_3_1.json,1058,Dialog,,になっている。,,,,
 111_3_1.json,1060,Dialog,Kamikamo,「――わたくし、驚いてしまいましたわ」,--I was quite surprised.,,,
-111_3_1.json,1061,Dialog,Kamikamo,うん、機嫌は悪くなさそう。,"Okay, she does not seem to be in
-a bad mood.",,,
+111_3_1.json,1061,Dialog,Kamikamo,うん、機嫌は悪くなさそう。,"Okay, she doesn't seem to be in a
+bad mood.",,,
 111_3_1.json,1062,Dialog,Kamikamo,こういうときには、どんなふうに行動すればい,"How should I act in a situation
 like this?",,,
 111_3_1.json,1063,Dialog,Kamikamo,いかな？,,,,
-111_3_1.json,1065,Dialog,Kamikamo,テーブルについてから、上賀茂さんはずっと楽,"Since we sat down, Kamikamo-san
-has been chatting cheerfully
-with me.",,,
+111_3_1.json,1065,Dialog,Kamikamo,テーブルについてから、上賀茂さんはずっと楽,"Ever since I sat down,
+Kamikamo-san has been talking to
+me cheerfully.",,,
 111_3_1.json,1066,Dialog,Kamikamo,しそうに話しかけてくれている。,,,,
-111_3_1.json,1068,Dialog,Kamikamo,「――素敵ですわよね」,--Isn't it just lovely?,,,
-111_3_1.json,1069,Dialog,Kamikamo,自分といえば、ほとんど聞き役に回ってるだけ,"As for me, I have mostly just
-been listening.",,,
+111_3_1.json,1068,Dialog,Kamikamo,「――素敵ですわよね」,--Isn't that lovely?,,,
+111_3_1.json,1069,Dialog,Kamikamo,自分といえば、ほとんど聞き役に回ってるだけ,"Me, I've mostly just been
+listening.",,,
 111_3_1.json,1070,Dialog,Kamikamo,だし。,,,,
 111_3_1.json,1071,Dialog,Kamikamo,何か行動しないと……。,I need to do something...,,,
 111_3_1.json,1073,Dialog,Kamikamo,……。,,,,
@@ -617,7 +614,7 @@ this?",,,
 111_3_1.json,1083,Dialog,,めずらしく上賀茂さんの機嫌が良くないみた,"Kamikamo-san seems unusually
 out of sorts today...",,,
 111_3_1.json,1084,Dialog,,い……。,,,,
-111_3_1.json,1086,Dialog,Kamikamo,「…………」,,,,
+111_3_1.json,1086,Dialog,Kamikamo,「…………」,......,,,
 111_3_1.json,1087,Dialog,Kamikamo,こういうときは、どうすればいいのかな……。,"What should I do at a time like
 this...?",,,
 111_3_1.json,1089,Dialog,Kamikamo,いつも微笑んでる上賀茂さんだけど……。今日,"Kamikamo-san always seems to be
@@ -645,54 +642,50 @@ Kamikamo-san before I act.",,,
 111_3_1.json,1148,Dialog,,かなあ。,,,,
 111_3_1.json,1153,Dialog,,…………。,,,,
 111_3_1.json,1154,Dialog,,……失敗だったみたい。,...Guess that one was a failure.,,,
-111_3_1.json,1155,Dialog,,うーん……。次はもっと楽しい気持ちになって,"Hmm... Next time I have to make
-sure she feels even more
-enjoyment!",,,
+111_3_1.json,1155,Dialog,,うーん……。次はもっと楽しい気持ちになって,"Hmm... Next time I need to make
+sure she has more fun...",,,
 111_3_1.json,1156,Dialog,,もらえるようにしないと……。,,,,
-111_3_1.json,1161,Dialog,,……今日は、雑用でいいかな。,"...I guess odd jobs are fine for
-today.",,,
-111_3_1.json,1162,Dialog,,食器の片付けもたくさんあるし、お菓子の準備,"There's a lot of dishes to clean
-up, and it'd probably be smart
-to get the snacks ready too.",,,
+111_3_1.json,1161,Dialog,,……今日は、雑用でいいかな。,...I'll just do chores today.,,,
+111_3_1.json,1162,Dialog,,食器の片付けもたくさんあるし、お菓子の準備,"There are lots of dishes to
+clear, and it'd be good to get the
+snacks ready too.",,,
 111_3_1.json,1163,Dialog,,もしておいたほうがよさそうだし。,,,,
-111_3_1.json,1169,Dialog,,……部活もそろそろ終わりの時間になってきた。,"...Club activities are about to
-wrap up for the day, too.",,,
+111_3_1.json,1169,Dialog,,……部活もそろそろ終わりの時間になってきた。,"...It's almost time for the club
+to close.",,,
 111_3_1.json,1170,Dialog,,今日は何ごともなく、平和に終わりそうだなあ,"Just when I thought today would
 end peacefully...",,,
 111_3_1.json,1171,Dialog,,と思ったとき。,,,,
 111_3_1.json,1172,Dialog,,静かにドアが開いて――。,The door quietly opened--,,,
 111_3_1.json,1179,Dialog,???,「……ホスト部は、ココだよね？」,"...This is the Host Club, right?",,,
 111_3_1.json,1187,Dialog,???,「そのようですね」,So it would seem.,,,
-111_3_1.json,1195,Dialog,???,「…………」,,,,
+111_3_1.json,1195,Dialog,???,「…………」,......,,,
 111_3_1.json,1197,Dialog,???,見たこともない制服を着た人たちが入ってきた。,"People wearing uniforms I'd
 never seen before walked in.",,,
-111_3_1.json,1198,Dialog,???,……お客さんっていうことで、ご案内してもい,"...just as I was wondering if I
-should show them in, since they
-were customers--",,,
+111_3_1.json,1198,Dialog,???,……お客さんっていうことで、ご案内してもい,"...They're guests, so I was
+wondering whether to show them
+to a table, when--",,,
 111_3_1.json,1199,Dialog,???,いのかなと思ったとき――。,,,,
 111_3_1.json,1207,Dialog,Tamaki,「……レオ？」,...Leo?,,,
 111_3_1.json,1216,Dialog,???,「あ、環っ！」,"Ah, Tamaki!",,,
-111_3_1.json,1219,Dialog,???,レオと呼ばれた人は、いきなり環先輩に抱きつ,"The guy called Leo suddenly
-hugged Tamaki-senpai.",,,
+111_3_1.json,1219,Dialog,???,レオと呼ばれた人は、いきなり環先輩に抱きつ,"The one called Leo suddenly
+threw his arms around
+Tamaki-senpai.",,,
 111_3_1.json,1220,Dialog,???,いた。,,,,
-111_3_1.json,1222,Dialog,Leo,「会いたかったよ、環！」,"I've missed you so much, Tamaki!",,,
-111_3_1.json,1224,Dialog,Tamaki,「お、お、おい……。くすぐったいってレオ」,"H-Hey... That tickles, Leo.",,,
-111_3_1.json,1226,Dialog,Leo,「……ボクのこと覚えててくれたんだね」,"...So you actually remembered
-me.",,,
-111_3_1.json,1228,Dialog,Tamaki,「ああ、忘れるわけないだろ」,"Of course. How could I ever
-forget?",,,
+111_3_1.json,1222,Dialog,Leo,「会いたかったよ、環！」,"I missed you, Tamaki!",,,
+111_3_1.json,1224,Dialog,Tamaki,「お、お、おい……。くすぐったいってレオ」,"H-H-Hey... That tickles, Leo.",,,
+111_3_1.json,1226,Dialog,Leo,「……ボクのこと覚えててくれたんだね」,...You remembered me.,,,
+111_3_1.json,1228,Dialog,Tamaki,「ああ、忘れるわけないだろ」,Of course. How could I forget?,,,
 111_3_1.json,1230,Dialog,Leo,「環……」,Tamaki...,,,
-111_3_1.json,1231,Dialog,Leo,環先輩って、外国人の友だちなんていたん,"So Tamaki-senpai actually has
-foreign friends...!",,,
+111_3_1.json,1231,Dialog,Leo,環先輩って、外国人の友だちなんていたん,"Who knew Tamaki-senpai had
+foreign friends...",,,
 111_3_1.json,1232,Dialog,Leo,だ……。,,,,
-111_3_1.json,1241,Dialog,Renge,「何ですの、このシチュエーション！　今日は,"What is this situation!? Just
-what anniversary is today, I
-wonder!?",,,
+111_3_1.json,1241,Dialog,Renge,「何ですの、このシチュエーション！　今日は,"What is this situation?! Just what
+anniversary is today, I wonder?!",,,
 111_3_1.json,1242,Dialog,Renge,いったい何の記念日かしら！？」,,,,
 111_3_1.json,1251,Dialog,Kamikamo,「環様が……、ああ……」,Tamaki-sama is... ahh...,,,
-111_3_1.json,1253,Dialog,Kamikamo,２人ともあいさつをしているだけだと思うんだ,"They're just saying hi, but
-Renge-chan's getting all worked
-up...",,,
+111_3_1.json,1253,Dialog,Kamikamo,２人ともあいさつをしているだけだと思うんだ,"I think they're just saying hello,
+but Renge-chan and the others
+are weirdly excited...",,,
 111_3_1.json,1254,Dialog,Kamikamo,けど、れんげちゃんたちは妙に盛り上がってる,,,,
 111_3_1.json,1255,Dialog,Kamikamo,なあ……。,,,,
 111_3_1.json,1263,Dialog,Kyoya,「日頃ごひいきにしていただいてるお客様への,"This is a surprise event for our
@@ -701,114 +694,117 @@ Please, do enjoy it...",,,
 111_3_1.json,1264,Dialog,Kyoya,サプライズイベントです。どうぞお楽しみくだ,,,,
 111_3_1.json,1265,Dialog,Kyoya,さい……」,,,,
 111_3_1.json,1267,Dialog,Haruhi,「あれ、そうだったんですか？」,"Oh, is that what this is?",,,
-111_3_1.json,1283,Dialog,Hikaru & Kaoru,「んなワケないじゃん」,No way that's true.,,,
+111_3_1.json,1283,Dialog,Hikaru & Kaoru,「んなワケないじゃん」,As if.,,,
 111_3_1.json,1285,Dialog,Haruhi,「……それじゃあ、あの人たちは？」,...Then who are those people?,,,
 111_3_1.json,1299,Dialog,Hikaru & Kaoru,「そんなの、殿に聞いてよ」,Ask milord yourself.,,,
-111_3_1.json,1300,Dialog,Hikaru & Kaoru,……知らないなら余計なこと言わなくてもいい,"...If you don't know, you didn't
-have to say anything at all.",,,
+111_3_1.json,1300,Dialog,Hikaru & Kaoru,……知らないなら余計なこと言わなくてもいい,"...If they don't know anything,
+they didn't need to butt in.",,,
 111_3_1.json,1301,Dialog,Hikaru & Kaoru,のに。,,,,
-111_3_1.json,1315,Dialog,Tamaki,「……それにしても、急に訪ねてくるなんて、,"...Still, what brought this on,
-showing up out of nowhere like
-this?",,,
+111_3_1.json,1315,Dialog,Tamaki,「……それにしても、急に訪ねてくるなんて、,"...Still, what brings you here all
+of a sudden?",,,
 111_3_1.json,1316,Dialog,Tamaki,どうしたんだ？」,,,,
-111_3_1.json,1321,Dialog,Leo,「環を迎えに来たんだよ」,"I came to bring you home,
+111_3_1.json,1321,Dialog,Leo,「環を迎えに来たんだよ」,"I came to take you back with me,
 Tamaki.",,,
 111_3_1.json,1327,Dialog,Tamaki,「俺を……？」,Me...?,,,
-111_3_1.json,1328,Dialog,Tamaki,環先輩を迎えに来た……？,"He came to bring Tamaki-senpai
-home...?",,,
+111_3_1.json,1328,Dialog,Tamaki,環先輩を迎えに来た……？,"He came to take Tamaki-senpai
+back with him...?",,,
 111_3_1.json,1331,Chapter name,Tamaki,第３話　青い瞳のお客様登場,Ep. 3: Enter the Blue-Eyed Guest,,,
 111_3_1.json,1333,Dialog,Tamaki,　,,,,
-111_3_1.json,1339,Dialog,,鏡夜先輩の判断で、環先輩を訪ねてきた友だち,"At Kyoya-senpai's call, we
-paused operations for a friend
-visiting Tamaki-senpai.",,,
+111_3_1.json,1339,Dialog,,鏡夜先輩の判断で、環先輩を訪ねてきた友だち,"At Kyoya-senpai's decision, the
+Host Club closed for the day for
+the sake of Tamaki-senpai's
+visiting friend.",,,
 111_3_1.json,1340,Dialog,,のために、ホスト部の営業は中断することになっ,,,,
 111_3_1.json,1341,Dialog,,た。,,,,
-111_3_1.json,1342,Dialog,,れんげちゃんは、マネージャーだと言って最後,"Renge-chan said she'd stay
-manager but Kyoya-senpai
-escorted her out anyway.",,,
+111_3_1.json,1342,Dialog,,れんげちゃんは、マネージャーだと言って最後,"Renge-chan tried to stay, saying
+she was the manager, but
+Kyoya-senpai escorted her out.",,,
 111_3_1.json,1343,Dialog,,まで残ろうとしてたけど、最後には鏡夜先輩に,,,,
 111_3_1.json,1344,Dialog,,出口までエスコートされて帰っていった。,,,,
 111_3_1.json,1345,Dialog,,その間、環先輩は――。,"Meanwhile, Tamaki-senpai--",,,
 111_3_1.json,1357,Dialog,Leo,「……忘れちゃったの？」,...Did you forget?,,,
-111_3_1.json,1363,Dialog,Tamaki,「あ、いや、覚えてはいるが……。あの話,"Oh, no, I do remember... but
-that story is...",,,
+111_3_1.json,1363,Dialog,Tamaki,「あ、いや、覚えてはいるが……。あの話,"Oh, no, I remember... but about
+that...",,,
 111_3_1.json,1364,Dialog,Tamaki,は……」,,,,
-111_3_1.json,1365,Dialog,Tamaki,なんだろ？　久しぶりに会ったみたいなのに、,"I don't know, they just reunited
-after ages apart, but somehow it
-looks like they're arguing.",,,
+111_3_1.json,1365,Dialog,Tamaki,なんだろ？　久しぶりに会ったみたいなのに、,"What's going on? They've just
+met again after a long time, but
+they look like they're arguing.",,,
 111_3_1.json,1366,Dialog,Tamaki,もめているみたいに見える。,,,,
-111_3_1.json,1380,Dialog,Hikaru,「あの人、どこの誰なワケ？」,"Who's that guy, anyway?",,,
+111_3_1.json,1380,Dialog,Hikaru,「あの人、どこの誰なワケ？」,"Who is that guy, anyway?",,,
 111_3_1.json,1382,Dialog,Kaoru,「いきなり殿と話し込んじゃってるし」,"Just barging in and chatting up
 milord like that.",,,
-111_3_1.json,1392,Dialog,Hikaru & Kaoru,「アイサツくらいしろって感じ」,The least he could do is say hi.,,,
+111_3_1.json,1392,Dialog,Hikaru & Kaoru,「アイサツくらいしろって感じ」,He could at least say hello.,,,
 111_3_1.json,1394,Dialog,Haruhi,「ちょっと、２人とも……」,"Hey, you two...",,,
-111_3_1.json,1397,Dialog,Haruhi,入ってきてからレオさんっていう人は、環先輩,"Leo's been talking to Tama-chan
-since we got here while everyone
-else just stands there...",,,
+111_3_1.json,1397,Dialog,Haruhi,入ってきてからレオさんっていう人は、環先輩,"Since he came in, Leo-san has
+only talked to Tamaki-senpai,
+while the two with him just stand
+there...",,,
 111_3_1.json,1398,Dialog,Haruhi,とずっと話してるし、一緒に来た人たちはその,,,,
 111_3_1.json,1399,Dialog,Haruhi,後ろでずっと立ってるだけ……。,,,,
-111_3_1.json,1400,Dialog,Haruhi,さすがにこのままだと、光たちの不満が爆発す,"I feared Hikaru's frustration
-would explode if this continued,
-when Kyoya-senpai spoke to
-them.",,,
+111_3_1.json,1400,Dialog,Haruhi,さすがにこのままだと、光たちの不満が爆発す,"Just as I thought Hikaru and
+Kaoru's frustration might
+explode, Kyoya-senpai spoke to
+the two of them.",,,
 111_3_1.json,1401,Dialog,,るんじゃないかなと思ったとき、鏡夜先輩が２,,,,
 111_3_1.json,1402,Dialog,,人に声をかけた。,,,,
-111_3_1.json,1414,Dialog,Kyoya,「……環、そろそろいいか？」,"...Tamaki, are you about done?",,,
+111_3_1.json,1414,Dialog,Kyoya,「……環、そろそろいいか？」,"...Tamaki, are you about
+finished?",,,
 111_3_1.json,1420,Dialog,Tamaki,「ん、ああ……。久しぶりに会ったから、つ,"Mm, yeah... It's just, I haven't
 seen him in a while, so...",,,
 111_3_1.json,1421,Dialog,Tamaki,い……」,,,,
 111_3_1.json,1430,Dialog,,環先輩は小さくせき払いをして続けた。,"Tamaki-senpai gave a small cough
 and continued.",,,
-111_3_1.json,1435,Dialog,Tamaki,「彼は、ジャン・ピエール・レオ。俺がフラン,"He's Jean-Pierre Leo. An old
-friend of mine from France. Get
-along with him, everyone.",,,
+111_3_1.json,1435,Dialog,Tamaki,「彼は、ジャン・ピエール・レオ。俺がフラン,"This is Jean-Pierre Leo. My best
+friend from when I lived in
+France. Everyone, please be
+nice to him.",,,
 111_3_1.json,1436,Dialog,Tamaki,スにいた頃の親友だ。みんなも仲良くしてやっ,,,,
 111_3_1.json,1437,Dialog,Tamaki,てくれ」,,,,
-111_3_1.json,1445,Dialog,Leo,「ごあいさつが遅れました。ボクのことは、レ,"Sorry for being late. Just call
-me Leo. Nice to meet you all!",,,
+111_3_1.json,1445,Dialog,Leo,「ごあいさつが遅れました。ボクのことは、レ,"Sorry for not introducing myself
+sooner. Please just call me Leo.
+Nice to meet you all.",,,
 111_3_1.json,1446,Dialog,Leo,オって呼んでください。みなさん、よろしくお,,,,
 111_3_1.json,1447,Dialog,Leo,願いします」,,,,
 111_3_1.json,1448,Dialog,Leo,なんとなく環先輩に似てるけど、レオさんは,"He kind of reminds me of
-Tama-chan, but he seems
+Tamaki-senpai, but he seems
 foreign... Anyway...",,,
 111_3_1.json,1449,Dialog,Leo,外国の人だなあって感じがする。それにして,,,,
 111_3_1.json,1450,Dialog,Leo,も……。,,,,
 111_3_1.json,1452,Dialog,Haruhi,「日本語、お上手なんですね」,Your Japanese is very good.,,,
-111_3_1.json,1461,Dialog,Leo,「ボク、８歳まで日本で育ってるんだよ。だか,"I grew up in Japan till 8, so my
-Japanese's good! Though I do
-mess up sometimes!",,,
+111_3_1.json,1461,Dialog,Leo,「ボク、８歳まで日本で育ってるんだよ。だか,"I lived in Japan until I was eight,
+so my Japanese is fine. I slip up
+sometimes, though.",,,
 111_3_1.json,1462,Dialog,Leo,ら、日本語は大丈夫なんだ。たまに間違えるけ,,,,
 111_3_1.json,1463,Dialog,Leo,どね」,,,,
-111_3_1.json,1471,Dialog,Tamaki,「どちらかといえば、レオはフランス語のほう,"To be honest, Leo's worse at
-French.",,,
+111_3_1.json,1471,Dialog,Tamaki,「どちらかといえば、レオはフランス語のほう,"If anything, Leo's French is the
+weaker of the two.",,,
 111_3_1.json,1472,Dialog,Tamaki,が苦手なんだ」,,,,
 111_3_1.json,1486,Dialog,Leo,「ひどいよ環！　それは――」,"That's mean, Tamaki! That's--",,,
 111_3_1.json,1494,Dialog,Kyoya,「申し訳ありませんが、思い出話はそのあたり,"I'm sorry, but could we save the
 trip down memory lane for
 another time?",,,
 111_3_1.json,1495,Dialog,Kyoya,で」,,,,
-111_3_1.json,1501,Dialog,Leo,「あ、ごめんなさい。えっと、ボクと一緒に来,"Ah, sorry. Um, let me introduce
-the two who came with me--",,,
+111_3_1.json,1501,Dialog,Leo,「あ、ごめんなさい。えっと、ボクと一緒に来,"Oh, sorry. Um, the two who came
+with me are--",,,
 111_3_1.json,1502,Dialog,Leo,た２人は――」,,,,
-111_3_1.json,1511,Dialog,Ou,「私は、王龍（わんろん）と申します。香港か,"I'm Ou, from Hong Kong. I've
-come to Japan to study and
-learn!",,,
-111_3_1.json,1512,Dialog,Ou,ら日本に留学して、いろいろと勉強させていた,,,,
-111_3_1.json,1513,Dialog,Ou,だいています」,,,,
-111_3_1.json,1514,Dialog,Ou,そう言って、軽く頭を下げる王さん。,"Wanlon bows his head slightly as
-he says this.",,,
-111_3_1.json,1527,Dialog,Leo,「王はすごく頭が良くて、経済学を教えてくれ,"Wanlon's incredibly smart -- he
-teaches me economics.
-...Though his lessons aren't
-exactly fun.",,,
+111_3_1.json,1511,Dialog,Wang,「私は、王龍（わんろん）と申します。香港か,"My name is Wang Long. I came from
+Hong Kong to study in Japan, and
+I'm learning a great deal.",,,
+111_3_1.json,1512,Dialog,Wang,ら日本に留学して、いろいろと勉強させていた,,,,
+111_3_1.json,1513,Dialog,Wang,だいています」,,,,
+111_3_1.json,1514,Dialog,Wang,そう言って、軽く頭を下げる王さん。,Wang-san bows his head slightly.,,,
+111_3_1.json,1527,Dialog,Leo,「王はすごく頭が良くて、経済学を教えてくれ,"Wang's really smart. He teaches
+me economics... though his
+lessons aren't exactly fun.",,,
 111_3_1.json,1528,Dialog,Leo,るんだよ。……おもしろい授業じゃないけどね」,,,,
-111_3_1.json,1533,Dialog,Ou,「レオ、みなさんの前ですよ」,"Leo, we're in front of everyone.",,,
+111_3_1.json,1533,Dialog,Wang,「レオ、みなさんの前ですよ」,"Leo, not in front of everyone.",,,
 111_3_1.json,1538,Dialog,Leo,「――それに、こうしてよく怒られるんだ。,"--And besides, I get scolded
 like this all the time.",,,
 111_3_1.json,1539,Dialog,Leo,えっと、それからね……」,"Um, and then, there's...",,,
-111_3_1.json,1548,Dialog,Gotokuji,「俺は、豪徳寺由綱（ごうとくじよしつな）だ」,I'm Gotokuji Yoshitsuna.,,,
-111_3_1.json,1549,Dialog,Gotokuji,レオさんの言葉をさえぎるように、よくひびく,"Gotokuji spoke in a resounding
-voice, cutting off Leo.",,,
+111_3_1.json,1548,Dialog,Gotokuji,「俺は、豪徳寺由綱（ごうとくじよしつな）だ」,I'm Yoshitsuna Gotokuji.,,,
+111_3_1.json,1549,Dialog,Gotokuji,レオさんの言葉をさえぎるように、よくひびく,"Gotokuji-san spoke in a
+resounding voice, as if to cut
+Leo-san off.",,,
 111_3_1.json,1550,Dialog,Gotokuji,声で豪徳寺さんが言った。,,,,
 111_3_1.json,1563,Dialog,Leo,「今紹介しようと思ったのに……」,"I was just about to introduce
 him myself...",,,
@@ -817,31 +813,30 @@ him myself...",,,
 111_3_1.json,1574,Dialog,Leo,日本は治安がいいから、そんな必要ないと思う,"Though Japan's so safe, I don't
 really think it's necessary.",,,
 111_3_1.json,1575,Dialog,Leo,んだけどね」,,,,
-111_3_1.json,1580,Dialog,Gotokuji,「……いい加減にその考えはあらためろ」,"...You'd best drop that
-attitude of yours already.",,,
-111_3_1.json,1585,Dialog,Leo,「っていう感じで見た目も怖いけど、すごくイ,"Anyway, he looks scary like
-that, but he's actually a really
-good guy.",,,
+111_3_1.json,1580,Dialog,Gotokuji,「……いい加減にその考えはあらためろ」,"...It's about time you changed
+that way of thinking.",,,
+111_3_1.json,1585,Dialog,Leo,「っていう感じで見た目も怖いけど、すごくイ,"So, yeah, he looks scary, but
+he's a really great guy.",,,
 111_3_1.json,1586,Dialog,Leo,イヤツなんだよ」,,,,
-111_3_1.json,1587,Dialog,Leo,それ、フォローになってないんですけど。,"That's not really helping his
-case.",,,
-111_3_1.json,1594,Dialog,,でも、なんだろ。王さんと豪徳寺さんって、あ,"Still, Ou-san and Gotokuji-san
-don't seem all that close to
-Leo-san.",,,
+111_3_1.json,1587,Dialog,Leo,それ、フォローになってないんですけど。,That's not exactly helping.,,,
+111_3_1.json,1594,Dialog,,でも、なんだろ。王さんと豪徳寺さんって、あ,"But somehow, Wang-san and
+Gotokuji-san don't seem all that
+close to Leo-san.",,,
 111_3_1.json,1595,Dialog,,んまりレオさんと仲がいいって感じがしないな,,,,
 111_3_1.json,1596,Dialog,,あ。,,,,
-111_3_1.json,1597,Dialog,,なんとなくだけど……。王さんは鏡夜先輩に、,"Ou-san feels like Kyoya-senpai,
-Gotokuji-san like Mori-senpai.",,,
+111_3_1.json,1597,Dialog,,なんとなくだけど……。王さんは鏡夜先輩に、,"It's just a feeling, but...
+Wang-san reminds me of
+Kyoya-senpai, and Gotokuji-san
+reminds me of Mori-senpai.",,,
 111_3_1.json,1598,Dialog,,豪徳寺さんはモリ先輩に似てる感じがする。,,,,
-111_3_1.json,1602,Dialog,,まあ、雰囲気が少しだけ似てるかなってくらい,"Well, it's just that the
-atmosphere feels a little
-similar, that's all, but--",,,
+111_3_1.json,1602,Dialog,,まあ、雰囲気が少しだけ似てるかなってくらい,"Well, it's only that their vibes
+are a little similar, but--",,,
 111_3_1.json,1603,Dialog,,なんだけど、って――。,,,,
-111_3_1.json,1615,Dialog,Mori,「…………」,,,,
-111_3_1.json,1617,Dialog,Gotokuji,「…………」,,,,
-111_3_1.json,1618,Dialog,Gotokuji,２人ともにらみ合ってるし。何でいきなり険悪,"Now the two of them are glaring
-at each other. Why'd the mood
-suddenly turn so hostile...?",,,
+111_3_1.json,1615,Dialog,Mori,「…………」,......,,,
+111_3_1.json,1617,Dialog,Gotokuji,「…………」,......,,,
+111_3_1.json,1618,Dialog,Gotokuji,２人ともにらみ合ってるし。何でいきなり険悪,"Those two are glaring at each
+other. Why did the mood suddenly
+turn so hostile...?",,,
 111_3_1.json,1619,Dialog,Gotokuji,な雰囲気に……？,,,,
 111_3_1.json,1628,Dialog,Kyoya,「では、レオ君とお呼びしてもよろしいのでしょ,Then may I call you Leo-kun?,,,
 111_3_1.json,1629,Dialog,Kyoya,うか？」,,,,
@@ -851,32 +846,33 @@ me to introduce our club
 members.",,,
 111_3_1.json,1643,Dialog,Kyoya,介させていただきます」,,,,
 111_3_1.json,1648,Dialog,Leo,「はい。よろしくお願いします」,Yes. It's a pleasure.,,,
-111_3_1.json,1658,Dialog,Kyoya,「本来なら環からの紹介が望ましいのだが……」,"Normally I'd prefer Tamaki handle
-the introductions, but...",,,
+111_3_1.json,1658,Dialog,Kyoya,「本来なら環からの紹介が望ましいのだが……」,"Normally it would be better for
+Tamaki to do the
+introductions...",,,
 111_3_1.json,1666,Dialog,Tamaki,「あ」,Ah.,,,
 111_3_1.json,1672,Dialog,Tamaki,#Scale[1.4]グサッ！,#Scale[1.4]*STAB!*,,,
-111_3_1.json,1680,Dialog,Kyoya,「ふがいない部長の代わりに、務めさせてもら,"Allow me to take over for our
-spineless club president.",,,
+111_3_1.json,1680,Dialog,Kyoya,「ふがいない部長の代わりに、務めさせてもら,"Allow me to step in for our useless
+president.",,,
 111_3_1.json,1681,Dialog,Kyoya,おうか」,,,,
 111_3_1.json,1691,Dialog,,#Scale[1.4]グサグサッ！,#Scale[1.4]*STAB STAB!*,,,
 111_3_1.json,1694,Dialog,,……鏡夜先輩、容赦ないなあ。,"...Kyoya-senpai, you really
 don't hold back.",,,
 111_3_1.json,1697,Dialog,,……。,,,,
-111_3_1.json,1699,Dialog,,光と馨がまともにあいさつをしなかったことを,"Other than Hikaru and Kaoru
-skipping their greetings, the
-introductions went smoothly.",,,
+111_3_1.json,1699,Dialog,,光と馨がまともにあいさつをしなかったことを,"Apart from Hikaru and Kaoru not
+greeting him properly, the
+introductions somehow went off
+without a hitch.",,,
 111_3_1.json,1700,Dialog,,除けば、お互いの紹介はなんとか無事に終わっ,,,,
 111_3_1.json,1701,Dialog,,た。,,,,
 111_3_1.json,1708,Dialog,Kyoya,「なるほど、それで絢爛学園（けんらんがくえ,"I see, so that's why you go to
 Kenran Academy.",,,
 111_3_1.json,1709,Dialog,Kyoya,ん）を」,,,,
-111_3_1.json,1717,Dialog,Leo,「本当は、環のいる桜蘭を受けたかったんだけ,"Honestly, I wanted to take the
-entrance exam for Ouran, where
-Tamaki is...",,,
+111_3_1.json,1717,Dialog,Leo,「本当は、環のいる桜蘭を受けたかったんだけ,"I really wanted to apply to Ouran,
+where Tamaki is...",,,
 111_3_1.json,1718,Dialog,Leo,ど……」,,,,
-111_3_1.json,1723,Dialog,Leo,「絢爛でないと、留学を許してもらえなくてね」,"They wouldn't allow me to study
-abroad unless it was Kenran.",,,
-111_3_1.json,1724,Dialog,Leo,寂しそうに、レオさんはつぶやく。,"Leo murmurs, sounding a little
+111_3_1.json,1723,Dialog,Leo,「絢爛でないと、留学を許してもらえなくてね」,"...but they'd only let me study
+abroad if it was at Kenran.",,,
+111_3_1.json,1724,Dialog,Leo,寂しそうに、レオさんはつぶやく。,"Leo-san murmurs, sounding
 lonely.",,,
 111_3_1.json,1733,Dialog,Hikaru,「絢爛って、聞いたことあるケド……」,"I've heard of Kenran before,
 but...",,,
@@ -884,122 +880,122 @@ but...",,,
 like Ouran.",,,
 111_3_1.json,1743,Dialog,Haruhi,「へえ、そんな学校があるんだ……」,"Huh, so there's a school like
 that...",,,
-111_3_1.json,1744,Dialog,Haruhi,馨が簡単に説明してくれたことを信じれば、桜,"If you believe Kaoru, it's a
-super-rich school with prestige
-and history like Ouran's.",,,
+111_3_1.json,1744,Dialog,Haruhi,馨が簡単に説明してくれたことを信じれば、桜,"If Kaoru's quick explanation is
+right, it's a super-rich school
+with as much prestige and history
+as Ouran Academy.",,,
 111_3_1.json,1745,Dialog,Haruhi,蘭学院と同じくらいの格式と歴史を持つ、スー,,,,
 111_3_1.json,1746,Dialog,Haruhi,パーお金持ち学校らしい。,,,,
-111_3_1.json,1747,Dialog,Haruhi,つまり、レオさんたちもお金持ちなんだ。そう,"That means Leo-san's friends are
-rich too. They did mention
-economics and security...
-right?",,,
+111_3_1.json,1747,Dialog,Haruhi,つまり、レオさんたちもお金持ちなんだ。そう,"So Leo-san and the others are
+rich too. Come to think of it,
+they did mention economics and
+bodyguards...",,,
 111_3_1.json,1748,Dialog,Haruhi,いえば、経済学とか警護とかって言ってたもん,,,,
 111_3_1.json,1749,Dialog,Haruhi,なあ……。,,,,
 111_3_1.json,1762,Dialog,Honey,「ねえタマちゃん、さっきは何のお話してた,"Hey, Tama-chan, what were you
 two talking about earlier?",,,
 111_3_1.json,1763,Dialog,Honey,の？」,,,,
-111_3_1.json,1764,Dialog,Honey,そういえば、環先輩とレオさんは、何かもめて,"Now that I think of it,
-Tamaki-senpai and Leo seemed to
-be arguing about something.",,,
+111_3_1.json,1764,Dialog,Honey,そういえば、環先輩とレオさんは、何かもめて,"Come to think of it, Tamaki-senpai
+and Leo-san did seem to be
+arguing about something.",,,
 111_3_1.json,1765,Dialog,Honey,るみたいだったんだ。,,,,
 111_3_1.json,1770,Dialog,Tamaki,「ああ、それは……」,"Ah, that's...",,,
-111_3_1.json,1779,Dialog,Leo,「実は、環を絢爛ホスト部に迎え入れたいと思っ,"Actually, I've been thinking of
-inviting Tamaki to join the
-Kenran Host Club!",,,
+111_3_1.json,1779,Dialog,Leo,「実は、環を絢爛ホスト部に迎え入れたいと思っ,"Actually, I want Tamaki to join the
+Kenran Host Club.",,,
 111_3_1.json,1780,Dialog,Leo,てるんだよ」,,,,
-111_3_1.json,1782,Dialog,Haruhi,「絢爛ホスト部！？」,The Kenran Host Club!?,,,
-111_3_1.json,1783,Dialog,Haruhi,ホスト部って、桜蘭以外にもあるんだ。こんな,"There are host clubs at other
-schools too? Isn't that
-strange...?",,,
+111_3_1.json,1782,Dialog,Haruhi,「絢爛ホスト部！？」,The Kenran Host Club?!,,,
+111_3_1.json,1783,Dialog,Haruhi,ホスト部って、桜蘭以外にもあるんだ。こんな,"So there are host clubs outside
+Ouran too? A club this bizarre at
+another school...",,,
 111_3_1.json,1784,Dialog,Haruhi,特殊な部活が、ほかの学校にもあるなんて……。,,,,
-111_3_1.json,1785,Dialog,Haruhi,信じられないというより、お金持ちの考えるこ,"I can't understand what rich
+111_3_1.json,1785,Dialog,Haruhi,信じられないというより、お金持ちの考えるこ,"It's not that I can't believe it--I
+just can't understand how rich
 people think...",,,
 111_3_1.json,1786,Dialog,Haruhi,とは理解できない……。,,,,
 111_3_1.json,1795,Dialog,Tamaki,「ハルヒ、そんなに俺のことが心配なのか？」,"Haruhi, are you really that
 worried about me?",,,
 111_3_1.json,1797,Dialog,Haruhi,「……え？　別に」,...Huh? Not really.,,,
-111_3_1.json,1808,Dialog,Tamaki,「案ずることはない、わが娘よ……。愛するお,"Do not worry, my princess...
-How could I leave behind one I
+111_3_1.json,1808,Dialog,Tamaki,「案ずることはない、わが娘よ……。愛するお,"Fear not, my daughter... How
+could I leave behind the one I
 love?",,,
 111_3_1.json,1809,Dialog,Tamaki,まえを残して、行けるわけがないだろう？」,,,,
 111_3_1.json,1812,Dialog,Haruhi,「あの、できれば少し離れてください」,"Um, could you please back off a
 little?",,,
 111_3_1.json,1813,Dialog,Haruhi,ぐいぐい押し返そうとするけど、環先輩は抱き,"I try to push him away, but
-Tama-chan just tries to hug me
-back!",,,
+Tamaki-senpai keeps trying to hug
+me.",,,
 111_3_1.json,1814,Dialog,Haruhi,ついてこようとする。,,,,
-111_3_1.json,1822,Dialog,Leo,「環、真剣に聞いてよ！　絢爛ホスト部に来て,"Tamaki, listen seriously! If you
-come to our splendid host club,
-I'll ask you anything!!",,,
+111_3_1.json,1822,Dialog,Leo,「環、真剣に聞いてよ！　絢爛ホスト部に来て,"Tamaki, listen to me seriously! If
+you'll come to the Kenran Host
+Club, I'll do anything you ask!!",,,
 111_3_1.json,1823,Dialog,Leo,くれるなら、ボクはどんなことだって聞くんだ,,,,
 111_3_1.json,1824,Dialog,Leo,から！！」,,,,
 111_3_1.json,1832,Dialog,Tamaki,「すまないレオ。俺には、愛する娘が……」,"Sorry, Leo. I have a beloved
 daughter to think of...",,,
-111_3_1.json,1837,Dialog,Leo,「絢爛には、フランスで一緒だったみんなも呼,"I invited everyone from France
-too! You remember her? That girl
-we used to play with...",,,
+111_3_1.json,1837,Dialog,Leo,「絢爛には、フランスで一緒だったみんなも呼,"I've invited everyone from France
+to Kenran too. Do you remember
+the girl we always used to play
+with...?",,,
 111_3_1.json,1838,Dialog,Leo,んでるんだ。覚えてるかな、よく一緒に遊んで,,,,
 111_3_1.json,1839,Dialog,Leo,た女の子も……」,,,,
 111_3_1.json,1848,Dialog,Tamaki,「……レオ」,...Leo.,,,
-111_3_1.json,1853,Dialog,Leo,「……ボクは日本でも、昔みたいに環と一緒に,"...I want to spend time with you
-again in Japan!! Please, my
-princess!!",,,
+111_3_1.json,1853,Dialog,Leo,「……ボクは日本でも、昔みたいに環と一緒に,"...I want to spend time with you in
+Japan like we used to! Please,
+Tamaki!!",,,
 111_3_1.json,1854,Dialog,Leo,過ごしたいんだよ！　ねえ、お願い環！！」,,,,
-111_3_1.json,1855,Dialog,Leo,レオさんは真剣な表情で、じっと環先輩を見つ,"Leo looks seriously at
-Tamaki-senpai with a focused
-expression.",,,
+111_3_1.json,1855,Dialog,Leo,レオさんは真剣な表情で、じっと環先輩を見つ,"Leo-san gazes at Tamaki-senpai
+with a serious expression.",,,
 111_3_1.json,1856,Dialog,Leo,めている。,,,,
 111_3_1.json,1857,Dialog,Leo,…………。,,,,
-111_3_1.json,1861,Dialog,,――でも、環先輩は静かに首を横にふった。,"-- But Tamaki-senpai quietly
-shook his head.",,,
-111_3_1.json,1866,Dialog,Tamaki,「レオの気持ちはうれしいし、みんなと一緒に,"I'm glad to hear that, Leo...
-Spending time with everyone
-might be fun too!",,,
+111_3_1.json,1861,Dialog,,――でも、環先輩は静かに首を横にふった。,"--But Tamaki-senpai quietly shook
+his head.",,,
+111_3_1.json,1866,Dialog,Tamaki,「レオの気持ちはうれしいし、みんなと一緒に,"I'm glad you feel that way, Leo,
+and being with everyone again
+might be fun...",,,
 111_3_1.json,1867,Dialog,Tamaki,過ごせれば、楽しいかもしれない……」,,,,
 111_3_1.json,1872,Dialog,Leo,「それなら――」,Then--,,,
-111_3_1.json,1877,Dialog,Tamaki,「桜蘭も、俺にとって大切な場所なんだよ」,"But Ouran is an important place
-to me too.",,,
-111_3_1.json,1881,Dialog,Tamaki,大きなため息をついて、環先輩は自分をじっと,"Tamaki-senpai lets out a big
-sigh and stares intently at me.",,,
+111_3_1.json,1877,Dialog,Tamaki,「桜蘭も、俺にとって大切な場所なんだよ」,"...but Ouran is an important
+place to me too.",,,
+111_3_1.json,1881,Dialog,Tamaki,大きなため息をついて、環先輩は自分をじっと,"With a big sigh, Tamaki-senpai
+stares at me.",,,
 111_3_1.json,1882,Dialog,Tamaki,見つめる。,,,,
 111_3_1.json,1883,Dialog,Tamaki,……なんだろう？,...What is it?,,,
-111_3_1.json,1887,Dialog,,視線に困惑していると、レオさんまで自分をじっ,"I was confused by his stare when
-even Leo began looking at me
-intently.",,,
+111_3_1.json,1887,Dialog,,視線に困惑していると、レオさんまで自分をじっ,"While I was puzzling over his gaze,
+I noticed Leo-san was staring at
+me too.",,,
 111_3_1.json,1888,Dialog,,と見つめていた。,,,,
 111_3_1.json,1889,Dialog,,……えーっと？,...Um?,,,
-111_3_1.json,1894,Dialog,Leo,「……そこの彼となら、一緒に来てくれる？」,"...If it's with him over there,
-would you come along?",,,
-111_3_1.json,1895,Dialog,Leo,……そこの彼って。,"...Him, over there?",,,
-111_3_1.json,1897,Dialog,Haruhi,「もしかして、自分のことですか？」,Could you possibly mean me?,,,
+111_3_1.json,1894,Dialog,Leo,「……そこの彼となら、一緒に来てくれる？」,"...Would you come if he came
+too?",,,
+111_3_1.json,1895,Dialog,Leo,……そこの彼って。,...'He'?,,,
+111_3_1.json,1897,Dialog,Haruhi,「もしかして、自分のことですか？」,Do you mean me?,,,
 111_3_1.json,1902,Dialog,Leo,「そうだよ。藤岡……、ハルヒくん」,"That's right. Fujioka...
 Haruhi-kun.",,,
 111_3_1.json,1907,Dialog,Tamaki,「レオ……、ハルヒは関係ない」,"Leo... Haruhi has nothing to do
 with this.",,,
 111_3_1.json,1912,Dialog,Leo,「じゃあどうして……」,Then why...,,,
-111_3_1.json,1913,Dialog,Leo,……また始まった。,...Here we go again.,,,
+111_3_1.json,1913,Dialog,Leo,……また始まった。,...Here they go again.,,,
 111_3_1.json,1916,Dialog,Leo,……。,,,,
-111_3_1.json,1918,Dialog,Leo,結論の出ないまま話が１０分くらい続いたあと。,"After about ten minutes going
-back and forth without reaching
-any conclusion,",,,
-111_3_1.json,1925,Dialog,Ou,「レオ、そろそろ時間ですよ」,"Leo, it's about time.",,,
-111_3_1.json,1926,Dialog,Ou,王さんが、２人の会話が途切れた瞬間にうまく,"Ou-san cut in smoothly the
+111_3_1.json,1918,Dialog,Leo,結論の出ないまま話が１０分くらい続いたあと。,"After about ten minutes of going
+around in circles--",,,
+111_3_1.json,1925,Dialog,Wang,「レオ、そろそろ時間ですよ」,"Leo, it's about time.",,,
+111_3_1.json,1926,Dialog,Wang,王さんが、２人の会話が途切れた瞬間にうまく,"Wang-san cut in smoothly the
 moment their conversation
 lulled.",,,
-111_3_1.json,1927,Dialog,Ou,言葉を挟んだ。,,,,
+111_3_1.json,1927,Dialog,Wang,言葉を挟んだ。,,,,
 111_3_1.json,1940,Dialog,Leo,「もう少し……」,Just a little longer...,,,
-111_3_1.json,1945,Dialog,Ou,「駄目です。ここへ来る前に約束したでしょう。,"No. We promised before we came
-here that we wouldn't.",,,
-111_3_1.json,1946,Dialog,Ou,それに、またお邪魔すればいいんですよ」,"Besides, we can always come
-bother them again.",,,
+111_3_1.json,1945,Dialog,Wang,「駄目です。ここへ来る前に約束したでしょう。,"No. We agreed on this before we
+came.",,,
+111_3_1.json,1946,Dialog,Wang,それに、またお邪魔すればいいんですよ」,"Besides, we can always visit
+again.",,,
 111_3_1.json,1951,Dialog,Leo,「……わかったよ」,...Fine.,,,
-111_3_1.json,1960,Dialog,Tamaki,「遊びに来てくれるのなら歓迎するが、俺は絢,"I'd welcome you if you just came
-to visit, but I have no
-intention of going to Splendor--",,,
+111_3_1.json,1960,Dialog,Tamaki,「遊びに来てくれるのなら歓迎するが、俺は絢,"You're welcome to visit, but I
+have no intention of going to
+Kenran--",,,
 111_3_1.json,1961,Dialog,Tamaki,爛に行くつもりは――」,,,,
 111_3_1.json,1966,Dialog,Leo,「ボクはあきらめないよ。環が絢爛に来てくれ,"I won't give up! I'll come here
-every day until you join
-Splendor, Tamaki!",,,
+every day until you agree to come
+to Kenran, Tamaki!",,,
 111_3_1.json,1967,Dialog,Leo,るまで、毎日でも通い続けるからね」,,,,
 111_3_1.json,1972,Dialog,Tamaki,「レオ……」,Leo...,,,
 111_3_1.json,1985,Dialog,,すっかり困ってしまった環先輩の左右に、光と,"Hikaru and Kaoru slip in on
@@ -1008,57 +1004,58 @@ flustered Tamaki-senpai.",,,
 111_3_1.json,1986,Dialog,,馨がすっと立つ。,,,,
 111_3_1.json,1987,Dialog,,あ、ヤな予感がする。,"Uh oh, I've got a bad feeling
 about this.",,,
-111_3_1.json,1995,Dialog,Hikaru,「はっきり言うけど」,Let's be blunt.,,,
+111_3_1.json,1995,Dialog,Hikaru,「はっきり言うけど」,"Just to be clear,",,,
 111_3_1.json,1997,Dialog,Kaoru,「もー来なくていいし」,"You really don't need to come
 back.",,,
-111_3_1.json,2007,Dialog,Ou,「ふふふ……、手厳しいですね、常陸院君は」,"Fufufu... the Hitachiin boys are
-pretty harsh, aren't they.",,,
-111_3_1.json,2008,Dialog,Ou,なぜか楽しそうに、王さんは微笑む。,"For some reason, Ou-san smiles
+111_3_1.json,2007,Dialog,Wang,「ふふふ……、手厳しいですね、常陸院君は」,"Heh heh... The Hitachiin boys
+are rather harsh.",,,
+111_3_1.json,2008,Dialog,Wang,なぜか楽しそうに、王さんは微笑む。,"For some reason, Wang-san smiles
 like he's enjoying this.",,,
-111_3_1.json,2016,Dialog,Ou,「ほんの数日ですから、ご辛抱ください」,"It's only for a few days, so
+111_3_1.json,2016,Dialog,Wang,「ほんの数日ですから、ご辛抱ください」,"It's only for a few days, so
 please bear with it.",,,
-111_3_1.json,2017,Dialog,Ou,……何日か通ったらあきらめるっていうことな,"Giving up after a few days? But
-I could also take it as things
-going Leo's way...",,,
-111_3_1.json,2018,Dialog,Ou,のかな？　でも、レオさんの希望通りになるっ,,,,
-111_3_1.json,2019,Dialog,Ou,ていうふうにも受け取れる……。,,,,
+111_3_1.json,2017,Dialog,Wang,……何日か通ったらあきらめるっていうことな,"...So Leo-san will give up after a
+few days? Or does it mean things
+will go his way by then...?",,,
+111_3_1.json,2018,Dialog,Wang,のかな？　でも、レオさんの希望通りになるっ,,,,
+111_3_1.json,2019,Dialog,Wang,ていうふうにも受け取れる……。,,,,
 111_3_1.json,2032,Dialog,Kyoya,「……お手並み拝見、というところかな」,"...I suppose we'll see what
-you're made of.",,,
-111_3_1.json,2038,Dialog,Ou,「ふふふ……」,Fufufu...,,,
-111_3_1.json,2039,Dialog,Ou,王さんは、鏡夜先輩に笑みを返す。,"Ou-san returns Kyoya-senpai's
+you're capable of.",,,
+111_3_1.json,2038,Dialog,Wang,「ふふふ……」,Fufufu...,,,
+111_3_1.json,2039,Dialog,Wang,王さんは、鏡夜先輩に笑みを返す。,"Wang-san returns Kyoya-senpai's
 smile.",,,
-111_3_1.json,2040,Dialog,Ou,なんか、モリ先輩と豪徳寺さんとは違う感じで,"They clash differently than
-Mori-senpai and Gotokuji-san...
-I can almost see sparks.",,,
-111_3_1.json,2041,Dialog,Ou,対立してるというか火花を散らしているような,,,,
-111_3_1.json,2042,Dialog,Ou,気が……。,,,,
-111_3_1.json,2052,Dialog,Ou,「それでは……。さ、行きましょう」,"Well then... Come, let's go.",,,
+111_3_1.json,2040,Dialog,Wang,なんか、モリ先輩と豪徳寺さんとは違う感じで,"In a different way from
+Mori-senpai and Gotokuji-san,
+those two seem to be clashing
+too--I can almost see sparks...",,,
+111_3_1.json,2041,Dialog,Wang,対立してるというか火花を散らしているような,,,,
+111_3_1.json,2042,Dialog,Wang,気が……。,,,,
+111_3_1.json,2052,Dialog,Wang,「それでは……。さ、行きましょう」,"Well then... Come, let's go.",,,
 111_3_1.json,2060,Dialog,Leo,「うん……」,Right...,,,
-111_3_1.json,2068,Dialog,Gotokuji,「……」,,,,
+111_3_1.json,2068,Dialog,Gotokuji,「……」,......,,,
 111_3_1.json,2070,Dialog,Gotokuji,…………。,,,,
-111_3_1.json,2071,Dialog,Gotokuji,レオさんたちが部室を出て行くまで、みんな黙っ,"We watched them in silence until
-Leo and the others left the club
-room.",,,
+111_3_1.json,2071,Dialog,Gotokuji,レオさんたちが部室を出て行くまで、みんな黙っ,"We all watched in silence until
+Leo-san and the others left the
+clubroom.",,,
 111_3_1.json,2072,Dialog,Gotokuji,たまま見送った。,,,,
-111_3_1.json,2073,Dialog,Gotokuji,……レオさんって、どうしてあんなに環先輩に,"...Why does Leo care so much
-about Tama-chan?",,,
+111_3_1.json,2073,Dialog,Gotokuji,……レオさんって、どうしてあんなに環先輩に,"...Why is Leo-san so fixated on
+Tamaki-senpai?",,,
 111_3_1.json,2074,Dialog,Gotokuji,こだわるんだろう？,,,,
-111_3_1.json,2075,Dialog,,親友だから一緒にいたいって気持ちは、わから,"I get wanting to be with your
-best friend, at least a
-little...",,,
+111_3_1.json,2075,Dialog,,親友だから一緒にいたいって気持ちは、わから,"I can sort of understand wanting
+to be with your best friend,
+but...",,,
 111_3_1.json,2076,Dialog,,なくはないけど……。,,,,
 111_3_1.json,2077,Dialog,,…………。,,,,
 111_3_1.json,2078,Dialog,,今日も平和に終わると思ったのに、また大変な,"I thought today would end
 peacefully too, but it's turned
 into another mess.",,,
 111_3_1.json,2079,Dialog,,ことになっちゃったなあ。,,,,
-111_3_1.json,2080,Dialog,,……環先輩のことだから桜蘭ホスト部をおいて,"...I don't think Tamaki-senpai
-would transfer schools and leave
-the Ouran Host Club.",,,
+111_3_1.json,2080,Dialog,,……環先輩のことだから桜蘭ホスト部をおいて,"...Knowing Tamaki-senpai, I
+don't think he'd leave the Ouran
+Host Club and transfer, but...",,,
 111_3_1.json,2081,Dialog,,転校なんてことはないと思うけど……。,,,,
-111_3_1.json,2082,Dialog,,レオさんは毎日説得しに来るって言ってるけ,"Leo says he'll come every day...
-but Ou-san says just for a few
-days.",,,
+111_3_1.json,2082,Dialog,,レオさんは毎日説得しに来るって言ってるけ,"Leo-san says he'll come every
+day to persuade him... but
+Wang-san said 'only a few days.'",,,
 111_3_1.json,2083,Dialog,,ど……、王さんは【ほんの数日】っていうし。,,,,
 111_3_1.json,2084,Dialog,,みんなはどう思ってるのかな……。,"I wonder what everyone else
 thinks...",,,
@@ -1068,17 +1065,17 @@ thinks...",,,
 111_3_1.json,2088,Choice,,馨,Kaoru,,,
 111_3_1.json,2089,Choice,,ハニー先輩,Honey-senpai,,,
 111_3_1.json,2090,Choice,,モリ先輩,Mori-senpai,,,
-111_3_1.json,2112,Dialog,,環先輩は、みんなにレオさんのことを話してい,"Tamaki-senpai was talking to
-everyone about Leo.",,,
+111_3_1.json,2112,Dialog,,環先輩は、みんなにレオさんのことを話してい,"Tamaki-senpai was telling
+everyone about Leo-san.",,,
 111_3_1.json,2113,Dialog,,た。,,,,
 111_3_1.json,2120,Dialog,Tamaki,「レオは、フランスに住んでいたときの友だち,"Leo's a friend from when I was
 living in France...",,,
 111_3_1.json,2121,Dialog,Tamaki,でな……」,,,,
 111_3_1.json,2134,Dialog,Hikaru,「殿って友だち少なかったの？」,"Milord, did you not have many
 friends?",,,
-111_3_1.json,2143,Dialog,Tamaki,「母が病気がちだったからな。心配であまり、,"My mom was always sick, so I
-barely left the house worrying
-about her.",,,
+111_3_1.json,2143,Dialog,Tamaki,「母が病気がちだったからな。心配であまり、,"My mother was often ill. I worried
+about her, so I didn't go out
+much.",,,
 111_3_1.json,2144,Dialog,Tamaki,外に出られなかったんだ」,,,,
 111_3_1.json,2152,Dialog,Kaoru,「ふーん。まあ、殿らしいよね」,"Hmm. Well, that sounds just like
 you, milord.",,,
@@ -1092,7 +1089,7 @@ there wasn't any need to be so
 wary of him after all.",,,
 111_3_1.json,2165,Dialog,Haruhi,警戒する必要なかったのかもしれない。,,,,
 111_3_1.json,2178,Dialog,Hikaru,「どこが？　毎日来るって言ってんだぞ、ストー,"How do you figure? He said he's
-coming every day -- that's
+coming every day--that's
 basically stalking.",,,
 111_3_1.json,2179,Dialog,Hikaru,カーかっつーの」,,,,
 111_3_1.json,2181,Dialog,Kaoru,「殿は行かないって言ってるのにね」,"Even though milord already said
@@ -1110,15 +1107,15 @@ only thought of starting the
 Host Club after arriving here.",,,
 111_3_1.json,2218,Dialog,Tamaki,を作ろうと思ったのは、ここに来てからだし」,,,,
 111_3_1.json,2223,Dialog,Tamaki,「そう、あれは……」,"Right, that was...",,,
-111_3_1.json,2232,Dialog,Kyoya,「そうだ。環からホスト部の話が出たのは、桜,"That's right. Tamaki brought up
-the Host Club after we had been
-at Ouran for a while.",,,
+111_3_1.json,2232,Dialog,Kyoya,「そうだ。環からホスト部の話が出たのは、桜,"That's right. Tamaki first
+brought up the Host Club some
+time after we came to Ouran.",,,
 111_3_1.json,2233,Dialog,Kyoya,蘭に来てしばらくしてからのことだ」,,,,
-111_3_1.json,2234,Dialog,Kyoya,なんだか、わからないことだらけなんだけど。,"There's still a lot I don't get,
-though.",,,
-111_3_1.json,2247,Dialog,Hikaru,「今度から追い返そうよ。絢爛ホスト部とか,"Let's turn them away. Their name
-""Splendor Host Club""... It
-pisses me off.",,,
+111_3_1.json,2234,Dialog,Kyoya,なんだか、わからないことだらけなんだけど。,"There's still a lot I don't
+understand, though.",,,
+111_3_1.json,2247,Dialog,Hikaru,「今度から追い返そうよ。絢爛ホスト部とか,"Let's turn them away. 'Kenran
+Host Club'... Even the name
+ticks me off.",,,
 111_3_1.json,2248,Dialog,Hikaru,いって、ウチのパクリみたいな名前でムカつく,,,,
 111_3_1.json,2249,Dialog,Hikaru,し」,,,,
 111_3_1.json,2251,Dialog,Kaoru,「ホント。ブランドのニセモノ品みたいだよね」,"Seriously. It's like some
@@ -1126,11 +1123,11 @@ knockoff brand.",,,
 111_3_1.json,2252,Dialog,Kaoru,２人とも、さらっとひどいこと言うなあ……。,"You two sure say harsh things so
 casually...",,,
 111_3_1.json,2263,Dialog,Tamaki,「ハルヒは、心配してくれてるのかにゃ？」,"Are you worried about me,
-Haruhi, nya?",,,
+Haruhi, meow?",,,
 111_3_1.json,2265,Dialog,Haruhi,「え、何をですか？」,Huh? Worried about what?,,,
 111_3_1.json,2276,Dialog,,#Scale[1.4]ガーーーーーーーーーーン！,#Scale[1.4]*GONNNNNNNNG!*,,,
-111_3_1.json,2278,Dialog,Tamaki,「…………」,,,,
-111_3_1.json,2292,Dialog,Kaoru,「あーあ、殿が真っ白に燃え尽きてるねえ」,"Aww, look at that -- milord's
+111_3_1.json,2278,Dialog,Tamaki,「…………」,......,,,
+111_3_1.json,2292,Dialog,Kaoru,「あーあ、殿が真っ白に燃え尽きてるねえ」,"Aww, look at that--milord's
 burned out to a crisp.",,,
 111_3_1.json,2293,Dialog,Kaoru,光と馨が、にやっと笑う。,Hikaru and Kaoru smirk.,,,
 111_3_1.json,2307,Dialog,Hikaru & Kaoru,「つっついてみよー」,Let's go poke him!,,,
@@ -1164,8 +1161,8 @@ boring. What about you, Haruhi?",,,
 111_3_1.json,2384,Dialog,Haruhi,いろんな意味でだけど。,In more ways than one.,,,
 111_3_1.json,2393,Dialog,Kyoya,「ほう……、わかってきたじゃないか」,"Oh...? Sounds like you're
 starting to get it.",,,
-111_3_1.json,2394,Dialog,Kyoya,退屈しないって言っただけなのに、それでわかっ,"I only said I wasn't bored --
-does that mean I get it now?",,,
+111_3_1.json,2394,Dialog,Kyoya,退屈しないって言っただけなのに、それでわかっ,"I only said I wasn't bored--does
+that mean I get it now?",,,
 111_3_1.json,2395,Dialog,Kyoya,てきたことになるのかな。,,,,
 111_3_1.json,2396,Dialog,Kyoya,……ま、いっか。,"...Eh, whatever.",,,
 111_3_1.json,2411,Dialog,Hikaru,「殿の友だちだかなんだか知んないけどさー、,"I don't know if he's milord's
@@ -1176,28 +1173,27 @@ what's his deal?",,,
 Hikaru, he asked me first.",,,
 111_3_1.json,2414,Dialog,Hikaru,られた。,,,,
 111_3_1.json,2419,Dialog,Hikaru,「あんなのが入ってくるなんて、セキュリティ,"Letting someone like that just
-waltz in -- makes you wonder
-what our security's even doing.",,,
+waltz in--makes you wonder what
+our security's even doing.",,,
 111_3_1.json,2420,Dialog,Hikaru,はどーなってんのって感じ」,,,,
 111_3_1.json,2428,Dialog,Hikaru,「ハルヒだって、最初っから追い返せばいいと,"Don't you think we should've
 just turned him away from the
 start too, Haruhi?",,,
 111_3_1.json,2429,Dialog,Hikaru,思わない？」,,,,
-111_3_1.json,2436,Dialog,,追い返すのはどうかなとは思うけど……。光の,"I'm unsure about turning him
+111_3_1.json,2436,Dialog,,追い返すのはどうかなとは思うけど……。光の,"I'm not sure about turning them
 away... but behind Hikaru,
-Kaoru mouths 'please' with a
+Kaoru is mouthing 'please' with a
 troubled look, so--",,,
 111_3_1.json,2437,Dialog,,後ろで馨が困ったように『お願い』と口を動か,,,,
 111_3_1.json,2438,Dialog,,してるから――。,,,,
 111_3_1.json,2440,Dialog,Haruhi,「……そうだね」,"...Yeah, you're right.",,,
 111_3_1.json,2441,Dialog,Haruhi,と、答える。,I answer.,,,
 111_3_1.json,2449,Dialog,Hikaru,「なんだ、ハルヒもわかってんじゃん」,"See, Haruhi gets it too.",,,
-111_3_1.json,2451,Dialog,Haruhi,「そうなの？　……でも、どうするかは環先輩,"That so? ...But it's up to
-Tama-chan to decide what to do!",,,
+111_3_1.json,2451,Dialog,Haruhi,「そうなの？　……でも、どうするかは環先輩,"That so? ...But it's
+Tamaki-senpai's decision.",,,
 111_3_1.json,2452,Dialog,Haruhi,が決めることだし」,,,,
-111_3_1.json,2460,Dialog,Hikaru,「それは、そうかもしんないけど……。何かし,"That might be true... but
-something about it really grinds
-my gears!",,,
+111_3_1.json,2460,Dialog,Hikaru,「それは、そうかもしんないけど……。何かし,"Maybe, but... I don't know why,
+it just really ticks me off.",,,
 111_3_1.json,2461,Dialog,Hikaru,んないけど、すげームカつくんだよ」,,,,
 111_3_1.json,2465,Dialog,Hikaru,そう言って、光は口を閉じた。,"With that, Hikaru fell silent.",,,
 111_3_1.json,2473,Dialog,Kaoru,「僕も好きじゃないな、あの人たち……」,"I'm not a fan of those people
@@ -1210,50 +1206,51 @@ don't I?",,,
 111_3_1.json,2492,Dialog,Kaoru,「いいんだ。そんな寂しいこと言わないで……」,"It's fine. Don't say such
 lonely things...",,,
 111_3_1.json,2494,Dialog,Hikaru,「馨……」,Kaoru...,,,
-111_3_1.json,2496,Dialog,Haruhi,「環先輩なら大丈夫じゃない？　みんなをおい,"Tamaki-senpai's here, so we're
-safe, right? You won't go
-anywhere without us, will you?",,,
+111_3_1.json,2496,Dialog,Haruhi,「環先輩なら大丈夫じゃない？　みんなをおい,"Tamaki-senpai will be fine, won't
+he? He's not going to leave
+everyone behind and go
+anywhere.",,,
 111_3_1.json,2497,Dialog,Haruhi,て、どこにも行ったりしないよ」,,,,
 111_3_1.json,2500,Dialog,Hikaru,「……別に、殿の話なんかしてないじゃん」,"...I wasn't even talking about
 milord.",,,
-111_3_1.json,2502,Dialog,Hikaru,「……殿なんて」,"...'Milord,' yeah right.",,,
+111_3_1.json,2502,Dialog,Hikaru,「……殿なんて」,...Who cares about milord.,,,
 111_3_1.json,2506,Dialog,Hikaru,「……あんなこと言われたのに、それでも僕ら,"...Even after everything he
 said to us, he still comes right
 up to us like nothing happened.",,,
 111_3_1.json,2507,Dialog,Hikaru,に近づいてきてさ」,,,,
-111_3_1.json,2509,Dialog,Kaoru,「ねえ、ハルヒ。どうして光が、殿のことを心,"Hey, Haruhi. Why did you think
-Hikaru was worried about Lord
-Tamaki?",,,
+111_3_1.json,2509,Dialog,Kaoru,「ねえ、ハルヒ。どうして光が、殿のことを心,"Hey, Haruhi. Why'd you think
+Hikaru was worried about milord?",,,
 111_3_1.json,2510,Dialog,Kaoru,配してると思ったの？」,,,,
 111_3_1.json,2512,Dialog,Haruhi,「え？　てきとう」,"Huh? I don't know, I just
 guessed.",,,
 111_3_1.json,2515,Dialog,Hikaru & Kaoru,「そんなことだろうと思った」,Figured as much.,,,
 111_3_1.json,2517,Dialog,Haruhi,「違うの？」,Am I wrong?,,,
 111_3_1.json,2519,Dialog,Hikaru & Kaoru,「さあ、どうかな？」,"Hmm, who knows?",,,
-111_3_1.json,2520,Dialog,Hikaru & Kaoru,どうかなって言われても、自分にわかるわけな,"Even if you say ""I don't know,""
-I wouldn't know anyway.",,,
+111_3_1.json,2520,Dialog,Hikaru & Kaoru,どうかなって言われても、自分にわかるわけな,"'Who knows?' How am I supposed to
+know?",,,
 111_3_1.json,2521,Dialog,Hikaru & Kaoru,いのに。,,,,
 111_3_1.json,2534,Dialog,Hikaru,「とりあえず、なんか仕掛けとく？」,"So, should we set something up,
 just in case?",,,
 111_3_1.json,2536,Dialog,Kaoru,「そうだね、何がいいかな」,"Sure, what do you feel like
 doing?",,,
-111_3_1.json,2537,Dialog,Kaoru,いつもの光に戻ったのはいいけど……。こうなっ,"It's good that he's back to
-normal... but this is how things
-always end up!",,,
+111_3_1.json,2537,Dialog,Kaoru,いつもの光に戻ったのはいいけど……。こうなっ,"It's good that Hikaru's back to
+normal, but... this is always how
+it ends up.",,,
 111_3_1.json,2538,Dialog,Kaoru,ちゃうんだよね。,,,,
-111_3_1.json,2539,Dialog,Kaoru,あとでちゃんと何もしないようにって、言って,"I should tell him properly not
-to do anything, later.",,,
+111_3_1.json,2539,Dialog,Kaoru,あとでちゃんと何もしないようにって、言って,"I'll have to tell them later not to
+actually do anything.",,,
 111_3_1.json,2540,Dialog,Kaoru,おかないと。,,,,
-111_3_1.json,2550,Dialog,,鏡夜先輩と光が話している側で、馨はじっと黙っ,"Kaoru just stood silent while
-Hikaru and Kyoya talked. He'd
-usually complain with Hikaru.",,,
+111_3_1.json,2550,Dialog,,鏡夜先輩と光が話している側で、馨はじっと黙っ,"While Kyoya-senpai and Hikaru
+talk, Kaoru stays silent. Usually
+he'd be complaining right along
+with Hikaru.",,,
 111_3_1.json,2551,Dialog,,ていた。いつもなら光と一緒に文句を言ったり,,,,
 111_3_1.json,2552,Dialog,,してるはずなのに。,,,,
 111_3_1.json,2559,Dialog,Haruhi,「……どうかしたの？」,...Is something wrong?,,,
 111_3_1.json,2564,Dialog,Kaoru,「ん、別に」,"Nah, nothing.",,,
-111_3_1.json,2565,Dialog,Kaoru,そう言う馨だけど、元気のない感じなのは自分,"Kaoru says so, but I can tell
-he's not feeling well. Just as I
-was about to ask him again --",,,
+111_3_1.json,2565,Dialog,Kaoru,そう言う馨だけど、元気のない感じなのは自分,"He says that, but even I can tell
+he's down. Just as I was about to
+ask again--",,,
 111_3_1.json,2566,Dialog,Kaoru,でもわかる。もう１度、聞いてみようと思った,,,,
 111_3_1.json,2567,Dialog,Kaoru,とき――。,,,,
 111_3_1.json,2580,Dialog,Hikaru,「鏡夜先輩、アイツら出入り禁止にできない,"Kyoya-senpai, can't we just ban
@@ -1267,9 +1264,9 @@ that far, Tamaki-senpai would--",,,
 111_3_1.json,2595,Dialog,Haruhi,ら――」,,,,
 111_3_1.json,2604,Dialog,Kaoru,「ハルヒ、ちがうよ」,"Haruhi, that's not it.",,,
 111_3_1.json,2606,Dialog,Haruhi,「え、何が？」,Huh? Not what?,,,
-111_3_1.json,2607,Dialog,Haruhi,光が怒ってるのは、レオさんが環先輩を連れて,"I thought Hikaru was mad because
-Leo wanted to take Senpai with
-him.",,,
+111_3_1.json,2607,Dialog,Haruhi,光が怒ってるのは、レオさんが環先輩を連れて,"I thought Hikaru was angry
+because Leo-san wants to take
+Tamaki-senpai away.",,,
 111_3_1.json,2608,Dialog,Haruhi,行こうとすることだと思ったんだけど。,,,,
 111_3_1.json,2613,Dialog,Kaoru,「間違ってるってわけじゃないけどね」,"Well, it's not that you're
 wrong, exactly.",,,
@@ -1289,15 +1286,16 @@ uninterested in discussing it.",,,
 them off ourselves?",,,
 111_3_1.json,2635,Dialog,Kaoru,冗談っぽく言うけど、馨はぜんぜん笑ってない。,"He says it like a joke, but
 Kaoru isn't laughing at all.",,,
-111_3_1.json,2636,Dialog,Kaoru,もしかして――。,Could it be--.,,,
+111_3_1.json,2636,Dialog,Kaoru,もしかして――。,Could it be--,,,
 111_3_1.json,2639,Dialog,Haruhi,「馨も怒ってるの？」,"Are you mad too, Kaoru?",,,
 111_3_1.json,2644,Dialog,Kaoru,「どうして？」,Why not?,,,
 111_3_1.json,2646,Dialog,Haruhi,「らしくないよ。そういうのは、光が言い出し,"That's not like you. That sounds
 more like Hikaru.",,,
 111_3_1.json,2647,Dialog,Haruhi,そうだし」,,,,
-111_3_1.json,2648,Dialog,Haruhi,こんなことを言い出すのは光で、広げていくの,"Hikaru starts it, Kaoru spreads
-it... I know that much even if I
-don't want to.",,,
+111_3_1.json,2648,Dialog,Haruhi,こんなことを言い出すのは光で、広げていくの,"Hikaru starts these things and
+Kaoru runs with them. It's always
+that way, so I can't help
+knowing.",,,
 111_3_1.json,2649,Dialog,Haruhi,が馨だし。いつもそうだから、イヤでもわかる,,,,
 111_3_1.json,2650,Dialog,Haruhi,んだけど。,,,,
 111_3_1.json,2656,Dialog,Kaoru,「……ふふっ、そうだね」,"...Heh, yeah, guess so.",,,
@@ -1311,20 +1309,21 @@ lost in thought.",,,
 111_3_1.json,2668,Dialog,,してる。……いろいろ考えてるみたいだなあ。,,,,
 111_3_1.json,2675,Dialog,Honey,「ねえハルちゃん」,"Hey, Haru-chan",,,
 111_3_1.json,2677,Dialog,Haruhi,「何ですか、ハニー先輩」,"What is it, Honey-senpai?",,,
-111_3_1.json,2685,Dialog,Honey,「えっとね、レオちゃんたちが遊びに来るなら、,"Well, if Leo-chan and co. come
-to play, I want to get along
-with them... But can we?",,,
+111_3_1.json,2685,Dialog,Honey,「えっとね、レオちゃんたちが遊びに来るなら、,"Um, if Leo-chan and the others
+come to visit, I want to get along
+with them... Do you think we
+can...?",,,
 111_3_1.json,2686,Dialog,Honey,仲良くしたいなあって思うんだけど……。でき,,,,
 111_3_1.json,2687,Dialog,Honey,るかなあ……」,,,,
 111_3_1.json,2688,Dialog,Honey,言い終わると、小さくため息をつくハニー先輩。,"Once he finishes, Honey-senpai
 lets out a small sigh.",,,
-111_3_1.json,2690,Dialog,Haruhi,「できますよ。だって、あの環先輩の友だちな,"You can! He's Tamaki-senpai's
-friend after all. We're bound to
-get along!",,,
+111_3_1.json,2690,Dialog,Haruhi,「できますよ。だって、あの環先輩の友だちな,"Of course you can. He's
+Tamaki-senpai's friend, after
+all. You're bound to get along.",,,
 111_3_1.json,2691,Dialog,Haruhi,んですよ。仲良くできるに決まってます」,,,,
 111_3_1.json,2697,Dialog,Honey,「……そっか。そうだよね」,"...I see. Yeah, that's right.",,,
 111_3_1.json,2698,Dialog,Honey,ぱっと明るく、ハニー先輩に笑顔が戻ると――。,"Honey-senpai's smile comes right
-back, bright as ever --.",,,
+back, bright as ever--",,,
 111_3_1.json,2706,Dialog,Mori,「……光邦、ケーキに余分があるそうだ」,"...Mitsukuni, there's extra
 cake left over.",,,
 111_3_1.json,2715,Dialog,Honey,「食べる〜♪」,I'll eat it♪,,,
@@ -1347,8 +1346,8 @@ Gotokuji-san were glaring... I'm
 curious, so I'll ask.",,,
 111_3_1.json,2747,Dialog,,合ってたんだよね。……気になるし、聞いてみ,,,,
 111_3_1.json,2748,Dialog,,よう。,,,,
-111_3_1.json,2750,Dialog,Haruhi,「モリ先輩、今大丈夫ですか？」,"Mori-senpai, is now an okay
-time?",,,
+111_3_1.json,2750,Dialog,Haruhi,「モリ先輩、今大丈夫ですか？」,"Mori-senpai, do you have a
+minute?",,,
 111_3_1.json,2755,Dialog,Mori,「ああ」,Yeah.,,,
 111_3_1.json,2757,Dialog,Haruhi,「モリ先輩と豪徳寺さんは、お知り合いだった,"Mori-senpai and Gotokuji-san,
 are you acquainted?",,,
@@ -1360,9 +1359,9 @@ met, weren't you?",,,
 111_3_1.json,2769,Dialog,Haruhi,せんでした？」,,,,
 111_3_1.json,2774,Dialog,Mori,「…………気のせいだ」,"............Must be your
 imagination.",,,
-111_3_1.json,2775,Dialog,Mori,一触即発って感じが気のせいだとは思えないけ,"It feels like it could
-explode... But if Mori-senpai
-says so, I guess it's fine.",,,
+111_3_1.json,2775,Dialog,Mori,一触即発って感じが気のせいだとは思えないけ,"That tension didn't feel like my
+imagination... but if Mori-senpai
+says so, fine.",,,
 111_3_1.json,2776,Dialog,Mori,ど……。モリ先輩がそう言うなら、いいかな。,,,,
 111_3_1.json,2784,Dialog,Mori,「だが、近づかないほうがいい」,"Still, better not to get too
 close to him.",,,
@@ -1371,9 +1370,8 @@ that.",,,
 111_3_1.json,2791,Dialog,Mori,「理由は聞かないのか？」,You're not going to ask why?,,,
 111_3_1.json,2793,Dialog,Haruhi,「モリ先輩の言うことですから」,"Because you're the one who said
 it, Mori-senpai.",,,
-111_3_1.json,2794,Dialog,Haruhi,いい加減なことを言ったりする人じゃないこと,"I know full well you're not the
-type to say something
-half-hearted.",,,
+111_3_1.json,2794,Dialog,Haruhi,いい加減なことを言ったりする人じゃないこと,"I know he's not the kind of person
+who says things carelessly.",,,
 111_3_1.json,2795,Dialog,Haruhi,は、よくわかってるから。,,,,
 111_3_1.json,2801,Dialog,Mori,「……そうか」,...I see.,,,
 111_3_1.json,2802,Dialog,Mori,モリ先輩は、微笑みを浮かべてささやくように,"Mori-senpai said it with a faint
@@ -1382,8 +1380,7 @@ smile, almost like a whisper.",,,
 111_3_1.json,2816,Dialog,Kyoya,「今日はそろそろ解散だな」,"Guess it's about time to wrap
 up for today.",,,
 111_3_1.json,2817,Dialog,Kyoya,鏡夜先輩の声で気がついたけど、もうこんな時,"Kyoya-senpai's voice snaps me
-back -- it's already this
-late...",,,
+back--it's already this late...",,,
 111_3_1.json,2818,Dialog,Kyoya,間なんだ……。,,,,
 111_3_1.json,2831,Dialog,Hikaru & Kaoru,「殿ー、僕ら明日から来なくてもいい？」,"Milord, can we skip coming in
 tomorrow?",,,
@@ -1397,28 +1394,26 @@ are coming.",,,
 now. I've got something
 important to do.",,,
 111_3_1.json,2872,Dialog,Kyoya,い用事があってな」,,,,
-111_3_1.json,2874,Dialog,Kyoya,付き合っていられない、と言わんばかりに、鏡,"Kyoya-senpai left as if to say
-he couldn't keep up this act
-anymore.",,,
+111_3_1.json,2874,Dialog,Kyoya,付き合っていられない、と言わんばかりに、鏡,"As if to say he couldn't be
+bothered, Kyoya-senpai left the
+clubroom.",,,
 111_3_1.json,2875,Dialog,Kyoya,夜先輩は部室を出て行ってしまった。,,,,
 111_3_1.json,2883,Dialog,Tamaki,「……鏡夜」,...Kyoya.,,,
 111_3_1.json,2896,Dialog,Hikaru & Kaoru,「やーい、見捨てられてやんのー」,"Ha, look at you, getting
 abandoned.",,,
-111_3_1.json,2899,Dialog,Hikaru & Kaoru,光と馨は、追い討ちをかけるよう言って、鏡夜,"As if to add insult to injury,
-Hikaru and Kaoru ran off after
-Kyoya-senpai.",,,
+111_3_1.json,2899,Dialog,Hikaru & Kaoru,光と馨は、追い討ちをかけるよう言って、鏡夜,"Piling on, Hikaru and Kaoru ran
+off after Kyoya-senpai.",,,
 111_3_1.json,2900,Dialog,Hikaru & Kaoru,先輩のあとを追いかけるように走っていった。,,,,
-111_3_1.json,2901,Dialog,Hikaru & Kaoru,……こんな調子で明日から大丈夫なのかな。,"...I wonder if things will be
-okay tomorrow, at this rate.",,,
-111_3_1.json,2907,Dialog,,今日も大変だったなあ。今週はのんびりできそ,"Today was rough too. I had a
-feeling this week would be more
-relaxed, but...",,,
+111_3_1.json,2901,Dialog,Hikaru & Kaoru,……こんな調子で明日から大丈夫なのかな。,"...Will things be okay starting
+tomorrow, at this rate?",,,
+111_3_1.json,2907,Dialog,,今日も大変だったなあ。今週はのんびりできそ,"Today was rough too. I'd had a
+feeling this week would be
+relaxing...",,,
 111_3_1.json,2908,Dialog,,うな気がしてたんだけど……。,,,,
 111_3_1.json,2909,Dialog,,それにしても、環先輩の友だちかあ……。,"Still, a friend of
 Tamaki-senpai's, huh...",,,
-111_3_1.json,2916,Dialog,,レオさんは優しそうだし、これから少しずつ,"Leo seems like a nice guy, so I
-think we can become friends
-gradually.",,,
+111_3_1.json,2916,Dialog,,レオさんは優しそうだし、これから少しずつ,"Leo-san seems kind, so I feel like
+we'll gradually get along.",,,
 111_3_1.json,2917,Dialog,,仲良くなっていけるような気がするんだよね。,,,,
 111_3_1.json,2918,Dialog,,どことなく環先輩に似てるし……。,"He does resemble Tamaki-senpai a
 bit, somehow...",,,
@@ -1427,22 +1422,23 @@ bit, somehow...",,,
 that... Even thinking about it
 is scary.",,,
 111_3_1.json,2921,Dialog,,だったりって……。考えるだけで恐ろしい。,,,,
-111_3_1.json,2928,Dialog,,王さんも悪い人じゃないと思うけど、どこか,"I don't think Ou-san's a bad
+111_3_1.json,2928,Dialog,,王さんも悪い人じゃないと思うけど、どこか,"I don't think Wang-san's a bad
 person, but he seems a bit
 cold...",,,
 111_3_1.json,2929,Dialog,,ちょっと冷たい感じがするんだよね……。,,,,
 111_3_1.json,2930,Dialog,,鏡夜先輩とほんの少しだけ、似てるような気も,"I feel like he's a little bit
 similar to Kyoya-senpai.",,,
 111_3_1.json,2931,Dialog,,する。,,,,
-111_3_1.json,2932,Dialog,,……鏡夜先輩にそう言ったら、笑顔で借金倍額,"...If I say that to
-Kyoya-senpai, he'll probably
+111_3_1.json,2932,Dialog,,……鏡夜先輩にそう言ったら、笑顔で借金倍額,"...If I said that to
+Kyoya-senpai, he'd probably
 smile and double my debt.",,,
 111_3_1.json,2933,Dialog,,とか言われそうだけど。,,,,
 111_3_1.json,2940,Dialog,,豪徳寺さんは、少し近づきにくい雰囲気の人だっ,"Gotokuji-san had a bit of a
 hard-to-approach air about him.",,,
 111_3_1.json,2941,Dialog,,たなあ。,,,,
-111_3_1.json,2942,Dialog,,レオさんの警護をしてるって言ってたから、そ,"He did say he was guarding Leo,
-so maybe that's why...",,,
+111_3_1.json,2942,Dialog,,レオさんの警護をしてるって言ってたから、そ,"He did say he was guarding
+Leo-san, so maybe that's
+why...",,,
 111_3_1.json,2943,Dialog,,れでなのかもしれないけど……。,,,,
 111_3_1.json,2944,Dialog,,もしかすると、豪徳寺さんにもハニー先輩みた,"Maybe all Gotokuji-san needs is
 someone like Honey-senpai by his
@@ -1455,14 +1451,12 @@ be okay starting tomorrow.",,,
 I'll go check on the computer
 instead.",,,
 111_3_1.json,2951,Dialog,,チェックでもしよう。,,,,
-111_3_1.json,2953,Dialog,,今日は営業が途中までだったから、あんまり変,"Business was only halfway done
-today, so there's not much of a
-change.",,,
+111_3_1.json,2953,Dialog,,今日は営業が途中までだったから、あんまり変,"We only had half a day of business
+today, so not much has changed.",,,
 111_3_1.json,2954,Dialog,,化はないなあ。,,,,
-111_3_1.json,2955,Dialog,,明日からレオさんたちが通ってくるなら、しば,"...if Leo-san starts coming
-over, things might stay like
-this for a while.",,,
+111_3_1.json,2955,Dialog,,明日からレオさんたちが通ってくるなら、しば,"If Leo-san and the others keep
+coming starting tomorrow, it
+might stay like this for a while...",,,
 111_3_1.json,2956,Dialog,,らくはこんな状態が続くのかもしれない……。,,,,
 111_3_1.json,2957,Dialog,,ま、考えてどうなることでもないし寝よう。,"Well, thinking about it won't
-change anything, so let's go to
-sleep.",,,
+change anything. Time for bed.",,,

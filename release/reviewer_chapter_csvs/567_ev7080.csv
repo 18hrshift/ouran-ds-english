@@ -1,23 +1,23 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-567_ev7080.json,2,Dialog,Ou,「こんにちは、藤岡くん」,"Hey there, Fujio-kun.",,,
-567_ev7080.json,3,Dialog,Ou,優しい口調だけど、どこか冷たい感じがする。,"She speaks softly, but there's
-something cold about her tone.",,,
-567_ev7080.json,5,Dialog,Ou,「ずいぶんと早いお帰りですね。ホスト部はど,"You're back pretty early. What
-happened with the Host Club?",,,
-567_ev7080.json,6,Dialog,Ou,うされたのですか？」,,,,
-567_ev7080.json,8,Dialog,Haruhi,「いろいろあって……。今は活動停止中です」,"Things happened... We're on
-hiatus right now",,,
-567_ev7080.json,10,Dialog,Ou,「……そんなことに。それは災難でしたね」,"......That was a real pain in the
-ass.",,,
-567_ev7080.json,12,Dialog,Ou,「しかし、残念です。ホスト部運営について、,"However, that's too bad. I
-wanted to hear about how you
-manage the Host Club...",,,
-567_ev7080.json,13,Dialog,Ou,お話を聞かせていただきたかったのですが……」,,,,
-567_ev7080.json,15,Dialog,Haruhi,「すみません、せっかく来ていただいたのに」,"Sorry to bother you, even
-though you came all this way.",,,
-567_ev7080.json,17,Dialog,Ou,「いえ、アポイントメントもなく伺った私の不,"No, it's my mistake for coming
+567_ev7080.json,2,Dialog,Wang,「こんにちは、藤岡くん」,"Hello, Fujioka-kun.",,,
+567_ev7080.json,3,Dialog,Wang,優しい口調だけど、どこか冷たい感じがする。,"His tone is gentle, but somehow
+cold.",,,
+567_ev7080.json,5,Dialog,Wang,「ずいぶんと早いお帰りですね。ホスト部はど,"You're leaving quite early. What
+happened to the Host Club?",,,
+567_ev7080.json,6,Dialog,Wang,うされたのですか？」,,,,
+567_ev7080.json,8,Dialog,Haruhi,「いろいろあって……。今は活動停止中です」,"A lot happened... It's
+suspended right now.",,,
+567_ev7080.json,10,Dialog,Wang,「……そんなことに。それは災難でしたね」,...I see. That's unfortunate.,,,
+567_ev7080.json,12,Dialog,Wang,「しかし、残念です。ホスト部運営について、,"But what a shame. I was hoping to
+hear about how the Host Club is
+run...",,,
+567_ev7080.json,13,Dialog,Wang,お話を聞かせていただきたかったのですが……」,,,,
+567_ev7080.json,15,Dialog,Haruhi,「すみません、せっかく来ていただいたのに」,"I'm sorry, after you came all this
+way.",,,
+567_ev7080.json,17,Dialog,Wang,「いえ、アポイントメントもなく伺った私の不,"No, it's my own mistake for coming
 without an appointment.",,,
-567_ev7080.json,18,Dialog,Ou,手際です」,,,,
-567_ev7080.json,20,Dialog,Ou,「……今日は、先生がたにごあいさつをして戻,"...Then let's head back after
-saying hello to the teachers.",,,
-567_ev7080.json,21,Dialog,Ou,ることにしましょう」,,,,
+567_ev7080.json,18,Dialog,Wang,手際です」,,,,
+567_ev7080.json,20,Dialog,Wang,「……今日は、先生がたにごあいさつをして戻,"...Today, I'll just pay my
+respects to the teachers and go
+back.",,,
+567_ev7080.json,21,Dialog,Wang,ることにしましょう」,,,,

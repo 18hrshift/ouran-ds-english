@@ -1,27 +1,27 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-517_ev2080.json,1,Dialog,,コーヒーカップを手にした鏡夜先輩が隣に腰を,"Kyoya-senpai sat down next to me
-with a coffee cup in hand.",,,
+517_ev2080.json,1,Dialog,,コーヒーカップを手にした鏡夜先輩が隣に腰を,"Kyoya-senpai sat down beside me,
+holding a coffee cup.",,,
 517_ev2080.json,2,Dialog,,おろした。,,,,
-517_ev2080.json,4,Dialog,Kyoya,「砂糖とミルクを多めに入れておいた」,I put extra sugar and milk in it.,,,
-517_ev2080.json,6,Dialog,Haruhi,「……ありがとう、ございます」,...thanks a lot,,,
-517_ev2080.json,7,Dialog,Haruhi,鏡夜先輩が、自分にコーヒーを用意してくれる,"It's unbelievable that Senior
-Kyoya would even make coffee
-for me!",,,
+517_ev2080.json,4,Dialog,Kyoya,「砂糖とミルクを多めに入れておいた」,I put in extra sugar and milk.,,,
+517_ev2080.json,6,Dialog,Haruhi,「……ありがとう、ございます」,...Thank... you.,,,
+517_ev2080.json,7,Dialog,Haruhi,鏡夜先輩が、自分にコーヒーを用意してくれる,"Kyoya-senpai, making coffee for
+me?",,,
 517_ev2080.json,8,Dialog,Haruhi,なんて。,,,,
-517_ev2080.json,9,Dialog,Haruhi,しかもインスタントじゃない。ちゃんと豆から,"And it's not instant! I grind it
-myself from the beans... Would
-you like to try some?",,,
+517_ev2080.json,9,Dialog,Haruhi,しかもインスタントじゃない。ちゃんと豆から,"And it's not instant. It's the real
+thing, ground from beans.
+...I'm allowed to drink this,
+right?",,,
 517_ev2080.json,10,Dialog,Haruhi,挽（ひ）いたやつだ。……これ、飲んでもいい,,,,
 517_ev2080.json,11,Dialog,Haruhi,んだよね。,,,,
-517_ev2080.json,13,Dialog,Kyoya,「飲まないのなら下げるが？」,"Want me to lower it if you're not
-gonna drink?",,,
-517_ev2080.json,15,Dialog,Haruhi,「いえ、いただきます。でも、自分にコーヒー,"No, thank you. But is there any
-point in me getting my own coffee?",,,
+517_ev2080.json,13,Dialog,Kyoya,「飲まないのなら下げるが？」,"If you're not going to drink it, I'll
+take it back.",,,
+517_ev2080.json,15,Dialog,Haruhi,「いえ、いただきます。でも、自分にコーヒー,"No, I'll have it. But is there any
+merit for you in making me coffee?",,,
 517_ev2080.json,16,Dialog,Haruhi,を作ることに、メリットはあるんですか？」,,,,
-517_ev2080.json,19,Dialog,Kyoya,「一緒にいる時間くらいは作れるだろう」,"We can at least make time to be
-together.",,,
+517_ev2080.json,19,Dialog,Kyoya,「一緒にいる時間くらいは作れるだろう」,"It at least buys me some time to sit
+with you.",,,
 517_ev2080.json,21,Dialog,Haruhi,「それは……、興味深い意見ですね」,"That's... an interesting
 opinion.",,,
-517_ev2080.json,23,Dialog,Kyoya,「そうだな」,"Yeah, right.",,,
-517_ev2080.json,24,Dialog,Kyoya,つぶやきながら、鏡夜先輩は立ち上がった。,"Muttering to herself, Senpai got
-up.",,,
+517_ev2080.json,23,Dialog,Kyoya,「そうだな」,Isn't it.,,,
+517_ev2080.json,24,Dialog,Kyoya,つぶやきながら、鏡夜先輩は立ち上がった。,"Murmuring that, Kyoya-senpai
+stood up.",,,

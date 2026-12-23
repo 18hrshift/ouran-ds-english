@@ -1,10 +1,10 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-500_ev1200.json,2,Dialog,Tamaki,「ハルヒ、ハルヒー！！」,Haruhi! Haruhi!!,,,
-500_ev1200.json,4,Dialog,Haruhi,「！？　ど、どうしたんですか環先輩」,"!? W-What's wrong,
+500_ev1200.json,2,Dialog,Tamaki,「ハルヒ、ハルヒー！！」,"Haruhi, Haruhiii!!",,,
+500_ev1200.json,4,Dialog,Haruhi,「！？　ど、どうしたんですか環先輩」,"?! Wh-What's wrong,
 Tamaki-senpai?",,,
-500_ev1200.json,5,Dialog,Haruhi,必死の形相でこっちに駆けてくる環先輩と、何故か隣には５、６歳の女の子を連れている。,"Tamaki-senpai runs over,
-frantic, with a five- or
-six-year-old girl beside him.",,,
-500_ev1200.json,7,Dialog,Tamaki,「うむ。一大事だ！」,Indeed. This is serious!,,,
-500_ev1200.json,9,Dialog,Haruhi,「それだけじゃ全然わかりません」,"I still have no idea what you're
-talking about.",,,
+500_ev1200.json,5,Dialog,Haruhi,必死の形相でこっちに駆けてくる環先輩と、何故か隣には５、６歳の女の子を連れている。,"Tamaki-senpai came running
+toward us with a desperate look,
+and for some reason, he had a
+girl of about five or six with him.",,,
+500_ev1200.json,7,Dialog,Tamaki,「うむ。一大事だ！」,Mm. It's an emergency!,,,
+500_ev1200.json,9,Dialog,Haruhi,「それだけじゃ全然わかりません」,That doesn't tell me anything.,,,

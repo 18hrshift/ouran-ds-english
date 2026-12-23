@@ -1,7 +1,7 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-500_ev4200.json,2,Dialog,Kaoru,「……光の……光のバカー！　光なんて大嫌いだー！！！」,"...Hikaru... You idiot! I hate
-you, Hikaru!!",,,
+500_ev4200.json,2,Dialog,Kaoru,「……光の……光のバカー！　光なんて大嫌いだー！！！」,"...Hikaru, you... you idiot! I
+hate you, Hikaru!!!",,,
 500_ev4200.json,7,Dialog,Guest A,「！！？」,!!??,,,
-500_ev4200.json,9,Dialog,Customer B,「！？」,!!?,,,
-500_ev4200.json,11,Dialog,Customer C,「！！？」,!!??,,,
+500_ev4200.json,9,Dialog,Guest B,「！？」,?!!,,,
+500_ev4200.json,11,Dialog,Guest C,「！！？」,!!??,,,
 500_ev4200.json,14,Dialog,Haruhi,「あ、馨！！」,"Ah, Kaoru!!",,,

@@ -1,18 +1,17 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-525_ev3060.json,2,Dialog,Haruhi,「ちょっと２人とも！」,Hey you two!,,,
+525_ev3060.json,2,Dialog,Haruhi,「ちょっと２人とも！」,"Hey, you two!",,,
 525_ev3060.json,4,Dialog,Haruhi,「ケンカなんてやめなよ！！」,Stop fighting!!,,,
-525_ev3060.json,6,Dialog,Hikaru,「ハルヒには関係ないだろ。これは馨が――」,"This has nothing to do with
-Haruhi. It's about Kaoru--",,,
-525_ev3060.json,8,Dialog,Kaoru,「くっ……」,Gah...,,,
-525_ev3060.json,10,Dialog,Haruhi,「関係なくなんてない！　ちゃんと説明し,"It's not irrelevant!! Explain
-properly!!",,,
+525_ev3060.json,6,Dialog,Hikaru,「ハルヒには関係ないだろ。これは馨が――」,"This has nothing to do with you,
+Haruhi. Kaoru's the one who--",,,
+525_ev3060.json,8,Dialog,Kaoru,「くっ……」,Ngh...,,,
+525_ev3060.json,10,Dialog,Haruhi,「関係なくなんてない！　ちゃんと説明し,"Of course it has to do with me!
+Explain yourselves!!",,,
 525_ev3060.json,11,Dialog,Haruhi,な！！」,,,,
-525_ev3060.json,12,Dialog,Haruhi,怒鳴るように言っても、光は馨を離さない。,"Even when Kaoru shouts, Hikaru
-won't let him go.",,,
-525_ev3060.json,13,Dialog,Haruhi,馨は苦しそうに体を動かしながら、光を押しの,"Kaoru looked like he was in pain as
-he struggled to push Hikaru
-away.",,,
+525_ev3060.json,12,Dialog,Haruhi,怒鳴るように言っても、光は馨を離さない。,"Even though I practically yelled,
+Hikaru didn't let go of Kaoru.",,,
+525_ev3060.json,13,Dialog,Haruhi,馨は苦しそうに体を動かしながら、光を押しの,"Kaoru squirmed in pain,
+struggling to push Hikaru away.",,,
 525_ev3060.json,14,Dialog,Haruhi,けようともがいている。,,,,
 525_ev3060.json,15,Dialog,Haruhi,こんなの……。,This is...,,,
-525_ev3060.json,16,Dialog,Haruhi,……おかしいよ。,...That's weird.,,,
-525_ev3060.json,18,Dialog,Haruhi,「やめなって！　光！」,"Cut it out, Hikaru!",,,
+525_ev3060.json,16,Dialog,Haruhi,……おかしいよ。,...This is wrong.,,,
+525_ev3060.json,18,Dialog,Haruhi,「やめなって！　光！」,I said stop! Hikaru!,,,

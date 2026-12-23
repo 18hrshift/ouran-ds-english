@@ -1,147 +1,155 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-115_3_5.json,4,Dialog,,キーンコーンカーンコーン。,Bing-bong-ching-bong.,,,
-115_3_5.json,5,Dialog,,今日の授業もお終い。,Class dismissed for today.,,,
+115_3_5.json,4,Dialog,,キーンコーンカーンコーン。,*Ding-dong-dang-dong.*,,,
+115_3_5.json,5,Dialog,,今日の授業もお終い。,Classes are over for today.,,,
 115_3_5.json,6,Dialog,,ホスト部もお休みだし、少しだけ図書室に寄っ,"The Host Club's closed today, so
-let's stop by the library on our
-way home.",,,
+I'll stop by the library for a bit
+before heading home.",,,
 115_3_5.json,7,Dialog,,てから帰ろう。,,,,
-115_3_5.json,9,Dialog,,図書室に寄る途中で――。,On my way to the library--.,,,
+115_3_5.json,9,Dialog,,図書室に寄る途中で――。,On my way to the library--,,,
 115_3_5.json,16,Dialog,Leo,「ハルヒくん」,Haruhi-kun.,,,
-115_3_5.json,18,Dialog,Haruhi,「あ、こんにちは……」,Hi... hello...,,,
+115_3_5.json,18,Dialog,Haruhi,「あ、こんにちは……」,"Oh, hello...",,,
 115_3_5.json,19,Dialog,Haruhi,明日まで会わないと思っていたレオさんに声を,"Leo-san called out to me even
 though I thought I wouldn't see
 him until tomorrow.",,,
 115_3_5.json,20,Dialog,Haruhi,かけられた。,,,,
-115_3_5.json,22,Dialog,Haruhi,「今日は、どうしたんですか？」,What's up today?,,,
-115_3_5.json,27,Dialog,Leo,「明日のことを、鏡夜くんと話しに来たんだよ」,"I came to talk about tomorrow
-with you, Kyoya-kun.",,,
-115_3_5.json,29,Dialog,Haruhi,「勝負の内容は――」,The contents of the bet are--,,,
-115_3_5.json,37,Dialog,Leo,「言えないよ。お楽しみなんだから」,"You'll have to find out. It's a
-surprise!",,,
-115_3_5.json,38,Dialog,Leo,そう言ってレオさんは笑った。……本当に楽し,"Leo laughed and said that. ...I
-can tell he's really looking
-forward to it!",,,
+115_3_5.json,22,Dialog,Haruhi,「今日は、どうしたんですか？」,What brings you here today?,,,
+115_3_5.json,27,Dialog,Leo,「明日のことを、鏡夜くんと話しに来たんだよ」,"I came to talk with Kyoya-kun
+about tomorrow.",,,
+115_3_5.json,29,Dialog,Haruhi,「勝負の内容は――」,What's the contest going to--,,,
+115_3_5.json,37,Dialog,Leo,「言えないよ。お楽しみなんだから」,I can't tell you. It's a surprise!,,,
+115_3_5.json,38,Dialog,Leo,そう言ってレオさんは笑った。……本当に楽し,"Leo-san laughed as he said it.
+...He really seems to be looking
+forward to it.",,,
 115_3_5.json,39,Dialog,Leo,みにしてるって感じがする。,,,,
-115_3_5.json,44,Dialog,Leo,「それより、ボクのせいでいろいろ迷惑をかけ,"Sorry for causing you trouble
-because of me.",,,
+115_3_5.json,44,Dialog,Leo,「それより、ボクのせいでいろいろ迷惑をかけ,"More importantly, I'm sorry for
+all the trouble I've caused you.",,,
 115_3_5.json,45,Dialog,Leo,てごめんね」,,,,
-115_3_5.json,47,Dialog,Haruhi,「いえ、そんな……」,"No, that's not true...",,,
-115_3_5.json,55,Dialog,Leo,「でも、ホスト部のみんなが元に戻ってくれた,"But it's good to see that
-everyone in the Host Club has
-returned to normal.",,,
+115_3_5.json,47,Dialog,Haruhi,「いえ、そんな……」,"No, not at all...",,,
+115_3_5.json,55,Dialog,Leo,「でも、ホスト部のみんなが元に戻ってくれた,"But I'm glad everyone in the Host
+Club seems to be back to normal.",,,
 115_3_5.json,56,Dialog,Leo,みたいで良かった」,,,,
-115_3_5.json,64,Dialog,Ou,「勝手なことばかり言わないでください」,Stop saying selfish things.,,,
-115_3_5.json,72,Dialog,Leo,「王……」,King...,,,
-115_3_5.json,77,Dialog,Ou,「手早く用事を済ませてください。私には明日,"Please hurry up and finish what
-you're doing. I have to make
-arrangements for tomorrow--",,,
-115_3_5.json,78,Dialog,Ou,のことで手配しなくてはならないことが――」,,,,
-115_3_5.json,86,Dialog,Gotokuji,「それなら先に戻ってろ」,"Then go back to where you came
-from.",,,
-115_3_5.json,91,Dialog,Ou,「何？」,What?,,,
-115_3_5.json,96,Dialog,Gotokuji,「お前がレオについている必要はない」,"You don't need to stick with
-Leo.",,,
-115_3_5.json,102,Dialog,Ou,「護衛ごときが、私に指図を……」,"An escort like you telling me
-what to do...",,,
-115_3_5.json,112,Dialog,Leo,「ご、ごめんね、ハルヒくん。ボクらはこれ,"S-Sorry, Haruhi-kun. We'll stop
-here--",,,
+115_3_5.json,64,Dialog,Wang,「勝手なことばかり言わないでください」,"Please stop saying such
+self-serving things.",,,
+115_3_5.json,72,Dialog,Leo,「王……」,Wang...,,,
+115_3_5.json,77,Dialog,Wang,「手早く用事を済ませてください。私には明日,"Please finish your business
+quickly. I have arrangements to
+make for tomorrow--",,,
+115_3_5.json,78,Dialog,Wang,のことで手配しなくてはならないことが――」,,,,
+115_3_5.json,86,Dialog,Gotokuji,「それなら先に戻ってろ」,Then go back ahead of us.,,,
+115_3_5.json,91,Dialog,Wang,「何？」,What?,,,
+115_3_5.json,96,Dialog,Gotokuji,「お前がレオについている必要はない」,"You don't need to stay by Leo's
+side.",,,
+115_3_5.json,102,Dialog,Wang,「護衛ごときが、私に指図を……」,"A mere bodyguard, giving me
+orders...",,,
+115_3_5.json,112,Dialog,Leo,「ご、ごめんね、ハルヒくん。ボクらはこれ,"S-Sorry, Haruhi-kun. We'll be
+going now--",,,
 115_3_5.json,113,Dialog,Leo,で――」,,,,
-115_3_5.json,115,Dialog,Haruhi,「……はあ」,... Haa,,,
-115_3_5.json,120,Dialog,Leo,「ほら、王も由綱もケンカしないでって言って,"Look, both of you, I said no
-fighting.",,,
+115_3_5.json,115,Dialog,Haruhi,「……はあ」,...Okay.,,,
+115_3_5.json,120,Dialog,Leo,「ほら、王も由綱もケンカしないでって言って,"Come on, Wang, Yoshitsuna, I
+told you not to fight.",,,
 115_3_5.json,121,Dialog,Leo,るでしょ」,,,,
-115_3_5.json,123,Dialog,Leo,ケンカでも始めそうな２人に声をかけながら、,"As Leo called out to them, he
-disappeared into the school
-building.",,,
+115_3_5.json,123,Dialog,Leo,ケンカでも始めそうな２人に声をかけながら、,"Calling out to the two of them,
+who looked ready to fight,
+Leo-san disappeared into the
+school building.",,,
 115_3_5.json,124,Dialog,Leo,レオさんは校舎のなかへ消えていった。,,,,
 115_3_5.json,125,Dialog,Leo,…………。,,,,
-115_3_5.json,126,Dialog,Leo,絢爛のホスト部って、みんなバラバラみたいだ,"The Host Club seems so
-scattered...",,,
+115_3_5.json,126,Dialog,Leo,絢爛のホスト部って、みんなバラバラみたいだ,"The Kenran Host Club really
+seems divided...",,,
 115_3_5.json,127,Dialog,,なあ……。,,,,
 115_3_5.json,128,Dialog,,なんか図書室に寄る気分じゃなくなったし、今,"I don't feel like going to the
-library anymore, so let's head
-home today.",,,
+library anymore. I'll just go
+home.",,,
 115_3_5.json,129,Dialog,,日はもう帰ろう。,,,,
-115_3_5.json,136,Dialog,Haruhi,「あれ、あそこにいるのは……」,Is that...?,,,
-115_3_5.json,137,Dialog,Haruhi,倉賀野さんに桜塚さん、上賀茂さん……。ホス,"Kurakano-san, Sakurazuka-san,
-Kamikamo-san... They're guests
-of the Host Club!",,,
+115_3_5.json,136,Dialog,Haruhi,「あれ、あそこにいるのは……」,"Huh, over there...",,,
+115_3_5.json,137,Dialog,Haruhi,倉賀野さんに桜塚さん、上賀茂さん……。ホス,"Kurakano-san, Sakurazuka-san
+and Kamikamo-san... Host Club
+guests.",,,
 115_3_5.json,138,Dialog,Haruhi,ト部のお客さんたちだ。,,,,
-115_3_5.json,139,Dialog,Haruhi,最近はいろいろあって、ゆっくりお話もしてな,"Lately we haven't had much time
-to chat... I should say hello.",,,
+115_3_5.json,139,Dialog,Haruhi,最近はいろいろあって、ゆっくりお話もしてな,"So much has been going on lately
+that I haven't really talked with
+them... Maybe I'll say hello.",,,
 115_3_5.json,140,Dialog,Haruhi,いし……。ちょっと声をかけてみようかな。,,,,
-115_3_5.json,141,Dialog,Haruhi,みんな帰るところだから、１人にしか声をかけ,"I can only talk to one person
-since everyone's leaving.",,,
+115_3_5.json,141,Dialog,Haruhi,みんな帰るところだから、１人にしか声をかけ,"They're all leaving, so I can only
+talk to one of them.",,,
 115_3_5.json,142,Dialog,Haruhi,られないけど。,,,,
-115_3_5.json,143,Dialog,,……誰にしようかな。,...Who should I choose?,,,
+115_3_5.json,143,Dialog,,……誰にしようかな。,...Who should I talk to?,,,
 115_3_5.json,144,Choice,,倉賀野さん,Kurakano-san,,,
 115_3_5.json,145,Choice,,桜塚さん,Sakurazuka-san,,,
 115_3_5.json,146,Choice,,上賀茂さん,Kamikamo-san,,,
-115_3_5.json,147,Choice,,声をかけない,Don't talk to her.,,,
+115_3_5.json,147,Choice,,声をかけない,Don't talk to anyone,,,
 115_3_5.json,170,Dialog,Haruhi,「倉賀野さん」,Kurakano-san,,,
-115_3_5.json,175,Dialog,Kurakano,「あ、ハルヒ君もお帰りですか？」,"Ah, you're back too, Haruhi?",,,
-115_3_5.json,177,Dialog,Haruhi,「はい、今日はお休みですから」,"Sure, today's my day off.",,,
-115_3_5.json,182,Dialog,Kurakano,「……明日に備えてですね」,"...So I can be prepared for
-tomorrow.",,,
-115_3_5.json,183,Dialog,Kurakano,あ、そっか。鏡夜先輩が連絡してるから、事情,"Oh, I see. Senpai already told
-me what's going on.",,,
+115_3_5.json,175,Dialog,Kurakano,「あ、ハルヒ君もお帰りですか？」,"Oh, Haruhi-kun, are you heading
+home too?",,,
+115_3_5.json,177,Dialog,Haruhi,「はい、今日はお休みですから」,"Yes, the club's off today.",,,
+115_3_5.json,182,Dialog,Kurakano,「……明日に備えてですね」,"...To prepare for tomorrow,
+right?",,,
+115_3_5.json,183,Dialog,Kurakano,あ、そっか。鏡夜先輩が連絡してるから、事情,"Oh, right. Kyoya-senpai
+contacted the guests, so she
+knows what's going on.",,,
 115_3_5.json,184,Dialog,Kurakano,は知ってるんだ。,,,,
-115_3_5.json,189,Dialog,Kurakano,「怪我なんて、しないでくださいね」,"Don't get hurt, okay?",,,
+115_3_5.json,189,Dialog,Kurakano,「怪我なんて、しないでくださいね」,"Please don't get hurt, okay?",,,
 115_3_5.json,191,Dialog,Haruhi,「勝負ですけど、そんなに荒っぽいことにはな,"It's a contest, but I don't
 think it'll get too rough.",,,
 115_3_5.json,192,Dialog,Haruhi,らないと思いますよ」,,,,
-115_3_5.json,196,Dialog,Haruhi,そう言うと、倉賀野さんはうなずいてくれた。,"Kurakano-san nodded in
-response.",,,
-115_3_5.json,210,Dialog,Haruhi,「桜塚さん」,Sakurazaka-san,,,
+115_3_5.json,196,Dialog,Haruhi,そう言うと、倉賀野さんはうなずいてくれた。,"When I said that, Kurakano-san
+nodded.",,,
+115_3_5.json,210,Dialog,Haruhi,「桜塚さん」,Sakurazuka-san,,,
 115_3_5.json,215,Dialog,Sakurazuka,「ハルヒ君も帰るところ？」,"Are you heading home too,
-Haruhi?",,,
-115_3_5.json,217,Dialog,Haruhi,「はい、今日はお休みですから」,"Sure, I'm off today.",,,
-115_3_5.json,222,Dialog,Sakurazuka,「明日の決闘に備えて、ね」,Get ready for tomorrow's duel.,,,
-115_3_5.json,223,Dialog,Sakurazuka,……鏡夜先輩からの連絡は、微妙に間違って伝,"...It seems like I'm getting
-Kyoya-senpai's message slightly
-wrong.",,,
+Haruhi-kun?",,,
+115_3_5.json,217,Dialog,Haruhi,「はい、今日はお休みですから」,"Yes, the club's off today.",,,
+115_3_5.json,222,Dialog,Sakurazuka,「明日の決闘に備えて、ね」,"To prepare for tomorrow's duel,
+right?",,,
+115_3_5.json,223,Dialog,Sakurazuka,……鏡夜先輩からの連絡は、微妙に間違って伝,"...It seems Kyoya-senpai's
+message got a little garbled along
+the way.",,,
 115_3_5.json,224,Dialog,Sakurazuka,わってるみたい。,,,,
-115_3_5.json,226,Dialog,Haruhi,「あの、『決闘』じゃなくて『勝負』です」,"Actually, it's 'match' not
+115_3_5.json,226,Dialog,Haruhi,「あの、『決闘』じゃなくて『勝負』です」,"Um, it's a 'contest,' not a
 'duel.'",,,
 115_3_5.json,232,Dialog,Sakurazuka,「え？　そうなの？」,Huh? Really?,,,
-115_3_5.json,234,Dialog,Haruhi,「ええ、ですから心配していただくほど危ない,"No, it's not dangerous enough to
-worry about.",,,
+115_3_5.json,234,Dialog,Haruhi,「ええ、ですから心配していただくほど危ない,"Yes, so it won't be anything
+dangerous enough to worry
+about.",,,
 115_3_5.json,235,Dialog,Haruhi,ことにはなりませんよ」,,,,
-115_3_5.json,240,Dialog,Sakurazuka,「そうなんだ……。それなら、わたくしも安心か,"That's a relief... Then maybe
-I'll feel better.",,,
+115_3_5.json,240,Dialog,Sakurazuka,「そうなんだ……。それなら、わたくしも安心か,"I see... Then I can stop
+worrying, I guess.",,,
 115_3_5.json,241,Dialog,Sakurazuka,な」,,,,
-115_3_5.json,242,Dialog,Sakurazuka,そうつぶやくと、桜塚さんはにっこり笑ってく,She smiled sweetly in response.,,,
+115_3_5.json,242,Dialog,Sakurazuka,そうつぶやくと、桜塚さんはにっこり笑ってく,"Murmuring that, Sakurazuka-san
+smiled sweetly.",,,
 115_3_5.json,243,Dialog,Sakurazuka,れた。,,,,
 115_3_5.json,257,Dialog,Haruhi,「上賀茂さん」,Kamikamo-san,,,
-115_3_5.json,262,Dialog,Kamikamo,「あら、ハルヒくん。今お帰りですのね」,"Oh, Haruhi-kun. You're home
-now, aren't you?",,,
-115_3_5.json,264,Dialog,Haruhi,「はい、今日はお休みですから」,"Sure, I'm off today.",,,
-115_3_5.json,269,Dialog,Kamikamo,「明日のためにですのね。……わたくし、ホスト,"It's for tomorrow, after all.
-...I'm praying for your victory!",,,
+115_3_5.json,262,Dialog,Kamikamo,「あら、ハルヒくん。今お帰りですのね」,"Oh, Haruhi-kun. Heading home
+now?",,,
+115_3_5.json,264,Dialog,Haruhi,「はい、今日はお休みですから」,"Yes, the club's off today.",,,
+115_3_5.json,269,Dialog,Kamikamo,「明日のためにですのね。……わたくし、ホスト,"To prepare for tomorrow, then.
+...I'll be praying for the Host
+Club's victory.",,,
 115_3_5.json,270,Dialog,Kamikamo,部のみなさんの勝利を祈っていますわ」,,,,
-115_3_5.json,272,Dialog,Haruhi,「お願いします。上賀茂さんのお祈りなら、とっ,"Please do. Kamikamo-san's
-prayers seem very effective.",,,
+115_3_5.json,272,Dialog,Haruhi,「お願いします。上賀茂さんのお祈りなら、とっ,"Please do. Your prayers seem
+like they'd really work,
+Kamikamo-san.",,,
 115_3_5.json,273,Dialog,Haruhi,ても効果がありそうですから」,,,,
-115_3_5.json,277,Dialog,Haruhi,そう言うと、上賀茂さんは恥ずかしそうに笑っ,"Kamikamo-san laughed
-sheepishly.",,,
+115_3_5.json,277,Dialog,Haruhi,そう言うと、上賀茂さんは恥ずかしそうに笑っ,"When I said that, Kamikamo-san
+laughed shyly.",,,
 115_3_5.json,278,Dialog,Haruhi,た。,,,,
-115_3_5.json,284,Dialog,,……鏡夜先輩から事情は伝わってるはずだし、,"...Kyoya-senpai should've
-filled you in, so maybe I don't
-have to say anything.",,,
+115_3_5.json,284,Dialog,,……鏡夜先輩から事情は伝わってるはずだし、,"...Kyoya-senpai should have
+told them what's going on, so I
+don't need to talk to them.",,,
 115_3_5.json,285,Dialog,,声をかけなくてもいいかな。,,,,
-115_3_5.json,286,Dialog,,このまま帰ろう。,Let's go home.,,,
-115_3_5.json,292,Dialog,,明日が勝負の日なのに、肝心の内容は知らされ,"It's the day of the big match,
-yet I still don't know what it's
-about...",,,
+115_3_5.json,286,Dialog,,このまま帰ろう。,I'll just head home.,,,
+115_3_5.json,292,Dialog,,明日が勝負の日なのに、肝心の内容は知らされ,"Tomorrow's the day of the
+contest, and we still haven't
+been told what it is...",,,
 115_3_5.json,293,Dialog,,ないまま……。,,,,
-115_3_5.json,294,Dialog,,これで大丈夫なのかなあって考えるだけ、無駄,"Thinking about whether this will
-be okay is probably just a waste
-of time.",,,
+115_3_5.json,294,Dialog,,これで大丈夫なのかなあって考えるだけ、無駄,"Wondering if it'll be okay is
+probably a waste of time,
+though.",,,
 115_3_5.json,295,Dialog,,なんだよね、きっと。,,,,
 115_3_5.json,296,Dialog,,…………。,,,,
-115_3_5.json,297,Dialog,,パソコンのチェック、忘れないうちにしておこ,"Let's check the computer while I
-still remember.",,,
+115_3_5.json,297,Dialog,,パソコンのチェック、忘れないうちにしておこ,"I'll check the computer before I
+forget.",,,
 115_3_5.json,298,Dialog,,う。,,,,
-115_3_5.json,301,Dialog,,少し早いけど、今日はもう寝よう。,Let's go to bed early today.,,,
-115_3_5.json,302,Dialog,,明日は、大変な１日になりそうだしね。,"Tomorrow's going to be a rough
-day.",,,
+115_3_5.json,301,Dialog,,少し早いけど、今日はもう寝よう。,"It's a little early, but I'll go to
+bed.",,,
+115_3_5.json,302,Dialog,,明日は、大変な１日になりそうだしね。,"Tomorrow's going to be a big day,
+after all.",,,

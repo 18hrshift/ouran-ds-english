@@ -1,4 +1,4 @@
-REVISION 5 REVIEW PACKET ? refreshed November 2, 2026
+REVISION 9.1 REVIEW PACKET - refreshed December 23, 2026
 144 source scripts verified against the released candidate manifest.
 22,330 dialogue, choice and chapter-name rows.
 

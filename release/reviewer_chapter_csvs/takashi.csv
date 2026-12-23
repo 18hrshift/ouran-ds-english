@@ -1,573 +1,635 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
 takashi.json,1,Chapter name,,モリ先輩と熱烈なファン,Mori-senpai and His Fans,,,
 takashi.json,4,Dialog,Honey,「崇、彼女たちにちゃんとああなった理由を説明すればわかってくれるよ？」,"Takashi, if you explain to them
-why you did it, they'll
-understand, right?",,,
+properly why it happened, they'll
+understand, okay?",,,
 takashi.json,6,Dialog,Mori,「いや……」,No...,,,
-takashi.json,8,Dialog,Honey,「もう〜僕も一緒についていってあげるから、ね？　うさちゃんも貸してあげる♪」,"Come on! I'll come with you too,
-okay? And I'll lend you my
-bunny, too!♪",,,
-takashi.json,10,Dialog,Mori,「ああ……」,Oh...,,,
-takashi.json,11,Dialog,Mori,いつものように、南校舎の最上階、北川廊下つきあたりの未使用音楽室の扉をあける。,"Open unused music room's door,
-top floor, south building,
-Kitagawa.",,,
-takashi.json,12,Dialog,Mori,そこには……うさぎのぬいぐるみを抱いたモリ先輩という、あまりにシュール過ぎる光景に出くわしてしまった。,"There... I ran into a surreal
-scene of Mori-senpai holding a
-rabbit stuffed animal.",,,
-takashi.json,13,Dialog,Mori,思わず回れ右をしてしまいたい光景だけど、モリ先輩の眉間のしわがいつもより多い（ような）気がする。,"Mori-senpai looks more worried
-today.",,,
-takashi.json,15,Dialog,Haruhi,「あの……どうかしたんですか？」,Is something wrong?,,,
-takashi.json,23,Dialog,Honey,「あ、ハルちゃん。あのねえ、崇がすっごい失敗しちゃってね、僕がなぐさめてあげてたんだ」,"Oh, Haru-chan. Well, Takashi
-made a huge mistake, and I was
-comforting him.",,,
-takashi.json,25,Dialog,Haruhi,「モリ先輩が失敗……ですか？　珍しいですね」,"Takashi-senpai failed...?
-That's rare.",,,
-takashi.json,27,Dialog,Haruhi,実直な人柄で、現代に生きる武士のような存在でもあるモリ先輩のホスト部での立場は、どっしりと構えた重石といったもので。,"Mori-senpai steady like samurai.
-Anchor for Host Club, grounded
-role.",,,
-takashi.json,28,Dialog,Haruhi,何を考えているのかわからない無口な人柄のせいか、失敗談はあまり聞かない。,"I don't hear many of his failure
-stories because he's a quiet guy
-whose thoughts are hard to
-read.",,,
-takashi.json,29,Dialog,Haruhi,そのモリ先輩がうさぎのぬいぐるみを抱えてまで落ち込むほどの事態……かあ。,"Mori-senpai's upset with a bunny
-doll?",,,
-takashi.json,30,Dialog,Haruhi,環先輩なら放っておいても害はないんだけど、モリ先輩だしね。,"Tamaki-senpai would probably
-cause no harm if left alone, but
-it's Mori-senpai.",,,
-takashi.json,37,Dialog,Honey,「うん。あのね、崇がものすっごく眠い状態で接客をしちゃったの」,"Yeah. You see, Takashi was
-super drowsy while serving
-customers.",,,
-takashi.json,39,Dialog,Honey,「でね、その接客をしてた女の子たちが崇のことがみーんな大好きなファンの子だったから、崇の発言にすっごく喜んじゃったんだ」,"Girls I hosted were big fans of
-Takashi. They loved every word
-he spoke.",,,
-takashi.json,41,Dialog,Honey,「でもね、それって崇の本当の言葉じゃないからね、事情を説明しようねって話してたんだよ〜」,"That's not what Takashi said. We
-talked about explaining.",,,
-takashi.json,44,Dialog,Haruhi,「あー……」,Ah...,,,
-takashi.json,45,Dialog,Haruhi,多分、こうゆうことだろうなぁ。,"I guess it's something like
+takashi.json,8,Dialog,Honey,「もう〜僕も一緒についていってあげるから、ね？　うさちゃんも貸してあげる♪」,"Come on! I'll go with you, okay? I'll
+even lend you Usa-chan♪",,,
+takashi.json,10,Dialog,Mori,「ああ……」,Yeah...,,,
+takashi.json,11,Dialog,Mori,いつものように、南校舎の最上階、北川廊下つきあたりの未使用音楽室の扉をあける。,"As usual, I opened the door of
+the unused music room at the end
+of the north hallway, on the top
+floor of the south wing.",,,
+takashi.json,12,Dialog,Mori,そこには……うさぎのぬいぐるみを抱いたモリ先輩という、あまりにシュール過ぎる光景に出くわしてしまった。,"There... I ran into the
+far-too-surreal sight of
+Mori-senpai holding a stuffed
+rabbit.",,,
+takashi.json,13,Dialog,Mori,思わず回れ右をしてしまいたい光景だけど、モリ先輩の眉間のしわがいつもより多い（ような）気がする。,"It's a sight that makes me want to
+turn right around, but
+Mori-senpai's brow seems (maybe)
+more furrowed than usual.",,,
+takashi.json,15,Dialog,Haruhi,「あの……どうかしたんですか？」,Um... is something wrong?,,,
+takashi.json,23,Dialog,Honey,「あ、ハルちゃん。あのねえ、崇がすっごい失敗しちゃってね、僕がなぐさめてあげてたんだ」,"Oh, Haru-chan. Y'know, Takashi
+made a really big mistake, so I was
+cheering him up.",,,
+takashi.json,25,Dialog,Haruhi,「モリ先輩が失敗……ですか？　珍しいですね」,"Mori-senpai made a mistake...?
+That's unusual.",,,
+takashi.json,27,Dialog,Haruhi,実直な人柄で、現代に生きる武士のような存在でもあるモリ先輩のホスト部での立場は、どっしりと構えた重石といったもので。,"Honest and upright, like a
+samurai living in modern times,
+Mori-senpai is the steady anchor
+of the Host Club.",,,
+takashi.json,28,Dialog,Haruhi,何を考えているのかわからない無口な人柄のせいか、失敗談はあまり聞かない。,"Maybe because he's so quiet that
+no one can tell what he's
+thinking, I rarely hear about him
+messing up.",,,
+takashi.json,29,Dialog,Haruhi,そのモリ先輩がうさぎのぬいぐるみを抱えてまで落ち込むほどの事態……かあ。,"Something bad enough that
+Mori-senpai is down in the dumps,
+hugging a stuffed rabbit...",,,
+takashi.json,30,Dialog,Haruhi,環先輩なら放っておいても害はないんだけど、モリ先輩だしね。,"If it were Tamaki-senpai, there'd
+be no harm in leaving him alone,
+but this is Mori-senpai.",,,
+takashi.json,37,Dialog,Honey,「うん。あのね、崇がものすっごく眠い状態で接客をしちゃったの」,"Yeah. Y'see, Takashi hosted
+guests while he was super
+sleepy.",,,
+takashi.json,39,Dialog,Honey,「でね、その接客をしてた女の子たちが崇のことがみーんな大好きなファンの子だったから、崇の発言にすっごく喜んじゃったんだ」,"And the girls he was hosting were
+all fans who really love Takashi,
+so they were super happy with
+what he said.",,,
+takashi.json,41,Dialog,Honey,「でもね、それって崇の本当の言葉じゃないからね、事情を説明しようねって話してたんだよ〜」,"But that's not what Takashi
+really meant, so we were talking
+about going to explain.",,,
+takashi.json,44,Dialog,Haruhi,「あー……」,Ahh...,,,
+takashi.json,45,Dialog,Haruhi,多分、こうゆうことだろうなぁ。,"It probably went something like
 this.",,,
-takashi.json,47,Dialog,Fan kid A,「モリくん、あの……クッキーを焼いてきたのですけど」,"Mori-kun, um... I baked some
+takashi.json,47,Dialog,Fan A,「モリくん、あの……クッキーを焼いてきたのですけど」,"Mori-kun, um... I baked some
 cookies.",,,
-takashi.json,54,Dialog,Mori,「ありがとう。喜んで頂くよ」,Thanks. I'm glad you like it.,,,
-takashi.json,56,Dialog,Mori,「ああ、君」,"Yeah, you.",,,
-takashi.json,58,Dialog,Fan Girl B,「え？」,Huh?,,,
+takashi.json,54,Dialog,Mori,「ありがとう。喜んで頂くよ」,"Thank you. I'll gladly accept
+them.",,,
+takashi.json,56,Dialog,Mori,「ああ、君」,"Ah, you there.",,,
+takashi.json,58,Dialog,Fan B,「え？」,Huh?,,,
 takashi.json,60,Dialog,Mori,「ほっぺたにクリームがついているよ」,There's cream on your cheek.,,,
-takashi.json,62,Dialog,Fan Girl B,「あああ、ありがとうございます」,"Aah, thank you.",,,
-takashi.json,67,Dialog,Mori,「いや、君のほおは柔らかくてとてもかわいいから、こちらこそお礼を言わなければいけないね」,"No, your cheeks are soft and
-very cute, so I should be the
-one thanking you.",,,
-takashi.json,70,Dialog,Haruhi,「……それは血の気が引くような光景ですね」,That's a terrifying sight.,,,
-takashi.json,71,Dialog,Haruhi,寝起きのハニー先輩は恐くて、眠いモリ先輩はクサい。,"Sleepy Honey-senpai is scary and
-sleepy Mori-senpai stinks.",,,
-takashi.json,72,Dialog,Haruhi,自分も１度見ているが、その光景の凄まじさは折紙つきだ。,"I've seen it once myself, but
-its intensity is legendary.",,,
-takashi.json,79,Dialog,Mori,「それほどひどいのか……」,It's that bad...?,,,
-takashi.json,81,Dialog,Haruhi,「あ、いえ。環先輩のウザさに比べればマシです」,"Oh, no. Compared to Tama-chan's
-annoyance, I'm better.",,,
-takashi.json,86,Dialog,Mori,「環よりマシ……か」,Better than Tama-chan...,,,
-takashi.json,88,Dialog,Haruhi,「そ、それよりもその後のフォローがまだなんですよね？」,"Isn't there still some follow-up
-after that?",,,
-takashi.json,96,Dialog,Honey,「うん。だから眠い状態で出ちゃ駄目って僕言ったでしょ？」,"Yeah, I told you it's no good to
-go out when you're sleepy,
+takashi.json,62,Dialog,Fan B,「あああ、ありがとうございます」,"Ah, ah, th-thank you.",,,
+takashi.json,67,Dialog,Mori,「いや、君のほおは柔らかくてとてもかわいいから、こちらこそお礼を言わなければいけないね」,"No, your cheek is so soft and
+cute, I should be the one
+thanking you.",,,
+takashi.json,70,Dialog,Haruhi,「……それは血の気が引くような光景ですね」,"...That's a sight that would
+make anyone's blood run cold.",,,
+takashi.json,71,Dialog,Haruhi,寝起きのハニー先輩は恐くて、眠いモリ先輩はクサい。,"Just-woken Honey-senpai is
+scary, and sleepy Mori-senpai is
+cheesy.",,,
+takashi.json,72,Dialog,Haruhi,自分も１度見ているが、その光景の凄まじさは折紙つきだ。,"I've seen it once myself, and I can
+vouch for how awful it is.",,,
+takashi.json,79,Dialog,Mori,「それほどひどいのか……」,Is it that bad...?,,,
+takashi.json,81,Dialog,Haruhi,「あ、いえ。環先輩のウザさに比べればマシです」,"Oh, no. It's better than how
+annoying Tamaki-senpai is.",,,
+takashi.json,86,Dialog,Mori,「環よりマシ……か」,Better than Tamaki... huh.,,,
+takashi.json,88,Dialog,Haruhi,「そ、それよりもその後のフォローがまだなんですよね？」,"A-Anyway, you still haven't
+smoothed things over with them,
 right?",,,
-takashi.json,101,Dialog,Honey,「崇のファンの子って内気な子が多くって、崇のことが本当に好きな子たちだもん」,"Takashi's fans are mostly shy
-kids who really love him.",,,
-takashi.json,103,Dialog,Honey,「あまーい言葉をかけられたら余計好きになっちゃっうんだよ？」,"You end up liking it even more
-when you're showered with sweet
-words?",,,
-takashi.json,108,Dialog,Mori,「それは猛省している」,I have deeply reflected on it.,,,
-takashi.json,113,Dialog,Honey,「うん。ならさ、やっぱり謝りにいこ？　ね？」,"Sure. Should we go apologize
-then? Right?",,,
-takashi.json,118,Dialog,Mori,「……ああ、そうだな」,...Right.,,,
-takashi.json,121,Dialog,Mori,ハニー先輩ってこうゆう時、普段のキャラクターとは違った上級生らしい対応なんだよね。,"That's how Senior Honey acts
-when he needs to be a proper
-upperclassman.",,,
-takashi.json,122,Dialog,Mori,曲者ぞろいのホスト部でも、なんだかんだで上級生のこの２人が根底を支えてる……のかもしれない。,"Host Club's weirdos Maybe these
-two senpais hold it all
-together.",,,
+takashi.json,96,Dialog,Honey,「うん。だから眠い状態で出ちゃ駄目って僕言ったでしょ？」,"Yeah. That's why I told you not to
+host when you're sleepy,
+remember?",,,
+takashi.json,101,Dialog,Honey,「崇のファンの子って内気な子が多くって、崇のことが本当に好きな子たちだもん」,"Lots of Takashi's fans are shy
+girls, and they really, really like
+Takashi.",,,
+takashi.json,103,Dialog,Honey,「あまーい言葉をかけられたら余計好きになっちゃっうんだよ？」,"If you say suuuper sweet things
+to them, they'll like you even
+more, y'know?",,,
+takashi.json,108,Dialog,Mori,「それは猛省している」,I deeply regret it.,,,
+takashi.json,113,Dialog,Honey,「うん。ならさ、やっぱり謝りにいこ？　ね？」,"Okay. Then let's go apologize
+after all, okay?",,,
+takashi.json,118,Dialog,Mori,「……ああ、そうだな」,...Yeah. You're right.,,,
+takashi.json,121,Dialog,Mori,ハニー先輩ってこうゆう時、普段のキャラクターとは違った上級生らしい対応なんだよね。,"At times like this, Honey-senpai
+acts like a proper
+upperclassman, unlike his usual
+character.",,,
+takashi.json,122,Dialog,Mori,曲者ぞろいのホスト部でも、なんだかんだで上級生のこの２人が根底を支えてる……のかもしれない。,"Even in the Host Club, full of
+oddballs, maybe these two
+upperclassmen are what holds
+everything together after all.",,,
 takashi.json,123,Dialog,Mori,……多分。,...Probably.,,,
-takashi.json,126,Dialog,Haruhi,「じゃあ、肝心のモリ先輩のファンの子を探さなきゃいけませんね」,"So we've got to find
-Mori-senpai's fan.",,,
-takashi.json,128,Dialog,Haruhi,「心当たりってありますか？」,Any leads?,,,
-takashi.json,135,Dialog,Honey,「んーとね、あるにはあるんだけどね」,"Hmm, well, there is something...",,,
-takashi.json,136,Dialog,Honey,ちらりとハニー先輩がモリ先輩を見る。,"Honey-senpai glances at
+takashi.json,126,Dialog,Haruhi,「じゃあ、肝心のモリ先輩のファンの子を探さなきゃいけませんね」,"Then we need to find these fans
+of Mori-senpai's.",,,
+takashi.json,128,Dialog,Haruhi,「心当たりってありますか？」,"Do you have any idea where they
+might be?",,,
+takashi.json,135,Dialog,Honey,「んーとね、あるにはあるんだけどね」,"Ummm, I do, sort of, but...",,,
+takashi.json,136,Dialog,Honey,ちらりとハニー先輩がモリ先輩を見る。,"Honey-senpai glanced at
 Mori-senpai.",,,
-takashi.json,144,Dialog,Mori,「……俺が１人の時しか現れない」,...I only appear when I'm alone.,,,
-takashi.json,146,Dialog,Honey,「そうなの。ものすっごく恥ずかしがりやさんでね、崇が１人の時しか出てきてくれないんだ」,"That's right. She's super shy
-and only comes out when Takashi
-is alone.",,,
-takashi.json,148,Dialog,Haruhi,「モリ先輩とハニー先輩って一緒の時が多いですよね？」,"Aren't Mori-senpai and
-Honey-senpai often together?",,,
-takashi.json,155,Dialog,Honey,「うん。だからね、僕も一緒にごめんねしたいんだけど、僕が一緒だと姿を見せてくれなくってさ」,"Yeah. That's why I want to
-apologize too, but she won't
-show herself if I'm with you.",,,
-takashi.json,157,Dialog,Haruhi,「はあ……小動物かなにかのようですね」,"Hmm... It's like a little
-animal.",,,
-takashi.json,158,Dialog,Haruhi,小動物は１度姿を消すと見つけるのがとても困難だって聞いたことがある。,"I've heard that once small
-animals hide, they're really
-hard to find.",,,
-takashi.json,163,Dialog,Honey,「ねえねえ、ハルちゃんはどーしたらいいと思う？」,"Hey, Haru-chan, what do you
-think we should do?",,,
-takashi.json,165,Dialog,Haruhi,「そうですね。とりあえずは探してみましょう。本物の動物じゃないんだし、探していれば見つかりますよ」,"Right. Let's search for now.
-It's not a real animal, so we
-should find it if we look.",,,
-takashi.json,166,Dialog,Haruhi,善は急げっていうからね。事が大きくなる前に解決しないと面倒なことになるかもしれない。,"We should act fast before things
-get out of hand.",,,
-takashi.json,171,Dialog,Honey,「……あのね、ハルちゃん。探す前に１つ聞いてもいいかな？」,"...Hey Haru-chan. Can I ask you
-something before we look?",,,
-takashi.json,173,Dialog,Haruhi,「はい、自分で答えられることであれば」,"Sure, if I can answer it myself.",,,
-takashi.json,178,Dialog,Honey,「崇が悩んでるのはね、ほんとうに自分を好きだと思ってる子たちに軽薄な言葉を言っちゃったからなの」,"It's because I said something
-frivolous to the girls who
-really like me.",,,
-takashi.json,180,Dialog,Honey,「だからね、とーっても複雑な問題になってくるんだけど、ハルちゃんはそれでも大丈夫かなあって」,"So it'll be tricky. Can you
-manage, Haru-chan?",,,
-takashi.json,182,Dialog,Haruhi,「そうですね。自分は……」,That's right. I'm...,,,
-takashi.json,191,Dialog,Haruhi,「絶対って断言できるほど自信はありませんが、出来る範囲で協力しますよ」,"I can't say for sure, but I'll
-help as much as I can.",,,
-takashi.json,196,Dialog,Honey,「そっか。うん……ありがとね、ハルちゃん」,"Oh, thanks Haru-chan.",,,
-takashi.json,199,Dialog,Haruhi,「協力しますよ。誤解したままの彼女たちも、それを見ているモリ先輩も、どちらも悲しいだけですから」,"I'll help. It's sad for them to
-misunderstand, and for
-Mori-senpai to see it.",,,
-takashi.json,205,Dialog,Honey,「そっかあ。そうだよね、誤解したままなのは悲しいよね！　うん、ありがとうハルちゃん♪」,"Oh, I see. Yeah, it's sad to
-stay misunderstood! Thanks,
-Haru-chan♪",,,
-takashi.json,208,Dialog,Haruhi,「こうゆうことに向いてないかもしれません。それでもいいですか？」,"Maybe I'm not suited for this
-kind of thing. Is that okay?",,,
-takashi.json,213,Dialog,Honey,「いいよ、ハルちゃん。他人の色恋沙汰ってすんごくむずかしいもんね」,"Sure, Haru-chan. Other people's
-love affairs are really
-complicated.",,,
-takashi.json,215,Dialog,Honey,「協力してくれるって気持ちだけで嬉しいよ。崇もそう思うでしょ？」,"I'm happy just because you're
-willing to help. You agree with
-me, right, Takashi?",,,
-takashi.json,223,Dialog,Mori,「ああ……」,Oh...,,,
+takashi.json,144,Dialog,Mori,「……俺が１人の時しか現れない」,"...They only appear when I'm
+alone.",,,
+takashi.json,146,Dialog,Honey,「そうなの。ものすっごく恥ずかしがりやさんでね、崇が１人の時しか出てきてくれないんだ」,"That's right. They're super shy,
+so they only come out when
+Takashi's by himself.",,,
+takashi.json,148,Dialog,Haruhi,「モリ先輩とハニー先輩って一緒の時が多いですよね？」,"You and Mori-senpai are usually
+together, aren't you?",,,
+takashi.json,155,Dialog,Honey,「うん。だからね、僕も一緒にごめんねしたいんだけど、僕が一緒だと姿を見せてくれなくってさ」,"Yeah. So I want to say sorry with
+him, but if I'm there, they won't
+show themselves.",,,
+takashi.json,157,Dialog,Haruhi,「はあ……小動物かなにかのようですね」,"Huh... They're like little animals
+or something.",,,
+takashi.json,158,Dialog,Haruhi,小動物は１度姿を消すと見つけるのがとても困難だって聞いたことがある。,"I've heard that once small animals
+hide, they're really hard to
+find.",,,
+takashi.json,163,Dialog,Honey,「ねえねえ、ハルちゃんはどーしたらいいと思う？」,"Hey, hey, Haru-chan, what do
+you think we should do?",,,
+takashi.json,165,Dialog,Haruhi,「そうですね。とりあえずは探してみましょう。本物の動物じゃないんだし、探していれば見つかりますよ」,"Let's see. For now, let's look
+for them. They're not real
+animals, so if we look, we'll find
+them.",,,
+takashi.json,166,Dialog,Haruhi,善は急げっていうからね。事が大きくなる前に解決しないと面倒なことになるかもしれない。,"They say strike while the iron's
+hot. If we don't settle this
+before it gets bigger, it could
+get messy.",,,
+takashi.json,171,Dialog,Honey,「……あのね、ハルちゃん。探す前に１つ聞いてもいいかな？」,"...Hey, Haru-chan. Can I ask
+you one thing before we look?",,,
+takashi.json,173,Dialog,Haruhi,「はい、自分で答えられることであれば」,"Sure, if it's something I can
+answer.",,,
+takashi.json,178,Dialog,Honey,「崇が悩んでるのはね、ほんとうに自分を好きだと思ってる子たちに軽薄な言葉を言っちゃったからなの」,"The reason Takashi's troubled is
+that he said shallow things to
+girls who really like him.",,,
+takashi.json,180,Dialog,Honey,「だからね、とーっても複雑な問題になってくるんだけど、ハルちゃんはそれでも大丈夫かなあって」,"So it's gonna be a really
+complicated problem, and I was
+wondering if you're okay with
+that, Haru-chan.",,,
+takashi.json,182,Dialog,Haruhi,「そうですね。自分は……」,Let's see. Me...,,,
+takashi.json,191,Dialog,Haruhi,「絶対って断言できるほど自信はありませんが、出来る範囲で協力しますよ」,"I'm not confident enough to say I
+definitely can, but I'll help as
+much as I can.",,,
+takashi.json,196,Dialog,Honey,「そっか。うん……ありがとね、ハルちゃん」,"I see. Okay... Thanks,
+Haru-chan.",,,
+takashi.json,199,Dialog,Haruhi,「協力しますよ。誤解したままの彼女たちも、それを見ているモリ先輩も、どちらも悲しいだけですから」,"I'll help. If they stay
+misunderstanding, it's just sad
+for them and for Mori-senpai
+watching it.",,,
+takashi.json,205,Dialog,Honey,「そっかあ。そうだよね、誤解したままなのは悲しいよね！　うん、ありがとうハルちゃん♪」,"I see. That's right, staying
+misunderstood is sad! Okay,
+thanks, Haru-chan♪",,,
+takashi.json,208,Dialog,Haruhi,「こうゆうことに向いてないかもしれません。それでもいいですか？」,"I might not be suited to this kind
+of thing. Is that still okay?",,,
+takashi.json,213,Dialog,Honey,「いいよ、ハルちゃん。他人の色恋沙汰ってすんごくむずかしいもんね」,"It's fine, Haru-chan. Other
+people's love lives are super
+hard to deal with.",,,
+takashi.json,215,Dialog,Honey,「協力してくれるって気持ちだけで嬉しいよ。崇もそう思うでしょ？」,"Just knowing you want to help
+makes me happy. Right, Takashi?",,,
+takashi.json,223,Dialog,Mori,「ああ……」,Yeah...,,,
 takashi.json,225,Dialog,Haruhi,「ありがとうございます」,Thank you.,,,
-takashi.json,230,Dialog,Haruhi,「……無理ですね。自分の場合男とか女とかどうでも良いと言いますか……ほとんど意識することもありませんので」,"It's impossible. I don't care if
-I'm a guy or girl... Rarely even
+takashi.json,230,Dialog,Haruhi,「……無理ですね。自分の場合男とか女とかどうでも良いと言いますか……ほとんど意識することもありませんので」,"...I can't. For me, whether
+someone's a guy or a girl doesn't
+matter much... I barely even
 think about it.",,,
-takashi.json,235,Dialog,Honey,「ん〜ハルちゃんはそうだよねえ」,"Hmm! That's right, Haru-chan.",,,
+takashi.json,235,Dialog,Honey,「ん〜ハルちゃんはそうだよねえ」,"Mmm, that's so like you,
+Haru-chan.",,,
 takashi.json,237,Dialog,Haruhi,「すみません」,Sorry.,,,
-takashi.json,245,Dialog,Mori,「……謝ることはない」,"There's nothing to apologize
+takashi.json,245,Dialog,Mori,「……謝ることはない」,"...There's nothing to apologize
 for.",,,
 takashi.json,250,Dialog,Honey,「そうだよ、ハルちゃん。僕もこうゆうのはぜんぜんわからないもん」,"That's right, Haru-chan. I don't
-have any idea about this stuff
+understand this stuff at all
 either.",,,
-takashi.json,252,Dialog,Honey,「そうゆうわからないって気持ちをちゃんと言ってくれたハルちゃんは偉いと思うよ？」,"Isn't Haruhi great for saying
-what she doesn't understand?",,,
+takashi.json,252,Dialog,Honey,「そうゆうわからないって気持ちをちゃんと言ってくれたハルちゃんは偉いと思うよ？」,"I think it's great that you
+honestly said you don't
+understand, Haru-chan.",,,
 takashi.json,254,Dialog,Haruhi,「ハニー先輩……ありがとうございます」,Honey-senpai... Thank you.,,,
-takashi.json,259,Dialog,Honey,「んーん。あのね、これから僕と崇で彼女たちに会ってくるけど結果はハルちゃんにちゃんと報告するね」,"Kyoya: Takashi and I will meet
-them Report back to Haruhi soon,
-okay?",,,
-takashi.json,261,Dialog,Haruhi,「いいんですか？」,Are you sure?,,,
+takashi.json,259,Dialog,Honey,「んーん。あのね、これから僕と崇で彼女たちに会ってくるけど結果はハルちゃんにちゃんと報告するね」,"Nuh-uh. Y'know, Takashi and I
+are gonna go meet them now, but
+we'll tell you exactly how it went,
+Haru-chan.",,,
+takashi.json,261,Dialog,Haruhi,「いいんですか？」,Is that okay?,,,
 takashi.json,263,Dialog,Honey,「いいの、いいの。ね、崇？」,"It's fine, it's fine. Right,
 Takashi?",,,
-takashi.json,268,Dialog,Mori,「ああ。ここで待っていて欲しい」,Please wait here.,,,
-takashi.json,270,Dialog,Haruhi,「モリ先輩……はい、自分はここで待ってます。気をつけて行って来て下さいね」,"Mori-senpai... Yes, I'll wait
+takashi.json,268,Dialog,Mori,「ああ。ここで待っていて欲しい」,Yeah. I'd like you to wait here.,,,
+takashi.json,270,Dialog,Haruhi,「モリ先輩……はい、自分はここで待ってます。気をつけて行って来て下さいね」,"Mori-senpai... Okay, I'll wait
 here. Please be careful.",,,
-takashi.json,275,Dialog,Mori,「行ってくる」,Be back soon.,,,
-takashi.json,280,Dialog,Honey,「行ってくるね、ハルちゃん」,"I'm off, Haru-chan.",,,
-takashi.json,283,Dialog,Honey,上手くいくといいですね、モリ先輩。,"I hope it goes well for you,
-Mori-senpai.",,,
-takashi.json,285,Dialog,Honey,……あの時、違った返事をしていれば、別の結末もあったのかな？,"...If I had answered differently
-back then, would things have
-turned out differently?",,,
-takashi.json,286,Dialog,Honey,もし、あの時に戻れたら、今度は別の答え方を……,"If I could go back to that
-moment, I'd answer differently
-this time...",,,
+takashi.json,275,Dialog,Mori,「行ってくる」,I'm off.,,,
+takashi.json,280,Dialog,Honey,「行ってくるね、ハルちゃん」,"We're off, Haru-chan.",,,
+takashi.json,283,Dialog,Honey,上手くいくといいですね、モリ先輩。,"I hope it goes well, Mori-senpai.",,,
+takashi.json,285,Dialog,Honey,……あの時、違った返事をしていれば、別の結末もあったのかな？,"...If I'd answered differently
+back then, would there have
+been a different ending?",,,
+takashi.json,286,Dialog,Honey,もし、あの時に戻れたら、今度は別の答え方を……,"If I could go back to that moment,
+this time I'd answer
+differently...",,,
 takashi.json,287,Dialog,,　,,,,
-takashi.json,294,Dialog,Haruhi,「それでですね、まず探すにあたって闇雲に探すのも効率が悪いので、彼女たちのクラスから当たってみようと思います」,"First of all, searching randomly
-isn't efficient, so I think we
-should start with their class.",,,
-takashi.json,296,Dialog,Honey,「ん〜多分いないんじゃないかなあ」,Hmm! I don't think they're here.,,,
-takashi.json,304,Dialog,Mori,「この時間なら下校しているはずだ」,They should be heading home now.,,,
-takashi.json,305,Dialog,Mori,言われてみれば、空は刻々と夕闇色に染まってきている。,"Now that you mention it, the sky
-is gradually turning dark.",,,
-takashi.json,307,Dialog,Haruhi,「うーん……念の為に校舎を探してから覗いてみます。クラスは何組ですか？」,"Hmm... I'll look around the
-school building first. What's
-your class number?",,,
-takashi.json,309,Dialog,Mori,「３年Ａ組」,Class 3-A,,,
-takashi.json,311,Dialog,Haruhi,「ああ。お２人と同じクラスなんですね」,"Oh. You're in the same class as
-them.",,,
-takashi.json,316,Dialog,Honey,「うん。だけどクラスではあまり会わないんだ。とっても恥ずかしがりやさんなんだもん」,"Yeah, but I don't see her much
-in class. She's super shy.",,,
-takashi.json,318,Dialog,Haruhi,「わかりました。じゃあ、モリ先輩はハニー先輩に任せても良いですか？」,"Got it. So, can I leave
-Mori-senpai to Honey-senpai?",,,
-takashi.json,320,Dialog,Haruhi,「自分が探しにいってきますので」,I'll go look for her.,,,
-takashi.json,325,Dialog,Honey,「ハルちゃんだけで大丈夫？」,"Are you okay on your own,
+takashi.json,294,Dialog,Haruhi,「それでですね、まず探すにあたって闇雲に探すのも効率が悪いので、彼女たちのクラスから当たってみようと思います」,"So, searching blindly isn't
+efficient, so I think I'll start with
+their classroom.",,,
+takashi.json,296,Dialog,Honey,「ん〜多分いないんじゃないかなあ」,"Mmm, I don't think they'll be
+there.",,,
+takashi.json,304,Dialog,Mori,「この時間なら下校しているはずだ」,"They should have gone home by
+this time.",,,
+takashi.json,305,Dialog,Mori,言われてみれば、空は刻々と夕闇色に染まってきている。,"Now that he mentioned it, the sky
+was turning the color of dusk
+moment by moment.",,,
+takashi.json,307,Dialog,Haruhi,「うーん……念の為に校舎を探してから覗いてみます。クラスは何組ですか？」,"Hmm... Just in case, I'll search
+the buildings and then check.
+Which class are they in?",,,
+takashi.json,309,Dialog,Mori,「３年Ａ組」,Class 3-A.,,,
+takashi.json,311,Dialog,Haruhi,「ああ。お２人と同じクラスなんですね」,Oh. The same class as you two.,,,
+takashi.json,316,Dialog,Honey,「うん。だけどクラスではあまり会わないんだ。とっても恥ずかしがりやさんなんだもん」,"Yeah. But we hardly see them in
+class. They're super shy.",,,
+takashi.json,318,Dialog,Haruhi,「わかりました。じゃあ、モリ先輩はハニー先輩に任せても良いですか？」,"Got it. Then can I leave
+Mori-senpai to you,
+Honey-senpai?",,,
+takashi.json,320,Dialog,Haruhi,「自分が探しにいってきますので」,I'll go look for them.,,,
+takashi.json,325,Dialog,Honey,「ハルちゃんだけで大丈夫？」,"Will you be okay on your own,
 Haru-chan?",,,
-takashi.json,326,Dialog,Honey,ハニー先輩が心配そうに小首を傾げる。モリ先輩１人の時に現れるってことは、モリ先輩を連れて行った方が得策かもしれない。,"Honey-senpai looks worried.
-Maybe take Mori-senpai too.
-Seems safer that way.",,,
+takashi.json,326,Dialog,Honey,ハニー先輩が心配そうに小首を傾げる。モリ先輩１人の時に現れるってことは、モリ先輩を連れて行った方が得策かもしれない。,"Honey-senpai tilted his head,
+worried. Since they only appear
+when Mori-senpai's alone, maybe
+taking him would be smarter.",,,
 takashi.json,327,Dialog,Honey,けど……。,But...,,,
-takashi.json,329,Dialog,Haruhi,「モリ先輩が一緒だと彼女たちも落ち着かないでしょうし、ハニー先輩でも気を遣ってしまうと思います」,"They'd be nervous with
-Mori-senpai there, and I think
-even Honey-senpai would make
-them uneasy.",,,
-takashi.json,331,Dialog,Haruhi,「その点、自分はそれほど知られてないので話し易いんじゃないかと」,"I don't get much attention, so
-it should be easier to talk to
-me.",,,
-takashi.json,336,Dialog,Honey,「そっか。じゃあハルちゃんにお願いするね」,Got it. Then I'll ask Haru-chan.,,,
-takashi.json,341,Dialog,Mori,「すまない」,I'm sorry.,,,
-takashi.json,343,Dialog,Haruhi,「いえ。それでは行ってきます」,"No, I'll be going now.",,,
-takashi.json,350,Dialog,,モリ先輩をハニー先輩に預けて、第三音楽室を後にしたのはいいんだけれど……。,"Leaving Mori to Honey, I left
-the room...",,,
-takashi.json,352,Dialog,Haruhi,「まずはどっちから見て行こうかな」,"Shall we start with which one
-first?",,,
-takashi.json,353,Choice,Haruhi,東側から,From the east!,,,
-takashi.json,354,Choice,Haruhi,西側から,From the west!,,,
-takashi.json,365,Dialog,Haruhi,「うん、東側からみていこう」,"Let's look at it from the east
-side.",,,
-takashi.json,366,Dialog,Haruhi,誰かいないかな……。馬鹿みたいに広い学校だから、一歩間違うとすれ違う可能性が高いんだよね……。,"Anyone here...? School's big.
-Could bump into someone.",,,
-takashi.json,368,Dialog,Student A,「……」,,,,
-takashi.json,370,Dialog,Haruhi,「あ、あの。すいません」,"Um, excuse me.",,,
-takashi.json,372,Dialog,Student A,「？　はい、僕に何か御用でしょうか？」,"? Yes, may I help you?",,,
-takashi.json,374,Dialog,Haruhi,「校舎内で３年Ａ組のこの女性を見かけませんでしたか？」,"Have you seen this woman from
-class 3-A around school?",,,
-takashi.json,375,Dialog,Haruhi,鏡夜先輩から借りた顧客名簿リストの中から拝借した女性の写真を提示する。,"Show the photos of women I
-borrowed from the customer list
-Kyoya-senpai lent me.",,,
-takashi.json,376,Dialog,Haruhi,プライバシーにあたるから本当はいけないことなんだけど、緊急事態ってことで了解をもらったんだよね。,"Privacy rules but I got special
-permission.",,,
-takashi.json,377,Dialog,Haruhi,後が恐いけど、そこはモリ先輩にフォローしてもらおう。,"I'm scared of what comes next,
-but I'll leave it to Mori-senpai
-to cover for me.",,,
-takashi.json,379,Dialog,Student A,「いえ、そのような女性はお見かけしてませんね。多分、こっちの校舎にはいないんじゃないでしょうか」,"No, I haven't seen such a woman.
-She's probably not in this
-building.",,,
-takashi.json,381,Dialog,Student A,「長く歩いていますが１度も見てませんので」,"I haven't seen it even once
-despite walking for so long.",,,
-takashi.json,383,Dialog,Haruhi,「そうですか……ありがとうございます」,That so... Thanks.,,,
-takashi.json,384,Dialog,Haruhi,そうなるとこっちの校舎にはいないってことかな。,Then she's not in this building?,,,
-takashi.json,385,Dialog,Haruhi,反対側の校舎を回ってみよう。,Check out the other building.,,,
-takashi.json,388,Dialog,Haruhi,「……あ、すいません」,"...Oh, sorry.",,,
-takashi.json,390,Dialog,Student B,「？　ああ、道を間違われたのですね」,"Hmm? Oh, you must have taken a
-wrong turn.",,,
-takashi.json,392,Dialog,Student B,「この校舎は広いですもの、迷子になってもいたしかたありませんわ」,"It's such a big school, getting
-lost isn't so bad.",,,
-takashi.json,394,Dialog,Haruhi,「いえ、迷子ではないんです。あの……」,"No, I'm not lost. Um...",,,
-takashi.json,396,Dialog,Haruhi,「校舎内で３年Ａ組のこの女性を見かけませんでしたか？」,"Have you seen this woman from
-class 3-A around school?",,,
-takashi.json,398,Dialog,Student B,「そうですわね……この写真の方はお見かけしておりませんわ」,"I see... I haven't seen this
-person before.",,,
-takashi.json,400,Dialog,Student B,「反対側の校舎はお探しになりました？」,Looking for the other building?,,,
-takashi.json,402,Dialog,Haruhi,「はい」,Yes,,,
-takashi.json,404,Dialog,Student B,「でしたらもうお帰りになったのではないでしょうか？　それかその方のクラスをお尋ねになってはいかが？」,"Then perhaps you've already
-left? Or should I ask about your
-class?",,,
-takashi.json,406,Dialog,Haruhi,「そうですね……ありがとうございます」,That's right... Thank you.,,,
-takashi.json,407,Dialog,Haruhi,困ったなあ。東側にも西側にもいないとなると……。,"I'm in trouble. If she's not on
-the east side or west side...",,,
-takashi.json,409,Dialog,Haruhi,「うーん、駄目でもともとでクラスの方も覗いてこようかな」,"Hmm, even if it doesn't work
-out, I might as well check out
-the classroom.",,,
-takashi.json,410,Dialog,Haruhi,もしかしたらまだいるかもしれないしね。,Maybe they're still there.,,,
-takashi.json,413,Dialog,Haruhi,「３年Ａ組……ここか」,3-A... This must be it.,,,
-takashi.json,414,Dialog,Haruhi,プレートに３年Ａ組と書かれてあるのを確認してから、教室のドアを開ける。,"Check that the plate says ""3-A""
-and open the door.",,,
-takashi.json,415,Dialog,Haruhi,しん……と静まり返った教室。見渡すと誰一人として教室には残っていなかった。,"The classroom was silent... No
-one remained inside.",,,
-takashi.json,417,Dialog,Haruhi,「結構遅い時間だしね。……ん？　なんだろう、あれ」,"It's pretty late. ...Hm? What's
-that over there?",,,
-takashi.json,418,Dialog,Haruhi,ひとつだけ違和感のある机があった。,"There was one desk that felt out
-of place.",,,
-takashi.json,419,Dialog,Haruhi,他の机の上は何も無いのに、教壇の前から３番目の机の上にだけ、ピンクのリボンが結ばれたプレゼントが置かれている。,"Empty desks everywhere. Third
-one holds gift, pink bow. No
-others have anything.",,,
-takashi.json,420,Dialog,Haruhi,近寄ってみると、ほかにも沢山のプレゼントが机の周りを取り囲むようにして置かれていた。,"Getting closer, I see that there
-are many more gifts placed
-around the desk.",,,
-takashi.json,422,Dialog,Haruhi,「もしかしてこれって……」,Could this be...,,,
-takashi.json,423,Dialog,Haruhi,嫌な予感がして、いけないと思ったけれどプレゼントのうちの１つを手にとる。,"A bad feeling washed over me,
-but I picked up one of the gifts
-anyway.",,,
-takashi.json,424,Dialog,Haruhi,メッセージカードがついてるみたいだ。えーと……。,"It looks like there's a message
-card. Um...",,,
-takashi.json,426,Dialog,Haruhi,「親愛なるモリくんへ……」,Dear Mori-kun...,,,
-takashi.json,427,Dialog,Haruhi,どうしよう、事態は自分が思っている以上に深刻だ。そっとプレゼントを元の場所に戻す。,"This is bad. Worse than I
-thought. Put the gift back,
-quietly.",,,
-takashi.json,429,Dialog,Haruhi,「一旦部室に戻ってこのことを報告したほうがいいよね」,"Should we go back to the club
-room and report this?",,,
-takashi.json,430,Dialog,Haruhi,これは早めに解決しないと……モリ先輩が大変なことになるかもしれない。,"We need to solve this quickly...
-or Morikane-senpai might be in
-trouble.",,,
-takashi.json,434,Dialog,Haruhi,「うん、西側からみていこう」,"Let's look at it from the west
-side.",,,
-takashi.json,435,Dialog,Haruhi,誰かいないかな……。馬鹿みたいに広い学校だから、一歩間違うとすれ違う可能性が高いんだよね……。,"Anyone here...? School's huge.
-Might bump into someone.",,,
-takashi.json,437,Dialog,Haruhi,「……あ、すいません」,"...Oh, sorry.",,,
-takashi.json,439,Dialog,Student B,「？　ああ、道を間違われたのですね」,"Hmm? Oh, you must have taken a
-wrong turn.",,,
-takashi.json,441,Dialog,Student B,「この校舎は広いですもの、迷子になってもいたしかたありませんわ」,"It's such a big school building,
-getting lost isn't so bad.",,,
-takashi.json,443,Dialog,Haruhi,「いえ、迷子ではないんです。あの……」,"No, I'm not lost. Um...",,,
-takashi.json,445,Dialog,Haruhi,「校舎内で３年Ａ組のこの女性を見かけませんでしたか？」,"Have you seen this woman from
-class 3-A around school?",,,
-takashi.json,446,Dialog,Haruhi,鏡夜先輩から借りた顧客名簿リストの中から拝借した女性の写真を提示する。,"Show the photos of women I
-borrowed from the customer list
-Kyoya-senpai lent me.",,,
-takashi.json,447,Dialog,Haruhi,プライバシーにあたるから本当はいけないことなんだけど、緊急事態ってことで了解をもらったんだよね。,"Privacy rules but I got special
-permission.",,,
-takashi.json,448,Dialog,Haruhi,後が恐いけど、そこはモリ先輩にフォローしてもらおう。,"I'm scared of what comes next,
-but I'll leave that to
-Mori-senpai.",,,
-takashi.json,450,Dialog,Student B,「そうですわね……この写真の方はお見かけしておりませんわ」,"I see... I haven't seen this
-person before.",,,
-takashi.json,452,Dialog,Student B,「反対側の校舎はお探しになりました？」,Looking for the other building?,,,
-takashi.json,454,Dialog,Haruhi,「まだ見てません」,I haven't seen it yet.,,,
-takashi.json,456,Dialog,Student B,「でしたらそちら側を探してみてはいかが？」,"Then why don't you check over
-there?",,,
-takashi.json,458,Dialog,Student B,「探し物がありましてこちら側を隅々まで歩いておりましたが、お見かけしておりませんもの」,"I've been searching around here
-thoroughly but haven't seen it.",,,
-takashi.json,460,Dialog,Haruhi,「そうですね……ありがとうございます」,That's right... Thank you.,,,
-takashi.json,461,Dialog,Haruhi,そうなるとこっちの校舎にはいないってことかな。,"That means she's not in this
-building, then?",,,
-takashi.json,462,Dialog,Haruhi,反対側の校舎を回ってみよう。,Check out the other building.,,,
-takashi.json,465,Dialog,Haruhi,「……あ、すいません」,"...Oh, sorry.",,,
-takashi.json,467,Dialog,Student A,「？　はい、僕に何か御用でしょうか？」,"? Yes, may I help you?",,,
-takashi.json,469,Dialog,Haruhi,「校舎内で３年Ａ組のこの女性を見かけませんでしたか？」,"Have you seen this woman from
-class 3-A around school?",,,
-takashi.json,471,Dialog,Student A,「いえ、そのような女性はお見かけしてませんね。西側はあたってみましたか？」,"No, I haven't seen such a woman.
-Have you checked the west side?",,,
-takashi.json,473,Dialog,Haruhi,「はい」,Yes,,,
-takashi.json,475,Dialog,Student A,「なら時間も遅いですし、帰ってしまったんでしょう」,"Then it's late and she went
-home.",,,
-takashi.json,477,Dialog,Student A,「貴方もあまり遅くまで校舎に残っていないで早くお帰りになったほうが良いですよ」,"You should go home early and not
-stay in the school building too
-late either.",,,
-takashi.json,479,Dialog,Haruhi,「お気遣いありがとうございます」,Thank you for your concern.,,,
-takashi.json,480,Dialog,Haruhi,困ったなあ。東側にも西側にもいないとなると……。,"Troubling... If they're not on
-the east side or west side...",,,
-takashi.json,482,Dialog,Haruhi,「うーん、駄目でもともとでクラスの方も覗いてこようかな」,"Hmm, well, even if it doesn't
-work out, I might as well check
-on the class.",,,
-takashi.json,483,Dialog,Haruhi,もしかしたらまだいるかもしれないしね。,Maybe they're still there.,,,
-takashi.json,486,Dialog,Haruhi,「３年Ａ組……ここか」,3-A... This must be it.,,,
-takashi.json,487,Dialog,Haruhi,プレートに３年Ａ組と書かれてあるのを確認してから、教室のドアを開ける。,"Check that the plate says ""Class
-3-A"" and open the door.",,,
-takashi.json,488,Dialog,Haruhi,しん……と静まり返った教室。見渡すと誰一人として教室には残っていなかった。,"The classroom was silent... No
-one remained inside.",,,
-takashi.json,490,Dialog,Haruhi,「結構遅い時間だしね。……ん？　なんだろう、あれ」,"It's getting pretty late... Hm?
-What's that over there?",,,
-takashi.json,491,Dialog,Haruhi,ひとつだけ違和感のある机があった。,"There was one desk that felt out
-of place.",,,
-takashi.json,492,Dialog,Haruhi,他の机の上は何も無いのに、教壇の前から３番目の机の上にだけ、ピンクのリボンが結ばれたプレゼントが置かれている。,"Empty desks everywhere. Third
-one holds gift, pink bow. No
-others have anything.",,,
-takashi.json,493,Dialog,Haruhi,近寄ってみると、ほかにも沢山のプレゼントが机の周りを取り囲むようにして置かれていた。,"As I got closer, I saw that
-there were many more gifts
-placed around the desk.",,,
-takashi.json,495,Dialog,Haruhi,「もしかしてこれって……」,Could this be...,,,
-takashi.json,496,Dialog,Haruhi,嫌な予感がして、いけないと思ったけれどプレゼントのうちの１つを手にとる。,"A bad feeling washed over me,
-but I picked up one of the gifts
-anyway.",,,
-takashi.json,497,Dialog,Haruhi,メッセージカードがついてるみたいだ。えーと……。,"It looks like there's a message
-card. Um...",,,
-takashi.json,499,Dialog,Haruhi,「親愛なるモリくんへ……」,Dear Mori-kun...,,,
-takashi.json,500,Dialog,Haruhi,どうしよう、事態は自分が思っている以上に深刻だ。,"What should I do? The situation
-is more serious than I thought.",,,
-takashi.json,501,Dialog,Haruhi,そっとプレゼントを元の場所に戻す。,"I gently put the present back
-where it was.",,,
-takashi.json,503,Dialog,Haruhi,「一旦部室に戻ってこのことを報告したほうがいいよね」,"Should we go back to the club
-room and report this?",,,
-takashi.json,504,Dialog,Haruhi,これは早めに解決しないと……モリ先輩が大変なことになるかもしれない。,"We need to solve this quickly...
-or Morikko might be in trouble.",,,
-takashi.json,508,Dialog,Haruhi,「ただいま戻りました。あのですね……」,I'm back. Well...,,,
-takashi.json,515,Dialog,Mori,「……行ってくる」,...I'm going,,,
-takashi.json,517,Dialog,Haruhi,「？　あ、もしかして女の子たちから呼び出されたんですか？」,"Huh? Oh, did someone call you?",,,
-takashi.json,519,Dialog,Mori,「ああ……」,Oh...,,,
-takashi.json,521,Dialog,Haruhi,「自分も一緒に行きましょうか？」,Shall I go with you?,,,
-takashi.json,523,Dialog,Haruhi,「校舎を周って、彼女たちは見つけられませんでしたけど、教室でモリ先輩宛てのプレゼントを沢山見てきました」,"No sign of them, just gifts for
-Mori-senpai.",,,
-takashi.json,525,Dialog,Haruhi,「自分なんかでは頼りないかもしれませんけど、それでもいないよりはいた方が良いと思うんです」,"I might not be much help, but I
-think it's better to have me
-around than not.",,,
-takashi.json,530,Dialog,Mori,「ハルヒ、申し出はとても有り難いが彼女たちは俺１人を指名した」,"Haruhi, I appreciate your offer,
-but they only asked for me.",,,
-takashi.json,532,Dialog,Mori,「だから、ここは俺１人で行くのが礼儀だ」,"So it's only right for me to go
-alone.",,,
-takashi.json,534,Dialog,Haruhi,「モリ先輩……」,Mori-senpai...,,,
-takashi.json,539,Dialog,Mori,「すまない」,I'm sorry.,,,
-takashi.json,542,Dialog,Haruhi,「……モリ先輩！！」,...Mori-senpai!!,,,
-takashi.json,549,Dialog,Honey,「ハルちゃん、ハルちゃん」,"Haru-chan, Haru-chan",,,
-takashi.json,551,Dialog,Haruhi,「あ、ハニー先輩……」,"Ahh, Honey-senpai...",,,
-takashi.json,552,Dialog,Haruhi,慌ててモリ先輩の後を追いかけようとした自分の袖を、ハニー先輩が優しく掴んで引き止める。,"As I rush to chase after
-Mori-senpai, Honey-senpai gently
-grabs my sleeve to stop me.",,,
-takashi.json,554,Dialog,Honey,「あのね、追いかける前に１つ聞きたいんだ。ハルちゃんはさ、崇のことが心配？」,"Hey, before I chase you,
-Haru-chan, do you worry about
-Takashi?",,,
-takashi.json,556,Dialog,Haruhi,「自分は……」,I...,,,
-takashi.json,565,Dialog,Haruhi,「心配です。教室でプレゼントの山を見て、とても真剣な人たちなんだって思いましたから」,"Worried seeing gifts in class.
-Thought everyone was serious.
-Really concerned, Fujioka.",,,
-takashi.json,570,Dialog,Honey,「うん、そうだね。崇は１人でだいじょうぶって言ったけど、僕たちは友達だもん」,"Yeah, you're right. Takashi said
-he's fine on his own, but we're
-friends.",,,
-takashi.json,572,Dialog,Honey,「友達を心配するのは当たり前だもんね」,"It's only natural to worry about
-friends.",,,
-takashi.json,574,Dialog,Haruhi,「はい」,Yes,,,
-takashi.json,578,Dialog,Haruhi,「心配です。彼女たちはとても真剣で、だからこそモリ先輩１人に任せちゃいけないと思うんです」,"I'm worried. They're so serious
-that I don't think we should
-leave them to Mori-senpai alone.",,,
-takashi.json,583,Dialog,Honey,「うん、ハルちゃんは本当に崇のことが心配なんだね」,"Yeah, Haru-chan really cares
-about you, Takashi.",,,
-takashi.json,586,Dialog,Honey,「ありがとう、ハルちゃん」,"Thanks, Haru-chan",,,
-takashi.json,590,Dialog,Haruhi,「モリ先輩は１人で行きたいと言いました。心配というより……悔しいです」,"Mori-senpai said he wants to go
-alone. It's not that I'm
-worried... I feel hurt.",,,
-takashi.json,592,Dialog,Haruhi,「こんな時に力になれない、自分自身の不甲斐なさが……」,"I'm useless at times like
-this...!",,,
-takashi.json,597,Dialog,Honey,「そっか。ハルちゃんは崇の態度をそうとらえちゃったんだね」,"Oh, so Haru-chan took my
-attitude that way.",,,
-takashi.json,600,Dialog,Haruhi,「すいません、そこまで考えてませんでした」,"Sorry, I didn't think that far.",,,
-takashi.json,605,Dialog,Honey,「ん〜じゃあハルちゃんの行動は思わずってことなんだねえ」,"Hmm! So Haru-chan's actions were
-involuntary, huh?",,,
-takashi.json,607,Dialog,Haruhi,「……自分は苦しんでいたモリ先輩を見ていますから。それなのに何もしないのは違うんじゃないかって」,"I'm watching you suffer,
-Mori-senpai. Isn't it wrong for
-me to do nothing?",,,
-takashi.json,609,Dialog,Haruhi,「そう思ったら、体が自然に動いたんです」,"That's when my body moved on its
-own.",,,
-takashi.json,614,Dialog,Honey,「ハルちゃんは無意識でそう思ってくれたんだね。今はそれでじゅーぶんだと思うよ」,"I guess you thought that
-subconsciously. I think that's
-enough for now.",,,
-takashi.json,620,Dialog,Honey,「……ハルちゃん、僕考えたんだ。崇は僕が追いかけるからさ。ハルちゃんには応援してて欲しいなって」,"...Haru-chan, I thought about
-it. Takashi will chase after me,
-so I want you to cheer for me!",,,
-takashi.json,622,Dialog,Haruhi,「え……？」,Huh...?,,,
-takashi.json,624,Dialog,Honey,「崇はね、ハルちゃんに応援してもらいたいって思ってるんじゃないかなーって。だからね、ハルちゃんはお留守番」,"I think Takashi wants Haru-chan
-to cheer him on! So you stay
-here, Haru-chan.",,,
-takashi.json,626,Dialog,Haruhi,「ハニー先輩……」,Honey-senpai...,,,
-takashi.json,631,Dialog,Honey,「僕たちが帰ってきたらね。笑顔でお帰りなさいって言って欲しいな？　ダメ？」,"Can you greet us with a smile
-when we get back? Please?",,,
-takashi.json,633,Dialog,Haruhi,「いいえ。とびきりの笑顔で出迎えます」,"No, I'll greet you with my very
-best smile.",,,
-takashi.json,638,Dialog,Honey,「ありがと。じゃあハルちゃん、いってきまーす」,"Thanks. I'm off then,
+takashi.json,329,Dialog,Haruhi,「モリ先輩が一緒だと彼女たちも落ち着かないでしょうし、ハニー先輩でも気を遣ってしまうと思います」,"With Mori-senpai there, they
+couldn't relax, and even with
+you, Honey-senpai, they'd feel
+self-conscious.",,,
+takashi.json,331,Dialog,Haruhi,「その点、自分はそれほど知られてないので話し易いんじゃないかと」,"In that respect, I'm not that well
+known, so they might find me
+easier to talk to.",,,
+takashi.json,336,Dialog,Honey,「そっか。じゃあハルちゃんにお願いするね」,"I see. Then we'll leave it to you,
 Haru-chan.",,,
-takashi.json,640,Dialog,Honey,ハニー先輩が手を振りながら出て行く姿に、自分も小さく手を振る。,"I wave my hand back at
-Honey-senpai as he leaves.",,,
-takashi.json,641,Dialog,Honey,無事に事件が解決すると良いですね、モリ先輩。,"I hope things get resolved
+takashi.json,341,Dialog,Mori,「すまない」,Sorry.,,,
+takashi.json,343,Dialog,Haruhi,「いえ。それでは行ってきます」,"Not at all. Well then, I'm off.",,,
+takashi.json,350,Dialog,,モリ先輩をハニー先輩に預けて、第三音楽室を後にしたのはいいんだけれど……。,"I left Mori-senpai with
+Honey-senpai and left Music Room
+3, but...",,,
+takashi.json,352,Dialog,Haruhi,「まずはどっちから見て行こうかな」,Which side should I check first?,,,
+takashi.json,353,Choice,Haruhi,東側から,Start from the east,,,
+takashi.json,354,Choice,Haruhi,西側から,Start from the west,,,
+takashi.json,365,Dialog,Haruhi,「うん、東側からみていこう」,"Okay, I'll start from the east
+side.",,,
+takashi.json,366,Dialog,Haruhi,誰かいないかな……。馬鹿みたいに広い学校だから、一歩間違うとすれ違う可能性が高いんだよね……。,"Is anyone around... This school
+is ridiculously huge, so one
+wrong step and I could easily miss
+them...",,,
+takashi.json,368,Dialog,Student A,「……」,......,,,
+takashi.json,370,Dialog,Haruhi,「あ、あの。すいません」,"Ah, um. Excuse me.",,,
+takashi.json,372,Dialog,Student A,「？　はい、僕に何か御用でしょうか？」,"? Yes, can I help you?",,,
+takashi.json,374,Dialog,Haruhi,「校舎内で３年Ａ組のこの女性を見かけませんでしたか？」,"Have you seen this girl from Class
+3-A anywhere in the building?",,,
+takashi.json,375,Dialog,Haruhi,鏡夜先輩から借りた顧客名簿リストの中から拝借した女性の写真を提示する。,"I showed him a photo of the girl
+that I borrowed from the
+customer list Kyoya-senpai lent
+me.",,,
+takashi.json,376,Dialog,Haruhi,プライバシーにあたるから本当はいけないことなんだけど、緊急事態ってことで了解をもらったんだよね。,"It's a privacy issue, so I really
+shouldn't, but I got permission
+since it's an emergency.",,,
+takashi.json,377,Dialog,Haruhi,後が恐いけど、そこはモリ先輩にフォローしてもらおう。,"I'm scared of what comes later,
+but I'll have Mori-senpai smooth
+that over.",,,
+takashi.json,379,Dialog,Student A,「いえ、そのような女性はお見かけしてませんね。多分、こっちの校舎にはいないんじゃないでしょうか」,"No, I haven't seen any girl like
+that. She's probably not in this
+building.",,,
+takashi.json,381,Dialog,Student A,「長く歩いていますが１度も見てませんので」,"I've been walking around for a
+while and haven't seen her once.",,,
+takashi.json,383,Dialog,Haruhi,「そうですか……ありがとうございます」,I see... Thank you.,,,
+takashi.json,384,Dialog,Haruhi,そうなるとこっちの校舎にはいないってことかな。,"So she's probably not in this
+building.",,,
+takashi.json,385,Dialog,Haruhi,反対側の校舎を回ってみよう。,"I'll check the building on the
+other side.",,,
+takashi.json,388,Dialog,Haruhi,「……あ、すいません」,"...Ah, excuse me.",,,
+takashi.json,390,Dialog,Student B,「？　ああ、道を間違われたのですね」,"? Oh, you've lost your way.",,,
+takashi.json,392,Dialog,Student B,「この校舎は広いですもの、迷子になってもいたしかたありませんわ」,"This building is so large, it's no
+wonder you got lost.",,,
+takashi.json,394,Dialog,Haruhi,「いえ、迷子ではないんです。あの……」,"No, I'm not lost. Um...",,,
+takashi.json,396,Dialog,Haruhi,「校舎内で３年Ａ組のこの女性を見かけませんでしたか？」,"Have you seen this girl from Class
+3-A anywhere in the building?",,,
+takashi.json,398,Dialog,Student B,「そうですわね……この写真の方はお見かけしておりませんわ」,"Let me see... I haven't seen the
+person in this photo.",,,
+takashi.json,400,Dialog,Student B,「反対側の校舎はお探しになりました？」,"Have you searched the other
+building?",,,
+takashi.json,402,Dialog,Haruhi,「はい」,Yes.,,,
+takashi.json,404,Dialog,Student B,「でしたらもうお帰りになったのではないでしょうか？　それかその方のクラスをお尋ねになってはいかが？」,"Then perhaps she's already gone
+home? Or why not try asking at her
+classroom?",,,
+takashi.json,406,Dialog,Haruhi,「そうですね……ありがとうございます」,I suppose so... Thank you.,,,
+takashi.json,407,Dialog,Haruhi,困ったなあ。東側にも西側にもいないとなると……。,"This is a problem. If she's not on
+the east side or the west side...",,,
+takashi.json,409,Dialog,Haruhi,「うーん、駄目でもともとでクラスの方も覗いてこようかな」,"Hmm, it's a long shot, but I might
+as well peek into her classroom.",,,
+takashi.json,410,Dialog,Haruhi,もしかしたらまだいるかもしれないしね。,She might still be there.,,,
+takashi.json,413,Dialog,Haruhi,「３年Ａ組……ここか」,Class 3-A... Here it is.,,,
+takashi.json,414,Dialog,Haruhi,プレートに３年Ａ組と書かれてあるのを確認してから、教室のドアを開ける。,"I checked that the plate said 3-A,
+then opened the classroom door.",,,
+takashi.json,415,Dialog,Haruhi,しん……と静まり返った教室。見渡すと誰一人として教室には残っていなかった。,"The classroom was dead silent.
+Looking around, not a single
+person was left.",,,
+takashi.json,417,Dialog,Haruhi,「結構遅い時間だしね。……ん？　なんだろう、あれ」,"It's pretty late, after all.
+...Hm? What's that?",,,
+takashi.json,418,Dialog,Haruhi,ひとつだけ違和感のある机があった。,One desk looked out of place.,,,
+takashi.json,419,Dialog,Haruhi,他の机の上は何も無いのに、教壇の前から３番目の机の上にだけ、ピンクのリボンが結ばれたプレゼントが置かれている。,"All the other desks were bare,
+but on the third desk from the
+front, there was a present tied
+with a pink ribbon.",,,
+takashi.json,420,Dialog,Haruhi,近寄ってみると、ほかにも沢山のプレゼントが机の周りを取り囲むようにして置かれていた。,"When I got closer, there were
+tons of other presents piled up
+around the desk too.",,,
+takashi.json,422,Dialog,Haruhi,「もしかしてこれって……」,Could this be...,,,
+takashi.json,423,Dialog,Haruhi,嫌な予感がして、いけないと思ったけれどプレゼントのうちの１つを手にとる。,"I had a bad feeling, and I knew I
+shouldn't, but I picked up one of
+the presents.",,,
+takashi.json,424,Dialog,Haruhi,メッセージカードがついてるみたいだ。えーと……。,"It seems to have a message card.
+Let's see...",,,
+takashi.json,426,Dialog,Haruhi,「親愛なるモリくんへ……」,'To my dear Mori-kun...',,,
+takashi.json,427,Dialog,Haruhi,どうしよう、事態は自分が思っている以上に深刻だ。そっとプレゼントを元の場所に戻す。,"Oh no. This is more serious than I
+thought. I quietly put the
+present back where it was.",,,
+takashi.json,429,Dialog,Haruhi,「一旦部室に戻ってこのことを報告したほうがいいよね」,"I should go back to the clubroom
+and report this.",,,
+takashi.json,430,Dialog,Haruhi,これは早めに解決しないと……モリ先輩が大変なことになるかもしれない。,"If we don't settle this soon...
+Mori-senpai could be in big
+trouble.",,,
+takashi.json,434,Dialog,Haruhi,「うん、西側からみていこう」,"Okay, I'll start from the west
+side.",,,
+takashi.json,435,Dialog,Haruhi,誰かいないかな……。馬鹿みたいに広い学校だから、一歩間違うとすれ違う可能性が高いんだよね……。,"Is anyone around... This school
+is ridiculously huge, so one
+wrong step and I could easily miss
+them...",,,
+takashi.json,437,Dialog,Haruhi,「……あ、すいません」,"...Ah, excuse me.",,,
+takashi.json,439,Dialog,Student B,「？　ああ、道を間違われたのですね」,"? Oh, you've lost your way.",,,
+takashi.json,441,Dialog,Student B,「この校舎は広いですもの、迷子になってもいたしかたありませんわ」,"This building is so large, it's no
+wonder you got lost.",,,
+takashi.json,443,Dialog,Haruhi,「いえ、迷子ではないんです。あの……」,"No, I'm not lost. Um...",,,
+takashi.json,445,Dialog,Haruhi,「校舎内で３年Ａ組のこの女性を見かけませんでしたか？」,"Have you seen this girl from Class
+3-A anywhere in the building?",,,
+takashi.json,446,Dialog,Haruhi,鏡夜先輩から借りた顧客名簿リストの中から拝借した女性の写真を提示する。,"I showed her a photo of the girl
+that I borrowed from the
+customer list Kyoya-senpai lent
+me.",,,
+takashi.json,447,Dialog,Haruhi,プライバシーにあたるから本当はいけないことなんだけど、緊急事態ってことで了解をもらったんだよね。,"It's a privacy issue, so I really
+shouldn't, but I got permission
+since it's an emergency.",,,
+takashi.json,448,Dialog,Haruhi,後が恐いけど、そこはモリ先輩にフォローしてもらおう。,"I'm scared of what comes later,
+but I'll have Mori-senpai smooth
+that over.",,,
+takashi.json,450,Dialog,Student B,「そうですわね……この写真の方はお見かけしておりませんわ」,"Let me see... I haven't seen the
+person in this photo.",,,
+takashi.json,452,Dialog,Student B,「反対側の校舎はお探しになりました？」,"Have you searched the other
+building?",,,
+takashi.json,454,Dialog,Haruhi,「まだ見てません」,Not yet.,,,
+takashi.json,456,Dialog,Student B,「でしたらそちら側を探してみてはいかが？」,"Then why not try searching over
+there?",,,
+takashi.json,458,Dialog,Student B,「探し物がありましてこちら側を隅々まで歩いておりましたが、お見かけしておりませんもの」,"I've been looking for something
+myself, walking every corner of
+this side, and I haven't seen her.",,,
+takashi.json,460,Dialog,Haruhi,「そうですね……ありがとうございます」,I suppose so... Thank you.,,,
+takashi.json,461,Dialog,Haruhi,そうなるとこっちの校舎にはいないってことかな。,"So she's probably not in this
+building.",,,
+takashi.json,462,Dialog,Haruhi,反対側の校舎を回ってみよう。,"I'll check the building on the
+other side.",,,
+takashi.json,465,Dialog,Haruhi,「……あ、すいません」,"...Ah, excuse me.",,,
+takashi.json,467,Dialog,Student A,「？　はい、僕に何か御用でしょうか？」,"? Yes, can I help you?",,,
+takashi.json,469,Dialog,Haruhi,「校舎内で３年Ａ組のこの女性を見かけませんでしたか？」,"Have you seen this girl from Class
+3-A anywhere in the building?",,,
+takashi.json,471,Dialog,Student A,「いえ、そのような女性はお見かけしてませんね。西側はあたってみましたか？」,"No, I haven't seen any girl like
+that. Have you tried the west
+side?",,,
+takashi.json,473,Dialog,Haruhi,「はい」,Yes.,,,
+takashi.json,475,Dialog,Student A,「なら時間も遅いですし、帰ってしまったんでしょう」,"Then since it's late, she's
+probably gone home.",,,
+takashi.json,477,Dialog,Student A,「貴方もあまり遅くまで校舎に残っていないで早くお帰りになったほうが良いですよ」,"You should go home soon too,
+instead of staying in the building
+so late.",,,
+takashi.json,479,Dialog,Haruhi,「お気遣いありがとうございます」,Thank you for your concern.,,,
+takashi.json,480,Dialog,Haruhi,困ったなあ。東側にも西側にもいないとなると……。,"This is a problem. If she's not on
+the east side or the west side...",,,
+takashi.json,482,Dialog,Haruhi,「うーん、駄目でもともとでクラスの方も覗いてこようかな」,"Hmm, it's a long shot, but I might
+as well peek into her classroom.",,,
+takashi.json,483,Dialog,Haruhi,もしかしたらまだいるかもしれないしね。,She might still be there.,,,
+takashi.json,486,Dialog,Haruhi,「３年Ａ組……ここか」,Class 3-A... Here it is.,,,
+takashi.json,487,Dialog,Haruhi,プレートに３年Ａ組と書かれてあるのを確認してから、教室のドアを開ける。,"I checked that the plate said 3-A,
+then opened the classroom door.",,,
+takashi.json,488,Dialog,Haruhi,しん……と静まり返った教室。見渡すと誰一人として教室には残っていなかった。,"The classroom was dead silent.
+Looking around, not a single
+person was left.",,,
+takashi.json,490,Dialog,Haruhi,「結構遅い時間だしね。……ん？　なんだろう、あれ」,"It's pretty late, after all.
+...Hm? What's that?",,,
+takashi.json,491,Dialog,Haruhi,ひとつだけ違和感のある机があった。,One desk looked out of place.,,,
+takashi.json,492,Dialog,Haruhi,他の机の上は何も無いのに、教壇の前から３番目の机の上にだけ、ピンクのリボンが結ばれたプレゼントが置かれている。,"All the other desks were bare,
+but on the third desk from the
+front, there was a present tied
+with a pink ribbon.",,,
+takashi.json,493,Dialog,Haruhi,近寄ってみると、ほかにも沢山のプレゼントが机の周りを取り囲むようにして置かれていた。,"When I got closer, there were
+tons of other presents piled up
+around the desk too.",,,
+takashi.json,495,Dialog,Haruhi,「もしかしてこれって……」,Could this be...,,,
+takashi.json,496,Dialog,Haruhi,嫌な予感がして、いけないと思ったけれどプレゼントのうちの１つを手にとる。,"I had a bad feeling, and I knew I
+shouldn't, but I picked up one of
+the presents.",,,
+takashi.json,497,Dialog,Haruhi,メッセージカードがついてるみたいだ。えーと……。,"It seems to have a message card.
+Let's see...",,,
+takashi.json,499,Dialog,Haruhi,「親愛なるモリくんへ……」,'To my dear Mori-kun...',,,
+takashi.json,500,Dialog,Haruhi,どうしよう、事態は自分が思っている以上に深刻だ。,"Oh no. This is more serious than I
+thought.",,,
+takashi.json,501,Dialog,Haruhi,そっとプレゼントを元の場所に戻す。,"I quietly put the present back
+where it was.",,,
+takashi.json,503,Dialog,Haruhi,「一旦部室に戻ってこのことを報告したほうがいいよね」,"I should go back to the clubroom
+and report this.",,,
+takashi.json,504,Dialog,Haruhi,これは早めに解決しないと……モリ先輩が大変なことになるかもしれない。,"If we don't settle this soon...
+Mori-senpai could be in big
+trouble.",,,
+takashi.json,508,Dialog,Haruhi,「ただいま戻りました。あのですね……」,"I'm back. Um, so...",,,
+takashi.json,515,Dialog,Mori,「……行ってくる」,...I'm going.,,,
+takashi.json,517,Dialog,Haruhi,「？　あ、もしかして女の子たちから呼び出されたんですか？」,"? Oh, did the girls call you out?",,,
+takashi.json,519,Dialog,Mori,「ああ……」,Yeah...,,,
+takashi.json,521,Dialog,Haruhi,「自分も一緒に行きましょうか？」,Should I come with you?,,,
+takashi.json,523,Dialog,Haruhi,「校舎を周って、彼女たちは見つけられませんでしたけど、教室でモリ先輩宛てのプレゼントを沢山見てきました」,"I went around the buildings and
+couldn't find them, but I saw a
+pile of presents for you in your
+classroom.",,,
+takashi.json,525,Dialog,Haruhi,「自分なんかでは頼りないかもしれませんけど、それでもいないよりはいた方が良いと思うんです」,"I might not be much help, but I
+think having me there is better
+than nothing.",,,
+takashi.json,530,Dialog,Mori,「ハルヒ、申し出はとても有り難いが彼女たちは俺１人を指名した」,"Haruhi, I'm very grateful for the
+offer, but they asked for me
+alone.",,,
+takashi.json,532,Dialog,Mori,「だから、ここは俺１人で行くのが礼儀だ」,"So the courteous thing is for me
+to go alone.",,,
+takashi.json,534,Dialog,Haruhi,「モリ先輩……」,Mori-senpai...,,,
+takashi.json,539,Dialog,Mori,「すまない」,Sorry.,,,
+takashi.json,542,Dialog,Haruhi,「……モリ先輩！！」,...Mori-senpai!!,,,
+takashi.json,549,Dialog,Honey,「ハルちゃん、ハルちゃん」,"Haru-chan, Haru-chan.",,,
+takashi.json,551,Dialog,Haruhi,「あ、ハニー先輩……」,"Oh, Honey-senpai...",,,
+takashi.json,552,Dialog,Haruhi,慌ててモリ先輩の後を追いかけようとした自分の袖を、ハニー先輩が優しく掴んで引き止める。,"As I hurried to go after
+Mori-senpai, Honey-senpai gently
+caught my sleeve and stopped
+me.",,,
+takashi.json,554,Dialog,Honey,「あのね、追いかける前に１つ聞きたいんだ。ハルちゃんはさ、崇のことが心配？」,"Hey, before you go after him, I
+want to ask one thing. Are you
+worried about Takashi,
+Haru-chan?",,,
+takashi.json,556,Dialog,Haruhi,「自分は……」,I...,,,
+takashi.json,565,Dialog,Haruhi,「心配です。教室でプレゼントの山を見て、とても真剣な人たちなんだって思いましたから」,"I'm worried. Seeing that mountain
+of presents in the classroom, I
+thought those girls must be
+really serious.",,,
+takashi.json,570,Dialog,Honey,「うん、そうだね。崇は１人でだいじょうぶって言ったけど、僕たちは友達だもん」,"Yeah, that's right. Takashi said
+he'd be fine alone, but we're his
+friends.",,,
+takashi.json,572,Dialog,Honey,「友達を心配するのは当たり前だもんね」,"It's only natural to worry about a
+friend.",,,
+takashi.json,574,Dialog,Haruhi,「はい」,Yes.,,,
+takashi.json,578,Dialog,Haruhi,「心配です。彼女たちはとても真剣で、だからこそモリ先輩１人に任せちゃいけないと思うんです」,"I'm worried. They're really
+serious, so I don't think we
+should leave it all to Mori-senpai.",,,
+takashi.json,583,Dialog,Honey,「うん、ハルちゃんは本当に崇のことが心配なんだね」,"Yeah, you really are worried
+about Takashi, Haru-chan.",,,
+takashi.json,586,Dialog,Honey,「ありがとう、ハルちゃん」,"Thanks, Haru-chan.",,,
+takashi.json,590,Dialog,Haruhi,「モリ先輩は１人で行きたいと言いました。心配というより……悔しいです」,"Mori-senpai said he wanted to go
+alone. More than worried... I
+feel frustrated.",,,
+takashi.json,592,Dialog,Haruhi,「こんな時に力になれない、自分自身の不甲斐なさが……」,"Frustrated at how useless I am,
+not being able to help at a time
+like this...",,,
+takashi.json,597,Dialog,Honey,「そっか。ハルちゃんは崇の態度をそうとらえちゃったんだね」,"I see. So that's how you took
+Takashi's attitude, Haru-chan.",,,
+takashi.json,600,Dialog,Haruhi,「すいません、そこまで考えてませんでした」,"Sorry, I hadn't thought that
+far.",,,
+takashi.json,605,Dialog,Honey,「ん〜じゃあハルちゃんの行動は思わずってことなんだねえ」,"Mmm, so you just moved without
+thinking, Haru-chan.",,,
+takashi.json,607,Dialog,Haruhi,「……自分は苦しんでいたモリ先輩を見ていますから。それなのに何もしないのは違うんじゃないかって」,"...I saw Mori-senpai suffering.
+So I thought it'd be wrong to do
+nothing.",,,
+takashi.json,609,Dialog,Haruhi,「そう思ったら、体が自然に動いたんです」,"When I thought that, my body just
+moved on its own.",,,
+takashi.json,614,Dialog,Honey,「ハルちゃんは無意識でそう思ってくれたんだね。今はそれでじゅーぶんだと思うよ」,"You felt that without even
+thinking about it, Haru-chan. I
+think that's plenty for now.",,,
+takashi.json,620,Dialog,Honey,「……ハルちゃん、僕考えたんだ。崇は僕が追いかけるからさ。ハルちゃんには応援してて欲しいなって」,"...Haru-chan, I've been
+thinking. I'll go after Takashi.
+I'd like you to cheer him on from
+here.",,,
+takashi.json,622,Dialog,Haruhi,「え……？」,Huh...?,,,
+takashi.json,624,Dialog,Honey,「崇はね、ハルちゃんに応援してもらいたいって思ってるんじゃないかなーって。だからね、ハルちゃんはお留守番」,"I think Takashi wants you to cheer
+him on, Haru-chan. So you stay
+here and watch the place.",,,
+takashi.json,626,Dialog,Haruhi,「ハニー先輩……」,Honey-senpai...,,,
+takashi.json,631,Dialog,Honey,「僕たちが帰ってきたらね。笑顔でお帰りなさいって言って欲しいな？　ダメ？」,"When we come back, I'd like you to
+say 'welcome back' with a smile. Is
+that okay?",,,
+takashi.json,633,Dialog,Haruhi,「いいえ。とびきりの笑顔で出迎えます」,"Of course. I'll greet you with my
+biggest smile.",,,
+takashi.json,638,Dialog,Honey,「ありがと。じゃあハルちゃん、いってきまーす」,"Thanks. Okay, Haru-chan, we're
+off!",,,
+takashi.json,640,Dialog,Honey,ハニー先輩が手を振りながら出て行く姿に、自分も小さく手を振る。,"As Honey-senpai waved and left, I
+gave a little wave back.",,,
+takashi.json,641,Dialog,Honey,無事に事件が解決すると良いですね、モリ先輩。,"I hope this all gets settled
 safely, Mori-senpai.",,,
-takashi.json,643,Dialog,Honey,……あの時、違った返事をしていれば、別の結末もあったのかな？,"...If I had answered differently
-back then, would things have
-turned out differently?",,,
-takashi.json,644,Dialog,Honey,もし、あの時に戻れたら、今度は別の答え方を……,"If I could go back to that
-moment, I'd answer differently
-this time...",,,
+takashi.json,643,Dialog,Honey,……あの時、違った返事をしていれば、別の結末もあったのかな？,"...If I'd answered differently
+back then, would there have
+been a different ending?",,,
+takashi.json,644,Dialog,Honey,もし、あの時に戻れたら、今度は別の答え方を……,"If I could go back to that moment,
+this time I'd answer
+differently...",,,
 takashi.json,645,Dialog,,　,,,,
-takashi.json,650,Dialog,Haruhi,（モリ先輩、まだ来ませんね）,"(Takashi-senpai still isn't
-here.)",,,
-takashi.json,655,Dialog,Honey,（僕たちより早くに出たんだからもう来てもおかしくないよね〜）,"(I guess it's not weird for her
-to be here already since she
-left before us)",,,
-takashi.json,657,Dialog,Haruhi,（……あ、あれそうじゃないですか？）,"(...Ah, isn't that it?)",,,
-takashi.json,662,Dialog,Honey,（うん。崇とファンの子たちみたい）,"(Yeah. Like Takashi and the fan
-kids.)",,,
-takashi.json,664,Dialog,Haruhi,（あの、すごく今更なんですけどこれって覗き見じゃないですか？　自分はモリ先輩に来るなって言われてたのに……）,"(Excuse me, but isn't this kind
-of like peeping? I was told not
-to come here by Mori-senpai...)",,,
-takashi.json,669,Dialog,Honey,（んーとね、ハルちゃんに黙っててごめんなさいなんだけど、崇はハルちゃんに来てもらいたかったんだよ？）,"(I'm sorry for keeping it from
-you, Haru-chan, but Takashi
-wanted to see you?)",,,
-takashi.json,671,Dialog,Haruhi,（自分に、ですか？）,(To me?),,,
-takashi.json,673,Dialog,Honey,（うん。えっとね、さっきの崇が心配かどうかって質問でハルちゃんがうん、って言ってくれたらね）,"(Okay. Well, if Haru-chan
-answers yes to my question about
-whether Takashi is okay...)",,,
-takashi.json,675,Dialog,Honey,（一緒に行くって崇に事前に言ってあるんだ）,"(Told Takashi in advance we'd go
-together.)",,,
-takashi.json,677,Dialog,Haruhi,（あの流れって計算されてたんですか！？）,"(Was that all part of your
-plan!?)",,,
-takashi.json,682,Dialog,Honey,（うん、だからごめんね。ハルちゃん）,"(Yes. That's why I'm sorry,
-Haru-chan.)",,,
-takashi.json,684,Dialog,Honey,鏡夜先輩を見ているようです、ハニー先輩……。,"Honey-senpai... It's like looking
-at Kyoya-senpai.",,,
-takashi.json,686,Dialog,Fan kid A,「モリくん、突然のお呼び出しに応じて下さってありがとうございます。」,"Thank you for coming on such
-short notice, Mori-kun.",,,
-takashi.json,693,Dialog,Mori,「いや……」,No...,,,
-takashi.json,695,Dialog,Fan Girl B,「私たち、モリくんに謝りたくて……。他の子たちも謝りたいっておっしゃっていたのだけれど」,"We wanted to apologize to
-Mori-kun... The others said they
-wanted to apologize too.",,,
-takashi.json,697,Dialog,Fan Girl B,「あまり多くの人間ですとまとまりにも欠けますし。代表として私とこの子とでお呼び致しましたの」,"Too many people would be unruly,
-so we called just myself and
-this girl as representatives.",,,
-takashi.json,702,Dialog,Mori,「……謝るのは俺の方であって、君たちに否はない」,"I'm the one who should be
-apologizing, not you guys.",,,
-takashi.json,704,Dialog,Fan kid A,「いえ！　私たち、知っていましたの。モリくんが眠い状態ですとどのような状態になるのか」,"No! We knew that Mori-kun would
-be like this when he's sleepy.",,,
+takashi.json,650,Dialog,Haruhi,（モリ先輩、まだ来ませんね）,(Mori-senpai still isn't here.),,,
+takashi.json,655,Dialog,Honey,（僕たちより早くに出たんだからもう来てもおかしくないよね〜）,"(He left before us, so he should
+be here by now!)",,,
+takashi.json,657,Dialog,Haruhi,（……あ、あれそうじゃないですか？）,"(...Oh, isn't that them?)",,,
+takashi.json,662,Dialog,Honey,（うん。崇とファンの子たちみたい）,"(Yeah. Looks like Takashi and his
+fans.)",,,
+takashi.json,664,Dialog,Haruhi,（あの、すごく今更なんですけどこれって覗き見じゃないですか？　自分はモリ先輩に来るなって言われてたのに……）,"(Um, I know it's a little late to
+ask, but isn't this
+eavesdropping? Mori-senpai told
+me not to come...)",,,
+takashi.json,669,Dialog,Honey,（んーとね、ハルちゃんに黙っててごめんなさいなんだけど、崇はハルちゃんに来てもらいたかったんだよ？）,"(Ummm, I'm sorry I didn't tell you,
+Haru-chan, but Takashi wanted
+you to come, y'know?)",,,
+takashi.json,671,Dialog,Haruhi,（自分に、ですか？）,(Me?),,,
+takashi.json,673,Dialog,Honey,（うん。えっとね、さっきの崇が心配かどうかって質問でハルちゃんがうん、って言ってくれたらね）,"(Yeah. Y'see, if you said 'yes'
+when I asked if you were worried
+about Takashi,)",,,
+takashi.json,675,Dialog,Honey,（一緒に行くって崇に事前に言ってあるんだ）,"(I'd already told Takashi we'd
+come together.)",,,
+takashi.json,677,Dialog,Haruhi,（あの流れって計算されてたんですか！？）,"(So that whole conversation was
+calculated?!)",,,
+takashi.json,682,Dialog,Honey,（うん、だからごめんね。ハルちゃん）,"(Yep. So, sorry, Haru-chan.)",,,
+takashi.json,684,Dialog,Honey,鏡夜先輩を見ているようです、ハニー先輩……。,"Honey-senpai... it's like
+watching Kyoya-senpai...",,,
+takashi.json,686,Dialog,Fan A,「モリくん、突然のお呼び出しに応じて下さってありがとうございます。」,"Mori-kun, thank you for coming
+when we called you so suddenly.",,,
+takashi.json,693,Dialog,Mori,「いや……」,Not at all...,,,
+takashi.json,695,Dialog,Fan B,「私たち、モリくんに謝りたくて……。他の子たちも謝りたいっておっしゃっていたのだけれど」,"We wanted to apologize to you,
+Mori-kun... The other girls said
+they wanted to apologize too,",,,
+takashi.json,697,Dialog,Fan B,「あまり多くの人間ですとまとまりにも欠けますし。代表として私とこの子とでお呼び致しましたの」,"but with too many people it'd get
+out of hand, so she and I called
+you as representatives.",,,
+takashi.json,702,Dialog,Mori,「……謝るのは俺の方であって、君たちに否はない」,"...I'm the one who should
+apologize. You've done nothing
+wrong.",,,
+takashi.json,704,Dialog,Fan A,「いえ！　私たち、知っていましたの。モリくんが眠い状態ですとどのような状態になるのか」,"No! We knew. We knew what you're
+like when you're sleepy,
+Mori-kun.",,,
 takashi.json,709,Dialog,Mori,「そうか……」,I see...,,,
-takashi.json,712,Dialog,Haruhi,（モリ先輩のこと、よく知っているみたいですね）,"(You seem to know a lot about
-Mori-senpai.)",,,
-takashi.json,719,Dialog,Honey,（そうだね。崇のファンだもん、知っててもおかしくないよね。僕、うっかりしてたよ）,"(I see. Since you're Takashi's
-fan, it wouldn't be strange for
-you to know. I was careless.)",,,
-takashi.json,721,Dialog,Haruhi,（いえ、自分もそのことに気が付きませんでしたからお相子ですよ）,"(I didn't notice either, so I'm
-just like you.)",,,
-takashi.json,729,Dialog,Fan Girl B,「ですが、甘い言葉を囁かれつい舞い上がってしまったのです。モリくんが困ると知っていながら、私たち……」,"Your sweet words got to us. We
-knew it'd bother you,
-Mori-kun...",,,
-takashi.json,731,Dialog,Fan kid A,「本当にごめんなさい。お詫びの品としてモリくんの机にプレゼントを置いておきました」,"I'm really sorry. I left a
-present on Mori-kun's desk as an
+takashi.json,712,Dialog,Haruhi,（モリ先輩のこと、よく知っているみたいですね）,"(They seem to know Mori-senpai
+really well.)",,,
+takashi.json,719,Dialog,Honey,（そうだね。崇のファンだもん、知っててもおかしくないよね。僕、うっかりしてたよ）,"(Yeah. They're Takashi's fans,
+so it makes sense they'd know.
+That was careless of me.)",,,
+takashi.json,721,Dialog,Haruhi,（いえ、自分もそのことに気が付きませんでしたからお相子ですよ）,"(No, I didn't realize it either, so
+we're even.)",,,
+takashi.json,729,Dialog,Fan B,「ですが、甘い言葉を囁かれつい舞い上がってしまったのです。モリくんが困ると知っていながら、私たち……」,"But when you whispered sweet
+words to us, we got carried
+away. Even though we knew it
+would trouble you, Mori-kun...",,,
+takashi.json,731,Dialog,Fan A,「本当にごめんなさい。お詫びの品としてモリくんの机にプレゼントを置いておきました」,"We're truly sorry. We left
+presents on your desk as an
 apology.",,,
-takashi.json,733,Dialog,Fan Girl B,「私たち、ずっと謝りたかったんです。直接お渡しするには量が多かったので、持参せずに机に置いてきてしまいましたが……」,"We've wanted to apologize for so
-long. Too much to carry, so we
-left it on your desk...",,,
-takashi.json,738,Dialog,Mori,「……その気持ちだけでいい」,That's enough from you.,,,
-takashi.json,740,Dialog,Fan kid A,「え？」,Huh?,,,
-takashi.json,745,Dialog,Mori,「眠い状態で出てしまったのは俺の落ち度だ。だから謝らなくていい」,"It's my fault for leaving while
-sleepy. So you don't have to
+takashi.json,733,Dialog,Fan B,「私たち、ずっと謝りたかったんです。直接お渡しするには量が多かったので、持参せずに机に置いてきてしまいましたが……」,"We've wanted to apologize all this
+time. There were too many to hand
+to you directly, so we left them
+on your desk...",,,
+takashi.json,738,Dialog,Mori,「……その気持ちだけでいい」,...The thought alone is enough.,,,
+takashi.json,740,Dialog,Fan A,「え？」,Huh?,,,
+takashi.json,745,Dialog,Mori,「眠い状態で出てしまったのは俺の落ち度だ。だから謝らなくていい」,"Hosting while sleepy was my
+fault. So you don't need to
 apologize.",,,
-takashi.json,747,Dialog,Fan kid A,「いいえ！　私たちが悪いのです！　ですからモリくんは謝らないで下さい！！」,"No! It's our fault! So don't
+takashi.json,747,Dialog,Fan A,「いいえ！　私たちが悪いのです！　ですからモリくんは謝らないで下さい！！」,"No! It's our fault! So please don't
 apologize, Mori-kun!!",,,
-takashi.json,749,Dialog,Mori,「いや。どんな事情であれ、俺の不摂生からおきた事件だ」,"No. No matter what happened,
-this incident started because of
-my carelessness.",,,
-takashi.json,751,Dialog,Fan Girl B,「いいえ、舞い上がってしまった私たちが……」,"No, it's us who got carried
+takashi.json,749,Dialog,Mori,「いや。どんな事情であれ、俺の不摂生からおきた事件だ」,"No. Whatever the
+circumstances, it happened
+because I didn't take care of
+myself.",,,
+takashi.json,751,Dialog,Fan B,「いいえ、舞い上がってしまった私たちが……」,"No, it's because we got carried
 away...",,,
-takashi.json,752,Dialog,Fan Girl B,平行線が続く中、それに終止符を打つようにモリ先輩の手が差し出される。,"As the parallel lines continue,
-Mori-senpai's hand steps in to
-put an end to it.",,,
+takashi.json,752,Dialog,Fan B,平行線が続く中、それに終止符を打つようにモリ先輩の手が差し出される。,"As they went back and forth,
+Mori-senpai held out his hand as if
+to put a stop to it.",,,
 takashi.json,757,Dialog,Mori,「ならば……握手をしてくれないか？」,Then... will you shake my hand?,,,
-takashi.json,759,Dialog,Fan Girl B,「私たちのこと、許してくださいますの？」,Will you forgive us?,,,
-takashi.json,761,Dialog,Mori,「ああ。……俺こそ許してもらえるだろうか？」,Yeah. ...Will you forgive me?,,,
-takashi.json,763,Dialog,Fan kid A,「もちろんです！！」,Of course!!,,,
-takashi.json,765,Dialog,Fan kid A,差し出された手を女の子たちが握る。,"The girls take the offered
-hands.",,,
-takashi.json,766,Dialog,Fan kid A,無事誤解も解けて、彼女たちはまたモリ先輩のいるホスト部に通ってくるだろう。,"Now that everything's cleared
-up, they'll come back to the
-Host Club with Mori-senpai.",,,
-takashi.json,767,Dialog,Fan kid A,それが自分のことのように嬉しかった。,"I was happy for them as if it
-were me.",,,
-takashi.json,774,Dialog,Honey,（崇もあの子たちも良かったね）,"(Takashi and those kids were
-great too.)",,,
-takashi.json,776,Dialog,Haruhi,（ええ。自分も嬉しいです）,(I'm happy too.),,,
-takashi.json,778,Dialog,Honey,（うん、すれ違ったままなのは悲しいもんね。めでたし、めでたし〜だよ）,"(Yeah, it's sad when we just
-pass by each other. The end)",,,
-takashi.json,783,Dialog,Haruhi,「おつかれさまでした」,Good work,,,
-takashi.json,791,Dialog,Honey,「崇、よく頑張ったね。うさちゃんも喜んでるよ〜」,"Takashi, you did well.
-Usa-chan's happy too!",,,
-takashi.json,799,Dialog,Mori,「……ああ。これもお前たちのお陰だ」,"...Yeah. This is thanks to you
-guys too.",,,
-takashi.json,801,Dialog,Haruhi,「いえ、自分たちは何もしてませんよ」,We didn't do anything.,,,
-takashi.json,803,Dialog,Mori,「そんなことはない。相談に乗り、真剣に考えてくれた」,"It's not like that. You listened
-to me and thought about it
-seriously.",,,
-takashi.json,805,Dialog,Mori,「だから……握手を交わしても良いだろうか？」,"So... May I have your hand in a
-handshake?",,,
-takashi.json,807,Dialog,Haruhi,「え？　自分とですか？」,Huh? With myself?,,,
-takashi.json,812,Dialog,Mori,「……駄目か？」,...No good?,,,
-takashi.json,814,Dialog,Haruhi,「いえ、こちらこそお願いします」,"No, thank you.",,,
-takashi.json,817,Dialog,Haruhi,差し出されたモリ先輩の手を握る。骨ばった手から、モリ先輩の優しさが伝わってくる。,"I grasp Mori-senpai's thin hand.
-His warmth seeps into my skin.",,,
-takashi.json,819,Dialog,Haruhi,「これからもよろしくお願いします、モリ先輩」,"Please take care of me in the
-future too, Mori-senpai.",,,
-takashi.json,821,Dialog,Mori,「ああ」,Yeah.,,,
-takashi.json,823,Dialog,Honey,「僕も、僕も握手する〜！」,"Me too! Me too! Let me shake
-hands!",,,
-takashi.json,825,Dialog,Haruhi,「はい。ハニー先輩も一緒です」,Yep. Honey-senpai's coming too!,,,
-takashi.json,826,Dialog,Haruhi,何を考えているのかわからないモリ先輩に一歩近づけたような気がした１日だった。,"Today I felt a step closer to
-understanding the inscrutable
+takashi.json,759,Dialog,Fan B,「私たちのこと、許してくださいますの？」,Will you forgive us?,,,
+takashi.json,761,Dialog,Mori,「ああ。……俺こそ許してもらえるだろうか？」,Yes. ...And will you forgive me?,,,
+takashi.json,763,Dialog,Fan A,「もちろんです！！」,Of course!!,,,
+takashi.json,765,Dialog,Fan A,差し出された手を女の子たちが握る。,"The girls took his outstretched
+hand.",,,
+takashi.json,766,Dialog,Fan A,無事誤解も解けて、彼女たちはまたモリ先輩のいるホスト部に通ってくるだろう。,"With the misunderstanding
+cleared up, they'll surely keep
+coming to the Host Club to see
 Mori-senpai.",,,
-takashi.json,827,Dialog,Haruhi,……しただけかもしれないけど。まあ、それでもいいか。少しずつ……慣れていけば問題ないよね。,"Maybe that's all. Still fine.
-Bit by bit I'll get used to it.",,,
-takashi.json,828,Dialog,Haruhi,とりあえず、今回は一件落着ということで。,"For now, let's consider this
-case closed.",,,
+takashi.json,767,Dialog,Fan A,それが自分のことのように嬉しかった。,"I was as happy as if it were my own
+business.",,,
+takashi.json,774,Dialog,Honey,（崇もあの子たちも良かったね）,"(I'm glad for Takashi and those
+girls.)",,,
+takashi.json,776,Dialog,Haruhi,（ええ。自分も嬉しいです）,(Yes. I'm happy too.),,,
+takashi.json,778,Dialog,Honey,（うん、すれ違ったままなのは悲しいもんね。めでたし、めでたし〜だよ）,"(Yeah, staying misunderstood is
+sad. Happily ever after!)",,,
+takashi.json,783,Dialog,Haruhi,「おつかれさまでした」,Good work.,,,
+takashi.json,791,Dialog,Honey,「崇、よく頑張ったね。うさちゃんも喜んでるよ〜」,"Takashi, you did great.
+Usa-chan's happy too!",,,
+takashi.json,799,Dialog,Mori,「……ああ。これもお前たちのお陰だ」,"...Yeah. This is all thanks to
+you two.",,,
+takashi.json,801,Dialog,Haruhi,「いえ、自分たちは何もしてませんよ」,"No, we didn't do anything.",,,
+takashi.json,803,Dialog,Mori,「そんなことはない。相談に乗り、真剣に考えてくれた」,"That's not true. You listened and
+thought about it seriously.",,,
+takashi.json,805,Dialog,Mori,「だから……握手を交わしても良いだろうか？」,So... may I shake your hand?,,,
+takashi.json,807,Dialog,Haruhi,「え？　自分とですか？」,Huh? Mine?,,,
+takashi.json,812,Dialog,Mori,「……駄目か？」,...No good?,,,
+takashi.json,814,Dialog,Haruhi,「いえ、こちらこそお願いします」,"No, I'd be glad to.",,,
+takashi.json,817,Dialog,Haruhi,差し出されたモリ先輩の手を握る。骨ばった手から、モリ先輩の優しさが伝わってくる。,"I took the hand Mori-senpai held
+out. From his big, bony hand, I
+could feel his kindness.",,,
+takashi.json,819,Dialog,Haruhi,「これからもよろしくお願いします、モリ先輩」,"I'm counting on you from now on
+too, Mori-senpai.",,,
+takashi.json,821,Dialog,Mori,「ああ」,Yeah.,,,
+takashi.json,823,Dialog,Honey,「僕も、僕も握手する〜！」,"Me too, me too! I want to shake
+hands too!",,,
+takashi.json,825,Dialog,Haruhi,「はい。ハニー先輩も一緒です」,"Yes. You too, Honey-senpai.",,,
+takashi.json,826,Dialog,Haruhi,何を考えているのかわからないモリ先輩に一歩近づけたような気がした１日だった。,"It was a day I felt I'd gotten one
+step closer to Mori-senpai,
+whose thoughts are so hard to
+read.",,,
+takashi.json,827,Dialog,Haruhi,……しただけかもしれないけど。まあ、それでもいいか。少しずつ……慣れていけば問題ないよね。,"...Maybe I only felt that way.
+Well, that's fine. As long as I get
+used to him little by little, it's no
+problem.",,,
+takashi.json,828,Dialog,Haruhi,とりあえず、今回は一件落着ということで。,"Anyway, I'll call this case
+closed.",,,

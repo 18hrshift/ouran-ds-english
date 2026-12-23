@@ -1,20 +1,22 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
 522_ev3030.json,1,Dialog,,倒れそうなところを光に抱きとめられた。,Hikaru caught me as I nearly fell.,,,
 522_ev3030.json,2,Dialog,,…………。,,,,
-522_ev3030.json,3,Dialog,,断ったあとだから、さすがにちょっと気まず,"Now that I've turned him down,
-it's a little awkward...",,,
+522_ev3030.json,3,Dialog,,断ったあとだから、さすがにちょっと気まず,"Since I'd just turned him down,
+this is a little awkward...",,,
 522_ev3030.json,4,Dialog,,い……。,,,,
 522_ev3030.json,6,Dialog,Hikaru,「ほら、最初から僕の言うことを聞いてれば良,"See, if you'd listened to me from
 the start, this wouldn't have
 happened.",,,
 522_ev3030.json,7,Dialog,Hikaru,かったんだよ」,,,,
-522_ev3030.json,8,Dialog,Hikaru,……反論できない。,...can't argue with that.,,,
-522_ev3030.json,9,Dialog,Hikaru,さっき断っちゃったのも悪かったし……、ここ,"I feel bad about rejecting you
-earlier...so I'll just apologize
-sincerely.",,,
+522_ev3030.json,8,Dialog,Hikaru,……反論できない。,...I can't argue with that.,,,
+522_ev3030.json,9,Dialog,Hikaru,さっき断っちゃったのも悪かったし……、ここ,"And it was wrong of me to turn him
+down earlier... I'll just
+apologize honestly.",,,
 522_ev3030.json,10,Dialog,Hikaru,は素直にあやまろう。,,,,
 522_ev3030.json,12,Dialog,Haruhi,「ごめん。ありがとう、光」,"Sorry. Thanks, Hikaru.",,,
 522_ev3030.json,15,Dialog,Hikaru,「あ……」,Ah...,,,
-522_ev3030.json,16,Dialog,Hikaru,何だろう、光が少し驚いた顔をした。,Hikaru looked a little surprised.,,,
-522_ev3030.json,18,Dialog,Hikaru,「……あ、足場が悪いんだから注意しろよな！,"Hey, watch it! The footing's bad!",,,
+522_ev3030.json,16,Dialog,Hikaru,何だろう、光が少し驚いた顔をした。,"For some reason, Hikaru looked a
+little surprised.",,,
+522_ev3030.json,18,Dialog,Hikaru,「……あ、足場が悪いんだから注意しろよな！,"...Th-The footing's bad, so be
+careful!",,,
 522_ev3030.json,19,Dialog,Hikaru,ったく……」,Jeez...,,,

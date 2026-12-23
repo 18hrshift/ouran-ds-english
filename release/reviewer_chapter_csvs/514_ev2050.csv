@@ -1,19 +1,21 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
 514_ev2050.json,3,Dialog,Haruhi,「きょ、鏡夜先輩……？」,K-Kyoya-senpai...?,,,
-514_ev2050.json,4,Dialog,Haruhi,鏡夜先輩はメガネを外してネクタイもゆるめ、,"Kyoya-senpai took off his
-glasses, loosened his tie, and
-looked at me lazily.",,,
+514_ev2050.json,4,Dialog,Haruhi,鏡夜先輩はメガネを外してネクタイもゆるめ、,"Kyoya-senpai had taken off his
+glasses and loosened his tie, and
+was looking at me languidly.",,,
 514_ev2050.json,5,Dialog,Haruhi,気だるそうな感じで自分を見ている。,,,,
 514_ev2050.json,6,Dialog,Haruhi,…………。,,,,
-514_ev2050.json,8,Dialog,Haruhi,「どうかしたんですか？」,What's up?,,,
-514_ev2050.json,10,Dialog,Kyoya,「ああ……、少し疲れたみたいだ……」,Oh... I seem a little tired...,,,
+514_ev2050.json,8,Dialog,Haruhi,「どうかしたんですか？」,Is something wrong?,,,
+514_ev2050.json,10,Dialog,Kyoya,「ああ……、少し疲れたみたいだ……」,"Yes... I seem to be a little
+tired...",,,
 514_ev2050.json,12,Dialog,Haruhi,「それなら、向こうで――」,"If that's the case, over there--",,,
-514_ev2050.json,14,Dialog,Kyoya,#Speed[110]「は、る、ひ」,"#Speed[110]Ha, Ru, Hi",,,
-514_ev2050.json,16,Dialog,Haruhi,"#Pos[0,20]#Scale[1.4]　　　　 「はい！？」","#Pos[0,20]#Scale[1.4] Hey!?",,,
+514_ev2050.json,14,Dialog,Kyoya,#Speed[110]「は、る、ひ」,#Speed[110]Ha... ru... hi.,,,
+514_ev2050.json,16,Dialog,Haruhi,"#Pos[0,20]#Scale[1.4]　　　　 「はい！？」","#Pos[0,20]#Scale[1.4] Y-Yes?!",,,
 514_ev2050.json,17,Dialog,Haruhi,き、鏡夜先輩が……。,K-Kyoya-senpai...,,,
 514_ev2050.json,18,Dialog,Haruhi,…………。,,,,
-514_ev2050.json,19,Dialog,Haruhi,どうしよう。環先輩を呼んで……。その前にモ,"What now? Call Tamaki-senpai...
-Or have Mori-senpai take me to the
-infirmary?",,,
+514_ev2050.json,19,Dialog,Haruhi,どうしよう。環先輩を呼んで……。その前にモ,"What should I do? Call
+Tamaki-senpai... No, first have
+Mori-senpai take him to the
+nurse's office...",,,
 514_ev2050.json,20,Dialog,Haruhi,リ先輩に保健室まで連れて行ってもらったほう,,,,
 514_ev2050.json,21,Dialog,Haruhi,が……。,,,,

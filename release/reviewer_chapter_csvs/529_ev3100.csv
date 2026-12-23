@@ -1,31 +1,31 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-529_ev3100.json,2,Dialog,Haruhi,「光が不安になったときは、そばにいるよ」,"When Hikaru feels uneasy, I'll
-stay by his side.",,,
-529_ev3100.json,5,Dialog,Hikaru,「……ハルヒ」,...Haruhi,,,
-529_ev3100.json,8,Dialog,Haruhi,「光は、ひとりじゃないよ。それだったら、怖,"You're not alone, Hikaru. So
-there's nothing to fear, right?",,,
+529_ev3100.json,2,Dialog,Haruhi,「光が不安になったときは、そばにいるよ」,"When you feel uneasy, Hikaru,
+I'll be right beside you.",,,
+529_ev3100.json,5,Dialog,Hikaru,「……ハルヒ」,...Haruhi.,,,
+529_ev3100.json,8,Dialog,Haruhi,「光は、ひとりじゃないよ。それだったら、怖,"You're not alone, Hikaru. So it's
+not scary, right?",,,
 529_ev3100.json,9,Dialog,Haruhi,くないよね？」,,,,
-529_ev3100.json,12,Dialog,Hikaru,「じゃあハルヒは、これからもずっと……、,"So you'll stay with me...
-forever?",,,
+529_ev3100.json,12,Dialog,Hikaru,「じゃあハルヒは、これからもずっと……、,"Then, Haruhi, you'll stay...
+with us from now on?",,,
 529_ev3100.json,13,Dialog,Hikaru,一緒にいてくれるんだ？」,,,,
-529_ev3100.json,16,Dialog,Haruhi,「うん、一緒にいる」,"Yeah, I'm with you.",,,
-529_ev3100.json,17,Dialog,Haruhi,そう言ってぎゅっと強く手を握ると、震えてい,"Saying that, she gripped my hand
-tightly, and the trembling
+529_ev3100.json,16,Dialog,Haruhi,「うん、一緒にいる」,Yeah. I'll stay with you.,,,
+529_ev3100.json,17,Dialog,Haruhi,そう言ってぎゅっと強く手を握ると、震えてい,"When I said that and squeezed his
+hand tight, Hikaru's trembling
 stopped.",,,
 529_ev3100.json,18,Dialog,Haruhi,た光の手は止まった。,,,,
-529_ev3100.json,20,Dialog,Hikaru,「………………ありがと」,..................thanks,,,
-529_ev3100.json,21,Dialog,Hikaru,光の素直な言葉が、胸の奥にひびく。,"Hikaru's honest words reach
-deep into my heart.",,,
+529_ev3100.json,20,Dialog,Hikaru,「………………ありがと」,......Thanks.,,,
+529_ev3100.json,21,Dialog,Hikaru,光の素直な言葉が、胸の奥にひびく。,"Hikaru's honest words echoed
+deep in my heart.",,,
 529_ev3100.json,22,Dialog,Hikaru,…………。,,,,
-529_ev3100.json,23,Dialog,Hikaru,とりあえず、落ち着いてくれたみたいでほっと,"At least he seems to have calmed
-down, so I'm relieved.",,,
+529_ev3100.json,23,Dialog,Hikaru,とりあえず、落ち着いてくれたみたいでほっと,"Anyway, I'm relieved he seems to
+have calmed down.",,,
 529_ev3100.json,24,Dialog,Hikaru,した。,,,,
-529_ev3100.json,25,Dialog,Hikaru,光が何を不安に思っているのか、自分にはまだ,"I still don't understand what's
-got Hikaru so worried.",,,
+529_ev3100.json,25,Dialog,Hikaru,光が何を不安に思っているのか、自分にはまだ,"I still don't really understand
+what Hikaru is anxious about.",,,
 529_ev3100.json,26,Dialog,Hikaru,よくわからない。,,,,
-529_ev3100.json,27,Dialog,,光自身もわかっていないことみたいだから、,"It seems even Hikaru himself
-doesn't know that... I hope we
-can figure it out together.",,,
+529_ev3100.json,27,Dialog,,光自身もわかっていないことみたいだから、,"It seems even Hikaru doesn't
+know, so I hope we can figure it
+out together.",,,
 529_ev3100.json,28,Dialog,,２人で考えていければいいなと思う。,,,,
 529_ev3100.json,29,Dialog,,これからも、一緒にいられるように――。,"So that we can stay together
-from now on--.",,,
+from now on--",,,

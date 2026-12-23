@@ -1,25 +1,26 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-531_ev4020.json,1,Dialog,,光と馨が、自分の手におわんを乗せた。そこに,"Hikaru and Kaoru held the bowl
-with goldfish--one black, one
-red-spotted--",,,
+531_ev4020.json,1,Dialog,,光と馨が、自分の手におわんを乗せた。そこに,"Hikaru and Kaoru set a bowl in my
+hands. In it were two goldfish,
+mottled black and red--",,,
 531_ev4020.json,2,Dialog,,は、黒と赤のまだらの金魚が２匹――。,,,,
 531_ev4020.json,5,Dialog,Haruhi,「これって……、もしかして」,Could this be...,,,
-531_ev4020.json,8,Dialog,Hikaru,「そう、どっちも江戸地金」,"Yeah, both are Edo gold.",,,
-531_ev4020.json,11,Dialog,Kaoru,「高得点なんでしょ？」,"You got a high score, right?",,,
-531_ev4020.json,13,Dialog,Haruhi,「どうして？」,Why not?,,,
-531_ev4020.json,16,Dialog,Hikaru & Kaoru,「僕らがすくったに決まってるじゃん」,Of course we saved them.,,,
-531_ev4020.json,18,Dialog,Haruhi,「でも、２人ともずっとケンカしてたじゃん。,"But you two have been fighting all
-along, right?",,,
-531_ev4020.json,19,Dialog,Haruhi,いつのまに？」,Since when?,,,
-531_ev4020.json,20,Dialog,Haruhi,ほんとにサッパリ気づかなかった。２人はニヤ,"I really didn't notice at all. They
-were grinning like idiots.",,,
+531_ev4020.json,8,Dialog,Hikaru,「そう、どっちも江戸地金」,"Yep, both of them are Edojikin.",,,
+531_ev4020.json,11,Dialog,Kaoru,「高得点なんでしょ？」,"Those are worth a lot, right?",,,
+531_ev4020.json,13,Dialog,Haruhi,「どうして？」,How?,,,
+531_ev4020.json,16,Dialog,Hikaru & Kaoru,「僕らがすくったに決まってるじゃん」,"We scooped them, obviously.",,,
+531_ev4020.json,18,Dialog,Haruhi,「でも、２人ともずっとケンカしてたじゃん。,"But you two were fighting the
+whole time.",,,
+531_ev4020.json,19,Dialog,Haruhi,いつのまに？」,When did you do it?,,,
+531_ev4020.json,20,Dialog,Haruhi,ほんとにサッパリ気づかなかった。２人はニヤ,"I really didn't notice at all. The
+two of them are grinning.",,,
 531_ev4020.json,21,Dialog,Haruhi,ニヤと笑っている。,,,,
-531_ev4020.json,23,Dialog,Hikaru,「ケンカするふりで、相手を油断させる作戦だっ,"It was a tactic to pretend to fight
-and get the other person to lower
-their guard!",,,
+531_ev4020.json,23,Dialog,Hikaru,「ケンカするふりで、相手を油断させる作戦だっ,"Pretending to fight was a plan to
+get everyone else to let their
+guard down.",,,
 531_ev4020.json,24,Dialog,Hikaru,たんだよ」,,,,
-531_ev4020.json,26,Dialog,Kaoru,「本当は、すぐに２匹捕まえてたんだ。敵をあ,"I actually caught two right away.
-To fool an enemy, deceive your
-allies first!",,,
+531_ev4020.json,26,Dialog,Kaoru,「本当は、すぐに２匹捕まえてたんだ。敵をあ,"Actually, we caught both of them
+right away. To fool your
+enemies, first fool your
+friends.",,,
 531_ev4020.json,27,Dialog,Kaoru,ざむくにはまず味方からってね」,,,,
-531_ev4020.json,29,Dialog,Haruhi,「そうだったんだ……」,"Oh, I see...",,,
+531_ev4020.json,29,Dialog,Haruhi,「そうだったんだ……」,So that's what happened...,,,

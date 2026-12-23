@@ -1,32 +1,33 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-513_ev2040.json,1,Dialog,,鏡夜先輩が広げるタオルに飛び込んだ。,"I jumped into the towel
-Kyoya-senpai held out.",,,
+513_ev2040.json,1,Dialog,,鏡夜先輩が広げるタオルに飛び込んだ。,"--and leapt into the towel
+Kyoya-senpai held open.",,,
 513_ev2040.json,3,Dialog,Kyoya,「やっと捕まえたぞ」,Finally caught you.,,,
-513_ev2040.json,5,Dialog,Kyoya,にゃー。,meow.,,,
+513_ev2040.json,5,Dialog,Kyoya,にゃー。,*Meow.*,,,
 513_ev2040.json,6,Dialog,Kyoya,とろんとした目つきになったネコを、鏡夜先輩,"Kyoya-senpai gently wrapped the
-dazed cat in a towel.",,,
+now-sleepy-eyed cat in the towel.",,,
 513_ev2040.json,7,Dialog,Kyoya,がタオルで優しく包み込む。,,,,
-513_ev2040.json,9,Dialog,Leo,「うわー……」,Oh my god...,,,
-513_ev2040.json,10,Dialog,Leo,追いついてきたレオさんが、鏡夜先輩の姿を見,"Leo caught up and his eyes went
-wide at the sight of
+513_ev2040.json,9,Dialog,Leo,「うわー……」,Wowww...,,,
+513_ev2040.json,10,Dialog,Leo,追いついてきたレオさんが、鏡夜先輩の姿を見,"Leo-san, catching up with us,
+stared wide-eyed at
 Kyoya-senpai.",,,
 513_ev2040.json,11,Dialog,Leo,て目を丸くしている。,,,,
-513_ev2040.json,12,Dialog,Leo,驚きの顔は、じきにやわらかい笑みに変わった。,"His surprised face soon softened
-into a gentle smile.",,,
-513_ev2040.json,14,Dialog,Leo,「あれが有名なネコ耳……。初めて見た……」,"That's the famous cat ears...
-This is my first time seeing
+513_ev2040.json,12,Dialog,Leo,驚きの顔は、じきにやわらかい笑みに変わった。,"His surprise soon softened into a
+gentle smile.",,,
+513_ev2040.json,14,Dialog,Leo,「あれが有名なネコ耳……。初めて見た……」,"So those are the famous cat
+ears... First time I've seen
 them...",,,
-513_ev2040.json,17,Dialog,Kyoya,「…………」,,,,
-513_ev2040.json,18,Dialog,Kyoya,鏡夜先輩は、あいまいな微笑みを浮かべながら、,"Kyoya-senpai gave me an
-ambiguous smile as he looked at
-me.",,,
+513_ev2040.json,17,Dialog,Kyoya,「…………」,......,,,
+513_ev2040.json,18,Dialog,Kyoya,鏡夜先輩は、あいまいな微笑みを浮かべながら、,"Kyoya-senpai looked at me with a
+vague smile.",,,
 513_ev2040.json,19,Dialog,Kyoya,自分を見た。,,,,
-513_ev2040.json,21,Dialog,Kyoya,「ネコ耳をつける必要はあったのか？」,Did I really need to wear cat ears?,,,
-513_ev2040.json,23,Dialog,Haruhi,「……万全を尽くすということで」,......to do everything we can.,,,
-513_ev2040.json,24,Dialog,Haruhi,ネコの警戒心が解けると思ったアイテムがそれ,"That's the item I thought would
-break her guard down, isn't
-it...?",,,
+513_ev2040.json,21,Dialog,Kyoya,「ネコ耳をつける必要はあったのか？」,"Was it really necessary for me to
+wear cat ears?",,,
+513_ev2040.json,23,Dialog,Haruhi,「……万全を尽くすということで」,"...We were leaving nothing to
+chance.",,,
+513_ev2040.json,24,Dialog,Haruhi,ネコの警戒心が解けると思ったアイテムがそれ,"That was the item I thought would
+get the cat to let its guard
+down...",,,
 513_ev2040.json,25,Dialog,Haruhi,だったんですよね……。,,,,
-513_ev2040.json,27,Dialog,Kyoya,「そうか……、まあいい。これで俺たちの勝ち,"Oh well... this is our victory
-then.",,,
+513_ev2040.json,27,Dialog,Kyoya,「そうか……、まあいい。これで俺たちの勝ち,"I see... Well, fine. This means
+we win.",,,
 513_ev2040.json,28,Dialog,Kyoya,だ」,,,,

@@ -1,20 +1,19 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
 549_ev5100.json,2,Dialog,,あ……。,Ah...,,,
-549_ev5100.json,5,Dialog,Haruhi,「ハニー先輩、クリームがついてますよ」,"Hey Honey-senpai, you've got
-some cream on your face.",,,
+549_ev5100.json,5,Dialog,Haruhi,「ハニー先輩、クリームがついてますよ」,"Honey-senpai, you've got cream
+on you.",,,
 549_ev5100.json,8,Dialog,Honey,「ん〜？」,Hmm?,,,
-549_ev5100.json,11,Dialog,Haruhi,「動かないでください、ふきますから」,"Stay still, I'm dusting.",,,
-549_ev5100.json,14,Dialog,Honey,「はあい」,Hey yeah,,,
-549_ev5100.json,16,Dialog,Honey,そう返事をしながらも、ハニー先輩はフォーク,"Even as she replied,
-Honey-senpai didn't let go of her
+549_ev5100.json,11,Dialog,Haruhi,「動かないでください、ふきますから」,"Hold still, I'll wipe it off.",,,
+549_ev5100.json,14,Dialog,Honey,「はあい」,Okaaay.,,,
+549_ev5100.json,16,Dialog,Honey,そう返事をしながらも、ハニー先輩はフォーク,"Even while answering,
+Honey-senpai didn't let go of his
 fork.",,,
 549_ev5100.json,17,Dialog,Honey,を手放さない。,,,,
-549_ev5100.json,18,Dialog,Honey,……なんだか、子どもの面倒を見ているお母さ,"...I feel like I've become a
-mother looking after her
-children...",,,
+549_ev5100.json,18,Dialog,Honey,……なんだか、子どもの面倒を見ているお母さ,"...I feel like a mom taking care of
+a little kid...",,,
 549_ev5100.json,19,Dialog,Honey,んになったみたいな気がする……。,,,,
-549_ev5100.json,20,Dialog,Honey,助けに来てくれたときは、男の子なんだなあっ,"I thought you were a boy when you
-came to help me.",,,
+549_ev5100.json,20,Dialog,Honey,助けに来てくれたときは、男の子なんだなあっ,"When he came to rescue me, I
+thought, 'He really is a guy.'",,,
 549_ev5100.json,21,Dialog,,て思ったけどね。,,,,
 549_ev5100.json,22,Dialog,,………………。,,,,
-549_ev5100.json,25,Dialog,Haruhi,「はい、きれいになりました」,"Yep, all cleaned up.",,,
+549_ev5100.json,25,Dialog,Haruhi,「はい、きれいになりました」,"There, all clean.",,,

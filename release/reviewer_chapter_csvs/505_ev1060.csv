@@ -1,43 +1,45 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-505_ev1060.json,2,Dialog,Tamaki,「ハルヒハルヒ！　ここにある品物はすべて１,"Haruhi Haruhi! Everything here is
-just 100 yen!!",,,
+505_ev1060.json,2,Dialog,Tamaki,「ハルヒハルヒ！　ここにある品物はすべて１,"Haruhi, Haruhi! Everything here
+is 100 yen!!",,,
 505_ev1060.json,3,Dialog,Tamaki,００円だぞ！！」,,,,
-505_ev1060.json,6,Dialog,Tamaki,「そうだ、今日の記念にお父さんが何か買って,"Hey, since today's special, I'll
-buy my princess a gift! Pick
-anything you like!!!",,,
+505_ev1060.json,6,Dialog,Tamaki,「そうだ、今日の記念にお父さんが何か買って,"I know! To celebrate today, Daddy
+will buy you something! Go on, pick
+anything you like!!",,,
 505_ev1060.json,7,Dialog,Tamaki,あげる！　さあ、何でも好きなものを選びなさ,,,,
 505_ev1060.json,8,Dialog,Tamaki,い！！」,,,,
-505_ev1060.json,11,Dialog,Haruhi,「……結構です」,...That's fine.,,,
-505_ev1060.json,12,Dialog,Haruhi,そんなことより、黙って歩いてくれた方がどれ,"I'd rather you just walk in
-silence. I'm grateful for even
-that.",,,
+505_ev1060.json,11,Dialog,Haruhi,「……結構です」,...No thanks.,,,
+505_ev1060.json,12,Dialog,Haruhi,そんなことより、黙って歩いてくれた方がどれ,"I'd be much more grateful if he'd
+just walk quietly.",,,
 505_ev1060.json,13,Dialog,Haruhi,だけありがたいか。,,,,
-505_ev1060.json,14,Dialog,Haruhi,しょうがない。このまま放っておいて、迷子に,"Can't help it. If I leave him alone,
-he might get lost... That'd be
-troublesome...",,,
+505_ev1060.json,14,Dialog,Haruhi,しょうがない。このまま放っておいて、迷子に,"It can't be helped. If I leave him
+be and he gets lost, it'll be a
+pain...",,,
 505_ev1060.json,15,Dialog,Haruhi,でもなられると面倒だし……。,,,,
-505_ev1060.json,18,Dialog,Tamaki,「手をつないでくれるのか？」,Are you gonna hold my hand?,,,
-505_ev1060.json,22,Dialog,Haruhi,「迷子になったら困るでしょう？　少しだけ、,"Getting lost would be a problem,
-wouldn't it? Just hold on for a
-bit, okay?",,,
+505_ev1060.json,18,Dialog,Tamaki,「手をつないでくれるのか？」,You'll hold my hand?,,,
+505_ev1060.json,22,Dialog,Haruhi,「迷子になったら困るでしょう？　少しだけ、,"It'd be a problem if you got lost,
+right? Please put up with it for a
+little while.",,,
 505_ev1060.json,23,Dialog,Haruhi,ガマンしてくださいね」,,,,
-505_ev1060.json,26,Dialog,Tamaki,「ガ、ガ、ガ、ガマンだなんて……。俺は……」,"G-, G-, G-, I can't hold it in... I
-am...",,,
-505_ev1060.json,27,Dialog,Tamaki,環先輩は、顔を赤くしながら――。,Senpai's face turned red as he--.,,,
-505_ev1060.json,29,Dialog,Tamaki,「お……」,O...,,,
-505_ev1060.json,30,Dialog,Tamaki,…………お？,...Huh?,,,
-505_ev1060.json,32,Dialog,Tamaki,「お父さんが一緒だから、迷子になんてならな,"Dad's here, so we won't get lost!
-You can relax!!",,,
+505_ev1060.json,26,Dialog,Tamaki,「ガ、ガ、ガ、ガマンだなんて……。俺は……」,P-P-P-Put up with it? I...,,,
+505_ev1060.json,27,Dialog,Tamaki,環先輩は、顔を赤くしながら――。,"Tamaki-senpai's face turned
+red--",,,
+505_ev1060.json,29,Dialog,Tamaki,「お……」,D...,,,
+505_ev1060.json,30,Dialog,Tamaki,…………お？,......D?,,,
+505_ev1060.json,32,Dialog,Tamaki,「お父さんが一緒だから、迷子になんてならな,"Daddy's with you, so you won't
+get lost! You can rest easy!!",,,
 505_ev1060.json,33,Dialog,Tamaki,いぞ！　安心していいからな！！」,,,,
-505_ev1060.json,34,Dialog,Tamaki,そう言いながら手を引くけど――。,"Saying that, he takes my hand--.",,,
-505_ev1060.json,36,Dialog,Haruhi,「先輩、そっちはトイレですよ」,"Hey, that way's the bathroom.",,,
-505_ev1060.json,39,Dialog,Tamaki,「へ……！？」,Huh...!?,,,
-505_ev1060.json,40,Dialog,Tamaki,ぜんぜん安心できないんですけど……。,I can't relax at all...,,,
-505_ev1060.json,42,Dialog,Haruhi,「さ、行きましょう」,Let's go.,,,
-505_ev1060.json,44,Dialog,Tamaki,「…………うん」,......yeah,,,
-505_ev1060.json,45,Dialog,Tamaki,手をぎゅっと握りなおすと、環先輩は恥ずかし,"I squeezed his hand.
-Embarrassed, Tamaki-senpai
-nodded slightly.",,,
+505_ev1060.json,34,Dialog,Tamaki,そう言いながら手を引くけど――。,"Saying that, he tugged me along
+by the hand--",,,
+505_ev1060.json,36,Dialog,Haruhi,「先輩、そっちはトイレですよ」,"Senpai, that's the way to the
+restrooms.",,,
+505_ev1060.json,39,Dialog,Tamaki,「へ……！？」,Huh...?!,,,
+505_ev1060.json,40,Dialog,Tamaki,ぜんぜん安心できないんですけど……。,I can't rest easy at all...,,,
+505_ev1060.json,42,Dialog,Haruhi,「さ、行きましょう」,"Come on, let's go.",,,
+505_ev1060.json,44,Dialog,Tamaki,「…………うん」,......Okay.,,,
+505_ev1060.json,45,Dialog,Tamaki,手をぎゅっと握りなおすと、環先輩は恥ずかし,"When I squeezed his hand again,
+Tamaki-senpai looked
+embarrassed, but gave a small
+nod.",,,
 505_ev1060.json,46,Dialog,Tamaki,そうだったけど、小さくうなずいた。,,,,
 505_ev1060.json,47,Dialog,Tamaki,最初からこうしてれば良かった。,"I should've done this from the
 start.",,,

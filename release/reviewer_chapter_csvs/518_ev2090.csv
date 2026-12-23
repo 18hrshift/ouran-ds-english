@@ -1,17 +1,16 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-518_ev2090.json,1,Dialog,,……。,,,,
-518_ev2090.json,2,Dialog,,封筒に入っていた品物は、図書カードでも商品,"The item in the envelope wasn't a
-library card or a gift
-certificate.",,,
+518_ev2090.json,1,Dialog,,……。,......,,,
+518_ev2090.json,2,Dialog,,封筒に入っていた品物は、図書カードでも商品,"What was inside wasn't a book
+voucher or a gift certificate.",,,
 518_ev2090.json,3,Dialog,,券でもなかった。,,,,
-518_ev2090.json,5,Dialog,Haruhi,「これが特別会員限定プレゼントだったんです,"This was the special gift for
-premium members, huh...",,,
+518_ev2090.json,5,Dialog,Haruhi,「これが特別会員限定プレゼントだったんです,"So this was the special members'
+present...",,,
 518_ev2090.json,6,Dialog,Haruhi,ね……」,,,,
-518_ev2090.json,8,Dialog,Kyoya,「そうだが、何か問題でも？」,"Yeah, is there a problem or
-something?",,,
-518_ev2090.json,10,Dialog,Haruhi,「いえ、別に……」,"Oh, nothing really...",,,
-518_ev2090.json,11,Dialog,Haruhi,こんな写真をもらってうれしいなんて、理解不,"I can't believe I'm happy with this
-photo... but it might be a nice
-memento.",,,
+518_ev2090.json,8,Dialog,Kyoya,「そうだが、何か問題でも？」,It is. Is there a problem?,,,
+518_ev2090.json,10,Dialog,Haruhi,「いえ、別に……」,"No, not really...",,,
+518_ev2090.json,11,Dialog,Haruhi,こんな写真をもらってうれしいなんて、理解不,"I can't understand why anyone
+would be happy to get a photo like
+this... but it might make a little
+keepsake.",,,
 518_ev2090.json,12,Dialog,Haruhi,能だけど……。ちょっとした記念にはなるかも,,,,
 518_ev2090.json,13,Dialog,Haruhi,しれない。,,,,

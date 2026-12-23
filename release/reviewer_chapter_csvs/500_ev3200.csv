@@ -1,16 +1,16 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-500_ev3200.json,2,Dialog,Hikaru,「……そんなの知らないよ！　とにかくそうゆうもしも話は嫌いなんだ！　仮定ほどあてにならない話ってないだろ！！」,"...I don't know! I hate what-ifs.
-Nothing's less reliable than
-assumptions!",,,
+500_ev3200.json,2,Dialog,Hikaru,「……そんなの知らないよ！　とにかくそうゆうもしも話は嫌いなんだ！　仮定ほどあてにならない話ってないだろ！！」,"...How should I know?! I just hate
+'what if' stories like this!
+Nothing's less reliable than a
+hypothetical!!",,,
 500_ev3200.json,4,Dialog,Haruhi,「それはそうかもしれないけど……」,"That might be true, but...",,,
-500_ev3200.json,6,Dialog,Hikaru,「だろ！？　とにかくハルヒから仮定の話を持ち出されるのは嫌なんだ。すごくイライラする」,"Right!? Anyway, I really hate it
-when Haruhi brings up
-hypothetical stuff. It drives me
-nuts.",,,
-500_ev3200.json,8,Dialog,Haruhi,「それは……ごめん」,Sorry about that...,,,
-500_ev3200.json,9,Dialog,Haruhi,ちょっと無神経だったかな。,Maybe I was a little insensitive.,,,
-500_ev3200.json,10,Dialog,Haruhi,自分は図太いところがあるから、繊細な話題が苦手な部分がある。,"I'm thick-skinned, so I suck at
-delicate topics.",,,
-500_ev3200.json,11,Dialog,Haruhi,光にとって触れられたくない繊細な部分に触れてしまったのかもしれない。,"Maybe I touched a sore spot
-Hikaru doesn't want anyone to
-mention.",,,
+500_ev3200.json,6,Dialog,Hikaru,「だろ！？　とにかくハルヒから仮定の話を持ち出されるのは嫌なんだ。すごくイライラする」,"Right?! Anyway, I hate it when you
+bring up hypotheticals, Haruhi.
+It really irritates me.",,,
+500_ev3200.json,8,Dialog,Haruhi,「それは……ごめん」,That's... sorry.,,,
+500_ev3200.json,9,Dialog,Haruhi,ちょっと無神経だったかな。,"Maybe that was a little
+insensitive.",,,
+500_ev3200.json,10,Dialog,Haruhi,自分は図太いところがあるから、繊細な話題が苦手な部分がある。,"I'm thick-skinned, so I'm not good
+with delicate subjects.",,,
+500_ev3200.json,11,Dialog,Haruhi,光にとって触れられたくない繊細な部分に触れてしまったのかもしれない。,"Maybe I touched a sensitive spot
+that Hikaru didn't want touched.",,,

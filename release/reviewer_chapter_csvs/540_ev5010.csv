@@ -1,20 +1,21 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-540_ev5010.json,1,Dialog,,ハニー先輩が、涙を浮かべて座り込んでいた。,"Honey-senpai was sitting there
-with tears in her eyes.",,,
-540_ev5010.json,3,Dialog,Haruhi,「大丈夫ですか、ハニー先輩？」,"Are you okay, senpai?",,,
-540_ev5010.json,5,Dialog,Honey,「らぁいじょうぶ……」,Rai-just fine...,,,
+540_ev5010.json,1,Dialog,,ハニー先輩が、涙を浮かべて座り込んでいた。,"Honey-senpai was sitting on the
+floor with tears in his eyes.",,,
+540_ev5010.json,3,Dialog,Haruhi,「大丈夫ですか、ハニー先輩？」,"Are you okay, Honey-senpai?",,,
+540_ev5010.json,5,Dialog,Honey,「らぁいじょうぶ……」,I'm o-okay...,,,
 540_ev5010.json,7,Dialog,Haruhi,「転んだんですか？」,Did you fall?,,,
-540_ev5010.json,9,Dialog,Honey,「…………うん」,......yeah,,,
+540_ev5010.json,9,Dialog,Honey,「…………うん」,......Yeah.,,,
 540_ev5010.json,11,Dialog,Haruhi,「どこか痛いところはありませんか？」,Does anything hurt?,,,
-540_ev5010.json,13,Dialog,Honey,「いたく……、ないもん」,It doesn't hurt... that much,,,
-540_ev5010.json,14,Dialog,Honey,……そう言っても、自分には今にも泣きそうに,"...Even if I say that,
-Honey-senpai, you look like
-you're about to cry...",,,
+540_ev5010.json,13,Dialog,Honey,「いたく……、ないもん」,It doesn't... hurt.,,,
+540_ev5010.json,14,Dialog,Honey,……そう言っても、自分には今にも泣きそうに,"...Even if you say that, you
+look like you're about to cry,
+Honey-senpai...",,,
 540_ev5010.json,15,Dialog,Honey,見えますよ、ハニー先輩……。,,,,
-540_ev5010.json,16,Dialog,Honey,頬が汚れてる……。拭いてあげようかな。,"Your cheek is dirty... Should I
-wipe it for you?",,,
-540_ev5010.json,20,Dialog,Honey,「ありがと……、ハルちゃん」,Thanks... Haru-chan,,,
-540_ev5010.json,22,Dialog,Haruhi,「いいえ……。でも、どうしたんですか？」,No... but what's up?,,,
-540_ev5010.json,24,Dialog,Honey,「んとね――」,Hmm--,,,
-540_ev5010.json,25,Dialog,Honey,笑顔の戻ったハニー先輩の説明では――。,"Honey-senpai explained with her
-smile back--.",,,
+540_ev5010.json,16,Dialog,Honey,頬が汚れてる……。拭いてあげようかな。,"His cheek is dirty... Maybe I'll
+wipe it for him.",,,
+540_ev5010.json,20,Dialog,Honey,「ありがと……、ハルちゃん」,Thanks... Haru-chan.,,,
+540_ev5010.json,22,Dialog,Haruhi,「いいえ……。でも、どうしたんですか？」,"No problem... But what
+happened?",,,
+540_ev5010.json,24,Dialog,Honey,「んとね――」,"Well, y'see--",,,
+540_ev5010.json,25,Dialog,Honey,笑顔の戻ったハニー先輩の説明では――。,"Once he was smiling again,
+Honey-senpai explained--",,,

@@ -1,72 +1,72 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-510_ev2010.json,1,Dialog,,準備室に入ると、鏡夜先輩はすぐにノートパソ,"I enter the prep room;
-Kyoya-senpai opens his laptop
-and starts working.",,,
+510_ev2010.json,1,Dialog,,準備室に入ると、鏡夜先輩はすぐにノートパソ,"When we entered the prep room,
+Kyoya-senpai immediately opened
+his laptop and started working.",,,
 510_ev2010.json,2,Dialog,,コンを開いて操作を始めた。,,,,
-510_ev2010.json,3,Dialog,,ついでって、ノートパソコンだったんだ。いや、,"By the way, I got a laptop. But
-never mind...",,,
+510_ev2010.json,3,Dialog,,ついでって、ノートパソコンだったんだ。いや、,"So the thing he was picking up was
+a laptop. No, more
+importantly...",,,
 510_ev2010.json,4,Dialog,,そんなことより……。,,,,
 510_ev2010.json,6,Dialog,Haruhi,「あの、さっきの話なんですけど……」,"Um, about what we were talking
 about earlier...",,,
 510_ev2010.json,8,Dialog,Kyoya,「データに間違いはなかった、と言っておこう,"Let's just say the data was
 correct. If I had to add anything--",,,
 510_ev2010.json,9,Dialog,Kyoya,か。付け加えるなら――」,,,,
-510_ev2010.json,11,Dialog,Kyoya,「両親の経営する製薬会社は、いくつか魅力的,"So my parents' pharmaceutical
-company owns patents on some
-attractive new drugs?",,,
+510_ev2010.json,11,Dialog,Kyoya,「両親の経営する製薬会社は、いくつか魅力的,"And that his parents'
+pharmaceutical company holds
+patents on several attractive
+new drugs.",,,
 510_ev2010.json,12,Dialog,Kyoya,な新薬の特許を保有しているということか」,,,,
-510_ev2010.json,14,Dialog,Haruhi,「……すみません、鏡夜先輩は何のために真嶋,"...Sorry, Kyoya-senpai, but I
-don't know why you went to see
-Majima-kun.",,,
+510_ev2010.json,14,Dialog,Haruhi,「……すみません、鏡夜先輩は何のために真嶋,"...Sorry, but I don't
+understand why you went to see
+Majima-kun, Kyoya-senpai.",,,
 510_ev2010.json,15,Dialog,Haruhi,君へ会いに行ったのか分からないんですけど」,,,,
-510_ev2010.json,17,Dialog,Kyoya,「顔見知りになっていて損はないと思っただ,"I thought it wouldn't hurt to know
-him--but... I've heard some
-pretty interesting stories.",,,
+510_ev2010.json,17,Dialog,Kyoya,「顔見知りになっていて損はないと思っただ,"I'd like to say it never hurts to be
+acquainted... but I did hear
+some interesting things.",,,
 510_ev2010.json,18,Dialog,Kyoya,け――、と言いたいところだが。いろいろと,,,,
 510_ev2010.json,19,Dialog,Kyoya,興味深い話を聞いてきた」,,,,
-510_ev2010.json,20,Dialog,Kyoya,まっすぐに画面を見つめて、キーボードを打つ。,"Staring straight at the screen, I
-start typing on the keyboard.",,,
+510_ev2010.json,20,Dialog,Kyoya,まっすぐに画面を見つめて、キーボードを打つ。,"He stared straight at the screen
+as he typed.",,,
 510_ev2010.json,22,Dialog,Kyoya,「非常に残念だが、彼は家の仕事よりも他に自,"Sadly, he seems to have chosen a
 path for himself outside the
 family business.",,,
 510_ev2010.json,23,Dialog,Kyoya,分の進む道を決めているらしい」,,,,
-510_ev2010.json,24,Dialog,Kyoya,まだ話が見えないんですけど――。,"I still can't see where this is
-going--.",,,
-510_ev2010.json,26,Dialog,Haruhi,「あれ？　鏡夜先輩、制服に何か動物の毛みた,"Hey? Kyoya-senpai, there's
-something that looks like animal
-fur on your uniform!",,,
+510_ev2010.json,24,Dialog,Kyoya,まだ話が見えないんですけど――。,"I still don't see where this is
+going--",,,
+510_ev2010.json,26,Dialog,Haruhi,「あれ？　鏡夜先輩、制服に何か動物の毛みた,"Huh? Kyoya-senpai, there's
+something like animal hair on your
+uniform.",,,
 510_ev2010.json,27,Dialog,Haruhi,いな物がついてますよ？」,,,,
-510_ev2010.json,29,Dialog,Kyoya,「……ん。ちょうど見えにくい部分についてい,"... Hm. It seems to be on a spot
-that's hard to reach. Would you
-mind getting it for me?",,,
+510_ev2010.json,29,Dialog,Kyoya,「……ん。ちょうど見えにくい部分についてい,"...Hm. It seems to be somewhere
+I can't see. Sorry, but could you
+get it for me?",,,
 510_ev2010.json,30,Dialog,Kyoya,るようだな。悪いが取ってくれないか？」,,,,
-510_ev2010.json,32,Dialog,Haruhi,「いいですよ。じゃあ、ちょっと動かないでく,"Sure thing! Just stay still,
-okay?",,,
+510_ev2010.json,32,Dialog,Haruhi,「いいですよ。じゃあ、ちょっと動かないでく,"Sure. Then hold still for a
+second.",,,
 510_ev2010.json,33,Dialog,Haruhi,ださいね」,,,,
-510_ev2010.json,36,Dialog,Kyoya,「ありがとう、ハルヒ」,"Thanks, Haruhi",,,
+510_ev2010.json,36,Dialog,Kyoya,「ありがとう、ハルヒ」,"Thank you, Haruhi.",,,
 510_ev2010.json,38,Dialog,Haruhi,「これ、犬の毛ですね」,This is dog hair.,,,
 510_ev2010.json,40,Dialog,Kyoya,「どうやら、真嶋君と話をしたときに、彼が面,"Some puppy fur must have stuck
 to me when I spoke with
 Majima-kun.",,,
 510_ev2010.json,41,Dialog,Kyoya,倒を見ている小犬の毛がついたようだな」,,,,
-510_ev2010.json,43,Dialog,Haruhi,「犬って……、学校でですか？」,"Like, dogs... at school?",,,
-510_ev2010.json,45,Dialog,Kyoya,「ああ、何か問題でも？」,"Oh, is there a problem or
-something?",,,
-510_ev2010.json,47,Dialog,Haruhi,「いえ、大丈夫なんでしょうか？　校則違反か,"I'm not sure if that's okay... We
-don't know if it breaks the school
-rules.",,,
+510_ev2010.json,43,Dialog,Haruhi,「犬って……、学校でですか？」,A dog... at school?,,,
+510_ev2010.json,45,Dialog,Kyoya,「ああ、何か問題でも？」,Yes. Is there a problem?,,,
+510_ev2010.json,47,Dialog,Haruhi,「いえ、大丈夫なんでしょうか？　校則違反か,"Um, is that okay? I don't know if
+it's against school rules,
+though.",,,
 510_ev2010.json,48,Dialog,Haruhi,どうかはわかりませんけど」,,,,
-510_ev2010.json,50,Dialog,Kyoya,「いいんじゃないか。他に迷惑をかけられた生,"Isn't that fine? As long as nobody
-else complains, I'll leave it to
-him.",,,
+510_ev2010.json,50,Dialog,Kyoya,「いいんじゃないか。他に迷惑をかけられた生,"I don't see why not. As long as no
+other students or staff are
+bothered, I'll leave it to him.",,,
 510_ev2010.json,51,Dialog,Kyoya,徒や職員が出てこない限り、彼に任せるさ」,,,,
-510_ev2010.json,53,Dialog,Kyoya,「それに真嶋君は将来、獣医を目指しているそ,"Besides, Majima-kun wants to be a
-vet, so this shouldn't be bad for
-you.",,,
+510_ev2010.json,53,Dialog,Kyoya,「それに真嶋君は将来、獣医を目指しているそ,"Besides, Majima-kun apparently
+wants to become a vet, so it's not
+bad experience.",,,
 510_ev2010.json,54,Dialog,Kyoya,うだから悪い経験ではないだろう」,,,,
-510_ev2010.json,57,Dialog,Haruhi,「獣医ですか？　そうすると、ご両親の会社の,"Are you a vet? Then you're not
-taking over your parents'
-company, are you?",,,
+510_ev2010.json,57,Dialog,Haruhi,「獣医ですか？　そうすると、ご両親の会社の,"A vet? Then he won't take over his
+parents' company?",,,
 510_ev2010.json,58,Dialog,Haruhi,ほうは継がないんですね」,,,,
 510_ev2010.json,60,Dialog,Kyoya,「つまり、俺がこのプロデュース案で得られる,"That also means the benefits I get
 from this production plan would
@@ -83,5 +83,4 @@ our benefits. Haruhi, please
 take care of the club.",,,
 510_ev2010.json,70,Dialog,Kyoya,がある。という訳でハルヒ、部のほうはよろし,,,,
 510_ev2010.json,71,Dialog,Kyoya,く頼む」,,,,
-510_ev2010.json,73,Dialog,Haruhi,「はあ……、それじゃあ自分はこれで」,"Phew... guess I'll leave it at
-that then.",,,
+510_ev2010.json,73,Dialog,Haruhi,「はあ……、それじゃあ自分はこれで」,Uh-huh... Then I'll be going.,,,

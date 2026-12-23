@@ -1,20 +1,19 @@
 ﻿file,id,type,speaker,jp,current_english,suggested_english,notes,status
-554_ev6050.json,3,Dialog,Mori,「…………これを」,.........this,,,
-554_ev6050.json,4,Dialog,Mori,モリ先輩は、すっと赤いバラを差し出す。,"Mori-senpai smoothly extends a
-red rose.",,,
-554_ev6050.json,6,Dialog,Haruhi,「自分にですか？」,Are you talking about yourself?,,,
-554_ev6050.json,8,Dialog,Mori,「……ああ」,...yeah,,,
-554_ev6050.json,9,Dialog,Mori,どうしてバラをプレゼントしてくれるのかよく,"I don't understand why you keep
-giving me roses...",,,
+554_ev6050.json,3,Dialog,Mori,「…………これを」,......Here.,,,
+554_ev6050.json,4,Dialog,Mori,モリ先輩は、すっと赤いバラを差し出す。,"Mori-senpai quietly held out a red
+rose.",,,
+554_ev6050.json,6,Dialog,Haruhi,「自分にですか？」,For me?,,,
+554_ev6050.json,8,Dialog,Mori,「……ああ」,...Yeah.,,,
+554_ev6050.json,9,Dialog,Mori,どうしてバラをプレゼントしてくれるのかよく,"I don't really get why he's giving
+me a rose...",,,
 554_ev6050.json,10,Dialog,Mori,わからないけど……。,,,,
 554_ev6050.json,11,Dialog,Mori,…………。,,,,
-554_ev6050.json,13,Dialog,Mori,「努力は、人を裏切らない……」,Effort never fails you...,,,
-554_ev6050.json,14,Dialog,Mori,……あ。もしかして、自分で考えるって言った,"...Oh. Maybe this is my reward
-for telling you to think for
-yourself.",,,
+554_ev6050.json,13,Dialog,Mori,「努力は、人を裏切らない……」,Hard work never betrays you...,,,
+554_ev6050.json,14,Dialog,Mori,……あ。もしかして、自分で考えるって言った,"...Oh. Maybe it's a reward for
+saying I'd figure it out myself.",,,
 554_ev6050.json,15,Dialog,Mori,から、そのごほうびに。,,,,
-554_ev6050.json,17,Dialog,Mori,「……役に立てないかもしれないが、何かあれ,"... I might not be much help, but
+554_ev6050.json,17,Dialog,Mori,「……役に立てないかもしれないが、何かあれ,"...I might not be much help, but
 if you need anything, let me
 know.",,,
 554_ev6050.json,18,Dialog,Mori,ば声をかけてくれ」,,,,
-554_ev6050.json,20,Dialog,Haruhi,「モリ先輩……、ありがとうございます」,Mori-senpai... thanks a lot,,,
+554_ev6050.json,20,Dialog,Haruhi,「モリ先輩……、ありがとうございます」,Mori-senpai... thank you.,,,
