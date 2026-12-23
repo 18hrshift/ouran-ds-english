@@ -12,12 +12,12 @@ AI translations made from the English script. No native speaker has reviewed the
 
 | Language | Browser patcher | Offline patch |
 |---|---|---|
-| Spanish | [Patch and play](https://ouran.18hrshift.com/es/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/es-beta1-20261223-r2) |
+| Spanish | [Patch and play](https://ouran.18hrshift.com/es/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/es-beta1-20261223-r3) |
 | French | [Patch and play](https://ouran.18hrshift.com/fr/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/fr-beta1-20261223-r2) |
-| Italian | [Patch and play](https://ouran.18hrshift.com/it/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/it-beta1-20261223-r2) |
-| Brazilian Portuguese | [Patch and play](https://ouran.18hrshift.com/pt-BR/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/pt-br-beta1-20261223-r2) |
-| German | [Patch and play](https://ouran.18hrshift.com/de/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/de-beta1-20261223-r2) |
-| Hungarian | [Patch and play](https://ouran.18hrshift.com/hu/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/hu-beta1-20261223-r2) |
+| Italian | [Patch and play](https://ouran.18hrshift.com/it/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/it-beta1-20261223-r3) |
+| Brazilian Portuguese | [Patch and play](https://ouran.18hrshift.com/pt-BR/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/pt-br-beta1-20261223-r3) |
+| German | [Patch and play](https://ouran.18hrshift.com/de/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/de-beta1-20261223-r3) |
+| Hungarian | [Patch and play](https://ouran.18hrshift.com/hu/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/hu-beta1-20261223-r3) |
 
 ## Help test the beta
 

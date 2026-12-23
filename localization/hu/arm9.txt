@@ -113,7 +113,7 @@
 39|So you're coming into\nour world...|Szóval belépsz a\nvilágunkba...
 39|I won't let anyone\nhurt you again...|Nem hagyom, hogy\nbántsanak...
 39|His cheek's dirty...\nShould I wipe it?|Piszkos az arca...\nLetöröljem?
-47|If you want more debt,\nI won't stop you.|Ha több adósságot akarsz,\nnem állítlak meg.
+47|If you want more debt,\nI won't stop you.|Ha több tartozást akarsz,\nnem állítlak meg.
 15|Good result.|Szép eredmény.
 19|Keep it up.|Csak így tovább.
 23|Amazing, Haruhi!|Ügyes, Haruhi!
@@ -132,7 +132,7 @@
 39|...Here, borrow\nUsa-chan, okay?|...Itt van,\nkölcsönadom Usa-chant.
 39|Maybe you should try\na little harder?|Talán próbáld\negy kicsit jobban?
 39|Hmm...\nNot bad, but not great either.|Hmm...\nNem rossz, de nem jó.
-39|If that's your best,\nso be it.|Ha ez a legtöbb,\nálljon úgy.
+39|If that's your best,\nso be it.|Ha ennyi telik tőled,\nám legyen.
 43|The club's suspended, so\nnothing changed...|A klub szünetel,\nsemmi nem változott...
 47|...No change, huh.\nWell, that's expected today.|...Nincs változás.\nMa ez várható.
 51|I messed up...\nGotta be more careful\nday to day.|Elrontottam...\nJobban kell vigyáznom\nezentúl.
@@ -144,7 +144,7 @@
 7|Ep. 1|1. rész
 31|Ep. 1\nLove Production Plan|1. rész\nSzerelemgyártó akció
 7|Ep. 2|2. rész
-23|Ep. 2\nCommoner Culture|2.rész\nKözrendű kultúra
+23|Ep. 2\nCommoner Culture|2. rész\nKözrendű élet
 27|Ep. 2\nKidnap & Hot Springs|2. rész\nEmberrablás, fürdő
 7|Ep. 3|3. rész
 27|Ep. 3\nThe Blue-Eyed Guest|3. rész\nA kék szemű vendég

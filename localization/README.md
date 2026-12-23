@@ -1,6 +1,6 @@
 # Other languages
 
-Spanish (`es`), French (`fr`), Italian (`it`), Brazilian Portuguese (`pt-BR`), German (`de`) and Hungarian (`hu`), all at Beta 1 revision 2.
+Spanish (`es`), French (`fr`), Italian (`it`), Brazilian Portuguese (`pt-BR`), German (`de`) and Hungarian (`hu`), at Beta 1 revision 3 (French is at revision 2).
 
 **These are AI translations** made from the English script in this repository. No native speaker has reviewed them and no one has played them start to finish. Corrections are very welcome: [report a problem](https://github.com/18hrshift/ouran-ds-english/issues/new/choose).
 

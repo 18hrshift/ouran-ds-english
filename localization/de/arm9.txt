@@ -1,5 +1,5 @@
 11|Rewind|Zurück
-27|Use the bottom screen.|Nutze den unteren Screen.
+27|Use the bottom screen.|Unteren Bildschirm nutzen.
 27|Quick load complete.|Schnellladen fertig.
 27|No data.|Keine Daten.
 11|What?|Was?
