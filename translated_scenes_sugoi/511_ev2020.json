@@ -19,12 +19,12 @@
             "Text Position": 902,
             "Pointer Position": 460,
             "Original Text": "表情も変えず、うっすらと汗だけを浮かべなが",
-            "New Text": "Kyoya-senpai eats yakisoba,\nbarely sweating, expression\nunchanged.",
+            "New Text": "Without changing his expression,\nonly faintly sweating,\nKyoya-senpai ate the yakisoba.",
             "MT Text": "without changing his expression, he just had a thin layer of sweat appear on his forehead as he",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -87,11 +87,12 @@
             "Text Position": 996,
             "Pointer Position": 560,
             "Original Text": "「おいしいような顔に見えるか？」",
-            "New Text": "Does my face look like I'm\nenjoying it?",
+            "New Text": "Do I look like I'm enjoying it?",
             "MT Text": "Does my face look like I'm enjoying it?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -113,11 +114,12 @@
             "Text Position": 1041,
             "Pointer Position": 604,
             "Original Text": "「……見えませんけど」",
-            "New Text": "...I can't see anything.",
+            "New Text": "...No, you don't.",
             "MT Text": "...I can't see anything.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -126,12 +128,12 @@
             "Text Position": 1065,
             "Pointer Position": 620,
             "Original Text": "まるで実験するかのように、鏡夜先輩はソース",
-            "New Text": "Senpai adjusts the sauce to the\nspiciest level as if conducting an\nexperiment.",
+            "New Text": "As if running an experiment,\nKyoya-senpai adjusted the sauce\nto the maximum spiciness.",
             "MT Text": "As if experimenting, Mirror Night-senpai was pouring the sauce",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -181,11 +183,12 @@
             "Text Position": 1183,
             "Pointer Position": 692,
             "Original Text": "激辛焼きそばを、鏡夜先輩はなおも口にはこぶ。",
-            "New Text": "Kyoya-senpai keeps eating the\nextra-spicy yakisoba.",
+            "New Text": "Kyoya-senpai kept bringing the\nextra-spicy yakisoba to his\nmouth.",
             "MT Text": "Kaguya-senpai still stubbornly eats the super spicy yakisoba.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -194,11 +197,12 @@
             "Text Position": 1234,
             "Pointer Position": 708,
             "Original Text": "鏡夜先輩の顔を汗が伝っていく……。",
-            "New Text": "Sweat runs down Kyoya-senpai's\nface...",
+            "New Text": "Sweat ran down Kyoya-senpai's\nface...",
             "MT Text": "Sweat's running down Mirror Night-senpai's face...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -242,12 +246,12 @@
             "Text Position": 1295,
             "Pointer Position": 786,
             "Original Text": "額の汗を自分がハンカチでぬぐってあげると、",
-            "New Text": "I wiped his sweat with a\nhandkerchief, and Kyoya-senpai\ncontinued, looking\nembarrassed.",
+            "New Text": "When I wiped the sweat from his\nforehead with my handkerchief,\nKyoya-senpai went on, looking a\nlittle embarrassed.",
             "MT Text": "I wiped the sweat off his forehead with a handkerchief.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -284,11 +288,12 @@
             "Text Position": 1387,
             "Pointer Position": 842,
             "Original Text": "「……辛さを調節できる点は、評価できる」",
-            "New Text": "...The fact that I can adjust\nthe spiciness is a plus.",
+            "New Text": "...Being able to adjust the\nspiciness is a point in its favor.",
             "MT Text": "...The fact that I can adjust the spiciness is a plus.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

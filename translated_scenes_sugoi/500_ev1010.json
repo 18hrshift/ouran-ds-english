@@ -41,11 +41,12 @@
             "Text Position": 614,
             "Pointer Position": 300,
             "Original Text": "「…………んっ」",
-            "New Text": "...Hmm...",
+            "New Text": "......Mm.",
             "MT Text": "「......hn...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -80,12 +81,12 @@
             "Text Position": 645,
             "Pointer Position": 360,
             "Original Text": "環先輩が、自分の指先にそっとくちびるをあて",
-            "New Text": "Tamaki-senpai gently presses his\nlips to his fingertips.",
+            "New Text": "Tamaki-senpai was gently\npressing his lips to my fingertip.",
             "MT Text": "Senpai placed their lips gently on their fingertips",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

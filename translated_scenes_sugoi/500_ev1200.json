@@ -32,11 +32,12 @@
             "Text Position": 490,
             "Pointer Position": 276,
             "Original Text": "「ハルヒ、ハルヒー！！」",
-            "New Text": "Haruhi! Haruhi!!",
+            "New Text": "Haruhi, Haruhiii!!",
             "MT Text": "Haruhi! Haruhi!!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,11 +59,12 @@
             "Text Position": 512,
             "Pointer Position": 320,
             "Original Text": "「！？　ど、どうしたんですか環先輩」",
-            "New Text": "!? W-What's wrong,\nTamaki-senpai?",
+            "New Text": "?! Wh-What's wrong,\nTamaki-senpai?",
             "MT Text": "!? W-What's wrong, Kan-senpai?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -71,11 +73,12 @@
             "Text Position": 545,
             "Pointer Position": 336,
             "Original Text": "必死の形相でこっちに駆けてくる環先輩と、何故か隣には５、６歳の女の子を連れている。",
-            "New Text": "Tamaki-senpai runs over,\nfrantic, with a five- or\nsix-year-old girl beside him.",
+            "New Text": "Tamaki-senpai came running\ntoward us with a desperate look,\nand for some reason, he had a\ngirl of about five or six with him.",
             "MT Text": "Senpai's running over here with a serious look on her face, and for some reason she's got a 5 or 6 year old girl with her.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -97,11 +100,12 @@
             "Text Position": 630,
             "Pointer Position": 380,
             "Original Text": "「うむ。一大事だ！」",
-            "New Text": "Indeed. This is serious!",
+            "New Text": "Mm. It's an emergency!",
             "MT Text": "Indeed. This is serious!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -123,11 +127,12 @@
             "Text Position": 660,
             "Pointer Position": 424,
             "Original Text": "「それだけじゃ全然わかりません」",
-            "New Text": "I still have no idea what you're\ntalking about.",
+            "New Text": "That doesn't tell me anything.",
             "MT Text": "I still have no idea what you're talking about.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

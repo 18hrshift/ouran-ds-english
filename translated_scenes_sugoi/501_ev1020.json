@@ -41,11 +41,12 @@
             "Text Position": 1075,
             "Pointer Position": 312,
             "Original Text": "「あの、いきなり何をするんですか？」",
-            "New Text": "Hey, what are you suddenly\ndoing?",
+            "New Text": "Um, what are you doing all of a\nsudden?",
             "MT Text": "Hey, what are you suddenly doing?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -67,11 +68,12 @@
             "Text Position": 1114,
             "Pointer Position": 356,
             "Original Text": "「真嶋くんがこっちを向いたんだ」",
-            "New Text": "Majima-kun turned to look at me.",
+            "New Text": "Majima-kun looked this way.",
             "MT Text": "Majima-kun turned to look at me.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -80,11 +82,12 @@
             "Text Position": 1146,
             "Pointer Position": 372,
             "Original Text": "だからって、何でこんな……。",
-            "New Text": "Just because, why does it have\nto be this way...",
+            "New Text": "Even so, why like this...",
             "MT Text": "Just because, why does it have to be this way...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -106,12 +109,12 @@
             "Text Position": 1200,
             "Pointer Position": 416,
             "Original Text": "「面識はないんですから、普通にしていればい",
-            "New Text": "I don't know you, so just act\nnormally, okay?",
+            "New Text": "He's never met us, so can't we\njust act normal?",
             "MT Text": "I don't know you, so just act normal.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -148,12 +151,12 @@
             "Text Position": 1251,
             "Pointer Position": 472,
             "Original Text": "「いや――、ここは恋人同士を演じて切り抜け",
-            "New Text": "No-- let's act like we're lovers\nand get through this.",
+            "New Text": "No-- we'll get through this by\npretending to be lovers.",
             "MT Text": "No-- let's pretend we're lovers and get through this.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -177,12 +180,12 @@
             "Text Position": 1305,
             "Pointer Position": 500,
             "Original Text": "……なんとなく予想はしてたけど、面倒なこと",
-            "New Text": "...I kinda figured it'd be\nsomething like this, what a pain.",
+            "New Text": "...I kind of saw this coming, but\nthis is getting troublesome.",
             "MT Text": "...I kinda figured it would be something like this, what a pain in the ass",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -219,11 +222,12 @@
             "Text Position": 1371,
             "Pointer Position": 556,
             "Original Text": "「あの……、自分はどうすればいいんですか」",
-            "New Text": "Um... so what should I do?",
+            "New Text": "Um... so what am I supposed to\ndo?",
             "MT Text": "Um... so what should I do?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -245,11 +249,12 @@
             "Text Position": 1403,
             "Pointer Position": 600,
             "Original Text": "「恋人らしく、俺にふれてはどうかな？」",
-            "New Text": "Want to touch me like a girlfriend\nwould?",
+            "New Text": "Why not touch me, like a lover\nwould?",
             "MT Text": "Want to touch me like a girlfriend would?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -267,12 +272,12 @@
             "Text Position": 1458,
             "Pointer Position": 632,
             "Original Text": "しかたない。とりあえず、言われた通りにして",
-            "New Text": "Guess I have no choice. Let's\njust follow orders for now...",
+            "New Text": "Oh well. For now, I'll do as I'm\ntold.",
             "MT Text": "Can't be helped. For now, just do what you're told.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -309,11 +314,12 @@
             "Text Position": 1523,
             "Pointer Position": 688,
             "Original Text": "「かわいい手だね」",
-            "New Text": "Nice hands.",
+            "New Text": "What cute hands.",
             "MT Text": "Nice hands.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29185,
@@ -378,11 +384,12 @@
             "Text Position": 1613,
             "Pointer Position": 804,
             "Original Text": "…………これが恋人らしいことなのかな？",
-            "New Text": "...Is this what being a couple is\nall about?",
+            "New Text": "......Is this what lovers do?",
             "MT Text": "...Is this what being a couple is all about?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -404,12 +411,12 @@
             "Text Position": 1663,
             "Pointer Position": 848,
             "Original Text": "「……あの、真嶋くんはもう行っちゃいました",
-            "New Text": "...Um, Majima-kun has already\nleft. How long are we just gonna\nkeep doing this?",
+            "New Text": "...Um, Majima-kun already left.\nHow long are we going to stay like\nthis?",
             "MT Text": "...Um, Shimokura-kun already left.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -481,12 +488,12 @@
             "Text Position": 1776,
             "Pointer Position": 994,
             "Original Text": "「それに、自分は男子生徒なんですけどね、",
-            "New Text": "Besides, I'm a male student, you\nknow? It's just my appearance.",
+            "New Text": "Besides, I'm supposed to be a\nboy, you know. On the outside.",
             "MT Text": "And besides, I'm a male student, you know,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

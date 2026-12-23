@@ -15,10 +15,14 @@ import zipfile
 
 import build_candidate as builder
 from apply_verified_patch import apply
+from make_input_layout import write_layout
 from rom_verify import NitroRom
 from patch_save_labels import patch_bytes as patch_save_label_bytes
+from patch_arm9_touch_ui import patch_bytes as patch_arm9_touch_ui_bytes
 
 ROOT = Path(__file__).resolve().parents[1]
+# Other locally held dumps that must rebuild to the canonical input. Never shipped.
+INPUT_CHECK_DUMPS = [ROOT / 'Game Files/Ouran Koukou Host Club DS (Japan).nds']
 PART_BYTES = 8 * 1024 * 1024
 
 
@@ -76,6 +80,19 @@ def package(args):
         if not user_art.get('roundtrip_verified'):
             raise ValueError('User artwork did not pass pixel roundtrip verification.')
         reviewed_ui.update({item['path']: item for item in user_art['files']})
+    art_fixes = candidate.get('art_fixes')
+    seen_fix_paths = set()
+    if art_fixes:
+        if not art_fixes.get('roundtrip_verified'):
+            raise ValueError('Artwork corrections did not pass re-render verification.')
+        for asset in art_fixes['assets']:
+            for item in asset['files']:
+                # Several cells of one file are installed in turn: check the
+                # first input against the scaffold and the last output.
+                first = reviewed_ui.get(item['path'])
+                reviewed_ui[item['path']] = ({**item, 'input_sha256': first['input_sha256']}
+                                             if first and first is not item and item['path'] in seen_fix_paths else item)
+                seen_fix_paths.add(item['path'])
     public_user_art = ({**user_art, 'sources': [
         {key: value for key, value in source.items() if key != 'source_path'}
         for source in user_art['sources']]} if user_art else None)
@@ -98,6 +115,11 @@ def package(args):
             if (label_report['labels'] != candidate['save_labels']['labels']
                     or label_report['method'] != candidate['save_labels']['method']):
                 raise ValueError('Save-label edit report differs from the approved fixed-slot patch.')
+        if offset == 0x20 and candidate.get('touch_ui'):
+            expected_code, touch_report = patch_arm9_touch_ui_bytes(expected_code)
+            if (touch_report['speaker_refs_total'] != candidate['touch_ui']['speaker_refs_total']
+                    or touch_report['in_place_total'] != candidate['touch_ui']['in_place_total']):
+                raise ValueError('Touch-UI edit report differs from the approved fixed-slot patch.')
         if length != new_length or expected_code != packed.data[b:b+new_length]:
             raise ValueError('Game executable changed.')
     movie_paths = [name for name in packed.files if name.startswith('movie/') and name.endswith('.mods')]
@@ -121,39 +143,38 @@ Machine translation and AI assistance were used, with subsequent corrections.
 Complete bilingual review remains pending. See ACKNOWLEDGEMENTS.md for the
 original project note. Game rights belong to their respective owners.
 ''', encoding='utf-8')
-    capacity = 128 * 1024 * (1 << source.read_bytes()[0x14])
     manifest = {
         'version': args.label,
         'display_version': args.display_version,
         'status': 'Public beta; full bilingual review and route/hardware testing pending',
         'patch_input': {'game': 'Ouran High School Host Club DS (Japan)', 'game_code': 'COHJ',
                         'bytes': source.stat().st_size, 'sha256': builder.sha256(source)},
-        'input_normalization': {'padded_bytes': [capacity] if capacity > source.stat().st_size else [],
-                                'rule': 'Exact canonical prefix hash; additional bytes must be uniformly 00 or FF. No other normalization.'},
         'patch': {'path': f'{args.label}.bsdiff', 'bytes': patch.stat().st_size, 'sha256': builder.sha256(patch)},
         'output_rom': {'path': f'{args.label}.nds', 'bytes': target.stat().st_size, 'sha256': builder.sha256(target)},
         'movie_count': 22, 'subtitle_cues': 269, 'patch_roundtrip': True,
         'verification': candidate['verification'], 'changed_game_files_from_scaffold': changed,
         'scaffold': candidate['scaffold'],
-        'dialogue_font': candidate['dialogue_font'], 'ui_fixes': ui_fixes, 'user_art': public_user_art,
+        'dialogue_font': candidate['dialogue_font'], 'ui_fixes': ui_fixes, 'user_art': public_user_art, 'art_fixes': art_fixes,
         'save_labels': candidate.get('save_labels'),
-        'preserved': 'All unlisted game files match the scaffold. ARM9 changes are limited to the verified fixed-slot chapter labels when recorded; ARM7 is unchanged.',
+        'touch_ui': candidate.get('touch_ui'),
+        'banner': candidate.get('banner'),
+        'preserved': 'All unlisted game files match the scaffold. ARM9 edits cover the recorded save labels, touch dialogue, speaker references and interface text. ARM7 is unchanged.',
         'testing_limits': ['No fresh full-game playthrough or hardware test.', 'Complete contextual bilingual script review pending.',
                            'Complete bilingual listening review of subtitles pending.', 'Some scenery, movie text and ending credits remain Japanese.',
                            'Full route/save compatibility coverage remains incomplete.'],
         'feedback_url': args.feedback_url or None,
         'feedback_email': args.feedback_email or None,
     }
-    if args.normalization_manifest:
-        normalization_path = Path(args.normalization_manifest).resolve()
-        normalization = json.loads(normalization_path.read_text(encoding='utf-8'))
-        normalization_patch = normalization_path.parent / normalization['patch']['path']
-        if not normalization['roundtrip'] or builder.sha256(normalization_patch) != normalization['patch']['sha256']:
-            raise ValueError('Input conversion patch has not been verified')
-        if normalization['output_rom']['sha256'] != manifest['patch_input']['sha256']:
-            raise ValueError('Input conversion targets a different canonical ROM')
-        shutil.copy2(normalization_patch, release / normalization_patch.name)
-        manifest['alternate_inputs'] = [{key: normalization[key] for key in ('patch_input', 'patch', 'output_rom')}]
+    # Any complete dump is rebuilt into the canonical input; see make_input_layout.py.
+    layout_path = release / 'input-layout.json'
+    checks = [path for path in INPUT_CHECK_DUMPS if path.exists()]
+    layout = write_layout(source, layout_path, checks)
+    if not layout['secure_area_variants']:
+        raise ValueError('No verified encrypted-secure-area mask; run tools/make_secure_area_mask.py')
+    manifest['input_layout'] = {'path': layout_path.name, 'bytes': layout_path.stat().st_size,
+                                'sha256': builder.sha256(layout_path), 'checked_other_dumps': len(checks),
+                                'encrypted_secure_area_variants': len(layout['secure_area_variants']),
+                                'rule': 'Every game part must match the canonical dump; packaging may differ.'}
     (release / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
     (release / 'requirements.txt').write_text('bsdiff4==1.2.6\n', encoding='utf-8')
     (release / 'START_HERE.txt').write_text(f'''OURAN DS ENGLISH TRANSLATION — PUBLIC BETA 1
@@ -179,14 +200,13 @@ overwrite an existing output. Your original is read only. FAT32 output is
 supported. Enough free space is required for temporary files and the output.
 
 SUPPORTED INPUT
-Game code: COHJ
-Canonical size: {source.stat().st_size:,} bytes
-SHA-256: {manifest['patch_input']['sha256']}
-Also accepts {capacity:,}-byte copies only when the canonical prefix matches
-exactly and all remaining bytes are uniformly 00 or FF. This verifies padding
-equivalence, not compatibility with every retail dump. Other dumps remain
-unsupported. Never bypass a failed hash check; never send your ROM in a report.
-{('A second verified original layout is recognized and converted automatically. Its full SHA-256 is ' + manifest['alternate_inputs'][0]['patch_input']['sha256'] + '.') if manifest.get('alternate_inputs') else ''}
+Any complete, unmodified dump of the Japanese game (game code COHJ, revision 0):
+full-size or trimmed, any padding, any file layout, with or without the
+cartridge signature fields. The patcher checks every game file against the
+verified Japanese release and rebuilds the canonical ROM:
+  {source.stat().st_size:,} bytes, SHA-256 {manifest['patch_input']['sha256']}
+Modified, damaged or unrecognized encrypted dumps are refused, with a list of the parts
+that differ. Never bypass a failed check; never send your ROM in a report.
 
 PLAY
 Download melonDS from https://melonds.kuribo64.net/downloads.php and open the
@@ -277,19 +297,10 @@ Please do not attach a ROM.
         compressed = work / f'{name}.gz'
         length = convert_stream(body, compressed)
         streams[name] = {'bytes': length, 'parts': split_file(compressed, destination, name)}
+    shutil.copyfile(layout_path, site / 'dist/input-layout.json')
     web_manifest = dict(manifest)
     web_manifest['web_patch'] = {'format': 'ouran-bsdiff-gzip-v1', 'streams': streams}
-    for index, alternate in enumerate(web_manifest.get('alternate_inputs', [])):
-        conversion_raw = (release / alternate['patch']['path']).read_bytes()
-        c, d, _ = struct.unpack_from('<3q', conversion_raw, 8)
-        conversion_blocks = {'control': conversion_raw[32:32+c], 'diff': conversion_raw[32+c:32+c+d], 'extra': conversion_raw[32+c+d:]}
-        alternate_streams = {}
-        for name, body in conversion_blocks.items():
-            prefix = f'input-{index}-{name}'
-            compressed = work / f'{prefix}.gz'
-            length = convert_stream(body, compressed)
-            alternate_streams[name] = {'bytes': length, 'parts': split_file(compressed, destination, prefix)}
-        alternate['web_patch'] = {'format': 'ouran-bsdiff-gzip-v1', 'streams': alternate_streams}
+    shutil.copy2(layout_path, site / 'dist' / layout_path.name)
     web_manifest['offline_archive'] = {'path': archive.name, 'bytes': archive.stat().st_size,
                                        'sha256': builder.sha256(archive), 'parts': split_file(archive, destination, 'offline')}
     (site / 'dist/manifest.json').write_text(json.dumps(web_manifest, indent=2) + '\n', encoding='utf-8')
@@ -298,6 +309,10 @@ Please do not attach a ROM.
         checked = Path(check_dir) / 'verified.nds'
         apply(source, checked, release / 'manifest.json')
         offline_roundtrip = builder.sha256(checked) == builder.sha256(target)
+        for index, dump in enumerate(checks):
+            other = Path(check_dir) / f'other-{index}.nds'
+            apply(dump, other, release / 'manifest.json')
+            offline_roundtrip = offline_roundtrip and builder.sha256(other) == builder.sha256(target)
     result = {'archive': str(archive), 'archive_sha256': builder.sha256(archive), 'contains_rom': False,
               'offline_roundtrip': offline_roundtrip,
               'preserved_movies': len(movie_paths), 'changed_game_files': changed,
@@ -314,6 +329,5 @@ if __name__ == '__main__':
     parser.add_argument('--site-dir', default=str(ROOT / 'sites/ouran-english-beta-publish'))
     parser.add_argument('--feedback-url')
     parser.add_argument('--feedback-email')
-    parser.add_argument('--normalization-manifest')
-    parser.add_argument('--site-url', default='https://ouran-ds-english-beta.lancej1011.chatgpt.site')
+    parser.add_argument('--site-url', default='https://ouran.18hrshift.com')
     package(parser.parse_args())

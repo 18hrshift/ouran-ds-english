@@ -32,11 +32,12 @@
             "Text Position": 522,
             "Pointer Position": 276,
             "Original Text": "「……そんなの知らないよ！　とにかくそうゆうもしも話は嫌いなんだ！　仮定ほどあてにならない話ってないだろ！！」",
-            "New Text": "...I don't know! I hate what-ifs.\nNothing's less reliable than\nassumptions!",
+            "New Text": "...How should I know?! I just hate\n'what if' stories like this!\nNothing's less reliable than a\nhypothetical!!",
             "MT Text": "...I don’t know about that! Anyway, I hate hypothetical stuff like that! There’s nothing less reliable than assumptions!!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -84,11 +85,12 @@
             "Text Position": 635,
             "Pointer Position": 364,
             "Original Text": "「だろ！？　とにかくハルヒから仮定の話を持ち出されるのは嫌なんだ。すごくイライラする」",
-            "New Text": "Right!? Anyway, I really hate it\nwhen Haruhi brings up\nhypothetical stuff. It drives me\nnuts.",
+            "New Text": "Right?! Anyway, I hate it when you\nbring up hypotheticals, Haruhi.\nIt really irritates me.",
             "MT Text": "Right!? Anyway, I really hate it when Haruhi brings up hypothetical stuff. It drives me nuts.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -110,11 +112,12 @@
             "Text Position": 734,
             "Pointer Position": 408,
             "Original Text": "「それは……ごめん」",
-            "New Text": "Sorry about that...",
+            "New Text": "That's... sorry.",
             "MT Text": "Sorry about that...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -123,11 +126,12 @@
             "Text Position": 753,
             "Pointer Position": 424,
             "Original Text": "ちょっと無神経だったかな。",
-            "New Text": "Maybe I was a little insensitive.",
+            "New Text": "Maybe that was a little\ninsensitive.",
             "MT Text": "Maybe I was a little insensitive.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -136,11 +140,12 @@
             "Text Position": 786,
             "Pointer Position": 440,
             "Original Text": "自分は図太いところがあるから、繊細な話題が苦手な部分がある。",
-            "New Text": "I'm thick-skinned, so I suck at\ndelicate topics.",
+            "New Text": "I'm thick-skinned, so I'm not good\nwith delicate subjects.",
             "MT Text": "I'm thick-skinned, so I suck at delicate topics.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -149,11 +154,12 @@
             "Text Position": 834,
             "Pointer Position": 456,
             "Original Text": "光にとって触れられたくない繊細な部分に触れてしまったのかもしれない。",
-            "New Text": "Maybe I touched a sore spot\nHikaru doesn't want anyone to\nmention.",
+            "New Text": "Maybe I touched a sensitive spot\nthat Hikaru didn't want touched.",
             "MT Text": "Maybe I touched on a sensitive spot that Light doesn't want to be touched.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

@@ -19,12 +19,12 @@
             "Text Position": 710,
             "Pointer Position": 374,
             "Original Text": "液晶画面には、最後に撮れた画像が映っている",
-            "New Text": "The last photo I took is still\nshowing up on the LCD screen...",
+            "New Text": "The LCD screen shows the last\npicture it took, but...",
             "MT Text": "The last photo I took is still showing up on the LCD screen.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -48,11 +48,12 @@
             "Text Position": 772,
             "Pointer Position": 402,
             "Original Text": "レンズのところが……。",
-            "New Text": "The lens part...",
+            "New Text": "The lens is...",
             "MT Text": "The lens part...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -100,11 +101,12 @@
             "Text Position": 805,
             "Pointer Position": 490,
             "Original Text": "「完全に壊れてるね」",
-            "New Text": "Completely broken, huh?",
+            "New Text": "It's totally broken.",
             "MT Text": "Completely broken, huh?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -126,11 +128,12 @@
             "Text Position": 834,
             "Pointer Position": 534,
             "Original Text": "「日頃の行いが悪いからだな」",
-            "New Text": "It's because you're a bad person\nusually.",
+            "New Text": "That's what you get for your\nusual behavior.",
             "MT Text": "It's because you're a bad person usually.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -152,11 +155,12 @@
             "Text Position": 889,
             "Pointer Position": 578,
             "Original Text": "「殿にだけは言われたくないでーす！」",
-            "New Text": "I don't wanna hear that from you!",
+            "New Text": "That's the last thing we want to\nhear from you, milord!",
             "MT Text": "I don't wanna hear that from you!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -178,12 +182,12 @@
             "Text Position": 927,
             "Pointer Position": 622,
             "Original Text": "「壊れちゃったからしょうがないけど、",
-            "New Text": "It's broken, so there's nothing\nto be done, but that's such a\nshame!",
+            "New Text": "It's broken, so it can't be\nhelped, but that's too bad, huh.",
             "MT Text": "It's broken so there's nothing I can do about it, but",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -207,11 +211,12 @@
             "Text Position": 995,
             "Pointer Position": 650,
             "Original Text": "自分は別に、残念じゃないんですけど。",
-            "New Text": "I'm not really disappointed\nthough.",
+            "New Text": "I'm not particularly\ndisappointed, though.",
             "MT Text": "I'm not really disappointed though.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

@@ -1,0 +1,177 @@
+11|Rewind|Zurück
+27|Use the bottom screen.|Nutze den unteren Screen.
+27|Quick load complete.|Schnellladen fertig.
+27|No data.|Keine Daten.
+11|What?|Was?
+11|Hmm~|Mmm~
+11|Oh?|Oh?
+15|...What?|...Was?
+15|Stop it.|Lass das.
+15|...Heh.|...He.
+15|Don't push!|Nicht schubsen!
+15|Mitsukuni...|Mitsukuni...
+15|Haruhi...|Haruhi...
+15|Hey!|Hey!
+15|...Hm.|...Hm.
+15|Stop shaking!|Nicht wackeln!
+15|No, not that!|Das nicht!
+19|...What is it?|...Was ist los?
+19|Not there.|Nicht da.
+19|Doing what?|Was machst du?
+19|H-Haruhi?|H-Haruhi?
+19|Yeah, I'm fine.|Ja, alles gut.
+19|I have no fever.|Kein Fieber.
+19|...Haruhi?|...Haruhi?
+19|Haru-chan?|Haru-chan?
+19|What's this?|Was ist das?
+19|Ehehehe...|Ehehehe...
+19|No need to worry.|Keine Sorge.
+19|...No problem.|...Kein Problem.
+19|H-Hey...|H-Hey...
+19|Cute hands.|Süße Hände.
+19|...Doing what?|...Was tust du?
+19|I'm fine...|Mir geht's gut...
+19|...What's wrong?|...Was ist?
+19|Haruhi, stop.|Haruhi, stopp.
+19|Later, please.|Später, bitte.
+19|...Sorry.|...Sorry.
+19|Something on me?|Hab ich was?
+19|That tickles!|Das kitzelt!
+19|Wrong, Haruhi!|Falsch, Haruhi!
+19|Hm, what's up?|Hm, was ist los?
+19|What a cute face.|So süßes Gesicht.
+23|More gently...|Etwas sanfter...
+23|Just a little more.|Noch ein Stück.
+23|I'm ok, I can stand.|Schon gut, ich steh.
+23|Don't touch me...|Fass mich nicht an...
+23|Sorry, just a bit...|Sorry, nur kurz...
+23|Haruhi, what are...|Haruhi, was soll...?
+23|Hm? Hard to breathe?|Hm? Keine Luft?
+23|Wanna hold hands?|Händchen halten?
+23|Not there~|Nicht da~
+23|...I have no fever.|...Kein Fieber.
+23|Read the script!|Lies das Skript!
+23|Poor thing...|Armes Ding...
+23|Hm? What's wrong?|Hm? Was ist los?
+23|Really there?|Echt genau da?
+23|Don't get in the way!|Nicht im Weg stehen!
+23|Thank you, Haruhi.|Danke, Haruhi.
+23|Wait a minute...|Warte kurz...
+23|Is something on me?|Klebt was an mir?
+23|I said not there!|Ich sagte, nicht da!
+23|Where to, Haruhi?!|Wohin, Haruhi?!
+23|...Fine. I can stand.|...Gut. Ich steh.
+23|I'm not hurt at all.|Bin unverletzt.
+23|Ugh... don't pull.|Ugh... nicht ziehen.
+23|Knock it off, Haruhi.|Lass das, Haruhi.
+23|Don't worry about me.|Mach dir keine Sorge.
+23|Haha, that tickles.|Haha, das kitzelt.
+27|Thanks, Haruhi...|Danke, Haruhi...
+27|It doesn't... hurt.|Es tut... nicht weh.
+27|...Leave me alone.|...Lass mich in Ruhe.
+27|Ehh~ Not me~|Ehh~ Ich nicht~
+27|Cute, isn't it?|Süß, oder?
+27|I told you, that's wrong!|Ich sag doch, falsch!
+27|Haruhi, what gives?|Haruhi, was soll das?
+27|Stop doing stupid things.|Lass den Unsinn.
+27|Where ya looking, nya?|Wo schaust du hin, miau?
+27|Usa-chan is totally fine.|Usa-chan geht's gut.
+27|There... I'm okay.|So... mir geht's gut.
+27|Don't look away from me!|Nicht wegschauen!
+27|That tickles, Haruhi.|Das kitzelt, Haruhi.
+27|Yeah, I'll protect you!|Ja, ich beschütz dich!
+27|That's cute too, right~!|Auch süß, oder~!
+27|Don't worry, Haru-chan.|Keine Sorge, Haru-chan.
+27|Don't leave Daddy's side.|Bleib bei Papa.
+27|...It only grazed me.|...Nur gestreift.
+31|Huh? You're drinking too?!|Hä? Du trinkst auch?!
+31|Hey, stop pushing!|Hey, nicht drängeln!
+31|It's not like I'm tired.|Bin gar nicht müde.
+31|So I'm not good enough...|Ich reiche wohl nicht...
+31|Is there lint on me or what?|Ist da ein Fussel?
+31|You have to stay still!|Du musst stillhalten!
+31|Don't rush me like that.|Dräng mich nicht so.
+31|Will you hold my hand?|Gibst du mir die Hand?
+31|What are you trying to do?|Was hast du vor?
+31|There really is something?|Ist da wirklich was?
+31|Hey, hey, where ya looking?!|Hey, wo schaust du hin?!
+31|Hey, I said that tickles!|Hey, das kitzelt doch!
+31|...Could you not bother me?|...Stör mich nicht.
+31|That's my ear, not a shell~|Mein Ohr, keine Muschel~
+31|Hahaha, don't push so hard.|Hahaha, nicht so fest.
+31|Relax, I'm all better now.|Alles gut, bin fit.
+31|Ow-ow?! Don't pull!|Au-au?! Nicht ziehen!
+35|Is something on my face or what?|Hab ich was im Gesicht?
+35|Hey, what're you doing, Haruhi?|Hey, was machst du, Haruhi?
+35|Sorry, but don't get in my way.|Sorry, steh nicht im Weg.
+35|Haru-chan, where ya looking~?|Haru-chan, wo guckst du~?
+35|Usa-chan will protect you too!|Usa-chan schützt dich auch!
+35|Bedhead? Is it bedhead?!|Wuschelhaare? Echt?!
+35|Want to touch anywhere else?|Willst du mehr anfassen?
+35|Oh, looking away from me?|Oh, schaust du weg?
+39|If Haruhi's safe,\nthat's enough...|Ist Haruhi sicher,\nreicht mir das...
+39|So you're coming into\nour world...|Du kommst also in\nunsere Welt...
+39|I won't let anyone\nhurt you again...|Niemand verletzt dich\nnoch einmal...
+39|His cheek's dirty...\nShould I wipe it?|Schmutzige Wange...\nWegwischen?
+47|If you want more debt,\nI won't stop you.|Willst du mehr Schulden,\nhalt ich dich nicht.
+15|Good result.|Gutes Ergebnis.
+19|Keep it up.|Weiter so!
+23|Amazing, Haruhi!|Klasse, Haruhi!
+23|So-so... I guess.|Na ja... geht so.
+23|Nice job, Haruhi!|Gut, Haruhi!
+27|Not doing... so great.|Läuft nicht... so gut.
+27|Amazing, Haru-chan!|Klasse, Haru-chan!
+27|...Is this really fine?|...Ist das echt okay?
+27|You even trying, Haruhi?|Gibst du dir Mühe?
+31|Let's do our best together!|Geben wir unser Bestes!
+31|That's Daddy's girl!|Das ist Papas Tochter!
+31|Can't you do a bit better?|Geht's nicht besser?
+35|Feeling sick or something, nya?|Fühlst du dich krank, miau?
+35|Haruhi, you can still do better.|Haruhi, das geht noch besser.
+35|Neither good nor bad. Mediocre.|Weder gut noch schlecht. Naja.
+39|...Here, borrow\nUsa-chan, okay?|...Hier, leih dir\nUsa-chan, okay?
+39|Maybe you should try\na little harder?|Gib dir vielleicht\nmehr Mühe?
+39|Hmm...\nNot bad, but not great either.|Hmm...\nNicht übel, aber geht so.
+39|If that's your best,\nso be it.|Wenn das alles ist,\nna gut.
+43|The club's suspended, so\nnothing changed...|Club suspendiert,\nnichts passiert...
+47|...No change, huh.\nWell, that's expected today.|...Keine Änderung.\nHeute war das klar.
+51|I messed up...\nGotta be more careful\nday to day.|Mist...\nIch muss täglich mehr\naufpassen.
+51|That went pretty well.\nLet's keep this pace up.|Das lief echt gut.\nHalten wir das Tempo.
+51|Felt pretty good.\nGlad I got to chat with guests.|Lief echt gut.\nNett mit Gästen geredet.
+59|I messed up...\nEspecially now,\nI need to be careful.|Mist...\nGerade jetzt muss ich\nbesonders aufpassen.
+59|...Man, that's rough.\nI didn't think it'd go this badly.|...Mann, das lief übel.\nHätte ich nicht gedacht.
+11|Prologue|Prolog
+7|Ep. 1|Ep. 1
+31|Ep. 1\nLove Production Plan|Ep. 1\nLiebesproduktion
+7|Ep. 2|Ep. 2
+23|Ep. 2\nCommoner Culture|Ep. 2\nBürgerkultur
+27|Ep. 2\nKidnap & Hot Springs|Ep. 2\nEntführung & Bad
+7|Ep. 3|Ep. 3
+27|Ep. 3\nThe Blue-Eyed Guest|Ep. 3\nBlauäugiger Gast
+7|Ep. 4|Ep. 4
+31|Ep. 4\nSuspend the Club!|Ep. 4\nClub suspendieren!
+7|Ep. 5|Ep. 5
+23|Ep. 5\nBonds Above All|Ep. 5\nStarke Bande
+23|Always the Two of Us|Immer wir beide
+23|An Ideal Relationship?|Ideale Beziehung?
+19|Inside the Line|Innerhalb der Linie
+23|Our Sanctuary|Unser Zufluchtsort
+23|A Sweeeet Life|Ein süßes Leben
+23|Someone on My Mind|Jemand Besonderes
+15|With Dad|Mit Papa
+27|Kyoya vs.\nNekozawa-senpai|Kyoya vs.\nNekozawa-senpai
+15|Hikaru's Advice|Hikarus Rat
+19|Twins' Service Day|Zwillinge-Tag
+19|Honey's Worries|Honeys Sorgen
+23|Mori & His Fans|Mori & Fans
+16|What's the plan?|Was steht an?
+20|...What shall we do?|...Was tun wir?
+20|We've awaited you.|Wir warten schon.
+22|What should we do?|Was sollen wir tun?
+24|...Welcome to our club.|...Willkommen im Club.
+26|Hi there! Welcome!|Hallo! Willkommen!
+28|Welcome to Ouran Host Club!|Willkommen im Host Club!
+28|How may I help you today?|Wie kann ich dir helfen?
+32|Welcome! Want some cake?|Willkommen! Etwas Kuchen?
+41|What would you like\non today's menu?|Was darf es heute\nvon der Karte sein?
+53|Hey, what shall we do today?\nOh, want some milk?|Hey, was machen wir?\nOh, möchtest du Milch?

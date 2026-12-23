@@ -19,12 +19,12 @@
             "Text Position": 1700,
             "Pointer Position": 244,
             "Original Text": "準備室に入ると、鏡夜先輩はすぐにノートパソ",
-            "New Text": "I enter the prep room;\nKyoya-senpai opens his laptop\nand starts working.",
+            "New Text": "When we entered the prep room,\nKyoya-senpai immediately opened\nhis laptop and started working.",
             "MT Text": "When I entered the prep room, Senpai Kaguya was immediately on her notebook PC",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -48,12 +48,12 @@
             "Text Position": 1772,
             "Pointer Position": 288,
             "Original Text": "ついでって、ノートパソコンだったんだ。いや、",
-            "New Text": "By the way, I got a laptop. But\nnever mind...",
+            "New Text": "So the thing he was picking up was\na laptop. No, more\nimportantly...",
             "MT Text": "By the way, it was a laptop. No, wait,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -158,12 +158,12 @@
             "Text Position": 1943,
             "Pointer Position": 444,
             "Original Text": "「両親の経営する製薬会社は、いくつか魅力的",
-            "New Text": "So my parents' pharmaceutical\ncompany owns patents on some\nattractive new drugs?",
+            "New Text": "And that his parents'\npharmaceutical company holds\npatents on several attractive\nnew drugs.",
             "MT Text": "My parents' pharmaceutical company has a few perks.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -200,12 +200,12 @@
             "Text Position": 2029,
             "Pointer Position": 500,
             "Original Text": "「……すみません、鏡夜先輩は何のために真嶋",
-            "New Text": "...Sorry, Kyoya-senpai, but I\ndon't know why you went to see\nMajima-kun.",
+            "New Text": "...Sorry, but I don't\nunderstand why you went to see\nMajima-kun, Kyoya-senpai.",
             "MT Text": "...Sorry, Senpai, why are you bothering Shima?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene QA correction 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -242,12 +242,12 @@
             "Text Position": 2106,
             "Pointer Position": 556,
             "Original Text": "「顔見知りになっていて損はないと思っただ",
-            "New Text": "I thought it wouldn't hurt to know\nhim--but... I've heard some\npretty interesting stories.",
+            "New Text": "I'd like to say it never hurts to be\nacquainted... but I did hear\nsome interesting things.",
             "MT Text": "I thought it wouldn't hurt to know him.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -286,11 +286,12 @@
             "Text Position": 2196,
             "Pointer Position": 612,
             "Original Text": "まっすぐに画面を見つめて、キーボードを打つ。",
-            "New Text": "Staring straight at the screen, I\nstart typing on the keyboard.",
+            "New Text": "He stared straight at the screen\nas he typed.",
             "MT Text": "Staring straight at the screen, I start typing on the keyboard.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -341,11 +342,12 @@
             "Text Position": 2342,
             "Pointer Position": 684,
             "Original Text": "まだ話が見えないんですけど――。",
-            "New Text": "I still can't see where this is\ngoing--.",
+            "New Text": "I still don't see where this is\ngoing--",
             "MT Text": "I still can't see where this is going―.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -367,12 +369,12 @@
             "Text Position": 2388,
             "Pointer Position": 728,
             "Original Text": "「あれ？　鏡夜先輩、制服に何か動物の毛みた",
-            "New Text": "Hey? Kyoya-senpai, there's\nsomething that looks like animal\nfur on your uniform!",
+            "New Text": "Huh? Kyoya-senpai, there's\nsomething like animal hair on your\nuniform.",
             "MT Text": "Oh? Mirror Night, I think there's some animal fur on your uniform.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -409,12 +411,12 @@
             "Text Position": 2473,
             "Pointer Position": 784,
             "Original Text": "「……ん。ちょうど見えにくい部分についてい",
-            "New Text": "... Hm. It seems to be on a spot\nthat's hard to reach. Would you\nmind getting it for me?",
+            "New Text": "...Hm. It seems to be somewhere\nI can't see. Sorry, but could you\nget it for me?",
             "MT Text": "...hm. Just go to the parts that are hard to see.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -451,12 +453,12 @@
             "Text Position": 2567,
             "Pointer Position": 840,
             "Original Text": "「いいですよ。じゃあ、ちょっと動かないでく",
-            "New Text": "Sure thing! Just stay still,\nokay?",
+            "New Text": "Sure. Then hold still for a\nsecond.",
             "MT Text": "Sure thing. So don't move, okay?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -502,11 +504,12 @@
             "Text Position": 2612,
             "Pointer Position": 930,
             "Original Text": "「ありがとう、ハルヒ」",
-            "New Text": "Thanks, Haruhi",
+            "New Text": "Thank you, Haruhi.",
             "MT Text": "「Thanks, Haruhi」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -596,11 +599,12 @@
             "Text Position": 2726,
             "Pointer Position": 1074,
             "Original Text": "「犬って……、学校でですか？」",
-            "New Text": "Like, dogs... at school?",
+            "New Text": "A dog... at school?",
             "MT Text": "Like, dogs... at school?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -622,11 +626,12 @@
             "Text Position": 2755,
             "Pointer Position": 1118,
             "Original Text": "「ああ、何か問題でも？」",
-            "New Text": "Oh, is there a problem or\nsomething?",
+            "New Text": "Yes. Is there a problem?",
             "MT Text": "Oh, is there a problem or something?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -648,12 +653,12 @@
             "Text Position": 2797,
             "Pointer Position": 1162,
             "Original Text": "「いえ、大丈夫なんでしょうか？　校則違反か",
-            "New Text": "I'm not sure if that's okay... We\ndon't know if it breaks the school\nrules.",
+            "New Text": "Um, is that okay? I don't know if\nit's against school rules,\nthough.",
             "MT Text": "Nah, are you sure that's okay? It might break the school rules.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -690,12 +695,12 @@
             "Text Position": 2877,
             "Pointer Position": 1218,
             "Original Text": "「いいんじゃないか。他に迷惑をかけられた生",
-            "New Text": "Isn't that fine? As long as nobody\nelse complains, I'll leave it to\nhim.",
+            "New Text": "I don't see why not. As long as no\nother students or staff are\nbothered, I'll leave it to him.",
             "MT Text": "Isn't that fine? I haven't caused trouble for anyone else in my life.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -732,12 +737,12 @@
             "Text Position": 2954,
             "Pointer Position": 1274,
             "Original Text": "「それに真嶋君は将来、獣医を目指しているそ",
-            "New Text": "Besides, Majima-kun wants to be a\nvet, so this shouldn't be bad for\nyou.",
+            "New Text": "Besides, Majima-kun apparently\nwants to become a vet, so it's not\nbad experience.",
             "MT Text": "And besides, Shinjima-kun is aiming to be a vet in the future.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -783,12 +788,12 @@
             "Text Position": 3038,
             "Pointer Position": 1348,
             "Original Text": "「獣医ですか？　そうすると、ご両親の会社の",
-            "New Text": "Are you a vet? Then you're not\ntaking over your parents'\ncompany, are you?",
+            "New Text": "A vet? Then he won't take over his\nparents' company?",
             "MT Text": "Are you a vet? Then that means your parents' company is the one that...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1007,11 +1012,12 @@
             "Text Position": 3397,
             "Pointer Position": 1640,
             "Original Text": "「はあ……、それじゃあ自分はこれで」",
-            "New Text": "Phew... guess I'll leave it at\nthat then.",
+            "New Text": "Uh-huh... Then I'll be going.",
             "MT Text": "「Phew... guess I'll leave it at that then.」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

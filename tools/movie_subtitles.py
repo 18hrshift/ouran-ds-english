@@ -5,12 +5,13 @@ Run setup_video_tools.sh in WSL first. Outputs are local game-derived media.
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import subprocess
 from fractions import Fraction
 
 ROOT = Path(__file__).resolve().parents[1]
-WORK = ROOT / "work/video_subtitles"
+WORK = ROOT / os.environ.get("OURAN_MOVIE_WORK", "work/video_subtitles")   # localized movies: tools/localize_movies.py
 
 
 def linux(path):
@@ -71,7 +72,10 @@ def export(cues):
     lines = ["[Script Info]", "Title: Ouran movie subtitles - DRAFT", "ScriptType: v4.00+",
              "PlayResX: 256", "PlayResY: 192", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
              "[V4+ Styles]", "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-             "Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1", "",
+             "Style: Default,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1",
+             # Translated on-screen Japanese text (captions, title cards): same look, top of screen.
+             "Style: Caption,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,8,8,8,6,1",
+             "Style: CaptionLow,DejaVu Sans Condensed,12,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1,0,2,8,8,7,1", "",
              "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     for cue in data["cues"]:
         start, end = cue["start_frame"], cue["end_frame"]
@@ -82,6 +86,19 @@ def export(cues):
         if len(cue["english"].splitlines()) > 2 or "{" in text or "}" in text:
             raise ValueError("subtitle exceeds two lines or contains ASS markup")
         lines.append(f"Dialogue: 0,{timestamp(start)},{timestamp(end)},Default,{cue['speaker']},0,0,0,,{text}")
+    previous_end = 0
+    for caption in data.get("captions", []):
+        start, end = caption["start_frame"], caption["end_frame"]
+        if not previous_end <= start < end <= data["frame_count"]:
+            raise ValueError("invalid or overlapping on-screen caption interval")
+        previous_end = end
+        text = caption["english"].replace("\n", r"\N")
+        if len(caption["english"].splitlines()) > 2 or "{" in text or "}" in text:
+            raise ValueError("caption exceeds two lines or contains ASS markup")
+        low = caption.get("position") == "bottom"
+        if low and any(c["start_frame"] < end and start < c["end_frame"] for c in data["cues"]):
+            raise ValueError("a bottom caption may not overlap dialogue")
+        lines.append(f"Dialogue: 1,{timestamp(start)},{timestamp(end)},{'CaptionLow' if low else 'Caption'},,0,0,0,,{text}")
     output = Path(cues).with_suffix(".ass")
     output.write_text("\n".join(lines) + "\n", encoding="utf-8-sig")
     print(output)

@@ -1,0 +1,686 @@
+{
+ "ev8001": {
+  "en": "Ep. 1:/Operation Love Production",
+  "es": "Ep. 1:/Operación Producción del Amor",
+  "fr": "Ép. 1 :/Opération Coup de foudre",
+  "pt-BR": "Ep. 1:/Operação Produção do Amor",
+  "it": "Ep. 1:/Operazione Produzione d'Amore",
+  "de": "Ep. 1:/Operation Liebesproduktion",
+  "hu": "1. rész:/Szerelemgyártó akció"
+ },
+ "ev8002": {
+  "en": "Ep. 2:/Kidnapping & Hot Springs",
+  "es": "Ep. 2:/Secuestro y aguas termales",
+  "fr": "Ép. 2 :/Enlèvement et sources chaudes",
+  "pt-BR": "Ep. 2:/Sequestro e águas termais",
+  "it": "Ep. 2:/Rapimento e terme",
+  "de": "Ep. 2:/Entführung & heiße Quellen",
+  "hu": "2. rész:/Emberrablás és termálfürdő"
+ },
+ "ev8003": {
+  "en": "Ep. 3:/Enter the Blue-Eyed Guest",
+  "es": "Ep. 3:/El invitado de ojos azules",
+  "fr": "Ép. 3 :/L'invité aux yeux bleus",
+  "pt-BR": "Ep. 3:/O convidado de olhos azuis",
+  "it": "Ep. 3:/L'ospite dagli occhi azzurri",
+  "de": "Ep. 3:/Der Gast mit den blauen Augen",
+  "hu": "3. rész:/A kék szemű vendég"
+ },
+ "ev8004": {
+  "en": "Ep. 4:/Shut Down the Host Club",
+  "es": "Ep. 4:/Cierren el Host Club",
+  "fr": "Ép. 4 :/Fermez le Host Club",
+  "pt-BR": "Ep. 4:/Fechem o Host Club",
+  "it": "Ep. 4:/Chiudete l'Host Club",
+  "de": "Ep. 4:/Schließt den Host Club",
+  "hu": "4. rész:/A Host Club felfüggesztése"
+ },
+ "ev8005": {
+  "en": "Ep. 5:/Bonds Stronger Than All",
+  "es": "Ep. 5:/Lazos más fuertes que nada",
+  "fr": "Ép. 5 :/Des liens plus forts que tout",
+  "pt-BR": "Ep. 5:/Laços mais fortes que tudo",
+  "it": "Ep. 5:/Legami più forti di tutto",
+  "de": "Ep. 5:/Stärker als alles: unser Band",
+  "hu": "5. rész:/Mindennél erősebb kötelék"
+ },
+ "ev8006": {
+  "en": "Epilogue:/Always the Two of Us",
+  "es": "Epílogo:/Siempre los dos juntos",
+  "fr": "Épilogue :/Toujours tous les deux",
+  "pt-BR": "Epílogo:/Sempre nós dois",
+  "it": "Epilogo:/Sempre noi due",
+  "de": "Epilog:/Immer wir zwei",
+  "hu": "Epilógus:/Örökké kettesben"
+ },
+ "ev8007": {
+  "en": "Epilogue:/An Ideal Relationship?",
+  "es": "Epílogo:/¿La relación ideal?",
+  "fr": "Épilogue :/Une relation idéale ?",
+  "pt-BR": "Epílogo:/A relação ideal?",
+  "it": "Epilogo:/Il rapporto ideale?",
+  "de": "Epilog:/Die ideale Beziehung?",
+  "hu": "Epilógus:/Ideális kapcsolat?"
+ },
+ "ev8008": {
+  "en": "Epilogue:/Inside the Line",
+  "es": "Epílogo:/Dentro de la línea",
+  "fr": "Épilogue :/De ce côté de la ligne",
+  "pt-BR": "Epílogo:/Dentro da linha",
+  "it": "Epilogo:/Dentro la linea",
+  "de": "Epilog:/Innerhalb der Linie",
+  "hu": "Epilógus:/A vonalon belül"
+ },
+ "ev8009": {
+  "en": "Epilogue:/Our Sanctuary",
+  "es": "Epílogo:/Nuestro santuario",
+  "fr": "Épilogue :/Notre sanctuaire",
+  "pt-BR": "Epílogo:/Nosso santuário",
+  "it": "Epilogo:/Il nostro santuario",
+  "de": "Epilog:/Unser Heiligtum",
+  "hu": "Epilógus:/A mi menedékünk"
+ },
+ "ev8010": {
+  "en": "Epilogue:/A Sweeeet Life",
+  "es": "Epílogo:/Una dulce vida",
+  "fr": "Épilogue :/La vie en douceur",
+  "pt-BR": "Epílogo:/Uma doce vida",
+  "it": "Epilogo:/Una vita dolceee",
+  "de": "Epilog:/Ein süßes Leben",
+  "hu": "Epilógus:/Édeees élet"
+ },
+ "ev8011": {
+  "en": "Epilogue:/Someone on My Mind",
+  "es": "Epílogo:/Alguien especial",
+  "fr": "Épilogue :/Quelqu'un de spécial",
+  "pt-BR": "Epílogo:/Alguém especial",
+  "it": "Epilogo:/Qualcuno di speciale",
+  "de": "Epilog:/Jemand Besonderes",
+  "hu": "Epilógus:/Valaki a szívemben"
+ },
+ "ev8012": {
+  "en": "Ep. 2:/Studying Commoner Culture",
+  "es": "Ep. 2:/Cultura plebeya",
+  "fr": "Ép. 2 :/La culture roturière",
+  "pt-BR": "Ep. 2:/Cultura plebeia",
+  "it": "Ep. 2:/La cultura dei plebei",
+  "de": "Ep. 2:/Bürgerliche Kultur",
+  "hu": "2. rész:/Közrendű kultúra"
+ },
+ "disclaimer": {
+  "en": "This story is a work of fiction and has/no connection to real people or groups.",
+  "es": "Esta historia es una obra de ficción sin/relación con personas o grupos reales.",
+  "fr": "Cette histoire est une œuvre de fiction, sans/lien avec des personnes ou groupes réels.",
+  "pt-BR": "Esta história é uma obra de ficção, sem/relação com pessoas ou grupos reais.",
+  "it": "Questa storia è un'opera di fantasia, senza/legami con persone o gruppi reali.",
+  "de": "Diese Geschichte ist frei erfunden, ohne Bezug/zu echten Personen oder Gruppen.",
+  "hu": "Ez a történet a képzelet szüleménye,/nincs köze valós személyekhez vagy csoportokhoz."
+ },
+ "commentator": {
+  "en": "Commentator",
+  "es": "Comentarista",
+  "fr": "Commentatrice",
+  "pt-BR": "Comentarista",
+  "it": "Commentatrice",
+  "de": "Kommentatorin",
+  "hu": "Kommentátor"
+ },
+ "touchexit": {
+  "en": "Touch to Exit",
+  "es": "Toca para salir",
+  "fr": "Touchez pour quitter",
+  "pt-BR": "Toque para sair",
+  "it": "Tocca per uscire",
+  "de": "Zum Beenden tippen",
+  "hu": "Érintsd a kilépéshez"
+ },
+ "touchhim": {
+  "en": "Touch him on the lower screen.",
+  "es": "Tócalo en la pantalla inferior.",
+  "fr": "Touchez-le sur l'écran du bas.",
+  "pt-BR": "Toque nele na tela de baixo.",
+  "it": "Toccalo sullo schermo in basso.",
+  "de": "Berühre ihn auf dem unteren Bild.",
+  "hu": "Érintsd meg az alsó képernyőn."
+ },
+ "endcontact": {
+  "en": "Press A to end Contact Heart.",
+  "es": "Pulsa A para terminar.",
+  "fr": "Appuyez sur A pour terminer.",
+  "pt-BR": "Aperte A para terminar.",
+  "it": "Premi A per terminare.",
+  "de": "Mit A beenden.",
+  "hu": "A gomb: befejezés."
+ },
+ "kuji": {
+  "en": "GREAT/MID/SMALL/LATE/BAD",
+  "es": "GRAN/MEDIA/POCA/FUTURA/MALA",
+  "fr": "GRANDE/BONNE/PETITE/FUTURE/MAL",
+  "pt-BR": "GRANDE/BOA/POUCA/FUTURA/AZAR",
+  "it": "GRANDE/BUONA/PICCOLA/FUTURA/MALE",
+  "de": "GROSS/GUT/KLEIN/SPÄT/PECH",
+  "hu": "NAGY/JÓ/KIS/KÉSŐI/ROSSZ"
+ },
+ "kujitab": {
+  "en": "Fortune Image Gallery",
+  "es": "Galería de la suerte",
+  "fr": "Galerie des oracles",
+  "pt-BR": "Galeria da sorte",
+  "it": "Galleria della sorte",
+  "de": "Orakel-Galerie",
+  "hu": "Jóskép-galéria"
+ },
+ "gallery": {
+  "en": "GALLERY",
+  "es": "GALERÍA",
+  "fr": "GALERIE",
+  "pt-BR": "GALERIA",
+  "it": "GALLERIA",
+  "de": "GALERIE",
+  "hu": "GALÉRIA"
+ },
+ "found": {
+  "en": "Found",
+  "es": "Vistas",
+  "fr": "Vues",
+  "pt-BR": "Vistas",
+  "it": "Viste",
+  "de": "Fund",
+  "hu": "Megvan"
+ },
+ "rates": {
+  "en": "Host Club Request Rates",
+  "es": "Índice de solicitudes",
+  "fr": "Taux de demandes",
+  "pt-BR": "Índice de pedidos",
+  "it": "Indice delle richieste",
+  "de": "Anfragequote",
+  "hu": "Kérésarány"
+ },
+ "debtleft": {
+  "en": "Debt left:",
+  "es": "Deuda:",
+  "fr": "Dette :",
+  "pt-BR": "Dívida:",
+  "it": "Debito:",
+  "de": "Schulden:",
+  "hu": "Tartozás:"
+ },
+ "yen": {
+  "en": "yen",
+  "es": "yen",
+  "fr": "yen",
+  "pt-BR": "ienes",
+  "it": "yen",
+  "de": "Yen",
+  "hu": "jen"
+ },
+ "debtpaid": {
+  "en": "Debt Paid Off! Congratulations!!",
+  "es": "¡Deuda pagada! ¡Felicidades!",
+  "fr": "Dette payée ! Félicitations !",
+  "pt-BR": "Dívida paga! Parabéns!!",
+  "it": "Debito saldato! Congratulazioni!",
+  "de": "Schulden bezahlt! Glückwunsch!",
+  "hu": "Tartozás törlesztve! Gratulálunk!"
+ },
+ "affection": {
+  "en": "Affection Check",
+  "es": "Nivel de afecto",
+  "fr": "Affection",
+  "pt-BR": "Nível de afeto",
+  "it": "Affetto",
+  "de": "Zuneigung",
+  "hu": "Vonzalom"
+ },
+ "may": {
+  "en": "MAY",
+  "es": "MAYO",
+  "fr": "MAI",
+  "pt-BR": "MAIO",
+  "it": "MAGGIO",
+  "de": "MAI",
+  "hu": "MÁJUS"
+ },
+ "june": {
+  "en": "JUNE",
+  "es": "JUNIO",
+  "fr": "JUIN",
+  "pt-BR": "JUNHO",
+  "it": "GIUGNO",
+  "de": "JUNI",
+  "hu": "JÚNIUS"
+ },
+ "sign": {
+  "en": "Music Room#3",
+  "es": "Sala de Música 3",
+  "fr": "Salle de musique 3",
+  "pt-BR": "Sala de Música 3",
+  "it": "Aula di Musica 3",
+  "de": "Musikzimmer 3",
+  "hu": "3-as Zeneszoba"
+ },
+ "newgame": {
+  "en": "New Game",
+  "es": "Nueva partida",
+  "fr": "Nouvelle partie",
+  "pt-BR": "Novo jogo",
+  "it": "Nuova partita",
+  "de": "Neues Spiel",
+  "hu": "Új játék"
+ },
+ "continue": {
+  "en": "Continue",
+  "es": "Continuar",
+  "fr": "Continuer",
+  "pt-BR": "Continuar",
+  "it": "Continua",
+  "de": "Fortsetzen",
+  "hu": "Folytatás"
+ },
+ "menuoptions": {
+  "en": "Options",
+  "es": "Opciones",
+  "fr": "Options",
+  "pt-BR": "Opções",
+  "it": "Opzioni",
+  "de": "Optionen",
+  "hu": "Beállítások"
+ },
+ "album": {
+  "en": "Album",
+  "es": "Álbum",
+  "fr": "Album",
+  "pt-BR": "Álbum",
+  "it": "Album",
+  "de": "Album",
+  "hu": "Album"
+ },
+ "special": {
+  "en": "Special",
+  "es": "Especial",
+  "fr": "Bonus",
+  "pt-BR": "Especial",
+  "it": "Speciale",
+  "de": "Extras",
+  "hu": "Extrák"
+ },
+ "fasticon": {
+  "en": "FAST",
+  "es": "RÁPIDO",
+  "fr": "RAPIDE",
+  "pt-BR": "RÁPIDO",
+  "it": "VELOCE",
+  "de": "SCHNELL",
+  "hu": "GYORS"
+ },
+ "patchby": {
+  "en": "English Patch by:",
+  "es": "Parche español por:",
+  "fr": "Patch français par :",
+  "pt-BR": "Patch em português por:",
+  "it": "Patch italiana di:",
+  "de": "Deutscher Patch von:",
+  "hu": "Magyar fordítás:"
+ },
+ "m01": {
+  "en": "Opening",
+  "es": "Opening",
+  "fr": "Opening",
+  "pt-BR": "Abertura",
+  "it": "Opening",
+  "de": "Opening",
+  "hu": "Nyitány"
+ },
+ "m02": {
+  "en": "The Beginning of Everything",
+  "es": "El comienzo de todo",
+  "fr": "Le début de tout",
+  "pt-BR": "O começo de tudo",
+  "it": "L'inizio di tutto",
+  "de": "Der Anfang von allem",
+  "hu": "Mindennek a kezdete"
+ },
+ "m03": {
+  "en": "Starting Today You're a Host",
+  "es": "Desde hoy eres un host",
+  "fr": "Dès aujourd'hui, tu es hôte",
+  "pt-BR": "Hoje você vira um host",
+  "it": "Da oggi sei un host",
+  "de": "Ab heute bist du ein Host",
+  "hu": "Mától te is host vagy"
+ },
+ "m04": {
+  "en": "Shocking Truth?",
+  "es": "¿La impactante verdad?",
+  "fr": "La choquante vérité ?",
+  "pt-BR": "A verdade chocante?",
+  "it": "La verità sconvolgente?",
+  "de": "Die schockierende Wahrheit?",
+  "hu": "Megdöbbentő igazság?"
+ },
+ "m05": {
+  "en": "Tamaki the Lonely Prince",
+  "es": "Tamaki, el príncipe solitario",
+  "fr": "Tamaki, le prince solitaire",
+  "pt-BR": "Tamaki, o príncipe solitário",
+  "it": "Tamaki, il principe solitario",
+  "de": "Tamaki, der einsame Prinz",
+  "hu": "Tamaki, a magányos herceg"
+ },
+ "m06": {
+  "en": "Black Honey Appears",
+  "es": "Aparece Honey el Oscuro",
+  "fr": "Black Honey apparaît",
+  "pt-BR": "Surge o Honey Sombrio",
+  "it": "Appare Black Honey",
+  "de": "Black Honey erscheint",
+  "hu": "Megjelenik Sötét Honey"
+ },
+ "m07": {
+  "en": "...Forbidden Brotherly Love",
+  "es": "...Amor fraternal prohibido",
+  "fr": "...L'amour fraternel interdit",
+  "pt-BR": "...Amor fraterno proibido",
+  "it": "...Amore fraterno proibito",
+  "de": "...Verbotene Bruderliebe",
+  "hu": "...Tiltott testvéri szerelem"
+ },
+ "m08": {
+  "en": "Which One Is Hikaru?",
+  "es": "¿Cuál es Hikaru?",
+  "fr": "Lequel est Hikaru ?",
+  "pt-BR": "Qual deles é o Hikaru?",
+  "it": "Chi è Hikaru?",
+  "de": "Wer ist Hikaru?",
+  "hu": "Melyikük Hikaru?"
+ },
+ "m09": {
+  "en": "Solve It with Cake?",
+  "es": "¿Se resuelve con pastel?",
+  "fr": "Un gâteau et c'est réglé ?",
+  "pt-BR": "Resolver com bolo?",
+  "it": "Si risolve con una torta?",
+  "de": "Mit Kuchen lösen?",
+  "hu": "Megoldás egy tortával?"
+ },
+ "m10": {
+  "en": "Bored Twins Are Devils...",
+  "es": "Gemelos aburridos, diablos...",
+  "fr": "Jumeaux ennuyés, diables...",
+  "pt-BR": "Gêmeos entediados, diabos...",
+  "it": "Gemelli annoiati, diavoli...",
+  "de": "Gelangweilte Teufelszwillinge",
+  "hu": "Az unatkozó ikrek ördögök..."
+ },
+ "m11": {
+  "en": "The First Intruder",
+  "es": "El primer intruso",
+  "fr": "Le premier intrus",
+  "pt-BR": "O primeiro intruso",
+  "it": "Il primo intruso",
+  "de": "Der erste Eindringling",
+  "hu": "Az első betolakodó"
+ },
+ "m12": {
+  "en": "The Usa-chan Incident",
+  "es": "El incidente Usa-chan",
+  "fr": "L'incident Usa-chan",
+  "pt-BR": "O incidente Usa-chan",
+  "it": "L'incidente Usa-chan",
+  "de": "Der Usa-chan-Vorfall",
+  "hu": "Az Usa-chan-eset"
+ },
+ "m13": {
+  "en": "No-Snacks Declaration",
+  "es": "Declaración: ¡sin dulces!",
+  "fr": "Interdit de goûter !",
+  "pt-BR": "Declaração: sem doces!",
+  "it": "Dichiarazione: niente dolci!",
+  "de": "Süßigkeitenverbot",
+  "hu": "Édességtilalom!"
+ },
+ "m14": {
+  "en": "If You Get a Cavity...",
+  "es": "Si te sale una caries...",
+  "fr": "Si tu as une carie...",
+  "pt-BR": "Se você tiver cárie...",
+  "it": "Se ti viene una carie...",
+  "de": "Wenn du Karies kriegst...",
+  "hu": "Ha kilyukad a fogad..."
+ },
+ "m15": {
+  "en": "Clumsy and Negative",
+  "es": "Torpe y negativo",
+  "fr": "Maladroit et négatif",
+  "pt-BR": "Desajeitado e negativo",
+  "it": "Goffo e negativo",
+  "de": "Ungeschickt und negativ",
+  "hu": "Ügyetlen és pesszimista"
+ },
+ "m16": {
+  "en": "A Surprising Story from the Past",
+  "es": "Una sorpresa del pasado",
+  "fr": "Une surprise du passé",
+  "pt-BR": "Uma surpresa do passado",
+  "it": "Una sorpresa dal passato",
+  "de": "Überraschung von früher",
+  "hu": "Meglepő történet a múltból"
+ },
+ "m17": {
+  "en": "What Is True Strength?",
+  "es": "¿Qué es la verdadera fuerza?",
+  "fr": "La vraie force ?",
+  "pt-BR": "O que é a verdadeira força?",
+  "it": "Cos'è la vera forza?",
+  "de": "Was ist wahre Stärke?",
+  "hu": "Mi az igazi erő?"
+ },
+ "m18": {
+  "en": "Even So Tamaki Moves Forward",
+  "es": "Aun así, Tamaki avanza",
+  "fr": "Malgré tout, Tamaki avance",
+  "pt-BR": "Mesmo assim, Tamaki avança",
+  "it": "Eppure Tamaki va avanti",
+  "de": "Und doch geht Tamaki weiter",
+  "hu": "Tamaki mégis előre néz"
+ },
+ "m19": {
+  "en": "Our World Is Just the Two of Us",
+  "es": "Nuestro mundo de dos",
+  "fr": "Notre monde à deux",
+  "pt-BR": "Nosso mundo de dois",
+  "it": "Il nostro mondo a due",
+  "de": "Unsere Welt zu zweit",
+  "hu": "A világunk csak kettőnké"
+ },
+ "m20": {
+  "en": "Lovely Item: Honey",
+  "es": "Artículo adorable: Honey",
+  "fr": "Objet adorable : Honey",
+  "pt-BR": "Item adorável: Honey",
+  "it": "Articolo adorabile: Honey",
+  "de": "Süßes Ding: Honey",
+  "hu": "Cuki tárgy: Honey"
+ },
+ "m21": {
+  "en": "Haruhi's Simple Question",
+  "es": "La simple duda de Haruhi",
+  "fr": "La simple question de Haruhi",
+  "pt-BR": "A simples dúvida de Haruhi",
+  "it": "La semplice domanda di Haruhi",
+  "de": "Haruhis einfache Frage",
+  "hu": "Haruhi egyszerű kérdése"
+ },
+ "m22": {
+  "en": "How the Host Club Was Born",
+  "es": "Cómo nació el Host Club",
+  "fr": "La naissance du Host Club",
+  "pt-BR": "Como nasceu o Host Club",
+  "it": "Com'è nato l'Host Club",
+  "de": "Wie der Host Club entstand",
+  "hu": "Így született a Host Club"
+ },
+ "med1": {
+  "en": "Tamaki Ending",
+  "es": "Final de Tamaki",
+  "fr": "Fin de Tamaki",
+  "pt-BR": "Final de Tamaki",
+  "it": "Finale di Tamaki",
+  "de": "Tamaki-Ende",
+  "hu": "Tamaki-befejezés"
+ },
+ "med2": {
+  "en": "Kyoya Ending",
+  "es": "Final de Kyoya",
+  "fr": "Fin de Kyoya",
+  "pt-BR": "Final de Kyoya",
+  "it": "Finale di Kyoya",
+  "de": "Kyoya-Ende",
+  "hu": "Kyoya-befejezés"
+ },
+ "med3": {
+  "en": "Hikaru Ending",
+  "es": "Final de Hikaru",
+  "fr": "Fin de Hikaru",
+  "pt-BR": "Final de Hikaru",
+  "it": "Finale di Hikaru",
+  "de": "Hikaru-Ende",
+  "hu": "Hikaru-befejezés"
+ },
+ "med4": {
+  "en": "Kaoru Ending",
+  "es": "Final de Kaoru",
+  "fr": "Fin de Kaoru",
+  "pt-BR": "Final de Kaoru",
+  "it": "Finale di Kaoru",
+  "de": "Kaoru-Ende",
+  "hu": "Kaoru-befejezés"
+ },
+ "med5": {
+  "en": "Honey Ending",
+  "es": "Final de Honey",
+  "fr": "Fin de Honey",
+  "pt-BR": "Final de Honey",
+  "it": "Finale di Honey",
+  "de": "Honey-Ende",
+  "hu": "Honey-befejezés"
+ },
+ "med6": {
+  "en": "Mori Ending",
+  "es": "Final de Mori",
+  "fr": "Fin de Mori",
+  "pt-BR": "Final de Mori",
+  "it": "Finale di Mori",
+  "de": "Mori-Ende",
+  "hu": "Mori-befejezés"
+ },
+ "med7": {
+  "en": "Normal Ending",
+  "es": "Final normal",
+  "fr": "Fin normale",
+  "pt-BR": "Final normal",
+  "it": "Finale normale",
+  "de": "Normales Ende",
+  "hu": "Normál befejezés"
+ },
+ "t1a": {
+  "en": "These are action icons./Choose one to decide what to do.",
+  "es": "Estos son los iconos de acción./Elige uno para decidir qué hacer.",
+  "fr": "Voici les icônes d'action./Choisissez quoi faire.",
+  "pt-BR": "Estes são os ícones de ação./Escolha um para decidir o que fazer.",
+  "it": "Queste sono le icone d'azione./Scegline una per decidere cosa fare.",
+  "de": "Das sind die Aktionssymbole./Wähle aus, was du tun willst.",
+  "hu": "Ezek az akcióikonok./Válassz egyet, mit szeretnél tenni."
+ },
+ "t1b": {
+  "en": "Shows details about/the selected action",
+  "es": "Aquí se explica/la acción elegida",
+  "fr": "Détails de l'action/sélectionnée",
+  "pt-BR": "Detalhes da ação/selecionada",
+  "it": "Dettagli dell'azione/selezionata",
+  "de": "Details zur/gewählten Aktion",
+  "hu": "A kiválasztott/akció részletei"
+ },
+ "t2a": {
+  "en": "This graph shows host request rates./Each point represents one month./The point on the right is most recent",
+  "es": "Este gráfico muestra las solicitudes./Cada punto es un día de club./El punto de la derecha es el último.",
+  "fr": "Ce graphique montre les demandes./Chaque point est un jour de club./Le point de droite est le dernier.",
+  "pt-BR": "Este gráfico mostra os pedidos./Cada ponto é um dia de clube./O ponto da direita é o último.",
+  "it": "Il grafico mostra le richieste./Ogni punto è un giorno del club./Il punto a destra è l'ultimo.",
+  "de": "Die Grafik zeigt die Anfragen./Jeder Punkt ist ein Clubtag./Der rechte Punkt ist der neueste.",
+  "hu": "Ez a grafikon a kéréseket mutatja./Minden pont egy klubnap./A jobb oldali a legfrissebb."
+ },
+ "t2b": {
+  "en": "Highest rates/are listed first",
+  "es": "Ordenados de/mayor a menor",
+  "fr": "Du plus au moins/demandé",
+  "pt-BR": "Do maior para/o menor",
+  "it": "Dal più al meno/richiesto",
+  "de": "Höchste Werte/stehen oben",
+  "hu": "A legmagasabbak/állnak felül"
+ },
+ "t2c": {
+  "en": "Request/Rate",
+  "es": "Índice de/solicitudes",
+  "fr": "Taux de/demandes",
+  "pt-BR": "Índice de/pedidos",
+  "it": "Indice/richieste",
+  "de": "Anfrage-/quote",
+  "hu": "Kérés-/arány"
+ },
+ "t2d": {
+  "en": "Press L/R to show/changes in past/charts",
+  "es": "Pulsa L o R para/ver los gráficos/anteriores",
+  "fr": "L ou R : voir les/graphiques/précédents",
+  "pt-BR": "Aperte L ou R/para ver gráficos/anteriores",
+  "it": "Premi L o R per/vedere i grafici/precedenti",
+  "de": "Mit L und R/ältere Grafiken/ansehen",
+  "hu": "L és R gombbal/láthatod a régi/grafikonokat"
+ },
+ "t2e": {
+  "en": "Debt remaining",
+  "es": "Deuda restante",
+  "fr": "Dette restante",
+  "pt-BR": "Dívida restante",
+  "it": "Debito restante",
+  "de": "Restschulden",
+  "hu": "Hátralévő tartozás"
+ },
+ "t3a": {
+  "en": "Expression and Background/will change with affection.",
+  "es": "La expresión y el fondo/cambian según el afecto.",
+  "fr": "L'expression et le fond/changent selon l'affection.",
+  "pt-BR": "A expressão e o fundo/mudam com o afeto.",
+  "it": "Espressione e sfondo/cambiano con l'affetto.",
+  "de": "Gesicht und Hintergrund/ändern sich mit Zuneigung.",
+  "hu": "Az arc és a háttér/a vonzalommal változik."
+ },
+ "t3b": {
+  "en": "Current affection meters",
+  "es": "Medidores de afecto actual",
+  "fr": "Jauges d'affection actuelles",
+  "pt-BR": "Medidores de afeto atual",
+  "it": "Indicatori di affetto attuale",
+  "de": "Aktuelle Zuneigung",
+  "hu": "Jelenlegi vonzalom"
+ },
+ "t4a": {
+  "en": "These are topic icons/Choose one to pick what to talk/about.",
+  "es": "Estos son los iconos de tema./Elige uno para decidir/de qué hablar.",
+  "fr": "Voici les icônes de sujet./Choisissez de quoi/parler.",
+  "pt-BR": "Estes são os ícones de tema./Escolha um para decidir/sobre o que falar.",
+  "it": "Queste sono le icone dei temi./Scegline una per decidere/di cosa parlare.",
+  "de": "Das sind die Themensymbole./Wähle aus, worüber/du reden willst.",
+  "hu": "Ezek a témaikonok./Válassz egyet, miről/szeretnél beszélgetni."
+ },
+ "t4b": {
+  "en": "Shows selected icons/details",
+  "es": "Aquí se explica/el tema elegido",
+  "fr": "Détails du sujet/sélectionné",
+  "pt-BR": "Detalhes do tema/selecionado",
+  "it": "Dettagli del tema/selezionato",
+  "de": "Details zum/gewählten Thema",
+  "hu": "A kiválasztott téma/részletei"
+ }
+}

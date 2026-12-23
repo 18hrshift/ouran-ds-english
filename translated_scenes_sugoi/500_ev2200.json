@@ -32,11 +32,12 @@
             "Text Position": 505,
             "Pointer Position": 276,
             "Original Text": "「……ただし、１つ条件がある。猫澤先輩が負けた場合は何をお願いしても良いのだろう？」",
-            "New Text": "...But there's one condition. If\nNekozawa-senpai loses, I can ask\nfor anything, right?",
+            "New Text": "...However, I have one\ncondition. If Nekozawa-senpai\nloses, I can ask for anything I\nwant, right?",
             "MT Text": "...But there's one condition. If Nekuzawa-senpai loses, I can ask for anything, right?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,11 +59,12 @@
             "Text Position": 596,
             "Pointer Position": 320,
             "Original Text": "「ならば黒魔術部部員の１週間の貸し出しが条件、これでどうだ？」",
-            "New Text": "Then how about lending out a\nBlack Magic Club member for a\nweek? How's that sound?",
+            "New Text": "Then the condition is that the\nBlack Magic Club's members are\nlent to us for one week. How\nabout it?",
             "MT Text": "「Then how about lending out a Black Magic Club member for a week? How's that sound?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -84,11 +86,12 @@
             "Text Position": 686,
             "Pointer Position": 364,
             "Original Text": "「異論はありません」",
-            "New Text": "I don't disagree.",
+            "New Text": "I have no objection.",
             "MT Text": "I don't disagree.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -110,11 +113,12 @@
             "Text Position": 708,
             "Pointer Position": 408,
             "Original Text": "「ふ……俺との勝負、精々後悔しないように」",
-            "New Text": "Y-You'd better not regret this\nbet with me.",
+            "New Text": "Heh... Try not to regret\nchallenging me.",
             "MT Text": "Y-You'd better not regret this bet with me.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -123,11 +127,12 @@
             "Text Position": 751,
             "Pointer Position": 424,
             "Original Text": "うわあ、どこの悪代官のセリフですか、それ。",
-            "New Text": "Whoa, where'd you pull that line\nabout being a corrupt official\nfrom?",
+            "New Text": "Wow, what evil magistrate says\nlines like that?",
             "MT Text": "Whoa, where'd you pull that line about being a corrupt official from?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -136,11 +141,12 @@
             "Text Position": 820,
             "Pointer Position": 440,
             "Original Text": "こうして猫澤先輩ＶＳ鏡夜先輩の戦いの火ぶたは切って落とされたのであった……。",
-            "New Text": "And so the fuse was lit for\nNekozawa-senpai VS\nKyoya-senpai's battle...",
+            "New Text": "And so, the battle of\nNekozawa-senpai vs.\nKyoya-senpai began...",
             "MT Text": "And so the fuse was lit for Nekuzawa-senpai VS Kyouya-senpai's battle...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

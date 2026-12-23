@@ -19,11 +19,12 @@
             "Text Position": 810,
             "Pointer Position": 244,
             "Original Text": "ハニー先輩が、涙を浮かべて座り込んでいた。",
-            "New Text": "Honey-senpai was sitting there\nwith tears in her eyes.",
+            "New Text": "Honey-senpai was sitting on the\nfloor with tears in his eyes.",
             "MT Text": "Honey-senpai was sitting there with tears in her eyes.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -45,11 +46,12 @@
             "Text Position": 870,
             "Pointer Position": 288,
             "Original Text": "「大丈夫ですか、ハニー先輩？」",
-            "New Text": "Are you okay, senpai?",
+            "New Text": "Are you okay, Honey-senpai?",
             "MT Text": "Are you okay, senpai?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -71,11 +73,12 @@
             "Text Position": 896,
             "Pointer Position": 332,
             "Original Text": "「らぁいじょうぶ……」",
-            "New Text": "Rai-just fine...",
+            "New Text": "I'm o-okay...",
             "MT Text": "Rai-just fine...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -123,11 +126,12 @@
             "Text Position": 936,
             "Pointer Position": 420,
             "Original Text": "「…………うん」",
-            "New Text": "......yeah",
+            "New Text": "......Yeah.",
             "MT Text": "「......yeah」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -175,11 +179,12 @@
             "Text Position": 976,
             "Pointer Position": 508,
             "Original Text": "「いたく……、ないもん」",
-            "New Text": "It doesn't hurt... that much",
+            "New Text": "It doesn't... hurt.",
             "MT Text": "「It doesn't hurt... that much」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -188,12 +193,12 @@
             "Text Position": 1004,
             "Pointer Position": 524,
             "Original Text": "……そう言っても、自分には今にも泣きそうに",
-            "New Text": "...Even if I say that,\nHoney-senpai, you look like\nyou're about to cry...",
+            "New Text": "...Even if you say that, you\nlook like you're about to cry,\nHoney-senpai...",
             "MT Text": "...even if I say that, I feel like crying right now",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -217,11 +222,12 @@
             "Text Position": 1077,
             "Pointer Position": 552,
             "Original Text": "頬が汚れてる……。拭いてあげようかな。",
-            "New Text": "Your cheek is dirty... Should I\nwipe it for you?",
+            "New Text": "His cheek is dirty... Maybe I'll\nwipe it for him.",
             "MT Text": "Your cheek is dirty... Should I wipe it for you?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29185,
@@ -261,11 +267,12 @@
             "Text Position": 1140,
             "Pointer Position": 636,
             "Original Text": "「ありがと……、ハルちゃん」",
-            "New Text": "Thanks... Haru-chan",
+            "New Text": "Thanks... Haru-chan.",
             "MT Text": "「Thanks... Haru-chan」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -287,11 +294,12 @@
             "Text Position": 1165,
             "Pointer Position": 680,
             "Original Text": "「いいえ……。でも、どうしたんですか？」",
-            "New Text": "No... but what's up?",
+            "New Text": "No problem... But what\nhappened?",
             "MT Text": "No... but what's up?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -313,11 +321,12 @@
             "Text Position": 1190,
             "Pointer Position": 724,
             "Original Text": "「んとね――」",
-            "New Text": "Hmm--",
+            "New Text": "Well, y'see--",
             "MT Text": "Hmm--",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -326,11 +335,12 @@
             "Text Position": 1195,
             "Pointer Position": 740,
             "Original Text": "笑顔の戻ったハニー先輩の説明では――。",
-            "New Text": "Honey-senpai explained with her\nsmile back--.",
+            "New Text": "Once he was smiling again,\nHoney-senpai explained--",
             "MT Text": "Honey-senpai explained with her smile back--.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

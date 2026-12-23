@@ -50,11 +50,12 @@
             "Text Position": 661,
             "Pointer Position": 298,
             "Original Text": "「じゃーん！　発信機能付のレコーダー！！」",
-            "New Text": "Ta-da! A recorder with a built-in\ntransmitter!!",
+            "New Text": "Ta-da! A recorder with a tracking\nfunction!!",
             "MT Text": "Ta-da! A recorder with a built-in transmitter!!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -102,12 +103,12 @@
             "Text Position": 732,
             "Pointer Position": 386,
             "Original Text": "「……発信機がついてて、音声が録音できる機",
-            "New Text": "...It's got a transmitter and can\nrecord audio. A detective's tool\nwith a handle.",
+            "New Text": "...A detective gadget with a\ntracker and voice recorder built\nin.",
             "MT Text": "...It's got a transmitter and can record audio.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -170,12 +171,12 @@
             "Text Position": 834,
             "Pointer Position": 486,
             "Original Text": "「さっきの会話が、ぜんぶ録音できてるってワ",
-            "New Text": "I recorded all of our\nconversation just now!",
+            "New Text": "Everything those guys said just\nnow got recorded.",
             "MT Text": "Dude, I recorded all of our conversation just now.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -199,11 +200,12 @@
             "Text Position": 878,
             "Pointer Position": 514,
             "Original Text": "……なんだ、そういうことだったんだ。",
-            "New Text": "...so that's what you meant.",
+            "New Text": "...Oh, so that's what was going\non.",
             "MT Text": "...so that's what you meant.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -234,12 +236,12 @@
             "Text Position": 926,
             "Pointer Position": 574,
             "Original Text": "「それなら、もっと決定的な場面まで引っ張れ",
-            "New Text": "It would have been better to drag\nit out until a more decisive\nmoment.",
+            "New Text": "Then you should have waited until\nthey did something more\nincriminating.",
             "MT Text": "Then drag it out until a more decisive moment.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

@@ -41,11 +41,12 @@
             "Text Position": 690,
             "Pointer Position": 248,
             "Original Text": "「それは……」",
-            "New Text": "That's...",
+            "New Text": "Is that...",
             "MT Text": "That's...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -67,12 +68,12 @@
             "Text Position": 704,
             "Pointer Position": 292,
             "Original Text": "「こんなときは、はちみつ入りのホットミルク、",
-            "New Text": "That's what they say--honey in\nhot milk!",
+            "New Text": "They say honey hot milk is good at\ntimes like this!",
             "MT Text": "\"During times like this, honey in hot milk,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -109,11 +110,12 @@
             "Text Position": 750,
             "Pointer Position": 348,
             "Original Text": "「自分にですか？」",
-            "New Text": "Are you talking about yourself?",
+            "New Text": "For me?",
             "MT Text": "Are you talking about yourself?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -157,12 +159,12 @@
             "Text Position": 826,
             "Pointer Position": 424,
             "Original Text": "気持ちはうれしいけど、『はちみち入り』って",
-            "New Text": "I'm happy to hear that, but it\nfeels way too sweet calling me\n\"honey-creep\"...",
+            "New Text": "I appreciate the thought, but\n'with honey' makes it sound\nincredibly sweet...",
             "MT Text": "I'm happy you feel that way, but what's up with the \"honey-creep\"?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -199,12 +201,12 @@
             "Text Position": 909,
             "Pointer Position": 480,
             "Original Text": "「だいじょうぶだよ？　はちみつはすこーしだ",
-            "New Text": "It's okay, right? I'll just use a\nlittle honey.",
+            "New Text": "It's okay! There's only a teeny bit\nof honey.",
             "MT Text": "It's okay, right? I'll only use a little honey.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -241,12 +243,12 @@
             "Text Position": 961,
             "Pointer Position": 536,
             "Original Text": "「それにね、あったかいミルクを飲むと、気持",
-            "New Text": "And you know, drinking warm milk\nwarms up my heart!",
+            "New Text": "And y'know, when you drink warm\nmilk, your heart gets warm too.",
             "MT Text": "「And you know, drinking warm milk makes me feel",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -270,12 +272,12 @@
             "Text Position": 1012,
             "Pointer Position": 564,
             "Original Text": "……いつの間にか、ハニー先輩に気を使わせ",
-            "New Text": "...I guess I was making\nHoney-senpai worry without\nrealizing it.",
+            "New Text": "...Without realizing it, I'd made\nHoney-senpai worry about me.",
             "MT Text": "...I didn't even realize I was making Honey-senpai worry",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -312,11 +314,12 @@
             "Text Position": 1082,
             "Pointer Position": 620,
             "Original Text": "「……ありがとうございます、ハニー先輩」",
-            "New Text": "...Thanks a lot, senpai",
+            "New Text": "...Thank you, Honey-senpai.",
             "MT Text": "「...Thanks a lot, senpai」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

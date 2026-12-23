@@ -1,0 +1,443 @@
+{
+ "qsave": {
+  "en": "Q.Save",
+  "es": "G.Rápida",
+  "fr": "Sauv. rap.",
+  "pt-BR": "Salvar R.",
+  "it": "Salva R.",
+  "de": "S.-Speich.",
+  "hu": "Gy.mentés"
+ },
+ "menu": {
+  "en": "Menu",
+  "es": "Menú",
+  "fr": "Menu",
+  "pt-BR": "Menu",
+  "it": "Menu",
+  "de": "Menü",
+  "hu": "Menü"
+ },
+ "qload": {
+  "en": "Q.Load",
+  "es": "C.Rápida",
+  "fr": "Charg. rap.",
+  "pt-BR": "Carregar R.",
+  "it": "Carica R.",
+  "de": "S.-Laden",
+  "hu": "Gy.betölt."
+ },
+ "history": {
+  "en": "History",
+  "es": "Historial",
+  "fr": "Journal",
+  "pt-BR": "Histórico",
+  "it": "Cronologia",
+  "de": "Verlauf",
+  "hu": "Előzmény"
+ },
+ "auto": {
+  "en": "Auto",
+  "es": "Auto",
+  "fr": "Auto",
+  "pt-BR": "Auto",
+  "it": "Auto",
+  "de": "Auto",
+  "hu": "Auto"
+ },
+ "fast": {
+  "en": "Fast",
+  "es": "Rápido",
+  "fr": "Rapide",
+  "pt-BR": "Rápido",
+  "it": "Veloce",
+  "de": "Schnell",
+  "hu": "Gyors"
+ },
+ "skip": {
+  "en": "Skip",
+  "es": "Saltar",
+  "fr": "Passer",
+  "pt-BR": "Pular",
+  "it": "Salta",
+  "de": "Skip",
+  "hu": "Ugrás"
+ },
+ "next": {
+  "en": "Next",
+  "es": "Seguir",
+  "fr": "Suite",
+  "pt-BR": "Seguir",
+  "it": "Avanti",
+  "de": "Weiter",
+  "hu": "Tovább"
+ },
+ "save": {
+  "en": "Save",
+  "es": "Guardar",
+  "fr": "Sauvegarder",
+  "pt-BR": "Salvar",
+  "it": "Salva",
+  "de": "Speichern",
+  "hu": "Mentés"
+ },
+ "load": {
+  "en": "Load",
+  "es": "Cargar",
+  "fr": "Charger",
+  "pt-BR": "Carregar",
+  "it": "Carica",
+  "de": "Laden",
+  "hu": "Betöltés"
+ },
+ "musicroom": {
+  "en": "Music Room",
+  "es": "Sala de Música",
+  "fr": "Salle de musique",
+  "pt-BR": "Sala de Música",
+  "it": "Aula di Musica",
+  "de": "Musikzimmer",
+  "hu": "Zeneszoba"
+ },
+ "options": {
+  "en": "Options",
+  "es": "Opciones",
+  "fr": "Options",
+  "pt-BR": "Opções",
+  "it": "Opzioni",
+  "de": "Optionen",
+  "hu": "Beállítások"
+ },
+ "gamesettings": {
+  "en": "Game Settings",
+  "es": "Ajustes de juego",
+  "fr": "Options de jeu",
+  "pt-BR": "Opções de jogo",
+  "it": "Opzioni gioco",
+  "de": "Spieloptionen",
+  "hu": "Játékbeállítás"
+ },
+ "soundsettings": {
+  "en": "Sound Settings",
+  "es": "Ajustes de sonido",
+  "fr": "Options audio",
+  "pt-BR": "Opções de som",
+  "it": "Opzioni audio",
+  "de": "Tonoptionen",
+  "hu": "Hangbeállítás"
+ },
+ "resetsettings": {
+  "en": "Reset Settings",
+  "es": "Restablecer",
+  "fr": "Réinitialiser",
+  "pt-BR": "Redefinir",
+  "it": "Ripristina",
+  "de": "Zurücksetzen",
+  "hu": "Alaphelyzet"
+ },
+ "back": {
+  "en": "Back",
+  "es": "Volver",
+  "fr": "Retour",
+  "pt-BR": "Voltar",
+  "it": "Indietro",
+  "de": "Zurück",
+  "hu": "Vissza"
+ },
+ "yes": {
+  "en": "Yes",
+  "es": "Sí",
+  "fr": "Oui",
+  "pt-BR": "Sim",
+  "it": "Sì",
+  "de": "Ja",
+  "hu": "Igen"
+ },
+ "no": {
+  "en": "No",
+  "es": "No",
+  "fr": "Non",
+  "pt-BR": "Não",
+  "it": "No",
+  "de": "Nein",
+  "hu": "Nem"
+ },
+ "resetask": {
+  "en": "Reset Settings/to Defaults?",
+  "es": "¿Restablecer/los ajustes?",
+  "fr": "Réinitialiser/les options ?",
+  "pt-BR": "Redefinir/as opções?",
+  "it": "Ripristinare/le opzioni?",
+  "de": "Optionen/zurücksetzen?",
+  "hu": "Alaphelyzetbe/állítod?"
+ },
+ "qloadask": {
+  "en": "Quick Load?",
+  "es": "¿Carga rápida?",
+  "fr": "Charg. rapide ?",
+  "pt-BR": "Carregar rápido?",
+  "it": "Caricare rapido?",
+  "de": "Schnell laden?",
+  "hu": "Gyorsbetöltés?"
+ },
+ "returnask": {
+  "en": "Return to/Music Room",
+  "es": "Volver a la/Sala de Música",
+  "fr": "Retour à la/salle de musique",
+  "pt-BR": "Voltar à/Sala de Música",
+  "it": "Torna all'Aula/di Musica",
+  "de": "Zurück zum/Musikzimmer",
+  "hu": "Vissza a/Zeneszobába"
+ },
+ "savedone": {
+  "en": "Save Complete",
+  "es": "Partida guardada",
+  "fr": "Partie sauvegardée",
+  "pt-BR": "Jogo salvo",
+  "it": "Salvataggio riuscito",
+  "de": "Gespeichert",
+  "hu": "Mentés kész"
+ },
+ "loaddone": {
+  "en": "Load Complete",
+  "es": "Partida cargada",
+  "fr": "Partie chargée",
+  "pt-BR": "Jogo carregado",
+  "it": "Caricamento riuscito",
+  "de": "Geladen",
+  "hu": "Betöltés kész"
+ },
+ "qsaved": {
+  "en": "Quick Saved",
+  "es": "Guardado rápido",
+  "fr": "Sauvegarde rapide",
+  "pt-BR": "Salvo rápido",
+  "it": "Salvato",
+  "de": "Schnell gespeichert",
+  "hu": "Gyorsmentés kész"
+ },
+ "normal": {
+  "en": "Normal",
+  "es": "Normal",
+  "fr": "Normal",
+  "pt-BR": "Normal",
+  "it": "Normale",
+  "de": "Normal",
+  "hu": "Normál"
+ },
+ "skipset": {
+  "en": "SKIP",
+  "es": "SALTAR",
+  "fr": "PASSER",
+  "pt-BR": "PULAR",
+  "it": "SALTA",
+  "de": "SKIP",
+  "hu": "UGRÁS"
+ },
+ "other": {
+  "en": "Other",
+  "es": "Otros",
+  "fr": "Autres",
+  "pt-BR": "Outros",
+  "it": "Altro",
+  "de": "Andere",
+  "hu": "Egyéb"
+ },
+ "textspeed": {
+  "en": "Text Speed",
+  "es": "Vel. texto",
+  "fr": "Vit. texte",
+  "pt-BR": "Vel. texto",
+  "it": "Vel. testo",
+  "de": "Texttempo",
+  "hu": "Szövegseb."
+ },
+ "winframe": {
+  "en": "Win. Frame",
+  "es": "Marco",
+  "fr": "Cadre",
+  "pt-BR": "Moldura",
+  "it": "Cornice",
+  "de": "Rahmen",
+  "hu": "Keret"
+ },
+ "skipmode": {
+  "en": "Skip Mode",
+  "es": "Modo saltar",
+  "fr": "Mode passer",
+  "pt-BR": "Modo pular",
+  "it": "Mod. salto",
+  "de": "Skip-Modus",
+  "hu": "Ugrás mód"
+ },
+ "dischoice": {
+  "en": "Dis. Choice",
+  "es": "Parar opción",
+  "fr": "Stop choix",
+  "pt-BR": "Parar escolha",
+  "it": "Stop scelte",
+  "de": "Wahl: Stopp",
+  "hu": "Választásnál"
+ },
+ "skipspeed": {
+  "en": "Skip Speed",
+  "es": "Vel. saltar",
+  "fr": "Vit. passer",
+  "pt-BR": "Vel. pular",
+  "it": "Vel. salto",
+  "de": "Skip-Tempo",
+  "hu": "Ugrás seb."
+ },
+ "manual": {
+  "en": "Manual",
+  "es": "Manual",
+  "fr": "Manuel",
+  "pt-BR": "Manual",
+  "it": "Manuale",
+  "de": "Manuell",
+  "hu": "Kézi"
+ },
+ "on": {
+  "en": "On",
+  "es": "Sí",
+  "fr": "Oui",
+  "pt-BR": "Sim",
+  "it": "Sì",
+  "de": "An",
+  "hu": "Be"
+ },
+ "off": {
+  "en": "Off",
+  "es": "No",
+  "fr": "Non",
+  "pt-BR": "Não",
+  "it": "No",
+  "de": "Aus",
+  "hu": "Ki"
+ },
+ "eyecatch": {
+  "en": "Eyecatch",
+  "es": "Cortinillas",
+  "fr": "Interludes",
+  "pt-BR": "Vinhetas",
+  "it": "Stacchi",
+  "de": "Eyecatch",
+  "hu": "Átvezető"
+ },
+ "contactheart": {
+  "en": "Contact Heart",
+  "es": "Contact Heart",
+  "fr": "Contact Heart",
+  "pt-BR": "Contact Heart",
+  "it": "Contact Heart",
+  "de": "Contact Heart",
+  "hu": "Contact Heart"
+ },
+ "bback": {
+  "en": "B:Back",
+  "es": "B:Volver",
+  "fr": "B:Retour",
+  "pt-BR": "B:Voltar",
+  "it": "B:Indietro",
+  "de": "B:Zurück",
+  "hu": "B:Vissza"
+ },
+ "xplay": {
+  "en": "X:Play",
+  "es": "X:Ver",
+  "fr": "X:Lire",
+  "pt-BR": "X:Ver",
+  "it": "X:Avvia",
+  "de": "X:Start",
+  "hu": "X:Indít"
+ },
+ "aok": {
+  "en": "A:OK",
+  "es": "A:OK",
+  "fr": "A:OK",
+  "pt-BR": "A:OK",
+  "it": "A:OK",
+  "de": "A:OK",
+  "hu": "A:OK"
+ },
+ "anext": {
+  "en": "A:Next",
+  "es": "A:Seguir",
+  "fr": "A:Suite",
+  "pt-BR": "A:Seguir",
+  "it": "A:Avanti",
+  "de": "A:Weiter",
+  "hu": "A:Tovább"
+ },
+ "astart": {
+  "en": "A:Start",
+  "es": "A:Iniciar",
+  "fr": "A:Début",
+  "pt-BR": "A:Iniciar",
+  "it": "A:Inizia",
+  "de": "A:Start",
+  "hu": "A:Start"
+ },
+ "othertab": {
+  "en": "Other",
+  "es": "Otros",
+  "fr": "Autres",
+  "pt-BR": "Outros",
+  "it": "Altro",
+  "de": "Andere",
+  "hu": "Egyéb"
+ },
+ "movies": {
+  "en": "Movies",
+  "es": "Videos",
+  "fr": "Vidéos",
+  "pt-BR": "Vídeos",
+  "it": "Video",
+  "de": "Videos",
+  "hu": "Videók"
+ },
+ "action": {
+  "en": "Action",
+  "es": "Acción",
+  "fr": "Action",
+  "pt-BR": "Ação",
+  "it": "Azione",
+  "de": "Aktion",
+  "hu": "Akció"
+ },
+ "topic": {
+  "en": "Topic",
+  "es": "Tema",
+  "fr": "Sujet",
+  "pt-BR": "Tema",
+  "it": "Tema",
+  "de": "Thema",
+  "hu": "Téma"
+ },
+ "saveask": {
+  "en": "Save?",
+  "es": "¿Guardar?",
+  "fr": "Sauvegarder ?",
+  "pt-BR": "Salvar?",
+  "it": "Salvare?",
+  "de": "Speichern?",
+  "hu": "Mentés?"
+ },
+ "overask": {
+  "en": "Overwrite?",
+  "es": "¿Sobrescribir?",
+  "fr": "Écraser ?",
+  "pt-BR": "Sobrescrever?",
+  "it": "Sovrascrivere?",
+  "de": "Überschreiben?",
+  "hu": "Felülírod?"
+ },
+ "touchscreen": {
+  "en": "Touch the Screen",
+  "es": "Toca la pantalla",
+  "fr": "Touchez l'écran",
+  "pt-BR": "Toque na tela",
+  "it": "Tocca lo schermo",
+  "de": "Bildschirm berühren",
+  "hu": "Érintsd meg a képernyőt"
+ }
+}

@@ -19,7 +19,8 @@
             "Text Position": 470,
             "Pointer Position": 198,
             "Original Text": "……。",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -28,12 +29,12 @@
             "Text Position": 478,
             "Pointer Position": 214,
             "Original Text": "封筒に入っていた品物は、図書カードでも商品",
-            "New Text": "The item in the envelope wasn't a\nlibrary card or a gift\ncertificate.",
+            "New Text": "What was inside wasn't a book\nvoucher or a gift certificate.",
             "MT Text": "The item that was in the envelope wasn't a library card but an actual product.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -70,12 +71,12 @@
             "Text Position": 553,
             "Pointer Position": 270,
             "Original Text": "「これが特別会員限定プレゼントだったんです",
-            "New Text": "So this was the special gift for\npremium members...",
+            "New Text": "So this was the special members'\npresent...",
             "MT Text": "This was the special gift for premium members.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -112,11 +113,12 @@
             "Text Position": 609,
             "Pointer Position": 326,
             "Original Text": "「そうだが、何か問題でも？」",
-            "New Text": "Yeah, is there a problem or\nsomething?",
+            "New Text": "It is. Is there a problem?",
             "MT Text": "Yeah, is there a problem or something?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -151,12 +153,12 @@
             "Text Position": 674,
             "Pointer Position": 386,
             "Original Text": "こんな写真をもらってうれしいなんて、理解不",
-            "New Text": "I can't believe I'm happy with this\nphoto... but it might be a nice\nmemento.",
+            "New Text": "I can't understand why anyone\nwould be happy to get a photo like\nthis... but it might make a little\nkeepsake.",
             "MT Text": "I can't believe I'm happy to get a picture like this.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

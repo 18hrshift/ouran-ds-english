@@ -25,7 +25,10 @@ from ouran_tool import insert
 from patch_menu_greetings import patch_greetings
 from patch_release_ui import patch as patch_release_ui
 from install_user_art import install as install_user_art
+from install_art_fixes import install as install_art_fixes
 from patch_save_labels import patch as patch_save_labels
+from patch_arm9_touch_ui import patch as patch_arm9_touch_ui
+from patch_banner import patch as patch_banner
 from rom_verify import NitroRom, VerificationError, verify_rom
 
 
@@ -180,10 +183,14 @@ def build(args: argparse.Namespace) -> dict:
         run_ndstool_extract(scaffold, build_dir)
         menu_greetings = patch_greetings(build_dir / "arm9.bin")
         save_labels = patch_save_labels(build_dir / "arm9.bin") if args.save_labels else None
+        touch_ui = patch_arm9_touch_ui(build_dir / "arm9.bin") if getattr(args, "touch_ui", False) else None
+        banner = patch_banner(build_dir / "banner.bin") if getattr(args, "banner", False) else None
         # Select explicitly: inheriting the scaffold silently kept the slim font.
         font_relative = Path("data/fonts/LD937714LD937742.NFTR")
         font_source = (original_root / font_relative if args.font == "original"
                        else ROOT / "build/testfonts/LD_narrow4.NFTR")
+        if getattr(args, "font_file", None):      # localized builds: accented letters (tools/accent_font.py)
+            font_source = Path(args.font_file).resolve()
         shutil.copy2(font_source, build_dir / font_relative)
         font_record = {"mode": args.font, "source": display_path(font_source),
                        "sha256": sha256(font_source)}
@@ -202,6 +209,18 @@ def build(args: argparse.Namespace) -> dict:
         user_art = None
         if args.user_art_dir:
             user_art = install_user_art(build_dir / "data", args.user_art_dir, build_dir / "user_art_review")
+        art_fixes = None
+        if args.art_fixes_dir:
+            art_fixes = install_art_fixes(build_dir / "data", args.art_fixes_dir, build_dir / "art_fixes_review")
+        if getattr(args, "art_lang", None):
+            from install_localized_art import install as install_localized_art
+            count, problems = install_localized_art(build_dir / "data", ROOT / "art/localized" / args.art_lang)
+            if problems:
+                raise BuildError("localized artwork: " + "; ".join(problems[:20]))
+            from patch_arm9_localized import patch as patch_arm9_localized
+            patch_arm9_localized(build_dir / "arm9.bin", args.art_lang)
+            from localize_movies import install as install_localized_movies
+            install_localized_movies(build_dir / "data/movie", args.art_lang)
         for staged_json in sorted([*staged_main.glob("*.json"), *staged_scene.glob("*.json")]):
             original_bin = find_original_bin(original_root, staged_json)
             target = build_dir / original_bin.relative_to(original_root)
@@ -240,7 +259,10 @@ def build(args: argparse.Namespace) -> dict:
             "dialogue_font": font_record,
             "ui_fixes": ui_fixes,
             "user_art": user_art,
+            "art_fixes": art_fixes,
             "save_labels": save_labels,
+            "touch_ui": touch_ui,
+            "banner": banner,
             "menu_greetings": menu_greetings,
             "sources": source_hashes,
             "verification": verification,
@@ -265,10 +287,15 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--art", action="store_true", help="install the finished English artwork (tools/install_redo_art.py)")
     parser.add_argument("--font", choices=("original", "slim"), default="original",
                         help="dialogue font, explicitly installed and verified (default: original)")
+    parser.add_argument("--font-file", help="install this dialogue font instead (localized builds)")
+    parser.add_argument("--art-lang", help="localized build: install art/localized/<lang> and localization/<lang>/arm9.txt on top of a finished English scaffold")
     parser.add_argument("--release-ui", action="store_true",
                         help="repair save prompts and AUTO on a fresh October 27 beta scaffold")
     parser.add_argument("--user-art-dir", help="import the user's AUTO and title PNGs from this directory")
+    parser.add_argument("--art-fixes-dir", help="install the revision 6 artwork corrections (tools/install_art_fixes.py)")
     parser.add_argument("--save-labels", action="store_true", help="translate the separate ARM9 chapter-label display table")
+    parser.add_argument("--touch-ui", action="store_true", help="translate ARM9 Touch Mode, Quick Load, and Activity Result strings")
+    parser.add_argument("--banner", action="store_true", help="translate the NDS ROM banner.bin Western title slots")
     parser.add_argument("--build-dir", help="default: build/ouran-candidate-<name>")
     parser.add_argument("--release-dir", help="default: release/candidate_<name>")
     args = parser.parse_args(argv)

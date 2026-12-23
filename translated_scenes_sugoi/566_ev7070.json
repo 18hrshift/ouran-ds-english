@@ -19,11 +19,12 @@
             "Text Position": 796,
             "Pointer Position": 280,
             "Original Text": "いきなり肩をつかまれた。",
-            "New Text": "Someone suddenly grabbed my\nshoulder.",
+            "New Text": "--he suddenly grabbed my\nshoulders.",
             "MT Text": "Someone suddenly grabbed my shoulder.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -45,11 +46,12 @@
             "Text Position": 839,
             "Pointer Position": 324,
             "Original Text": "「え！？　な、何ですか？」",
-            "New Text": "Wh-what!? W-what is it?",
+            "New Text": "Huh?! Wh-What is it?",
             "MT Text": "Wh-what! ? W-what is it?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -71,11 +73,12 @@
             "Text Position": 865,
             "Pointer Position": 424,
             "Original Text": "「環がどこにいるか知らない？」",
-            "New Text": "Don't you know where Rin is?",
+            "New Text": "Do you know where Tamaki is?",
             "MT Text": "Don't you know where Rin is?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -97,12 +100,12 @@
             "Text Position": 899,
             "Pointer Position": 468,
             "Original Text": "「すみません、今はホスト部が活動停止中",
-            "New Text": "Sorry, but the Host Club is\ncurrently inactive...",
+            "New Text": "I'm sorry, the Host Club is\nsuspended right now, so--",
             "MT Text": "Sorry, but the Host Club is currently on hiatus.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -139,11 +142,12 @@
             "Text Position": 951,
             "Pointer Position": 524,
             "Original Text": "「それじゃあ、王や由綱は来てなかった！？」",
-            "New Text": "Then King and Yoshinaga didn't\nshow up!?",
+            "New Text": "Then did Wang or Yoshitsuna come\nby?!",
             "MT Text": "Then King and Yoshinaga didn't show up!?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -165,12 +169,12 @@
             "Text Position": 997,
             "Pointer Position": 568,
             "Original Text": "「自分は、お会いしてませんけど……。あの、",
-            "New Text": "I haven't met you personally...\nbut what's up?",
+            "New Text": "I haven't seen them... Um, is\nsomething wrong?",
             "MT Text": "I haven't met you myself... but um,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -194,12 +198,12 @@
             "Text Position": 1043,
             "Pointer Position": 596,
             "Original Text": "いつもはもう少しおっとりしているというか、",
-            "New Text": "She's usually so calm and\nkind...",
+            "New Text": "Usually he's more easygoing, or\ngentle, I guess...",
             "MT Text": "Usually she's a bit more laid-back, you know?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -223,12 +227,12 @@
             "Text Position": 1076,
             "Pointer Position": 624,
             "Original Text": "今日のレオさんには、そんな余裕がどこにも感",
-            "New Text": "There's no sign of him being\nrelaxed at all today, Leo. Don't\nget turned on.",
+            "New Text": "But today, Leo-san doesn't seem\nto have any room for that at all.",
             "MT Text": "I don't sense any room for that kind of relaxation in today's Leo.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -265,11 +269,12 @@
             "Text Position": 1155,
             "Pointer Position": 736,
             "Original Text": "「――いや、大丈夫。何でもない」",
-            "New Text": "--No, it's fine. It's nothing.",
+            "New Text": "--No, it's okay. It's nothing.",
             "MT Text": "―No, it's fine. It's nothing.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

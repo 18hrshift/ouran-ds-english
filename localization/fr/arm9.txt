@@ -1,0 +1,177 @@
+11|Rewind|Revenir
+27|Use the bottom screen.|Utilisez l'écran du bas.
+27|Quick load complete.|Chargement terminé.
+27|No data.|Aucune donnée.
+11|What?|Quoi ?
+11|Hmm~|Hmm~
+11|Oh?|Oh ?
+15|...What?|...Quoi ?
+15|Stop it.|Arrête.
+15|...Heh.|...Héhé.
+15|Don't push!|Pousse pas !
+15|Mitsukuni...|Mitsukuni...
+15|Haruhi...|Haruhi...
+15|Hey!|Hé !
+15|...Hm.|...Hm.
+15|Stop shaking!|Ne secoue pas !
+15|No, not that!|Non, pas ça !
+19|...What is it?|...Qu'y a-t-il ?
+19|Not there.|Pas là.
+19|Doing what?|Que fais-tu ?
+19|H-Haruhi?|H-Haruhi ?
+19|Yeah, I'm fine.|Oui, ça va.
+19|I have no fever.|Pas de fièvre.
+19|...Haruhi?|...Haruhi ?
+19|Haru-chan?|Haru-chan ?
+19|What's this?|C'est quoi ?
+19|Ehehehe...|Éhéhéhé...
+19|No need to worry.|Ne t'en fais pas.
+19|...No problem.|...Pas de souci.
+19|H-Hey...|H-Hé...
+19|Cute hands.|Jolies mains.
+19|...Doing what?|...Que fais-tu ?
+19|I'm fine...|Ça va...
+19|...What's wrong?|...Qu'y a-t-il ?
+19|Haruhi, stop.|Haruhi, arrête.
+19|Later, please.|Plus tard.
+19|...Sorry.|...Pardon.
+19|Something on me?|J'ai un truc ?
+19|That tickles!|Ça chatouille !
+19|Wrong, Haruhi!|Non, Haruhi !
+19|Hm, what's up?|Hm, quoi donc ?
+19|What a cute face.|Quel joli minois.
+23|More gently...|Plus doucement...
+23|Just a little more.|Encore un petit peu.
+23|I'm ok, I can stand.|Ça va, je me lève.
+23|Don't touch me...|Ne me touche pas...
+23|Sorry, just a bit...|Pardon, un instant...
+23|Haruhi, what are...|Haruhi, que fais-tu...
+23|Hm? Hard to breathe?|Hm ? Tu étouffes ?
+23|Wanna hold hands?|On se tient la main ?
+23|Not there~|Pas là~
+23|...I have no fever.|...Pas de fièvre.
+23|Read the script!|Lis le scénario !
+23|Poor thing...|Pauvre petite...
+23|Hm? What's wrong?|Hm ? Qu'y a-t-il ?
+23|Really there?|Vraiment là ?
+23|Don't get in the way!|Ne me gêne pas !
+23|Thank you, Haruhi.|Merci, Haruhi.
+23|Wait a minute...|Attends un peu...
+23|Is something on me?|J'ai quelque chose ?
+23|I said not there!|J'ai dit pas là !
+23|Where to, Haruhi?!|Où vas-tu, Haruhi ?!
+23|...Fine. I can stand.|...Bon. Je me lève.
+23|I'm not hurt at all.|Je n'ai rien du tout.
+23|Ugh... don't pull.|Ugh... ne tire pas.
+23|Knock it off, Haruhi.|Ça suffit, Haruhi.
+23|Don't worry about me.|Ne t'en fais pas.
+23|Haha, that tickles.|Haha, ça chatouille.
+27|Thanks, Haruhi...|Merci, Haruhi...
+27|It doesn't... hurt.|Ça ne fait... pas mal.
+27|...Leave me alone.|...Laisse-moi.
+27|Ehh~ Not me~|Ehh~ Pas moi~
+27|Cute, isn't it?|C'est mignon, non ?
+27|I told you, that's wrong!|Je te dis que non !
+27|Haruhi, what gives?|Haruhi, quoi encore ?
+27|Stop doing stupid things.|Arrête tes bêtises.
+27|Where ya looking, nya?|Tu regardes où, miaou ?
+27|Usa-chan is totally fine.|Usa-chan va très bien.
+27|There... I'm okay.|Voilà... ça va.
+27|Don't look away from me!|Ne détourne pas les yeux !
+27|That tickles, Haruhi.|Ça chatouille, Haruhi.
+27|Yeah, I'll protect you!|Oui, je te protégerai !
+27|That's cute too, right~!|C'est mignon aussi, hein !
+27|Don't worry, Haru-chan.|T'inquiète, Haru-chan.
+27|Don't leave Daddy's side.|Ne quitte pas papa.
+27|...It only grazed me.|...Juste une égratignure.
+31|Huh? You're drinking too?!|Hein ? Tu bois aussi ?!
+31|Hey, stop pushing!|Hé, arrête de pousser !
+31|It's not like I'm tired.|Je ne suis pas fatigué.
+31|So I'm not good enough...|Je ne suis pas à la hauteur...
+31|Is there lint on me or what?|J'ai une peluche sur moi ?
+31|You have to stay still!|Il faut rester tranquille !
+31|Don't rush me like that.|Ne me presse pas comme ça.
+31|Will you hold my hand?|Tu me tiens la main ?
+31|What are you trying to do?|Qu'est-ce que tu cherches ?
+31|There really is something?|Il y a vraiment un truc ?
+31|Hey, hey, where ya looking?!|Hé, hé, tu regardes où ?!
+31|Hey, I said that tickles!|Hé, ça chatouille, j'ai dit !
+31|...Could you not bother me?|...Tu peux me laisser ?
+31|That's my ear, not a shell~|Mon oreille, pas un coquillage~
+31|Hahaha, don't push so hard.|Hahaha, pousse pas si fort.
+31|Relax, I'm all better now.|Tranquille, ça va mieux.
+31|Ow-ow?! Don't pull!|Aïe, aïe ?! Ne tire pas !
+35|Is something on my face or what?|J'ai quelque chose au visage ?
+35|Hey, what're you doing, Haruhi?|Hé, qu'est-ce que tu fais, Haruhi ?
+35|Sorry, but don't get in my way.|Désolé, mais ne me gêne pas.
+35|Haru-chan, where ya looking~?|Haru-chan, tu regardes où~ ?
+35|Usa-chan will protect you too!|Usa-chan te protégera aussi !
+35|Bedhead? Is it bedhead?!|Un épi ? C'est un épi ?!
+35|Want to touch anywhere else?|Tu veux toucher autre chose ?
+35|Oh, looking away from me?|Oh, tu détournes les yeux ?
+39|If Haruhi's safe,\nthat's enough...|Si Haruhi va bien,\nça me suffit...
+39|So you're coming into\nour world...|Alors tu entres\ndans notre monde...
+39|I won't let anyone\nhurt you again...|Plus personne ne\nte fera de mal...
+39|His cheek's dirty...\nShould I wipe it?|Il a la joue sale...\nJe l'essuie ?
+47|If you want more debt,\nI won't stop you.|Si tu veux plus de dettes,\nje t'en prie.
+15|Good result.|Bon résultat.
+19|Keep it up.|Continue ainsi.
+23|Amazing, Haruhi!|Génial, Haruhi !
+23|So-so... I guess.|Moyen... je crois.
+23|Nice job, Haruhi!|Bravo, Haruhi !
+27|Not doing... so great.|Ça ne va... pas fort.
+27|Amazing, Haru-chan!|Génial, Haru-chan !
+27|...Is this really fine?|...Ça va vraiment, ça ?
+27|You even trying, Haruhi?|Tu essaies, Haruhi ?
+31|Let's do our best together!|Donnons tout ensemble !
+31|That's Daddy's girl!|Voilà la fille de papa !
+31|Can't you do a bit better?|Tu ne peux pas faire mieux ?
+35|Feeling sick or something, nya?|Tu es malade ou quoi, miaou ?
+35|Haruhi, you can still do better.|Haruhi, tu peux encore mieux.
+35|Neither good nor bad. Mediocre.|Ni bon ni mauvais. Médiocre.
+39|...Here, borrow\nUsa-chan, okay?|...Tiens, je te prête\nUsa-chan, hein ?
+39|Maybe you should try\na little harder?|Et si tu faisais\nplus d'efforts ?
+39|Hmm...\nNot bad, but not great either.|Hmm...\nPas mal, mais pas super.
+39|If that's your best,\nso be it.|Si c'est ton maximum,\ntant pis.
+43|The club's suspended, so\nnothing changed...|Le club est suspendu,\nrien n'a changé...
+47|...No change, huh.\nWell, that's expected today.|...Rien de neuf, hein.\nEnfin, c'est normal.
+51|I messed up...\nGotta be more careful\nday to day.|J'ai raté mon coup...\nJe dois faire plus\nattention.
+51|That went pretty well.\nLet's keep this pace up.|Ça s'est bien passé.\nGardons ce rythme.
+51|Felt pretty good.\nGlad I got to chat with guests.|C'était plutôt bien.\nJ'ai pu parler aux clientes.
+59|I messed up...\nEspecially now,\nI need to be careful.|J'ai raté mon coup...\nFaisons attention,\nvu la situation.
+59|...Man, that's rough.\nI didn't think it'd go this badly.|...Aïe, c'est dur.\nJe ne pensais pas rater à ce point.
+11|Prologue|Prologue
+7|Ep. 1|Ép. 1
+31|Ep. 1\nLove Production Plan|Ép. 1\nOpération Coup de foudre
+7|Ep. 2|Ép. 2
+23|Ep. 2\nCommoner Culture|Ép. 2\nCulture roturière
+27|Ep. 2\nKidnap & Hot Springs|Ép. 2\nEnlèvement et bains
+7|Ep. 3|Ép. 3
+27|Ep. 3\nThe Blue-Eyed Guest|Ép. 3\nInvité aux yeux bleus
+7|Ep. 4|Ép. 4
+31|Ep. 4\nSuspend the Club!|Ép. 4\nFermez le Host Club
+7|Ep. 5|Ép. 5
+23|Ep. 5\nBonds Above All|Ép. 5\nDes liens forts
+23|Always the Two of Us|Toujours tous les deux
+23|An Ideal Relationship?|Une relation idéale ?
+19|Inside the Line|De ce côté
+23|Our Sanctuary|Notre sanctuaire
+23|A Sweeeet Life|La vie en douceur
+23|Someone on My Mind|Quelqu'un de spécial
+15|With Dad|Avec papa
+27|Kyoya vs.\nNekozawa-senpai|Kyoya vs\nNekozawa-senpai
+15|Hikaru's Advice|Avis de Hikaru
+19|Twins' Service Day|Jour des jumeaux
+19|Honey's Worries|Souci de Honey
+23|Mori & His Fans|Mori et ses fans
+16|What's the plan?|Que faire ?
+20|...What shall we do?|...Que faire ?
+20|We've awaited you.|Nous t'attendions.
+22|What should we do?|Que faire, alors ?
+24|...Welcome to our club.|...Bienvenue au club.
+26|Hi there! Welcome!|Salut ! Bienvenue !
+28|Welcome to Ouran Host Club!|Bienvenue au Host Club !
+28|How may I help you today?|Que puis-je pour toi ?
+32|Welcome! Want some cake?|Bienvenue ! Du gâteau ?
+41|What would you like\non today's menu?|Que désires-tu au menu\ndu jour ?
+53|Hey, what shall we do today?\nOh, want some milk?|Dis, on fait quoi aujourd'hui ?\nOh, tu veux du lait ?

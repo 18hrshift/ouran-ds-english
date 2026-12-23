@@ -32,7 +32,8 @@
             "Text Position": 1090,
             "Pointer Position": 272,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -41,12 +42,12 @@
             "Text Position": 1106,
             "Pointer Position": 288,
             "Original Text": "モリ先輩は壁にヒジをつくと、少し屈むように",
-            "New Text": "Mori-senpai leans in, elbows on\nthe wall, bringing his face close\nto yours.",
+            "New Text": "Mori-senpai put his elbow against\nthe wall and leaned down,\nbringing his face close to mine.",
             "MT Text": "Mori-senpai should lean forward a bit and rest her elbow on the wall.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -96,12 +97,12 @@
             "Text Position": 1192,
             "Pointer Position": 360,
             "Original Text": "モリ先輩が何をしたいのか、ちっとも分からな",
-            "New Text": "I have no idea what Mori-senpai\nwants...",
+            "New Text": "I have no idea what Mori-senpai is\ntrying to do...",
             "MT Text": "I have no clue what Morii-senpai wants to do.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -138,11 +139,12 @@
             "Text Position": 1238,
             "Pointer Position": 416,
             "Original Text": "「自分は、何かすればいいんでしょうか？」",
-            "New Text": "Should I do something?",
+            "New Text": "Am I supposed to do something?",
             "MT Text": "Should I do something?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -190,11 +192,12 @@
             "Text Position": 1291,
             "Pointer Position": 504,
             "Original Text": "「はあ、別に……」",
-            "New Text": "Hmph, whatever...",
+            "New Text": "Um, not really...",
             "MT Text": "「Hmph, whatever...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -216,7 +219,8 @@
             "Text Position": 1312,
             "Pointer Position": 548,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -225,12 +229,12 @@
             "Text Position": 1328,
             "Pointer Position": 564,
             "Original Text": "……モリ先輩は自分を怖がらせてどうしたいん",
-            "New Text": "...what do you want by scaring\nme, Mori-senpai? Besides, I'm not\neven sure what to do.",
+            "New Text": "...What does Mori-senpai want by\nscaring me? And I don't really\nknow what I'm supposed to do...",
             "MT Text": "...what do you want by scaring me, senpai?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -269,12 +273,12 @@
             "Text Position": 1414,
             "Pointer Position": 604,
             "Original Text": "――あ。もしかして、小百合を強引に誘ったと",
-            "New Text": "Oh. Will they make Majima-kun\nrescue Sayuri after dragging her\nhere?",
+            "New Text": "--Oh. Maybe he's planning for\nMajima-kun to rescue Sayuri from\nsomeone pushy coming on to her.",
             "MT Text": "-- Oh. You mean you forced Yohko to come along?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene QA correction 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -313,12 +317,12 @@
             "Text Position": 1482,
             "Pointer Position": 644,
             "Original Text": "このあいだ見たドラマの展開だけど、そんな気",
-            "New Text": "That drama I saw the other day\nfelt so pretentious... Maybe\neven Mori-senpai watched it!",
+            "New Text": "That's how a drama I saw the other\nday went, so I have a feeling.\nMaybe Mori-senpai watched it too.",
             "MT Text": "The plot of that drama I watched the other day was so full of itself I couldn't even",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -342,11 +346,12 @@
             "Text Position": 1570,
             "Pointer Position": 672,
             "Original Text": "とりあえず、この体勢から――。",
-            "New Text": "For now, from this position--.",
+            "New Text": "For now, from this position--",
             "MT Text": "For now, from this position―.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -394,12 +399,12 @@
             "Text Position": 1650,
             "Pointer Position": 780,
             "Original Text": "「駄目じゃないとは思いますけど、モリ先輩っ",
-            "New Text": "I don't think it's impossible, but\nMori-senpai is so big... and he\nlooks really strong--",
+            "New Text": "I don't think you're no good, but\nyou're so big, Mori-senpai...\nAnd, well, you look strong, so--",
             "MT Text": "I don't think it's impossible, but Mori-senpai...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -450,12 +455,12 @@
             "Text Position": 1760,
             "Pointer Position": 852,
             "Original Text": "「ドラマみたいな展開を期待しても、失敗する",
-            "New Text": "Even if you expect a drama-like\nturn of events, it might fail.",
+            "New Text": "Even if you hope for a\ndrama-style turn of events, it\nmight fail, you know?",
             "MT Text": "Even if you expect a drama-like turn of events, it'll fail.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -501,11 +506,12 @@
             "Text Position": 1832,
             "Pointer Position": 926,
             "Original Text": "「そういうものなのか」",
-            "New Text": "That's just how it is.",
+            "New Text": "Is that how it is?",
             "MT Text": "That's just how it is.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -569,11 +575,12 @@
             "Text Position": 1925,
             "Pointer Position": 1026,
             "Original Text": "「……そうか」",
-            "New Text": "...oh, really?",
+            "New Text": "...I see.",
             "MT Text": "「...oh, really?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

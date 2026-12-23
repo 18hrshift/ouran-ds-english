@@ -19,11 +19,12 @@
             "Text Position": 728,
             "Pointer Position": 268,
             "Original Text": "コインのようなものを拾い上げた。",
-            "New Text": "Picked up something that looked\nlike a coin.",
+            "New Text": "--picked up something like a coin.",
             "MT Text": "Picked up something that looked like a coin.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -45,11 +46,12 @@
             "Text Position": 778,
             "Pointer Position": 368,
             "Original Text": "「外国のお金みたいですね」",
-            "New Text": "Looks like foreign currency.",
+            "New Text": "It looks like foreign money.",
             "MT Text": "It looks like foreign money.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -58,12 +60,12 @@
             "Text Position": 806,
             "Pointer Position": 384,
             "Original Text": "モリ先輩の手には、なじみのない模様のコイン",
-            "New Text": "In Mori-senpai's hand is a coin with\na pattern he isn't familiar with.",
+            "New Text": "In Mori-senpai's hand was a coin\nwith an unfamiliar design.",
             "MT Text": "A coin with a pattern Mori-senpai wasn't familiar with in his hand",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -100,11 +102,12 @@
             "Text Position": 880,
             "Pointer Position": 496,
             "Original Text": "「羅漢銭（らかんせん）だ……」",
-            "New Text": "Lohan coins...",
+            "New Text": "Rakansen...",
             "MT Text": "Lohan coins...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -126,11 +129,12 @@
             "Text Position": 900,
             "Pointer Position": 540,
             "Original Text": "「何ですか？　その……、『らかんせん』って」",
-            "New Text": "What's that? Uh... 'Lakansen'?",
+            "New Text": "What's that? That...\n'rakansen'?",
             "MT Text": "What's that? Uh... 'Lakansen'?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -152,12 +156,12 @@
             "Text Position": 934,
             "Pointer Position": 584,
             "Original Text": "「硬貨を指で弾（はじ）き、相手を攻撃する技",
-            "New Text": "A technique where you flick a coin\nat someone with your finger.",
+            "New Text": "A technique of flicking coins with\nyour fingers to attack someone.",
             "MT Text": "A technique where you flick a coin at someone with your finger.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -194,11 +198,12 @@
             "Text Position": 1003,
             "Pointer Position": 640,
             "Original Text": "「……こう、げき？」",
-            "New Text": "...like, really?",
+            "New Text": "...At... tack?",
             "MT Text": "「...like, really?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -207,12 +212,12 @@
             "Text Position": 1019,
             "Pointer Position": 656,
             "Original Text": "『攻撃』という言葉が浮かぶまでに、少し時間",
-            "New Text": "It took a moment for the word\n\"attack\" to come to mind.",
+            "New Text": "It took me a moment for the word\n'attack' to sink in.",
             "MT Text": "It took a moment for the word 'attack' to come to mind.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

@@ -19,12 +19,12 @@
             "Text Position": 2222,
             "Pointer Position": 258,
             "Original Text": "着替え終わって更衣室を出ると――、大福帳を",
-            "New Text": "When I finished changing and\nleft--Kyoya-senpai waited there\nwith Daitakucho.",
+            "New Text": "When I finished changing and came\nout-- Kyoya-senpai was standing\nthere with an old-fashioned\naccount book.",
             "MT Text": "When I finished changing and left the dressing room―I saw Daitakucho",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -105,11 +105,12 @@
             "Text Position": 2329,
             "Pointer Position": 618,
             "Original Text": "「どこか変ですか？」",
-            "New Text": "Am I acting weird?",
+            "New Text": "Does something look off?",
             "MT Text": "Am I acting weird?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -140,11 +141,12 @@
             "Text Position": 2359,
             "Pointer Position": 792,
             "Original Text": "「いや、いいんじゃないか」",
-            "New Text": "Nah, maybe it's okay.",
+            "New Text": "No, it looks good.",
             "MT Text": "Nah, maybe it's okay.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -175,11 +177,12 @@
             "Text Position": 2392,
             "Pointer Position": 966,
             "Original Text": "「え？　あの……、ありがとうございます」",
-            "New Text": "Huh? Oh... thanks",
+            "New Text": "Huh? Um... thank you.",
             "MT Text": "「Huh? Oh... thanks」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -197,11 +200,12 @@
             "Text Position": 2416,
             "Pointer Position": 1000,
             "Original Text": "鏡夜先輩のことだから、『馬子にも衣装だな』",
-            "New Text": "Knowing Kyoya-senpai, he'd say,\n'Fine clothes make anyone look\ngood.'",
+            "New Text": "Knowing Kyoya-senpai, I thought\nhe'd say something like",
             "MT Text": "Kaguya-senpai being Kaguya-senpai, \"even a horse wears clothes when it performs\"",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -210,12 +214,12 @@
             "Text Position": 2485,
             "Pointer Position": 1012,
             "Original Text": "とか言われると思ったのに……。ほめられるな",
-            "New Text": "I thought you'd criticize me... I\nwasn't expecting any praise!",
+            "New Text": "'Fine feathers make fine\nbirds'... I never expected a\ncompliment.",
             "MT Text": "I thought I'd get criticized... Thanks for the praise.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -261,12 +265,12 @@
             "Text Position": 2556,
             "Pointer Position": 1104,
             "Original Text": "「これなら今後は、着物のレンタル代やその他",
-            "New Text": "This way, I should be able to\ncover the costs of kimono\nrentals and other expenses.",
+            "New Text": "With this, we should be able to\nadd kimono rental fees and other\nexpenses from now on.",
             "MT Text": "This way, I won't have to pay for kimono rentals or anything else in the future,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -312,11 +316,12 @@
             "Text Position": 2651,
             "Pointer Position": 1206,
             "Original Text": "#Pos[0,20]#Scale[1.4]　　　　「えーっ！！」",
-            "New Text": "#Pos[0,20]#Scale[1.4] W-what!!?",
+            "New Text": "#Pos[0,20]#Scale[1.4] Whaaat?!",
             "MT Text": "#Pos[0,20]#Scale[1.4] \"W-what!!?\"",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -338,12 +343,12 @@
             "Text Position": 2687,
             "Pointer Position": 1260,
             "Original Text": "「何を驚くことがある？　今まで請求していな",
-            "New Text": "What's there to be surprised\nabout? I haven't billed you yet.\nThanks would be nice.",
+            "New Text": "What's so surprising? I'd like you\nto be grateful that I haven't\ncharged you for it until now.",
             "MT Text": "What's there to be surprised about? I've never billed you before.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -398,11 +403,12 @@
             "Text Position": 2798,
             "Pointer Position": 1368,
             "Original Text": "「ソウデスネ、アリガトウゴザイマス」",
-            "New Text": "Thanks, I know.",
+            "New Text": "You're right. Thank you very\nmuch.",
             "MT Text": "Thanks, I know.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -424,11 +430,12 @@
             "Text Position": 2818,
             "Pointer Position": 1412,
             "Original Text": "「これからは、しっかり稼いでもらうぞ」",
-            "New Text": "I'm gonna make you earn your keep\nfrom now on.",
+            "New Text": "From now on, I'll need you to earn\nplenty.",
             "MT Text": "I'm gonna make you earn your keep from now on.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -450,12 +457,12 @@
             "Text Position": 2870,
             "Pointer Position": 1456,
             "Original Text": "「でも鏡夜先輩、それだと借金を返せるのがい",
-            "New Text": "But Kyoya-senpai, that way I\nwon't know when I'll be able to pay\nback my debts!",
+            "New Text": "But Kyoya-senpai, at that rate,\nwho knows when I'll ever pay off\nmy debt?",
             "MT Text": "But Keiichi-senpai, that way I won't be able to pay back my debts.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -492,12 +499,12 @@
             "Text Position": 2954,
             "Pointer Position": 1512,
             "Original Text": "「それは好都合だ。おまえを辞めさせる気はな",
-            "New Text": "That's convenient. I have no\nintention of firing you.",
+            "New Text": "That's convenient. I have no\nintention of letting you quit.",
             "MT Text": "That works out well. I don't feel like firing you.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -521,11 +528,12 @@
             "Text Position": 3007,
             "Pointer Position": 1540,
             "Original Text": "……え？　それって……？",
-            "New Text": "...Huh? You mean...?",
+            "New Text": "...Huh? What does that\nmean...?",
             "MT Text": "...Huh? You mean...?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -569,12 +577,12 @@
             "Text Position": 3061,
             "Pointer Position": 1616,
             "Original Text": "理由はホスト部の集客率が下がる、とかそうい",
-            "New Text": "It's probably 'cause it'll lower\nour turnout... But I don't wanna\nsay that...",
+            "New Text": "The reason is probably something\nlike the Host Club's customer\nnumbers dropping, but I don't\nwant to just say that...",
             "MT Text": "The reason is something like it'll lower the host club's customer turnout, you know?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -613,11 +621,12 @@
             "Text Position": 3138,
             "Pointer Position": 1656,
             "Original Text": "……そうだ。",
-            "New Text": "...Right.",
+            "New Text": "...I know.",
             "MT Text": "...Right.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -648,12 +657,12 @@
             "Text Position": 3159,
             "Pointer Position": 1830,
             "Original Text": "「自分がいなくなると、寂しくなるからです",
-            "New Text": "Right? You'll miss me when I'm\ngone.",
+            "New Text": "Because you'd be lonely if I were\ngone, right?",
             "MT Text": "Because I'll be missed when I'm gone.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -699,11 +708,12 @@
             "Text Position": 3207,
             "Pointer Position": 2016,
             "Original Text": "「……なかなか興味深い解釈だな」",
-            "New Text": "...That's quite an interesting\ninterpretation.",
+            "New Text": "...What an interesting\ninterpretation.",
             "MT Text": "...That's quite an interesting interpretation.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -712,12 +722,12 @@
             "Text Position": 3253,
             "Pointer Position": 2032,
             "Original Text": "……あれ？　つまらないことを言うなって笑わ",
-            "New Text": "...Huh? I thought you'd laugh at\nme for saying something\nboring...",
+            "New Text": "...Huh? I thought he'd laugh at\nme for saying something silly...",
             "MT Text": "...Huh? Don't laugh at me for saying something boring.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -763,12 +773,12 @@
             "Text Position": 3330,
             "Pointer Position": 2106,
             "Original Text": "「さて、ムダ話はここまでだ。ハルヒは帯を少",
-            "New Text": "Alright, that's enough chitchat.\nFix your belt and come back.",
+            "New Text": "Now then, that's enough idle\nchatter. Haruhi, fix your obi a\nlittle and then come.",
             "MT Text": "\"Alright, that's enough chitchat. Haruhi, take off your belt a li",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -805,11 +815,12 @@
             "Text Position": 3397,
             "Pointer Position": 2162,
             "Original Text": "「え、あ、はい」",
-            "New Text": "Uh, y-yes.",
+            "New Text": "Huh, ah, okay.",
             "MT Text": "Uh, y-yes.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

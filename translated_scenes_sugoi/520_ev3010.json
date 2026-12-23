@@ -32,11 +32,12 @@
             "Text Position": 660,
             "Pointer Position": 272,
             "Original Text": "「僕が馨のこと嫌いになるって思った？」",
-            "New Text": "Did you think I'd end up hating\nKaoru?",
+            "New Text": "Did you think I'd come to hate\nyou, Kaoru?",
             "MT Text": "Did you think I'd end up hating Kaoru?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,12 +59,12 @@
             "Text Position": 703,
             "Pointer Position": 316,
             "Original Text": "「ううん。僕は自分のことが嫌いになれても、",
-            "New Text": "No way. Even if I came to hate\nmyself, I could never hate\nHikaru.",
+            "New Text": "No. Even if I could hate myself,\nthere's no way I could ever hate\nyou, Hikaru.",
             "MT Text": "Nope. Even if I come to hate myself,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -100,11 +101,12 @@
             "Text Position": 774,
             "Pointer Position": 372,
             "Original Text": "「……僕もだよ、馨」",
-            "New Text": "...me too, Kaoru",
+            "New Text": "...Same here, Kaoru.",
             "MT Text": "「...me too, Kanae」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -161,11 +163,12 @@
             "Text Position": 824,
             "Pointer Position": 478,
             "Original Text": "「ひっかかったね」",
-            "New Text": "You got caught.",
+            "New Text": "Gotcha.",
             "MT Text": "You got caught.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -213,11 +216,12 @@
             "Text Position": 871,
             "Pointer Position": 566,
             "Original Text": "「気にしなくていいから」",
-            "New Text": "don't worry about it",
+            "New Text": "Don't worry about it.",
             "MT Text": "don't worry about it",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -226,12 +230,12 @@
             "Text Position": 891,
             "Pointer Position": 582,
             "Original Text": "真面目に考えてくれてると思った自分がバカだっ",
-            "New Text": "I was an idiot to think you were\nbeing serious...",
+            "New Text": "I was an idiot for thinking they\nwere taking this seriously...",
             "MT Text": "I feel like an idiot for thinking you were taking me seriously.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

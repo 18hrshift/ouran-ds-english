@@ -32,11 +32,12 @@
             "Text Position": 605,
             "Pointer Position": 276,
             "Original Text": "「……光の……光のバカー！　光なんて大嫌いだー！！！」",
-            "New Text": "...Hikaru... You idiot! I hate\nyou, Hikaru!!",
+            "New Text": "...Hikaru, you... you idiot! I\nhate you, Hikaru!!!",
             "MT Text": "「...Light's... Light's bastard! I hate light so much!!!」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -89,7 +90,8 @@
             "MT Text": "!!??",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -98,11 +100,12 @@
             "Text Position": 682,
             "Pointer Position": 410,
             "Original Text": "お客様Ｂ",
-            "New Text": "Customer B",
+            "New Text": "Guest B",
             "MT Text": "Customer B",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -111,11 +114,12 @@
             "Text Position": 692,
             "Pointer Position": 422,
             "Original Text": "「！？」",
-            "New Text": "!!?",
+            "New Text": "?!!",
             "MT Text": "!!?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -124,11 +128,12 @@
             "Text Position": 695,
             "Pointer Position": 454,
             "Original Text": "お客様Ｃ",
-            "New Text": "Customer C",
+            "New Text": "Guest C",
             "MT Text": "Customer C",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -141,7 +146,8 @@
             "MT Text": "!!??",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,

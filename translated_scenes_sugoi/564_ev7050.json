@@ -10,12 +10,12 @@
             "Text Position": 1730,
             "Pointer Position": 306,
             "Original Text": "自分が握手をしようと手を出したとき――。優",
-            "New Text": "When I reached out to shake his\nhand--I was embraced tightly, as\nif being enveloped gently.",
+            "New Text": "As I held out my hand to shake\nhis--he wrapped me in a gentle\nhug.",
             "MT Text": "When I reached out to shake his hand―Yuu",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -57,12 +57,12 @@
             "Text Position": 1841,
             "Pointer Position": 424,
             "Original Text": "あ、そうか。外国だとこうして挨拶するんだっ",
-            "New Text": "Oh, right. They greet like this in\nforeign countries. Saw that in a\nmovie on TV too.",
+            "New Text": "Oh, right. Abroad, people greet\neach other like this. They did it in\na movie I saw on TV, too.",
             "MT Text": "Oh, I see. So that's how you guys greet each other in foreign countries.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -101,11 +101,12 @@
             "Text Position": 1925,
             "Pointer Position": 692,
             "Original Text": "#Scale[1.4]ドドーーーーーーーーーーーン！",
-            "New Text": "#Scale[1.4]BOOM!",
+            "New Text": "#Scale[1.4]*RUMBLE!*",
             "MT Text": "#Scale[1.4]BOOM!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -127,11 +128,12 @@
             "Text Position": 1947,
             "Pointer Position": 862,
             "Original Text": "#Pos[0,20]#Scale[1.4]「あーーーーーーーーーっ！！」",
-            "New Text": "AHHHHHHHHHH!!",
+            "New Text": "#Pos[0,20]#Scale[1.4]Aaaaaaaah!!",
             "MT Text": "AHHHHHHHHHH!!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -153,11 +155,12 @@
             "Text Position": 1966,
             "Pointer Position": 1280,
             "Original Text": "「どうしたんですか、環先輩？」",
-            "New Text": "What's up, Senpai?",
+            "New Text": "What's wrong, Tamaki-senpai?",
             "MT Text": "What's up, Senpai?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -188,12 +191,12 @@
             "Text Position": 1996,
             "Pointer Position": 1360,
             "Original Text": "「ど、どどどどどどどうしたって！？　何をし",
-            "New Text": "W-Wh-What's wrong?!! What are you\ntwo doing?!",
+            "New Text": "Wh-wh-wh-what's wrong?! What are\nyou two doing!!",
             "MT Text": "W-Wh-What's wrong?! What are you doin'?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -239,11 +242,12 @@
             "Text Position": 2049,
             "Pointer Position": 1452,
             "Original Text": "「あいさつだよ？」",
-            "New Text": "Time for greetings?",
+            "New Text": "It's a greeting?",
             "MT Text": "Time for greetings?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -274,11 +278,12 @@
             "Text Position": 2080,
             "Pointer Position": 1532,
             "Original Text": "「それはフランス！　ここは日本なの！！」",
-            "New Text": "That's France! We're in Japan!!",
+            "New Text": "That's France! This is Japan!!",
             "MT Text": "That's France! We're in Japan!!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -309,12 +314,12 @@
             "Text Position": 2119,
             "Pointer Position": 1612,
             "Original Text": "「それなら、どうして昨日はダメって言わなかっ",
-            "New Text": "Then why didn't you say no\nyesterday?",
+            "New Text": "Then why didn't you tell me it\nwasn't allowed yesterday?",
             "MT Text": "「Then why didn't you say no yesterday?」",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -347,11 +352,12 @@
             "Text Position": 2166,
             "Pointer Position": 1676,
             "Original Text": "あ、それは確かに。",
-            "New Text": "Ah, you're right about that.",
+            "New Text": "Oh, he's got a point.",
             "MT Text": "Ah, you're right about that.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

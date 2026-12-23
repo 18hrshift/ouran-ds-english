@@ -1,0 +1,11 @@
+# Hungarian (standard, informal "te")
+- Keep Senpai, -san, -kun, -chan, -sama, "Kyaa", Usa-chan, Host Club. Honey = Honey-senpai.
+- Students say "te" to each other (Haruhi to the senpai too). Groups: "ti". Staff, servants, parents, strangers, and formal speech (Kyoya, Wang, Tamaki to Ranka): "maga" or "Ön" where natural.
+- Hungarian has no grammatical gender, so focus on keeping Haruhi's casual, dry tone in narration and her polite boyish register with guests (guests think she's a boy; hosts and Ranka know in private).
+- Tamaki calls himself "apa", Haruhi "lányom", Kyoya "anya"; guests are "hercegnő". Twins call Tamaki "Milord".
+- Punctuation: standard Hungarian (no space before ! ? : ;). Quotes "..." in plain ASCII. Ellipsis "...".
+- commoner = közrendű, commoner coffee = közrendű kávé, debt = tartozás, host = host, guest = vendég, request = kérés, errands = bevásárlás, club room = klubszoba.
+- suspended = felfüggesztve, chairman = az igazgató, contest = verseny, Black Magic Club = Fekete Mágia Klub, products fair = termékvásár, Kenran = Kenran Akadémia.
+- Supported special chars: á é í ó ö ő ú ü ű Á É Í Ó Ö Ő Ú Ü Ű « » (ALL 18 Hungarian accented letters are in dialogue_accents.NFTR!).
+- Max 128 characters per line (4 rows of 32); aim under 110. Choices up to 30, speakers up to 16.
+- Format codes (`#Pos`, `#Scale`, etc.) and `\n` inside format-code lines must be preserved verbatim.

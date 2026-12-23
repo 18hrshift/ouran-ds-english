@@ -32,11 +32,12 @@
             "Text Position": 1054,
             "Pointer Position": 328,
             "Original Text": "「これ、いいんじゃないの？」",
-            "New Text": "Isn't this great?",
+            "New Text": "Isn't this one good?",
             "MT Text": "Isn't this great?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,12 +59,12 @@
             "Text Position": 1077,
             "Pointer Position": 514,
             "Original Text": "「それなら、あと１時間くらいでタイムサービ",
-            "New Text": "Then we'll have about an hour\nleft until the time limit!",
+            "New Text": "Then it'll be on a time sale in about\nan hour.",
             "MT Text": "「Then we'll have about an hour left before time runs out.」",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -126,11 +127,12 @@
             "Text Position": 1157,
             "Pointer Position": 756,
             "Original Text": "「決まった時間に、安くなるサービス」",
-            "New Text": "A service that gets cheaper at a\nset time",
+            "New Text": "It's when things get cheaper at a\nset time.",
             "MT Text": "A service that gets cheaper at a set time",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -161,11 +163,12 @@
             "Text Position": 1209,
             "Pointer Position": 836,
             "Original Text": "「それなら、１００個くらい買っていこうか？」",
-            "New Text": "Then how about buying around 100\nof them?",
+            "New Text": "Then should we buy, like, a\nhundred?",
             "MT Text": "Then how about buying around 100 of them?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -196,11 +199,12 @@
             "Text Position": 1259,
             "Pointer Position": 916,
             "Original Text": "「……誰が持つの、それ」",
-            "New Text": "Who's got that?",
+            "New Text": "...Who's carrying all that?",
             "MT Text": "Who's got that?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -222,12 +226,12 @@
             "Text Position": 1280,
             "Pointer Position": 960,
             "Original Text": "「もちろんハルヒ。……っていうのは冗談で車",
-            "New Text": "Of course, Haruhi... I mean,\nthat's a joke--I'm calling a car.",
+            "New Text": "You, of course, Haruhi.\n...Just kidding, I'll call the\ncar.",
             "MT Text": "Of course, Haruhi... I mean, that's a joke, the car.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -251,11 +255,12 @@
             "Text Position": 1342,
             "Pointer Position": 988,
             "Original Text": "……お金持ちのスケールには、ついていけない。",
-            "New Text": "...I can't keep up with rich\npeople's standards.",
+            "New Text": "...I can't keep up with the scale\nof rich people.",
             "MT Text": "...I can't keep up with rich people's standards.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

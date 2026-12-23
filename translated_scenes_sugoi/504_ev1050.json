@@ -28,12 +28,12 @@
             "Text Position": 667,
             "Pointer Position": 230,
             "Original Text": "いきなり引き寄せられて、気がつけば先輩の顔",
-            "New Text": "I was suddenly pulled in and\nbefore I knew it, Senpai's face\nwas right in front of mine.",
+            "New Text": "Suddenly he pulled me close, and\nbefore I knew it, Senpai's face\nwas right in front of me.",
             "MT Text": "I was suddenly pulled in and before I knew it, I was face to face with senpai.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -70,12 +70,12 @@
             "Text Position": 761,
             "Pointer Position": 286,
             "Original Text": "「みがきをかけたルックスならば、ときには近",
-            "New Text": "If I clean up, showing off once in\na while is part of my duty...",
+            "New Text": "If your looks are well polished,\nletting the guest see them up\nclose is sometimes a host's\nduty...",
             "MT Text": "if I slick myself up a bit, sometimes I can get pretty close",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -112,11 +112,12 @@
             "Text Position": 831,
             "Pointer Position": 342,
             "Original Text": "「いくら何でも近過ぎでは……」",
-            "New Text": "That's a bit too close for\ncomfort...",
+            "New Text": "Isn't this way too close...",
             "MT Text": "That's a bit too close for comfort...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -195,11 +196,12 @@
             "Text Position": 957,
             "Pointer Position": 454,
             "Original Text": "「いつもの環先輩の顔ですけど」",
-            "New Text": "That's the usual face of senpai.",
+            "New Text": "It's just your usual face,\nTamaki-senpai.",
             "MT Text": "That's the usual face of senpai.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -230,7 +232,8 @@
             "Text Position": 1001,
             "Pointer Position": 534,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -252,12 +255,12 @@
             "Text Position": 1023,
             "Pointer Position": 578,
             "Original Text": "「――っ、そうか。いつものように美しいと、",
-            "New Text": "--hmm, so that's it. You think of\nme as beautiful as always, don't\nyou? But...",
+            "New Text": "--I see. So you think I'm as\nbeautiful as always. But...",
             "MT Text": "――huh, so that’s it. As beautiful as always,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

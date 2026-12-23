@@ -45,11 +45,12 @@
             "Text Position": 956,
             "Pointer Position": 302,
             "Original Text": "環先輩に、優しく抱きしめられた。",
-            "New Text": "Senpai hugged me gently.",
+            "New Text": "Tamaki-senpai gently hugged me.",
             "MT Text": "Senpai hugged me gently.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -71,11 +72,12 @@
             "Text Position": 986,
             "Pointer Position": 346,
             "Original Text": "「あ……、あの、環先輩……？」",
-            "New Text": "Ah... Um, Tamaki-senpai...?",
+            "New Text": "Ah... um, Tamaki-senpai...?",
             "MT Text": "Ah... Um, Kan-senpai...?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -97,12 +99,12 @@
             "Text Position": 1055,
             "Pointer Position": 378,
             "Original Text": "なんだかいつもと違って、ものすごく真剣な感",
-            "New Text": "It feels different from usual,\nreally serious somehow... Is\nthat just my imagination?",
+            "New Text": "Somehow, unlike usual, he seems\nreally serious... or is it just my\nimagination?",
             "MT Text": "It feels different from usual, really serious somehow",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -170,11 +172,12 @@
             "Text Position": 1168,
             "Pointer Position": 520,
             "Original Text": "環先輩の顔に、そっと触れてみると――。",
-            "New Text": "I gently touched Senpai's face--",
+            "New Text": "When I gently touched\nTamaki-senpai's face--",
             "MT Text": "I gently touched Senpai's face--",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -183,12 +186,12 @@
             "Text Position": 1200,
             "Pointer Position": 536,
             "Original Text": "真面目だった表情から、いつもの優しい笑顔に",
-            "New Text": "Her expression changed from\nserious to her usual gentle smile.",
+            "New Text": "His serious expression changed\nback to his usual gentle smile.",
             "MT Text": "From a serious expression to her usual gentle smile",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -212,11 +215,12 @@
             "Text Position": 1262,
             "Pointer Position": 564,
             "Original Text": "……少しだけ、ドキっとした気がする。",
-            "New Text": "...I think my heart skipped a\nbeat for a second.",
+            "New Text": "...I think my heart skipped a\nlittle.",
             "MT Text": "...I think my heart skipped a beat for a second.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -238,12 +242,12 @@
             "Text Position": 1316,
             "Pointer Position": 608,
             "Original Text": "「あの……、そろそろ離してもらっていいです",
-            "New Text": "Um... could you let go of me\nnow?",
+            "New Text": "Um... could you let go of me now?",
             "MT Text": "Um... could you let go of me now?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -293,11 +297,12 @@
             "Text Position": 1377,
             "Pointer Position": 696,
             "Original Text": "ざわ……。",
-            "New Text": "...buzzing...",
+            "New Text": "*Rustle...*",
             "MT Text": "...buzzing...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -306,12 +311,12 @@
             "Text Position": 1390,
             "Pointer Position": 712,
             "Original Text": "環先輩のつぶやきは、バラの葉が揺れる音に消",
-            "New Text": "Senpai's mutterings fade away\nwith the sound of rustling rose\nleaves...",
+            "New Text": "Tamaki-senpai's murmur faded\ninto the sound of rose leaves\nstirring--",
             "MT Text": "Senpai's mutterings are drowned out by the sound of rose leaves rustling.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -335,11 +340,12 @@
             "Text Position": 1461,
             "Pointer Position": 828,
             "Original Text": "カシャッ……。",
-            "New Text": "Click...",
+            "New Text": "*Click...*",
             "MT Text": "Click...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -348,11 +354,12 @@
             "Text Position": 1469,
             "Pointer Position": 870,
             "Original Text": "パキッ。",
-            "New Text": "Snap.",
+            "New Text": "*Snap.*",
             "MT Text": "Snap.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

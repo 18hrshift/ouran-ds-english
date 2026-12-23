@@ -19,11 +19,12 @@
             "Text Position": 612,
             "Pointer Position": 370,
             "Original Text": "カシャッ！",
-            "New Text": "Click!",
+            "New Text": "*Click!*",
             "MT Text": "Click!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -32,12 +33,12 @@
             "Text Position": 618,
             "Pointer Position": 386,
             "Original Text": "それから一緒に写真を撮ったんだっけ……。な",
-            "New Text": "I think we took a picture\ntogether... It feels so long\nago.",
+            "New Text": "And then we took a picture\ntogether, didn't we... That\nbrings back memories.",
             "MT Text": "I think we took a picture together... right?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -70,12 +71,12 @@
             "Text Position": 685,
             "Pointer Position": 430,
             "Original Text": "思い出してみれば、目の前にいる小百合の姿が",
-            "New Text": "Looking at Sayuri now, I remember\nhow she cried and got angry back\nthen.",
+            "New Text": "Now that I remember, the Sayuri in\nfront of me overlaps with how she\nlooked back then, crying and\nangry.",
             "MT Text": "Thinking about it now, the sight of Kobayashi standing right in front of me is",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene QA correction 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -99,12 +100,12 @@
             "Text Position": 757,
             "Pointer Position": 458,
             "Original Text": "今日は泣いてないけど、怒っている姿は幼稚園",
-            "New Text": "I'm not crying today, but my\nangry face is just as childish as\never.",
+            "New Text": "She's not crying today, but the\nway she gets angry hasn't\nchanged since kindergarten.",
             "MT Text": "I'm not crying today, but my angry face is still that of a kindergartener",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -141,12 +142,12 @@
             "Text Position": 831,
             "Pointer Position": 524,
             "Original Text": "「ねえハルちゃん。私の勘なんだけど、ものす",
-            "New Text": "Hey Haru-chan. My gut tells me\nyou're thinking something really\nimpolite!",
+            "New Text": "Hey, Haru-chan. Call it a hunch,\nbut aren't you thinking something\nreally rude?",
             "MT Text": "Hey Haru-chan. My gut feeling is that something's up.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -170,11 +171,12 @@
             "Text Position": 904,
             "Pointer Position": 552,
             "Original Text": "小百合の声に、ふと我に返る。",
-            "New Text": "Koyuri's voice snaps me back to\nreality.",
+            "New Text": "Sayuri's voice brought me back to\nmy senses.",
             "MT Text": "Koyuri's voice snaps me back to reality.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

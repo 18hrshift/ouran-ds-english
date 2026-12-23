@@ -32,11 +32,12 @@
             "Text Position": 613,
             "Pointer Position": 276,
             "Original Text": "「崇、彼女たちにちゃんとああなった理由を説明すればわかってくれるよ？」",
-            "New Text": "Soo, if you explain to them\nproperly why you turned out the\nway you did, they'll understand?",
+            "New Text": "Takashi, if you explain properly\nto them why it happened, they'll\nunderstand, okay?",
             "MT Text": "「Soo, if you explain to them properly why you turned out the way you did, they'll understand?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,11 +59,12 @@
             "Text Position": 709,
             "Pointer Position": 336,
             "Original Text": "「いや……」",
-            "New Text": "nah...",
+            "New Text": "No...",
             "MT Text": "nah...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -84,11 +86,12 @@
             "Text Position": 720,
             "Pointer Position": 380,
             "Original Text": "「もう～僕も一緒についていってあげるから、ね？　うさちゃんも貸してあげる♪」",
-            "New Text": "Aw, come on! I'll go with you too,\nokay? And I'll even let you borrow\nUsachan♪",
+            "New Text": "Come on! I'll go with you, okay? I'll\neven lend you Usa-chan♪",
             "MT Text": "Aw, come on~ I'll go with you too, okay? And I'll even let you borrow Usachan♪",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -110,11 +113,12 @@
             "Text Position": 803,
             "Pointer Position": 456,
             "Original Text": "「ああ……」",
-            "New Text": "Ah...",
+            "New Text": "Yeah...",
             "MT Text": "「Ah...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -123,11 +127,12 @@
             "Text Position": 808,
             "Pointer Position": 472,
             "Original Text": "いつものように、南校舎の最上階、北川廊下つきあたりの未使用音楽室の扉をあける。",
-            "New Text": "As usual, I open the door to the\nunused music room on the top\nfloor of the south building near\nKitakawa hallway.",
+            "New Text": "As usual, I opened the door of\nthe unused music room at the end\nof the north hallway, on the top\nfloor of the south wing.",
             "MT Text": "As usual, I open the door to the unused music room on the top floor of the south building near Kitakawa hallway.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -136,11 +141,12 @@
             "Text Position": 920,
             "Pointer Position": 488,
             "Original Text": "そこには……うさぎのぬいぐるみを抱いたモリ先輩という、あまりにシュール過ぎる光景に出くわしてしまった。",
-            "New Text": "There I found... a scene so\nsurreal it was ridiculous:\nMori-senpai holding a stuffed\nrabbit.",
+            "New Text": "There... I ran into the\nfar-too-surreal sight of\nMori-senpai holding a stuffed\nrabbit.",
             "MT Text": "There I found... a scene so surreal it was ridiculous: Mori-senpai holding a stuffed rabbit.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -149,11 +155,12 @@
             "Text Position": 1012,
             "Pointer Position": 504,
             "Original Text": "思わず回れ右をしてしまいたい光景だけど、モリ先輩の眉間のしわがいつもより多い（ような）気がする。",
-            "New Text": "I want to turn and run, but\nMori-senpai's brow looks more\nfurrowed than usual.",
+            "New Text": "It's a sight that makes me want to\nturn right around, but\nMori-senpai's brow seems (maybe)\nmore furrowed than usual.",
             "MT Text": "I feel like I want to turn around and run, but it looks like Morii-senpai has more wrinkles between his eyebrows than usual.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",

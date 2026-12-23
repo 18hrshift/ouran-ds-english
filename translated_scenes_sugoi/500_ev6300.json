@@ -19,11 +19,12 @@
             "Text Position": 532,
             "Pointer Position": 248,
             "Original Text": "差し出されたモリ先輩の手を握る。骨ばった手から、モリ先輩の優しさが伝わってくる。",
-            "New Text": "I take Mori-senpai's outstretched\nhand. The thinness of his hand\nconveys his kindness.",
+            "New Text": "I took the hand Mori-senpai held\nout. From his big, bony hand, I\ncould feel his kindness.",
             "MT Text": "I take Mori-senpai's outstretched hand. The thinness of his hand conveys his kindness.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -45,11 +46,12 @@
             "Text Position": 624,
             "Pointer Position": 292,
             "Original Text": "「これからもよろしくお願いします、モリ先輩」",
-            "New Text": "Looking forward to working with\nyou more in the future,\nMorii-senpai.",
+            "New Text": "I'm counting on you from now on\ntoo, Mori-senpai.",
             "MT Text": "Looking forward to working with you more in the future, Morii-senpai.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -71,11 +73,12 @@
             "Text Position": 697,
             "Pointer Position": 336,
             "Original Text": "「ああ」",
-            "New Text": "Yeah",
+            "New Text": "Yeah.",
             "MT Text": "Yeah",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -97,11 +100,12 @@
             "Text Position": 706,
             "Pointer Position": 380,
             "Original Text": "「僕も、僕も握手する～！」",
-            "New Text": "Me too! Me too! Let me shake hands\ntoo!",
+            "New Text": "Me too, me too! I want to shake\nhands too!",
             "MT Text": "Me too! Me too! Let me shake hands too~!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -123,11 +127,12 @@
             "Text Position": 751,
             "Pointer Position": 424,
             "Original Text": "「はい。ハニー先輩も一緒です」",
-            "New Text": "Yeah. Honey-senpai's coming too",
+            "New Text": "Yes. You too, Honey-senpai.",
             "MT Text": "Yeah. Honey-senpai's coming too",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -136,11 +141,12 @@
             "Text Position": 782,
             "Pointer Position": 440,
             "Original Text": "何を考えているのかわからないモリ先輩に一歩近づけたような気がした１日だった。",
-            "New Text": "It felt like I got a step closer to\nunderstanding mysterious\nMorii-senpai today.",
+            "New Text": "It was a day I felt I'd gotten one\nstep closer to Mori-senpai,\nwhose thoughts are so hard to\nread.",
             "MT Text": "It felt like I got a step closer to understanding mysterious Morii-senpai today.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -149,11 +155,12 @@
             "Text Position": 862,
             "Pointer Position": 456,
             "Original Text": "……しただけかもしれないけど。まあ、それでもいいか。少しずつ……慣れていけば問題ないよね。",
-            "New Text": "Maybe that's all I did. Still,\nthat's fine. Little by little,\nI'll get used to it. It'll be okay.",
+            "New Text": "...Maybe I only felt that way.\nWell, that's fine. As long as I get\nused to him little by little, it's no\nproblem.",
             "MT Text": "...I might have just done that once, but whatever. It's fine. As long as I get used to it little by little, everything will be okay, right?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -162,11 +169,12 @@
             "Text Position": 959,
             "Pointer Position": 472,
             "Original Text": "とりあえず、今回は一件落着ということで。",
-            "New Text": "For now, let's consider this case\nclosed.",
+            "New Text": "Anyway, I'll call this case\nclosed.",
             "MT Text": "For now, let's consider this case closed.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

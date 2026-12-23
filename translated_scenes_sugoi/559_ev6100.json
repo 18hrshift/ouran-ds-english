@@ -28,12 +28,12 @@
             "Text Position": 1897,
             "Pointer Position": 406,
             "Original Text": "自分を抱え上げると同時に、買い物袋も一緒に",
-            "New Text": "He picked himself up along with his\nshopping bag.",
+            "New Text": "He picked me up, along with the\nshopping bag.",
             "MT Text": "At the same time as picking himself up, he also grabbed his shopping bag.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -79,11 +79,12 @@
             "Text Position": 1954,
             "Pointer Position": 498,
             "Original Text": "「これは、ナイトの役目だからな」",
-            "New Text": "This is my job as a knight.",
+            "New Text": "This is a knight's duty, after all.",
             "MT Text": "This is my job as a knight.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -136,11 +137,12 @@
             "Text Position": 2024,
             "Pointer Position": 610,
             "Original Text": "「モリ先輩、眠いんでしょう？」",
-            "New Text": "Mori-senpai, are you sleepy?",
+            "New Text": "Mori-senpai, you're sleepy,\naren't you?",
             "MT Text": "「Mori-senpai, are you sleepy?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -171,11 +173,12 @@
             "Text Position": 2060,
             "Pointer Position": 690,
             "Original Text": "「ああ、そうだぞ」",
-            "New Text": "Oh yeah, that's right.",
+            "New Text": "Yeah, that's right.",
             "MT Text": "Oh yeah, that's right.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -210,12 +213,12 @@
             "Text Position": 2099,
             "Pointer Position": 750,
             "Original Text": "「そんなことより、いつもより帰りが遅いから",
-            "New Text": "More importantly, you were\ncoming home later than usual! I\nwas worried about you.",
+            "New Text": "More importantly, you were\ntaking longer than usual to get\nback, so I was worried.",
             "MT Text": "More importantly, you're coming home later than usual.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -252,12 +255,12 @@
             "Text Position": 2186,
             "Pointer Position": 806,
             "Original Text": "「そうですか？　あんまり変わらないと思うん",
-            "New Text": "Really? I don't think it'll be all\nthat different...",
+            "New Text": "Was I? I don't think it was that\ndifferent...",
             "MT Text": "Really? I don't think it'll be that different.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -294,12 +297,12 @@
             "Text Position": 2242,
             "Pointer Position": 862,
             "Original Text": "「ハルヒはしっかりしているようでいて、うっ",
-            "New Text": "Haruhi seems so composed, but\nshe's careless, so you've gotta\nbe careful.",
+            "New Text": "You seem dependable, Haruhi,\nbut you're actually a bit\ncareless, so you have to be\ncareful.",
             "MT Text": "Haruhi seems so composed, but uhh...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -336,11 +339,12 @@
             "Text Position": 2321,
             "Pointer Position": 918,
             "Original Text": "「……はあ、気をつけます」",
-            "New Text": "...okay, I'll be careful",
+            "New Text": "...Okay, I'll be careful.",
             "MT Text": "...okay, I'll be careful",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -371,11 +375,12 @@
             "Text Position": 2353,
             "Pointer Position": 998,
             "Original Text": "「素直な返事だな。うん、いい子だ」",
-            "New Text": "That's an honest answer. Yeah,\nyou're a good boy.",
+            "New Text": "What an honest answer. Good\ngirl.",
             "MT Text": "That's an honest answer. Yeah, you're a good boy.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -397,7 +402,8 @@
             "Text Position": 2408,
             "Pointer Position": 1042,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -406,12 +412,12 @@
             "Text Position": 2424,
             "Pointer Position": 1058,
             "Original Text": "眠いからなのはわかってても、さすがに恥ずか",
-            "New Text": "I know I'm sleepy, but still, it's\nsuper embarrassing.",
+            "New Text": "I know it's just because he's\nsleepy, but it's still\nembarrassing.",
             "MT Text": "I know I'm sleepy, but even so, it's embarrassing as hell",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -457,11 +463,12 @@
             "Text Position": 2488,
             "Pointer Position": 1244,
             "Original Text": "「…………ん」",
-            "New Text": "......hm",
+            "New Text": "......Hm.",
             "MT Text": "「......hm」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -492,11 +499,12 @@
             "Text Position": 2512,
             "Pointer Position": 1324,
             "Original Text": "「……あの、何か？」",
-            "New Text": "...uh, what's up?",
+            "New Text": "...Um, what is it?",
             "MT Text": "「...uh, what's up?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -505,11 +513,12 @@
             "Text Position": 2529,
             "Pointer Position": 1340,
             "Original Text": "モリ先輩から、じーっと見つめられる。",
-            "New Text": "Mori-senpai is staring at me\nintently.",
+            "New Text": "Mori-senpai was staring at me\nintently.",
             "MT Text": "Mori-senpai is staring at me intently.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -549,11 +558,12 @@
             "Text Position": 2582,
             "Pointer Position": 1456,
             "Original Text": "「ハルヒは本当にかわいいな」",
-            "New Text": "Haruhi is really cute.",
+            "New Text": "You really are cute, Haruhi.",
             "MT Text": "Haruhi is really cute.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -584,11 +594,12 @@
             "Text Position": 2620,
             "Pointer Position": 1536,
             "Original Text": "「じ、自分が！？」",
-            "New Text": "M-Me!?!",
+            "New Text": "M-Me?!",
             "MT Text": "「M-Me!?!」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -619,12 +630,12 @@
             "Text Position": 2635,
             "Pointer Position": 1616,
             "Original Text": "「どうした？　そんなにおどろくことじゃない",
-            "New Text": "What's wrong? There's no need to\nbe so surprised. After all, it's\nthe truth.",
+            "New Text": "What's wrong? It's nothing to be\nso surprised about. It's the\ntruth.",
             "MT Text": "What's up? There's no need to be so surprised.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -670,11 +681,12 @@
             "Text Position": 2720,
             "Pointer Position": 1708,
             "Original Text": "「……あ、あはは」",
-            "New Text": "...Ah, hahaha",
+            "New Text": "...Ah, ahaha.",
             "MT Text": "...Ah, hahaha",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -692,12 +704,12 @@
             "Text Position": 2740,
             "Pointer Position": 1742,
             "Original Text": "……冷静に、冷静に。眠いときのモリ先輩は、",
-            "New Text": "...Stay calm, stay calm. When\nMori-senpai's sleepy, he's a\ntotally different person!",
+            "New Text": "...Stay calm, stay calm. Sleepy\nMori-senpai is a completely\ndifferent person.",
             "MT Text": "...calm down, calm down. Mori-senpai when he's sleepy is,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -721,12 +733,12 @@
             "Text Position": 2824,
             "Pointer Position": 1770,
             "Original Text": "はやく部室に戻って『お昼寝』してもらわない",
-            "New Text": "I've got to get you back to the\nclub room for a quick \"nap\"...!",
+            "New Text": "I need to get him back to the\nclubroom for his 'nap' soon...",
             "MT Text": "I gotta get you back to the club room for a quick 'nap'",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -759,11 +771,12 @@
             "Text Position": 2895,
             "Pointer Position": 1814,
             "Original Text": "でも、モリ先輩にほめられるのって……。",
-            "New Text": "But getting praised by\nMorii-senpai...",
+            "New Text": "But being complimented by\nMori-senpai...",
             "MT Text": "But getting praised by Morii-senpai...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -772,11 +785,12 @@
             "Text Position": 2933,
             "Pointer Position": 1830,
             "Original Text": "ちょっとうれしいかも。",
-            "New Text": "I might be a little happy.",
+            "New Text": "might make me a little happy.",
             "MT Text": "I might be a little happy.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

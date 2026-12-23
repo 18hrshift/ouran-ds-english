@@ -41,11 +41,12 @@
             "Text Position": 437,
             "Pointer Position": 252,
             "Original Text": "「……ふ、上出来だ」",
-            "New Text": "...Geez, not bad.",
+            "New Text": "...Heh. Well done.",
             "MT Text": "...Geez, not bad.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -63,11 +64,12 @@
             "Text Position": 468,
             "Pointer Position": 284,
             "Original Text": "何が上出来なのかよくわからないけど。",
-            "New Text": "I don't really get what's so great\nabout it.",
+            "New Text": "I'm not really sure what was 'well\ndone' about it.",
             "MT Text": "I don't really get what's so great about it.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -89,12 +91,12 @@
             "Text Position": 517,
             "Pointer Position": 328,
             "Original Text": "「まだよく理解していないようだが、ここに来",
-            "New Text": "Looks like you still don't get it,\nbut coming here means... you\nmust have sensed something.",
+            "New Text": "You don't seem to fully\nunderstand yet, but if you came\nhere... you must have sensed\nsomething.",
             "MT Text": "Looks like you still don't get it, but come here.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -118,12 +120,12 @@
             "Text Position": 608,
             "Pointer Position": 356,
             "Original Text": "そうだ。光たちのケンカと、図書室で聞いたウ",
-            "New Text": "Yeah, Hikaru's fight and what I\nheard in the library... There are\na few things bugging me.",
+            "New Text": "That's right. Hikaru and Kaoru's\nfight, the rumor I heard in the\nlibrary... a lot of things were\nbugging me.",
             "MT Text": "Yeah, about Hikaru's fight and what I heard in the library...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

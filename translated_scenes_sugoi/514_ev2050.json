@@ -54,12 +54,12 @@
             "Text Position": 736,
             "Pointer Position": 328,
             "Original Text": "鏡夜先輩はメガネを外してネクタイもゆるめ、",
-            "New Text": "Kyoya-senpai took off his\nglasses, loosened his tie, and\nlooked at me lazily.",
+            "New Text": "Kyoya-senpai had taken off his\nglasses and loosened his tie, and\nwas looking at me languidly.",
             "MT Text": "Kaguya-senpai took off her glasses and loosened her tie,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -105,11 +105,12 @@
             "Text Position": 833,
             "Pointer Position": 400,
             "Original Text": "「どうかしたんですか？」",
-            "New Text": "What's up?",
+            "New Text": "Is something wrong?",
             "MT Text": "What's up?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -131,11 +132,12 @@
             "Text Position": 848,
             "Pointer Position": 444,
             "Original Text": "「ああ……、少し疲れたみたいだ……」",
-            "New Text": "Oh... I seem a little tired...",
+            "New Text": "Yes... I seem to be a little\ntired...",
             "MT Text": "Oh... I seem a little tired...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -183,11 +185,12 @@
             "Text Position": 921,
             "Pointer Position": 532,
             "Original Text": "#Speed[110]「は、る、ひ」",
-            "New Text": "#Speed[110]Ha, Ru, Hi",
+            "New Text": "#Speed[110]Ha... ru... hi.",
             "MT Text": "#Speed[110]\"Ha, Ru, Hi\"",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -209,11 +212,12 @@
             "Text Position": 948,
             "Pointer Position": 576,
             "Original Text": "#Pos[0,20]#Scale[1.4]　　　　 「はい！？」",
-            "New Text": "#Pos[0,20]#Scale[1.4] Hey!?",
+            "New Text": "#Pos[0,20]#Scale[1.4] Y-Yes?!",
             "MT Text": "#Pos[0,20]#Scale[1.4] Hey! ?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -244,12 +248,12 @@
             "Text Position": 1006,
             "Pointer Position": 624,
             "Original Text": "どうしよう。環先輩を呼んで……。その前にモ",
-            "New Text": "What now? Call Tamaki-senpai...\nOr have Mori-senpai take me to the\ninfirmary?",
+            "New Text": "What should I do? Call\nTamaki-senpai... No, first have\nMori-senpai take him to the\nnurse's office...",
             "MT Text": "What should I do? Should I call Senpai Kan... Before that, Moe",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene manual 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

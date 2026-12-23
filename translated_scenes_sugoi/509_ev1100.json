@@ -50,12 +50,12 @@
             "Text Position": 1515,
             "Pointer Position": 532,
             "Original Text": "「きっと、世界で一番仲のいい夫婦に、見える",
-            "New Text": "I think we look like the world's\nmost loving couple.",
+            "New Text": "I'm sure we'd look like the\nhappiest married couple in the\nworld.",
             "MT Text": "Sure looks like we're the world's best couple.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -79,12 +79,12 @@
             "Text Position": 1567,
             "Pointer Position": 732,
             "Original Text": "そう言いながら環先輩は、自分の左手の指にお",
-            "New Text": "Saying that, Senpai slipped a\ncandy ring onto his own left\nfinger.",
+            "New Text": "As he said that, Tamaki-senpai\nslipped a candy ring onto a finger\nof my left hand.",
             "MT Text": "saying that, senpai put a ring on her left finger",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -108,12 +108,12 @@
             "Text Position": 1633,
             "Pointer Position": 932,
             "Original Text": "これ、駄菓子屋さんで売ってるアメのお菓子だ",
-            "New Text": "This is candy you can get at the\nsweet shop...",
+            "New Text": "This is one of those candy rings\nthey sell at cheap sweets\nshops...",
             "MT Text": "This is a candy that you can buy at the candy store.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -159,7 +159,8 @@
             "Text Position": 1692,
             "Pointer Position": 1086,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -181,11 +182,12 @@
             "Text Position": 1714,
             "Pointer Position": 1130,
             "Original Text": "「…………ね」",
-            "New Text": "......yeah",
+            "New Text": "......Right?",
             "MT Text": "「......yeah」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -207,11 +209,12 @@
             "Text Position": 1730,
             "Pointer Position": 1174,
             "Original Text": "「そうかもしれませんね、見た目は」",
-            "New Text": "Maybe so, just by looking at her.",
+            "New Text": "Maybe so. On the outside.",
             "MT Text": "Maybe so, just by looking at her.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -233,11 +236,12 @@
             "Text Position": 1769,
             "Pointer Position": 1218,
             "Original Text": "「うん」",
-            "New Text": "yeah",
+            "New Text": "Yeah.",
             "MT Text": "yeah",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -268,12 +272,12 @@
             "Text Position": 1785,
             "Pointer Position": 1280,
             "Original Text": "「……はやくスーパーに行って帰らないと、み",
-            "New Text": "...I have to hurry up and go to\nthe supermarket and come back\nor everyone will be waiting.",
+            "New Text": "...We need to hurry to the\nsupermarket and get back.\nEveryone's waiting.",
             "MT Text": "...I gotta go to the supermarket and get back home quick before...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -310,11 +314,12 @@
             "Text Position": 1881,
             "Pointer Position": 1336,
             "Original Text": "「うん」",
-            "New Text": "yeah",
+            "New Text": "Yeah.",
             "MT Text": "yeah",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -336,12 +341,12 @@
             "Text Position": 1891,
             "Pointer Position": 1380,
             "Original Text": "「あの、手を離してくれないと動けないです",
-            "New Text": "Hey, if you don't let go, I\ncan't move!",
+            "New Text": "Um, I can't move unless you let go\nof my hand.",
             "MT Text": "Hey, if you don’t let go I can’t move.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -378,11 +383,12 @@
             "Text Position": 1936,
             "Pointer Position": 1436,
             "Original Text": "「あ、そうか。……そうだな」",
-            "New Text": "Oh, I see. ...You're right.",
+            "New Text": "Oh, right. ...You're right.",
             "MT Text": "Oh, I see. ...You're right.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

@@ -41,12 +41,12 @@
             "Text Position": 796,
             "Pointer Position": 380,
             "Original Text": "断ったあとだから、さすがにちょっと気まず",
-            "New Text": "Now that I've turned him down,\nit's a little awkward...",
+            "New Text": "Since I'd just turned him down,\nthis is a little awkward...",
             "MT Text": "Now that I've turned him down, it's a bit awkward",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -112,11 +112,12 @@
             "Text Position": 930,
             "Pointer Position": 464,
             "Original Text": "……反論できない。",
-            "New Text": "...can't argue with that.",
+            "New Text": "...I can't argue with that.",
             "MT Text": "...can't argue with that.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -125,12 +126,12 @@
             "Text Position": 955,
             "Pointer Position": 480,
             "Original Text": "さっき断っちゃったのも悪かったし……、ここ",
-            "New Text": "I feel bad about rejecting you\nearlier...so I'll just apologize\nsincerely.",
+            "New Text": "And it was wrong of me to turn him\ndown earlier... I'll just\napologize honestly.",
             "MT Text": "I feel bad for turning you down earlier...so here",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -215,11 +216,12 @@
             "Text Position": 1078,
             "Pointer Position": 632,
             "Original Text": "何だろう、光が少し驚いた顔をした。",
-            "New Text": "Hikaru looked a little surprised.",
+            "New Text": "For some reason, Hikaru looked a\nlittle surprised.",
             "MT Text": "Light looked a little surprised.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -241,11 +243,12 @@
             "Text Position": 1117,
             "Pointer Position": 676,
             "Original Text": "「……あ、足場が悪いんだから注意しろよな！",
-            "New Text": "Hey, watch it! The footing's bad!",
+            "New Text": "...Th-The footing's bad, so be\ncareful!",
             "MT Text": "Hey, watch it! The footing's bad!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

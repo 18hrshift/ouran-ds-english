@@ -63,11 +63,12 @@
             "Text Position": 1188,
             "Pointer Position": 404,
             "Original Text": "「ハニー先輩、クリームがついてますよ」",
-            "New Text": "Hey Honey-senpai, you've got\nsome cream on your face.",
+            "New Text": "Honey-senpai, you've got cream\non you.",
             "MT Text": "Hey Honey-senpai, you've got some cream on your face.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -133,11 +134,12 @@
             "Text Position": 1269,
             "Pointer Position": 752,
             "Original Text": "「動かないでください、ふきますから」",
-            "New Text": "Stay still, I'm dusting.",
+            "New Text": "Hold still, I'll wipe it off.",
             "MT Text": "Stay still, I'm dusting.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -168,11 +170,12 @@
             "Text Position": 1304,
             "Pointer Position": 926,
             "Original Text": "「はあい」",
-            "New Text": "Hey yeah",
+            "New Text": "Okaaay.",
             "MT Text": "Hey yeah",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -190,12 +193,12 @@
             "Text Position": 1319,
             "Pointer Position": 960,
             "Original Text": "そう返事をしながらも、ハニー先輩はフォーク",
-            "New Text": "Even as she replied,\nHoney-senpai didn't let go of her\nfork.",
+            "New Text": "Even while answering,\nHoney-senpai didn't let go of his\nfork.",
             "MT Text": "Even as she replied, Honey-senpai picked up her fork",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -219,12 +222,12 @@
             "Text Position": 1379,
             "Pointer Position": 988,
             "Original Text": "……なんだか、子どもの面倒を見ているお母さ",
-            "New Text": "...I feel like I've become a\nmother looking after her\nchildren...",
+            "New Text": "...I feel like a mom taking care of\na little kid...",
             "MT Text": "...I feel like a mom taking care of her kids.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -248,12 +251,12 @@
             "Text Position": 1444,
             "Pointer Position": 1016,
             "Original Text": "助けに来てくれたときは、男の子なんだなあっ",
-            "New Text": "I thought you were a boy when you\ncame to help me.",
+            "New Text": "When he came to rescue me, I\nthought, 'He really is a guy.'",
             "MT Text": "You were a boy when you came to help me.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -308,11 +311,12 @@
             "Text Position": 1524,
             "Pointer Position": 1106,
             "Original Text": "「はい、きれいになりました」",
-            "New Text": "Yep, all cleaned up.",
+            "New Text": "There, all clean.",
             "MT Text": "Yep, all cleaned up.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

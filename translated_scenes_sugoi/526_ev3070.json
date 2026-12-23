@@ -32,11 +32,12 @@
             "Text Position": 794,
             "Pointer Position": 296,
             "Original Text": "「だからみんな、様子が変だったんだね」",
-            "New Text": "So that's why everyone seemed\noff.",
+            "New Text": "So that's why everyone was\nacting weird.",
             "MT Text": "So that's why everyone seemed off.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,12 +59,12 @@
             "Text Position": 834,
             "Pointer Position": 340,
             "Original Text": "「変って……。けっこーうまくやったつもりだっ",
-            "New Text": "Even so... I thought I did\npretty well.",
+            "New Text": "Weird... I thought we were\npulling it off pretty well.",
             "MT Text": "I did pretty well... I thought.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -100,12 +101,12 @@
             "Text Position": 879,
             "Pointer Position": 396,
             "Original Text": "「……殿が、僕たちのケンカを止めないほうが",
-            "New Text": "That's all because I said it would\nseem better if you didn't stop our\nfight.",
+            "New Text": "...It's because milord said it'd\nlook more 'convincing' if he didn't\nstop our fight.",
             "MT Text": "...It might be better if you don't stop our fight,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -129,12 +130,12 @@
             "Text Position": 955,
             "Pointer Position": 424,
             "Original Text": "そう言いながら、光は子どものようにすねてい",
-            "New Text": "Saying that, Hikaru pouted like\na child!",
+            "New Text": "As he said that, Hikaru sulked\nlike a little kid.",
             "MT Text": "Saying that, Hikaru pouted like a child.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -206,11 +207,12 @@
             "Text Position": 1022,
             "Pointer Position": 556,
             "Original Text": "「バレバレだったけど、気持ちはうれしいよ。",
-            "New Text": "It was obvious, but I'm happy you\nfeel that way.",
+            "New Text": "It was totally obvious, but I'm\nhappy you cared.",
             "MT Text": "It was obvious, but I'm happy you feel that way.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -219,11 +221,12 @@
             "Text Position": 1070,
             "Pointer Position": 568,
             "Original Text": "ありがとう」",
-            "New Text": "thanks",
+            "New Text": "Thank you.",
             "MT Text": "thanks」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -245,12 +248,12 @@
             "Text Position": 1082,
             "Pointer Position": 612,
             "Original Text": "「……まあ、バレちゃったものはしょうがない",
-            "New Text": "Well, now that it's out, there's\nnothing to be done about it.",
+            "New Text": "...Well, now that you know, it\ncan't be helped.",
             "MT Text": "Well, now that it's out, there's nothing to be done about it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -287,11 +290,12 @@
             "Text Position": 1149,
             "Pointer Position": 668,
             "Original Text": "「こうなったら、ハルヒも仲間に入れてやるよ」",
-            "New Text": "Now that this has happened, I'll\nlet Haruhi join us too.",
+            "New Text": "In that case, we'll let you in on\nit, Haruhi.",
             "MT Text": "Now that this has happened, I'll let Haruhi join us too.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -313,11 +317,12 @@
             "Text Position": 1211,
             "Pointer Position": 712,
             "Original Text": "「うん、よろしくね」",
-            "New Text": "Okay, take care.",
+            "New Text": "Okay. Count me in.",
             "MT Text": "Okay, take care.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -326,11 +331,12 @@
             "Text Position": 1227,
             "Pointer Position": 728,
             "Original Text": "なんか、やっと安心できた気がする。",
-            "New Text": "I finally feel like I can relax.",
+            "New Text": "Somehow, I feel like I can finally\nrelax.",
             "MT Text": "I finally feel like I can relax.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

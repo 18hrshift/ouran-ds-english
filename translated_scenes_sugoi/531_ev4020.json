@@ -19,12 +19,12 @@
             "Text Position": 1028,
             "Pointer Position": 300,
             "Original Text": "光と馨が、自分の手におわんを乗せた。そこに",
-            "New Text": "Hikaru and Kaoru held the bowl\nwith goldfish--one black, one\nred-spotted--",
+            "New Text": "Hikaru and Kaoru set a bowl in my\nhands. In it were two goldfish,\nmottled black and red--",
             "MT Text": "Hikaru and Kanade placed the bowl in their own hands. There was",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -105,11 +105,12 @@
             "Text Position": 1145,
             "Pointer Position": 532,
             "Original Text": "「そう、どっちも江戸地金」",
-            "New Text": "Yeah, both are Edo gold.",
+            "New Text": "Yep, both of them are Edojikin.",
             "MT Text": "Yeah, both are Edo gold.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -140,11 +141,12 @@
             "Text Position": 1179,
             "Pointer Position": 612,
             "Original Text": "「高得点なんでしょ？」",
-            "New Text": "You got a high score, right?",
+            "New Text": "Those are worth a lot, right?",
             "MT Text": "You got a high score, right?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -166,11 +168,12 @@
             "Text Position": 1213,
             "Pointer Position": 656,
             "Original Text": "「どうして？」",
-            "New Text": "Why not?",
+            "New Text": "How?",
             "MT Text": "Why not?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29185,
@@ -201,11 +204,12 @@
             "Text Position": 1239,
             "Pointer Position": 718,
             "Original Text": "「僕らがすくったに決まってるじゃん」",
-            "New Text": "Of course we saved them.",
+            "New Text": "We scooped them, obviously.",
             "MT Text": "Of course we saved them.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -227,11 +231,12 @@
             "Text Position": 1269,
             "Pointer Position": 762,
             "Original Text": "「でも、２人ともずっとケンカしてたじゃん。",
-            "New Text": "But you two have been fighting all\nalong, right?",
+            "New Text": "But you two were fighting the\nwhole time.",
             "MT Text": "But you two have been fighting all along, right?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -240,11 +245,12 @@
             "Text Position": 1317,
             "Pointer Position": 774,
             "Original Text": "いつのまに？」",
-            "New Text": "Since when?",
+            "New Text": "When did you do it?",
             "MT Text": "Since when?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -253,12 +259,12 @@
             "Text Position": 1328,
             "Pointer Position": 790,
             "Original Text": "ほんとにサッパリ気づかなかった。２人はニヤ",
-            "New Text": "I really didn't notice at all. They\nwere grinning like idiots.",
+            "New Text": "I really didn't notice at all. The\ntwo of them are grinning.",
             "MT Text": "I really didn't notice at all. The two of them were grinning",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -295,12 +301,12 @@
             "Text Position": 1396,
             "Pointer Position": 846,
             "Original Text": "「ケンカするふりで、相手を油断させる作戦だっ",
-            "New Text": "It was a tactic to pretend to fight\nand get the other person to lower\ntheir guard!",
+            "New Text": "Pretending to fight was a plan to\nget everyone else to let their\nguard down.",
             "MT Text": "It's a tactic to pretend to fight and get the other guy to let his guard down.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -337,12 +343,12 @@
             "Text Position": 1483,
             "Pointer Position": 902,
             "Original Text": "「本当は、すぐに２匹捕まえてたんだ。敵をあ",
-            "New Text": "I actually caught two right away.\nTo fool an enemy, deceive your\nallies first!",
+            "New Text": "Actually, we caught both of them\nright away. To fool your\nenemies, first fool your\nfriends.",
             "MT Text": "I actually caught two of them right away. I was gonna say the enemy is-",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -379,11 +385,12 @@
             "Text Position": 1567,
             "Pointer Position": 958,
             "Original Text": "「そうだったんだ……」",
-            "New Text": "Oh, I see...",
+            "New Text": "So that's what happened...",
             "MT Text": "Oh, I see...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

@@ -28,11 +28,12 @@
             "Text Position": 1010,
             "Pointer Position": 440,
             "Original Text": "馨がぶ厚い本を頭の上にのせてきた。",
-            "New Text": "Kaoru set a thick book on my\nhead.",
+            "New Text": "Kaoru set a thick book on top of\nmy head.",
             "MT Text": "Kane put a thick book on my head.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -63,12 +64,12 @@
             "Text Position": 1054,
             "Pointer Position": 520,
             "Original Text": "「これとか、これも……、結構おもしろいと思",
-            "New Text": "I think these ones are pretty\nfunny...",
+            "New Text": "This one, and this one too... I\nthink they're pretty\ninteresting.",
             "MT Text": "I think this one and this one are pretty funny...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -105,11 +106,12 @@
             "Text Position": 1098,
             "Pointer Position": 676,
             "Original Text": "「馨……、重いよ」",
-            "New Text": "Kaoru... It's heavy.",
+            "New Text": "Kaoru... that's heavy.",
             "MT Text": "「Kane... you’re heavy」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -140,11 +142,12 @@
             "Text Position": 1128,
             "Pointer Position": 756,
             "Original Text": "「そう？　じゃ、軽い本にしよっか」",
-            "New Text": "Oh? Then let's go for something\nlight.",
+            "New Text": "Is it? Then I'll use a lighter book.",
             "MT Text": "Oh? Then let's go for something light.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -166,12 +169,12 @@
             "Text Position": 1172,
             "Pointer Position": 800,
             "Original Text": "「そうじゃなくて、本をのせること自体をやめ",
-            "New Text": "I don't want you to put books on it\nat all...",
+            "New Text": "That's not what I mean. I want you\nto stop putting books on my\nhead...",
             "MT Text": "Stop putting books on it instead.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -208,11 +211,12 @@
             "Text Position": 1222,
             "Pointer Position": 856,
             "Original Text": "「あはははは……」",
-            "New Text": "Hahaha...",
+            "New Text": "Ahahaha...",
             "MT Text": "「Hahaha...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -234,11 +238,12 @@
             "Text Position": 1237,
             "Pointer Position": 900,
             "Original Text": "「もう、笑ってないでどけてってば」",
-            "New Text": "Stop laughing and move aside\nalready.",
+            "New Text": "Come on, stop laughing and take\nthem off.",
             "MT Text": "Stop laughing and move aside already.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -247,12 +252,12 @@
             "Text Position": 1274,
             "Pointer Position": 916,
             "Original Text": "笑いながらのせるから本が揺れて、落としそう",
-            "New Text": "I'm laughing so hard that the book\nis shaking and I almost dropped\nit.",
+            "New Text": "He was laughing while stacking\nthem, so the books wobbled and\nnearly fell.",
             "MT Text": "I'm laughing so hard that the book is shaking and I almost dropped it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -276,11 +281,12 @@
             "Text Position": 1344,
             "Pointer Position": 944,
             "Original Text": "……でも、なんか――。",
-            "New Text": "...but somehow--.",
+            "New Text": "...But somehow--",
             "MT Text": "...but somehow―.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

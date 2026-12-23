@@ -32,11 +32,12 @@
             "Text Position": 726,
             "Pointer Position": 276,
             "Original Text": "「……う、うむ。だが……良かったな。うん、良かった」",
-            "New Text": "......y-yeah. But... I'm glad.\nYeah, I'm glad.",
+            "New Text": "...Y-Yes. But... I'm glad. Yes,\nI'm glad.",
             "MT Text": "......y-yeah. But... I'm glad. Yeah, I'm glad.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -45,11 +46,12 @@
             "Text Position": 772,
             "Pointer Position": 292,
             "Original Text": "この人って本当に涙もろいよね。",
-            "New Text": "This guy really is a softie, isn't\nhe?",
+            "New Text": "This guy really does cry easily.",
             "MT Text": "This guy really is a softie, isn't he?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -71,11 +73,12 @@
             "Text Position": 816,
             "Pointer Position": 336,
             "Original Text": "「はい、これハンカチです」",
-            "New Text": "Here, this is a handkerchief.",
+            "New Text": "Here, a handkerchief.",
             "MT Text": "Here, this is a handkerchief.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -97,11 +100,12 @@
             "Text Position": 851,
             "Pointer Position": 380,
             "Original Text": "「ぐすひっく……ありがと、ハルヒ」",
-            "New Text": "Snot... Thanks, Haruhi.",
+            "New Text": "*Sniff, hic*... Thanks,\nHaruhi.",
             "MT Text": "Snot... Thanks, Haruhi.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -123,11 +127,12 @@
             "Text Position": 880,
             "Pointer Position": 424,
             "Original Text": "「それで鼻はかまないでくださいよ」",
-            "New Text": "Then don't pick your nose.",
+            "New Text": "Please don't blow your nose in it.",
             "MT Text": "Then don't pick your nose.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -149,11 +154,12 @@
             "Text Position": 911,
             "Pointer Position": 468,
             "Original Text": "「……ほんとあんたって馬鹿よね、馬鹿」",
-            "New Text": "...You really are an idiot, you\nidiot.",
+            "New Text": "...You really are an idiot. An\nidiot.",
             "MT Text": "...You really are an idiot, you idiot.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -175,11 +181,12 @@
             "Text Position": 954,
             "Pointer Position": 512,
             "Original Text": "「ま、憎めない馬鹿っていうのもいいんじゃないの、あんたの場合はさ」",
-            "New Text": "Well, maybe it's not so bad to be a\nlovable idiot in your case.",
+            "New Text": "Well, being an idiot nobody can\nhate isn't so bad, in your case.",
             "MT Text": "Well, maybe it's not so bad to be a lovable idiot in your case.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -227,11 +234,12 @@
             "Text Position": 1034,
             "Pointer Position": 600,
             "Original Text": "「でもあんたは敵よ！　敵だから懐いたら承知しないんだからねー」",
-            "New Text": "But you're my enemy! I won't\nforgive you if you try to get\nclose to me!",
+            "New Text": "But you're still the enemy! You're\nthe enemy, so don't you dare get\nattached!",
             "MT Text": "But you're my enemy! I won't forgive you if you try to get close to me!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -240,11 +248,12 @@
             "Text Position": 1105,
             "Pointer Position": 616,
             "Original Text": "……お父さん、素直じゃないなあ。環先輩のこと嫌いじゃないのに。",
-            "New Text": "...Dad, you're not being\nhonest. You don't actually hate\nSenpai, do you?",
+            "New Text": "...Dad's not being honest. He\ndoesn't hate Tamaki-senpai.",
             "MT Text": "...Dad, you're not being honest. You don't actually hate Senpai, do you?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -266,11 +275,12 @@
             "Text Position": 1182,
             "Pointer Position": 660,
             "Original Text": "「まだまだワタシはハルヒを手放す気はないんだからねー！」",
-            "New Text": "I'm not letting go of Haruhi just\nyet!",
+            "New Text": "I'm not letting Haruhi go anytime\nsoon!",
             "MT Text": "I'm not letting go of Haruhi just yet!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

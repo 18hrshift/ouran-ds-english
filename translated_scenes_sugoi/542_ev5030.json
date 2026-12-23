@@ -41,11 +41,12 @@
             "Text Position": 881,
             "Pointer Position": 452,
             "Original Text": "「ね、ね、ハルちゃん。コレっ！」",
-            "New Text": "Hey, hey, Haru! Look at this!",
+            "New Text": "Hey, hey, Haru-chan. Look!",
             "MT Text": "Hey, hey, Haru! Look at this!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -67,11 +68,12 @@
             "Text Position": 916,
             "Pointer Position": 496,
             "Original Text": "「いっぱいありますねえ」",
-            "New Text": "There's a lot of them, huh?",
+            "New Text": "You've got a lot of them.",
             "MT Text": "「There's a lot of them, huh?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -80,12 +82,12 @@
             "Text Position": 943,
             "Pointer Position": 512,
             "Original Text": "ハニー先輩の手の平には、貝殻がたくさんあっ",
-            "New Text": "There were lots of seashells in\nHoney-senpai's hand!",
+            "New Text": "Honey-senpai's palms were full of\nseashells.",
             "MT Text": "There were so many shells on Honey-senpai's palm",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -122,11 +124,12 @@
             "Text Position": 1000,
             "Pointer Position": 568,
             "Original Text": "「好きなのあげるから選んでいいよ」",
-            "New Text": "Pick whichever one you like, I'll\ngive it to you.",
+            "New Text": "I'll give you whichever one you\nlike, so pick!",
             "MT Text": "Pick whichever one you like, I'll give it to you.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -148,11 +151,12 @@
             "Text Position": 1055,
             "Pointer Position": 612,
             "Original Text": "「そうですか？　それじゃあ……」",
-            "New Text": "Oh really? Well then...",
+            "New Text": "Really? Then...",
             "MT Text": "Oh really? Well then...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -161,11 +165,12 @@
             "Text Position": 1078,
             "Pointer Position": 628,
             "Original Text": "どれにしようかな？",
-            "New Text": "Which one should I go for?",
+            "New Text": "Which one should I choose?",
             "MT Text": "Which one should I go for?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -187,11 +192,12 @@
             "Text Position": 1109,
             "Pointer Position": 672,
             "Original Text": "「それ、かわいいでしょ」",
-            "New Text": "That's cute, right?",
+            "New Text": "That one's cute, right?",
             "MT Text": "That's cute, right?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29185,
@@ -231,11 +237,12 @@
             "Text Position": 1144,
             "Pointer Position": 752,
             "Original Text": "「そうですね」",
-            "New Text": "Yeah, that's right",
+            "New Text": "Yes, it is.",
             "MT Text": "Yeah, that's right",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -257,11 +264,12 @@
             "Text Position": 1167,
             "Pointer Position": 796,
             "Original Text": "「えへ♪　……やっと笑ってくれた」",
-            "New Text": "*twitch* Hehe♪ ...Finally got\nyou to smile",
+            "New Text": "Ehe♪ ...You finally smiled.",
             "MT Text": "*twitch* Hehe♪ ...Finally got you to smile",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

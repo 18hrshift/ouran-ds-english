@@ -84,11 +84,12 @@
             "Text Position": 783,
             "Pointer Position": 374,
             "Original Text": "「ハルヒに関係ないだろ」",
-            "New Text": "It's got nothing to do with Haruhi.",
+            "New Text": "This has nothing to do with you,\nHaruhi.",
             "MT Text": "It's got nothing to do with Haruhi.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -97,11 +98,12 @@
             "Text Position": 818,
             "Pointer Position": 390,
             "Original Text": "そう言って、光は手を離そうとしない。",
-            "New Text": "Saying that, Hikaru won't let go\nof my hand.",
+            "New Text": "Hikaru said that and didn't let\ngo.",
             "MT Text": "Saying that, Hikari doesn't let go of my hand.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -123,11 +125,12 @@
             "Text Position": 867,
             "Pointer Position": 490,
             "Original Text": "「殴りたいなら、殴れば」",
-            "New Text": "If you wanna hit me, go ahead and\nhit me.",
+            "New Text": "If you want to hit me, go ahead.",
             "MT Text": "If you wanna hit me, go ahead and hit me.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -175,11 +178,12 @@
             "Text Position": 932,
             "Pointer Position": 634,
             "Original Text": "「ふん、言われなくても……」",
-            "New Text": "Hmph, even if you didn't say\nso...",
+            "New Text": "Hmph, you don't have to tell\nme...",
             "MT Text": "Hmph, even if you didn't say so...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -201,11 +205,12 @@
             "Text Position": 972,
             "Pointer Position": 678,
             "Original Text": "「やめなって！　光っ！」",
-            "New Text": "Cut it out, Hikaru!",
+            "New Text": "I said stop! Hikaru!",
             "MT Text": "Stop it! Hikari!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

@@ -41,11 +41,12 @@
             "Text Position": 1090,
             "Pointer Position": 506,
             "Original Text": "「あ、れ……、先輩？」",
-            "New Text": "Ah, hey... senpai?",
+            "New Text": "Huh... Senpai?",
             "MT Text": "Ah, hey... senpai?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -54,12 +55,12 @@
             "Text Position": 1108,
             "Pointer Position": 664,
             "Original Text": "ギュッと閉じていた目を開けると、環先輩の笑",
-            "New Text": "I opened my tightly shut eyes to\nsee Senpai's smile peeking at me.",
+            "New Text": "When I opened my tightly shut\neyes, Tamaki-senpai's smiling\nface was looking down at me.",
             "MT Text": "I opened my tightly shut eyes and saw Senpai smiling",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -118,12 +119,12 @@
             "Text Position": 1194,
             "Pointer Position": 754,
             "Original Text": "自分は、環先輩にしっかりと抱きとめられてい",
-            "New Text": "I was held tightly by Tama-chan.",
+            "New Text": "Tamaki-senpai had caught me\nsafely in his arms.",
             "MT Text": "I was held tightly by Senpai.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -160,11 +161,12 @@
             "Text Position": 1232,
             "Pointer Position": 810,
             "Original Text": "「ありがとうございます……」",
-            "New Text": "Thanks a lot...",
+            "New Text": "Thank you...",
             "MT Text": "「Thanks a lot...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -212,11 +214,12 @@
             "Text Position": 1283,
             "Pointer Position": 898,
             "Original Text": "「ありません、平気ですよ。この子もね」",
-            "New Text": "I'm fine, really. This kid's okay\ntoo.",
+            "New Text": "No, I'm fine. This little one is\ntoo.",
             "MT Text": "I'm fine, really. This kid's okay too.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -234,11 +237,12 @@
             "Text Position": 1326,
             "Pointer Position": 976,
             "Original Text": "にゃー。",
-            "New Text": "meow.",
+            "New Text": "*Meow.*",
             "MT Text": "meow.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -247,12 +251,12 @@
             "Text Position": 1331,
             "Pointer Position": 992,
             "Original Text": "自分の腕のなかで、ネコが声を上げる。自分が",
-            "New Text": "The cat meows in my arms, no\nlonger trying to escape once it\nrealizes it's been saved.",
+            "New Text": "The cat mews in my arms. Maybe it\nunderstands it was rescued--it\ndoesn't try to run anymore.",
             "MT Text": "The cat meows in my arms. I'm the one who",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

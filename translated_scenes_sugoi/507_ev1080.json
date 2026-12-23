@@ -19,12 +19,12 @@
             "Text Position": 928,
             "Pointer Position": 258,
             "Original Text": "環先輩が心配そうな表情で、そっと右腕をとっ",
-            "New Text": "Senpai looks worried and gently\nrolls up my sleeve.",
+            "New Text": "With a worried look,\nTamaki-senpai gently took my\nright arm and rolled up the\nsleeve.",
             "MT Text": "Senpai looks worried and gently takes my right arm.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -61,11 +61,12 @@
             "Text Position": 985,
             "Pointer Position": 314,
             "Original Text": "「大丈夫か……、ハルヒ」",
-            "New Text": "You okay... Haruhi?",
+            "New Text": "Are you all right... Haruhi?",
             "MT Text": "「You okay... Haruhi?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -87,11 +88,12 @@
             "Text Position": 1010,
             "Pointer Position": 358,
             "Original Text": "「平気ですよ。すぐに治ります」",
-            "New Text": "I'm fine. It'll be better soon.",
+            "New Text": "I'm fine. It'll heal right away.",
             "MT Text": "I'm fine. It'll be better soon.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -100,11 +102,12 @@
             "Text Position": 1041,
             "Pointer Position": 374,
             "Original Text": "別に折れてるわけじゃないし。",
-            "New Text": "I'm not breaking down or\nanything.",
+            "New Text": "It's not like it's broken.",
             "MT Text": "I'm not breaking down or anything.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -126,12 +129,12 @@
             "Text Position": 1081,
             "Pointer Position": 418,
             "Original Text": "「何が平気なものか！　こんなに赤くなっ",
-            "New Text": "What are you so calm about!?\nYou're all red like this!",
+            "New Text": "How can you say you're fine?! It's\nthis red...",
             "MT Text": "What are you so calm about! You're all red like this!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -168,12 +171,12 @@
             "Text Position": 1141,
             "Pointer Position": 474,
             "Original Text": "「俺がもっと早く駆けつけていれば、こんなこ",
-            "New Text": "If I'd arrived earlier, this never\nwould've happened... But...",
+            "New Text": "If only I'd gotten here sooner,\nthis wouldn't have...",
             "MT Text": "If I had gotten here sooner, this wouldn't have happened.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -210,11 +213,12 @@
             "Text Position": 1209,
             "Pointer Position": 530,
             "Original Text": "「そんなことありませんよ」",
-            "New Text": "It's not like that at all.",
+            "New Text": "That's not true.",
             "MT Text": "It's not like that at all.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -236,11 +240,12 @@
             "Text Position": 1241,
             "Pointer Position": 574,
             "Original Text": "「――いや、これは大問題だ。責任をとらねば」",
-            "New Text": "--No, this is a big problem. I have\nto take responsibility.",
+            "New Text": "--No, this is a serious matter. I\nmust take responsibility.",
             "MT Text": "―No, this is a big problem. I have to take responsibility.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -249,11 +254,12 @@
             "Text Position": 1300,
             "Pointer Position": 590,
             "Original Text": "責任をとるって、そんなおおげさな……。",
-            "New Text": "Taking responsibility isn't such a\nbig deal...",
+            "New Text": "Take responsibility? That's going\noverboard...",
             "MT Text": "Taking responsibility isn't such a big deal...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -275,11 +281,12 @@
             "Text Position": 1352,
             "Pointer Position": 634,
             "Original Text": "「そんな顔、しないでください」",
-            "New Text": "Don't make that face.",
+            "New Text": "Please don't make that face.",
             "MT Text": "Don't make that face.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -288,11 +295,12 @@
             "Text Position": 1373,
             "Pointer Position": 650,
             "Original Text": "泣きそうな顔の先輩に手を伸ばす……。",
-            "New Text": "Reaching out to my senior who\nlooks like she's about to cry...",
+            "New Text": "I reach out to Senpai, who looks\nlike he's about to cry...",
             "MT Text": "Reaching out to my senior who looks like she's about to cry...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -314,11 +322,12 @@
             "Text Position": 1441,
             "Pointer Position": 694,
             "Original Text": "「もう……、誰にも傷つけさせない……」",
-            "New Text": "I won't let anyone hurt him\nagain...",
+            "New Text": "Never again... will I let anyone\nhurt you...",
             "MT Text": "I won't let anyone hurt him again...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -349,12 +358,12 @@
             "Text Position": 1489,
             "Pointer Position": 780,
             "Original Text": "「ハルヒがお嫁にいけなくなったら、俺が責任",
-            "New Text": "If Haruhi can't get married, I'll\ntake full responsibility!",
+            "New Text": "If no one will marry you because\nof this, I'll take responsibility.",
             "MT Text": "If Haruhi can't get married, I'll take the blame.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -378,11 +387,12 @@
             "Text Position": 1548,
             "Pointer Position": 808,
             "Original Text": "責任って……、自分と結婚するってこと！？",
-            "New Text": "Responsibility is... marrying\nyourself!?",
+            "New Text": "Responsibility... he means\nmarrying me?!",
             "MT Text": "Responsibility is... marrying yourself!?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -404,11 +414,12 @@
             "Text Position": 1594,
             "Pointer Position": 852,
             "Original Text": "「と、とらなくていいです！」",
-            "New Text": "N-no need to catch me!",
+            "New Text": "Y-You don't have to take it!",
             "MT Text": "「N-no need to catch me!」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -417,11 +428,12 @@
             "Text Position": 1616,
             "Pointer Position": 868,
             "Original Text": "……まったく、何を言い出すかと思えば。",
-            "New Text": "...I was wondering what he'd\ncome up with this time.",
+            "New Text": "...Honestly, the things he\ncomes out with.",
             "MT Text": "...I was wondering what he'd come up with this time.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

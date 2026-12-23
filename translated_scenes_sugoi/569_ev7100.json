@@ -41,12 +41,12 @@
             "Text Position": 996,
             "Pointer Position": 258,
             "Original Text": "「ハルヒ！　バンドの名前は【ハルヒとゆかい",
-            "New Text": "Haruhi! How about calling our band\n'Haruhi and Her Merry Gang'?",
+            "New Text": "Haruhi! How about we name the\nband 'Haruhi and Her Merry\nFriends'?",
             "MT Text": "「Haruhi! The band's name is [Haruhi and her merry",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -83,11 +83,12 @@
             "Text Position": 1065,
             "Pointer Position": 314,
             "Original Text": "「……自分の名前は使わないでください」",
-            "New Text": "...don't use my name",
+            "New Text": "...Please don't use my name.",
             "MT Text": "...don’t use my name",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -118,11 +119,12 @@
             "Text Position": 1105,
             "Pointer Position": 400,
             "Original Text": "「それじゃあ、ツインスターズは？」",
-            "New Text": "What about the Twin Stars?",
+            "New Text": "Then how about 'Twin Stars'?",
             "MT Text": "What about the Twin Stars?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -144,12 +146,12 @@
             "Text Position": 1137,
             "Pointer Position": 444,
             "Original Text": "「待て待て！　おまえたちだけのバンドじゃな",
-            "New Text": "Wait wait! It's not just your\nband!",
+            "New Text": "Wait, wait! It's not just your\nband!",
             "MT Text": "Wait wait! It's your band, not mine!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -195,12 +197,12 @@
             "Text Position": 1183,
             "Pointer Position": 542,
             "Original Text": "「ふむ……、命名権をオークションにかけると",
-            "New Text": "Hmm... Putting the naming rights\nup for auction could work!",
+            "New Text": "Hmm... We could also auction off\nthe naming rights.",
             "MT Text": "Hmm... If I put the naming rights up for auction...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -246,11 +248,12 @@
             "Text Position": 1253,
             "Pointer Position": 640,
             "Original Text": "「はーい！　僕、うさちゃんとケーキがいいな」",
-            "New Text": "Hey! I want a bunny and a cake!",
+            "New Text": "Ooh! I want Usa-chan and cake!",
             "MT Text": "Hey! I want a bunny and a cake!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -281,11 +284,12 @@
             "Text Position": 1294,
             "Pointer Position": 726,
             "Original Text": "「光邦、それはバンドの名前じゃない」",
-            "New Text": "Kouhou, that's not a band name.",
+            "New Text": "Mitsukuni, that's not a band\nname.",
             "MT Text": "Kouhou, that's not a band name.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -307,12 +311,12 @@
             "Text Position": 1331,
             "Pointer Position": 770,
             "Original Text": "「ええいこのままでは何も決まらん！　ここは",
-            "New Text": "Damn it, we won't get anywhere\nlike this! How about we settle this\nwith a match!!",
+            "New Text": "Bah, at this rate we'll never\ndecide anything! Let's settle it\nwith a contest!!",
             "MT Text": "\"Dammit, we're getting nowhere like this! Let's just",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -349,12 +353,12 @@
             "Text Position": 1418,
             "Pointer Position": 826,
             "Original Text": "「ふーん、おもしろそうだからやってもいいけ",
-            "New Text": "Hmm, that sounds fun, so I'll join\nin. But what kind of game should\nwe play?",
+            "New Text": "Hmm, sounds fun, so sure. What\nkind of game?",
             "MT Text": "Hmm, it sounds fun, so I guess I'll do it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -391,11 +395,12 @@
             "Text Position": 1499,
             "Pointer Position": 882,
             "Original Text": "「つまんないゲームだったら、殿の負けね」",
-            "New Text": "If it's a boring game, you lose,\nYour Excellency.",
+            "New Text": "If it's a boring game, milord\nloses.",
             "MT Text": "If it's a boring game, you lose, Your Excellency.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -404,11 +409,12 @@
             "Text Position": 1548,
             "Pointer Position": 898,
             "Original Text": "……また何か始まるんだ。",
-            "New Text": "...something else is about to\nstart.",
+            "New Text": "...Here we go again.",
             "MT Text": "...something else is about to start.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -417,12 +423,12 @@
             "Text Position": 1584,
             "Pointer Position": 914,
             "Original Text": "とりあえず、巻き込まれないように離れていた",
-            "New Text": "It might be best to keep my\ndistance so I don't get dragged\ninto this.",
+            "New Text": "For now, it's probably best to\nkeep my distance so I don't get\ndragged in.",
             "MT Text": "I kept my distance so I wouldn't get involved.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

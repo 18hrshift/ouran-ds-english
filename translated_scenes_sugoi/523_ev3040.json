@@ -19,12 +19,12 @@
             "Text Position": 944,
             "Pointer Position": 370,
             "Original Text": "トレイをテーブルに置くと、光はさっさと自分",
-            "New Text": "I put the tray on the table, and\nHikaru pulls it toward him to\ndrink.",
+            "New Text": "When I put the tray on the table,\nHikaru promptly pulled the drink\ntoward himself and started\ndrinking.",
             "MT Text": "When I put the tray on the table, the light quickly moved away from me",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -61,11 +61,12 @@
             "Text Position": 1019,
             "Pointer Position": 426,
             "Original Text": "「それ、２人分だよ」",
-            "New Text": "That's for both of us.",
+            "New Text": "That's for two people.",
             "MT Text": "That's for both of us.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -87,11 +88,12 @@
             "Text Position": 1047,
             "Pointer Position": 470,
             "Original Text": "「へー、そうなんだ」",
-            "New Text": "Wow, really?",
+            "New Text": "Huh, is that so.",
             "MT Text": "Wow, really?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -113,11 +115,12 @@
             "Text Position": 1065,
             "Pointer Position": 514,
             "Original Text": "「あのねえ……」",
-            "New Text": "Hey listen...",
+            "New Text": "Come on...",
             "MT Text": "Hey listen...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -126,12 +129,12 @@
             "Text Position": 1078,
             "Pointer Position": 530,
             "Original Text": "まさかとは思うけど、１人でぜんぶ飲んじゃう",
-            "New Text": "Surely he isn't planning to drink it\nall alone? If so, before it's\ngone--",
+            "New Text": "Surely he isn't going to drink the\nwhole thing himself? Then,\nbefore it's all gone--",
             "MT Text": "I doubt it, but if you do, I'll drink it all by myself.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene manual 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -186,11 +189,12 @@
             "Text Position": 1173,
             "Pointer Position": 644,
             "Original Text": "「え？　おまえも飲むの！？」",
-            "New Text": "Huh? You're drinking too!?",
+            "New Text": "Huh? You're drinking it too?!",
             "MT Text": "「Huh? You're drinking too! ?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -212,11 +216,12 @@
             "Text Position": 1205,
             "Pointer Position": 688,
             "Original Text": "「だから、２人分なんだって」",
-            "New Text": "So that's why it's for two people.",
+            "New Text": "Like I said, it's for two.",
             "MT Text": "So that's why it's for two people.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -225,12 +230,12 @@
             "Text Position": 1239,
             "Pointer Position": 704,
             "Original Text": "ストローに手を伸ばしただけなのに、そんなに",
-            "New Text": "I was just reaching for a straw,\nbut there's no need to be so\nsurprised.",
+            "New Text": "I only reached for the straw. He\ndoesn't have to be that\nsurprised.",
             "MT Text": "Just reaching for a straw, but why so much?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -276,11 +281,12 @@
             "Text Position": 1320,
             "Pointer Position": 796,
             "Original Text": "「…………わかってるけど」",
-            "New Text": "......I know, but",
+            "New Text": "......I know, but...",
             "MT Text": "「......I know, but」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -302,11 +308,12 @@
             "Text Position": 1343,
             "Pointer Position": 840,
             "Original Text": "「じゃあいいよね」",
-            "New Text": "Then that's cool.",
+            "New Text": "Then it's fine, right?",
             "MT Text": "Then that's cool.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -328,11 +335,12 @@
             "Text Position": 1366,
             "Pointer Position": 884,
             "Original Text": "#Scale[1.4]「わっ」",
-            "New Text": "#Scale[1.4]Eek!",
+            "New Text": "#Scale[1.4]Whoa!",
             "MT Text": "#Scale[1.4]\"Eek!\"",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

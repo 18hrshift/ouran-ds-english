@@ -95,11 +95,12 @@
             "Text Position": 2663,
             "Pointer Position": 474,
             "Original Text": "「ひとーつ、光を放つその容姿」",
-            "New Text": "First off, her appearance that\nemits light.",
+            "New Text": "One! Looks that shine with\nradiance!",
             "MT Text": "First off, her appearance that emits light.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -202,11 +203,12 @@
             "Text Position": 2787,
             "Pointer Position": 834,
             "Original Text": "「ふたーつ、不滅の富を持ち」",
-            "New Text": "Two, possessing immortal wealth",
+            "New Text": "Two! Wealth that never fades!",
             "MT Text": "Two, possessing immortal wealth",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -309,11 +311,12 @@
             "Text Position": 2893,
             "Pointer Position": 1194,
             "Original Text": "「不正を許さぬ誠の心」",
-            "New Text": "a sincere heart that won't\ntolerate injustice",
+            "New Text": "--and a true heart that tolerates\nno injustice!",
             "MT Text": "a sincere heart that won't tolerate injustice",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -416,11 +419,12 @@
             "Text Position": 3022,
             "Pointer Position": 1554,
             "Original Text": "「みっつ、醜きこの世の闇を」",
-            "New Text": "Three, this ugly world's\ndarkness",
+            "New Text": "Three! Facing the darkness of\nthis ugly world--",
             "MT Text": "Three, this ugly world's darkness",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -523,11 +527,12 @@
             "Text Position": 3146,
             "Pointer Position": 1914,
             "Original Text": "「見据えて戦う正義の使者」",
-            "New Text": "Justice fighter who faces his\nfoes head-on",
+            "New Text": "--we fight as messengers of\njustice!",
             "MT Text": "Justice fighter who faces his foes head-on",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -630,11 +635,12 @@
             "Text Position": 3271,
             "Pointer Position": 2274,
             "Original Text": "「我ら、桜蘭ホスト部――」",
-            "New Text": "We are the Sakuraou Host Club--",
+            "New Text": "We are the Ouran Host Club--",
             "MT Text": "We are the Sakuraou Host Club--",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -683,11 +689,12 @@
             "Text Position": 3334,
             "Pointer Position": 2454,
             "Original Text": "「ただいま見参！！」",
-            "New Text": "I'm here to see you now!!",
+            "New Text": "Here we are!!",
             "MT Text": "I'm here to see you now!!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 33281,
@@ -710,11 +717,12 @@
             "Text Position": 3373,
             "Pointer Position": 2486,
             "Original Text": "……どうしてこんな登場を。",
-            "New Text": "...Why such an entrance?",
+            "New Text": "...Why make an entrance like\nthat?",
             "MT Text": "...Why such an entrance?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",

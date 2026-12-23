@@ -41,11 +41,12 @@
             "Text Position": 960,
             "Pointer Position": 312,
             "Original Text": "「ハルヒ、今日は疲れただろう？」",
-            "New Text": "Haruhi, you must be tired today?",
+            "New Text": "Haruhi, you must be tired today.",
             "MT Text": "Haruhi, you must be tired today?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -76,11 +77,12 @@
             "Text Position": 1001,
             "Pointer Position": 392,
             "Original Text": "「……は、はあ」",
-            "New Text": "...h-huh",
+            "New Text": "...Uh, sure.",
             "MT Text": "「...h-huh」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -111,12 +113,12 @@
             "Text Position": 1020,
             "Pointer Position": 472,
             "Original Text": "「ふふ、かわいいヤツだな。さあ、俺の腕のな",
-            "New Text": "Hehe, what a cute kid. Go to\nsleep in my arms.",
+            "New Text": "Heh, you're a cute one. Come,\nsleep in my arms.",
             "MT Text": "Haha, what a cute kid. Come here and sit on my lap.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -175,11 +177,12 @@
             "Text Position": 1079,
             "Pointer Position": 580,
             "Original Text": "「あ、あの……、モリ先輩」",
-            "New Text": "Uh, um... Mori-senpai",
+            "New Text": "Um, uh... Mori-senpai.",
             "MT Text": "「Uh, um... Mori-senpai」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -210,11 +213,12 @@
             "Text Position": 1108,
             "Pointer Position": 660,
             "Original Text": "「どうしたんだ、ハルヒ？」",
-            "New Text": "What's up, Haruhi?",
+            "New Text": "What is it, Haruhi?",
             "MT Text": "What's up, Haruhi?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -236,11 +240,12 @@
             "Text Position": 1132,
             "Pointer Position": 704,
             "Original Text": "「……いえ、何も」",
-            "New Text": "...nah, nothing",
+            "New Text": "...No, nothing.",
             "MT Text": "「...nah, nothing」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -249,12 +254,12 @@
             "Text Position": 1147,
             "Pointer Position": 720,
             "Original Text": "もしかして、もう自分は眠ってて夢を見ている",
-            "New Text": "Maybe I'm already sleeping and\ndreaming all of this.",
+            "New Text": "Maybe I'm already asleep and\ndreaming.",
             "MT Text": "Maybe I'm already asleep and dreaming this whole thing.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -287,11 +292,12 @@
             "Text Position": 1207,
             "Pointer Position": 814,
             "Original Text": "せっかくだから、このまま少し寝よう。",
-            "New Text": "Since we're here, let's get some\nsleep for a while.",
+            "New Text": "Well, since I'm here, I'll sleep a\nlittle like this.",
             "MT Text": "Since we're here, let's get some sleep for a while.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -309,12 +315,12 @@
             "Text Position": 1262,
             "Pointer Position": 880,
             "Original Text": "目が覚めたら、いつものモリ先輩に戻るのか",
-            "New Text": "When I wake up, will I be back to my\nusual self...?",
+            "New Text": "When I wake up, will he be back to\nthe usual Mori-senpai...?",
             "MT Text": "Will I go back to being my usual perverted sempai when I wake up?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

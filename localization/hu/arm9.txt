@@ -1,0 +1,177 @@
+11|Rewind|Vissza
+27|Use the bottom screen.|Használd az alsó képernyőt.
+27|Quick load complete.|Gyorsbetöltés kész.
+27|No data.|Nincs adat.
+11|What?|Mi?
+11|Hmm~|Hmm~
+11|Oh?|Ó?
+15|...What?|...Mi?
+15|Stop it.|Hagyd abba.
+15|...Heh.|...Hehe.
+15|Don't push!|Ne lökj!
+15|Mitsukuni...|Mitsukuni...
+15|Haruhi...|Haruhi...
+15|Hey!|Hé!
+15|...Hm.|...Hm.
+15|Stop shaking!|Ne rázz!
+15|No, not that!|Ne azt!
+19|...What is it?|...Mi az?
+19|Not there.|Ott ne.
+19|Doing what?|Mit csinálsz?
+19|H-Haruhi?|H-Haruhi?
+19|Yeah, I'm fine.|Jól vagyok.
+19|I have no fever.|Nem vagyok lázas.
+19|...Haruhi?|...Haruhi?
+19|Haru-chan?|Haru-chan?
+19|What's this?|Mi ez?
+19|Ehehehe...|Ehehehe...
+19|No need to worry.|Ne aggódj.
+19|...No problem.|...Semmi baj.
+19|H-Hey...|H-hé...
+19|Cute hands.|Szép kezek.
+19|...Doing what?|...Mit csinálsz?
+19|I'm fine...|Jól vagyok...
+19|...What's wrong?|...Mi a baj?
+19|Haruhi, stop.|Haruhi, elég.
+19|Later, please.|Később, kérlek.
+19|...Sorry.|...Bocs.
+19|Something on me?|Van rajtam valami?
+19|That tickles!|Csiklandoz!
+19|Wrong, Haruhi!|Nem jó, Haruhi!
+19|Hm, what's up?|Hm, mi az?
+19|What a cute face.|Milyen cuki arc.
+23|More gently...|Finomabban...
+23|Just a little more.|Még egy kicsit.
+23|I'm ok, I can stand.|Jól vagyok, felállok.
+23|Don't touch me...|Ne érj hozzám...
+23|Sorry, just a bit...|Bocs, egy kicsit...
+23|Haruhi, what are...|Haruhi, mit...?
+23|Hm? Hard to breathe?|Hm? Nehéz lélegezni?
+23|Wanna hold hands?|Kézen fogjalak?
+23|Not there~|Ott ne~
+23|...I have no fever.|...Nincs lázam.
+23|Read the script!|Olvasd a szöveget!
+23|Poor thing...|Szegénykém...
+23|Hm? What's wrong?|Hm? Mi a baj?
+23|Really there?|Tényleg ott?
+23|Don't get in the way!|Ne állj az utamba!
+23|Thank you, Haruhi.|Köszi, Haruhi.
+23|Wait a minute...|Várj egy kicsit...
+23|Is something on me?|Van rajtam valami?
+23|I said not there!|Ott ne, mondtam!
+23|Where to, Haruhi?!|Hová, Haruhi?!
+23|...Fine. I can stand.|...Jó. Felállok.
+23|I'm not hurt at all.|Nem fáj semmim.
+23|Ugh... don't pull.|Áh... ne húzd.
+23|Knock it off, Haruhi.|Hagyd abba, Haruhi.
+23|Don't worry about me.|Ne aggódj miattam.
+23|Haha, that tickles.|Haha, csiklandoz.
+27|Thanks, Haruhi...|Köszi, Haruhi...
+27|It doesn't... hurt.|Nem... fáj.
+27|...Leave me alone.|...Hagyj békén.
+27|Ehh~ Not me~|Ehh~ Én nem~
+27|Cute, isn't it?|Cuki, ugye?
+27|I told you, that's wrong!|Mondtam, hogy nem jó!
+27|Haruhi, what gives?|Haruhi, mit művelsz?
+27|Stop doing stupid things.|Ne csinálj hülyeséget.
+27|Where ya looking, nya?|Hová nézel, nyá?
+27|Usa-chan is totally fine.|Usa-chan jól van.
+27|There... I'm okay.|Na... jól vagyok.
+27|Don't look away from me!|Ne nézz félre!
+27|That tickles, Haruhi.|Csiklandoz, Haruhi.
+27|Yeah, I'll protect you!|Igen, megvédelek!
+27|That's cute too, right~!|Ez is cuki, ugye~!
+27|Don't worry, Haru-chan.|Ne aggódj, Haru-chan.
+27|Don't leave Daddy's side.|Maradj apa mellett.
+27|...It only grazed me.|...Csak súrolt.
+31|Huh? You're drinking too?!|Hm? Te is iszol?!
+31|Hey, stop pushing!|Hé, ne lökdöss!
+31|It's not like I'm tired.|Nem vagyok fáradt.
+31|So I'm not good enough...|Akkor nem vagyok elég jó...
+31|Is there lint on me or what?|Van rajtam szösz?
+31|You have to stay still!|Maradj nyugton!
+31|Don't rush me like that.|Ne siettess így.
+31|Will you hold my hand?|Megfogod a kezem?
+31|What are you trying to do?|Mit akarsz tenni?
+31|There really is something?|Tényleg van ott valami?
+31|Hey, hey, where ya looking?!|Hé, hová nézel?!
+31|Hey, I said that tickles!|Hé, csiklandoz!
+31|...Could you not bother me?|...Ne zavarj, kérlek.
+31|That's my ear, not a shell~|A fülem az, nem kagyló~
+31|Hahaha, don't push so hard.|Hahaha, ne lökd így.
+31|Relax, I'm all better now.|Nyugi, már jól vagyok.
+31|Ow-ow?! Don't pull!|Au-au?! Ne húzd!
+35|Is something on my face or what?|Van valami az arcomon?
+35|Hey, what're you doing, Haruhi?|Hé, mit csinálsz, Haruhi?
+35|Sorry, but don't get in my way.|Bocs, ne zavarj.
+35|Haru-chan, where ya looking~?|Haru-chan, hová nézel~?
+35|Usa-chan will protect you too!|Usa-chan is megvéd téged!
+35|Bedhead? Is it bedhead?!|Kócos? Kócos a hajam?!
+35|Want to touch anywhere else?|Másutt is megérinted?
+35|Oh, looking away from me?|Ó, elfordulsz tőlem?
+39|If Haruhi's safe,\nthat's enough...|Ha Haruhi jól van,\naz elég...
+39|So you're coming into\nour world...|Szóval belépsz a\nvilágunkba...
+39|I won't let anyone\nhurt you again...|Nem hagyom, hogy\nbántsanak...
+39|His cheek's dirty...\nShould I wipe it?|Piszkos az arca...\nLetöröljem?
+47|If you want more debt,\nI won't stop you.|Ha több adósságot akarsz,\nnem állítlak meg.
+15|Good result.|Szép eredmény.
+19|Keep it up.|Csak így tovább.
+23|Amazing, Haruhi!|Ügyes, Haruhi!
+23|So-so... I guess.|Elmegy... talán.
+23|Nice job, Haruhi!|Szép, Haruhi!
+27|Not doing... so great.|Nem megy... túl jól.
+27|Amazing, Haru-chan!|Szuper, Haru-chan!
+27|...Is this really fine?|...Ez tényleg jó?
+27|You even trying, Haruhi?|Próbálkozol, Haruhi?
+31|Let's do our best together!|Hozzuk ki a legtöbbet!
+31|That's Daddy's girl!|Ez apa lánya!
+31|Can't you do a bit better?|Nem megy jobban?
+35|Feeling sick or something, nya?|Rosszul vagy, nyá?
+35|Haruhi, you can still do better.|Haruhi, megy ez jobban.
+35|Neither good nor bad. Mediocre.|Se jó, se rossz. Átlagos.
+39|...Here, borrow\nUsa-chan, okay?|...Itt van,\nkölcsönadom Usa-chant.
+39|Maybe you should try\na little harder?|Talán próbáld\negy kicsit jobban?
+39|Hmm...\nNot bad, but not great either.|Hmm...\nNem rossz, de nem jó.
+39|If that's your best,\nso be it.|Ha ez a legtöbb,\nálljon úgy.
+43|The club's suspended, so\nnothing changed...|A klub szünetel,\nsemmi nem változott...
+47|...No change, huh.\nWell, that's expected today.|...Nincs változás.\nMa ez várható.
+51|I messed up...\nGotta be more careful\nday to day.|Elrontottam...\nJobban kell vigyáznom\nezentúl.
+51|That went pretty well.\nLet's keep this pace up.|Egész jól ment.\nTartsuk ezt az ütemet.
+51|Felt pretty good.\nGlad I got to chat with guests.|Jól sikerült.\nÖrülök, hogy beszélgettünk.
+59|I messed up...\nEspecially now,\nI need to be careful.|Elrontottam...\nMost különösen\nfigyelnem kell.
+59|...Man, that's rough.\nI didn't think it'd go this badly.|...Ez durva.\nNem hittem, hogy ilyen rossz lesz.
+11|Prologue|Prológus
+7|Ep. 1|1. rész
+31|Ep. 1\nLove Production Plan|1. rész\nSzerelemgyártó akció
+7|Ep. 2|2. rész
+23|Ep. 2\nCommoner Culture|2.rész\nKözrendű kultúra
+27|Ep. 2\nKidnap & Hot Springs|2. rész\nEmberrablás, fürdő
+7|Ep. 3|3. rész
+27|Ep. 3\nThe Blue-Eyed Guest|3. rész\nA kék szemű vendég
+7|Ep. 4|4. rész
+31|Ep. 4\nSuspend the Club!|4. rész\nA klub felfüggesztése
+7|Ep. 5|5. rész
+23|Ep. 5\nBonds Above All|5. rész\nErős kötelékek
+23|Always the Two of Us|Örökké kettesben
+23|An Ideal Relationship?|Ideális kapcsolat?
+19|Inside the Line|A vonalon belül
+23|Our Sanctuary|A mi menedékünk
+23|A Sweeeet Life|Édeees élet
+23|Someone on My Mind|Valaki a szívemben
+15|With Dad|Apával
+27|Kyoya vs.\nNekozawa-senpai|Kyoya vs.\nNekozawa-senpai
+15|Hikaru's Advice|Hikaru tanácsa
+19|Twins' Service Day|Az ikrek napja
+19|Honey's Worries|Honey gondjai
+23|Mori & His Fans|Mori és rajongói
+16|What's the plan?|Mi a terv?
+20|...What shall we do?|...Mit csináljunk?
+20|We've awaited you.|Vártunk téged.
+22|What should we do?|Mit csináljunk?
+24|...Welcome to our club.|...Üdv a klubunkban.
+26|Hi there! Welcome!|Szia! Üdvözöllek!
+28|Welcome to Ouran Host Club!|Üdv a Host Clubban!
+28|How may I help you today?|Miben segíthetek ma?
+32|Welcome! Want some cake?|Üdv! Kérsz süteményt?
+41|What would you like\non today's menu?|Mit választasz a\nmai menüből?
+53|Hey, what shall we do today?\nOh, want some milk?|Hé, mit csináljunk ma?\nÓ, kérsz tejet?

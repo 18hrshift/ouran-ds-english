@@ -28,11 +28,12 @@
             "Text Position": 1146,
             "Pointer Position": 294,
             "Original Text": "ビュッ――！",
-            "New Text": "Bwuh----!",
+            "New Text": "*Whoosh--!*",
             "MT Text": "Bwuh----!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -41,11 +42,12 @@
             "Text Position": 1155,
             "Pointer Position": 310,
             "Original Text": "…………！",
-            "New Text": "............!",
+            "New Text": "......!",
             "MT Text": "............!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -76,11 +78,12 @@
             "Text Position": 1180,
             "Pointer Position": 416,
             "Original Text": "「……あれ？」",
-            "New Text": "......huh?",
+            "New Text": "......Huh?",
             "MT Text": "「......huh?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -89,12 +92,12 @@
             "Text Position": 1190,
             "Pointer Position": 470,
             "Original Text": "気配を感じて目を開けると、目の前にハニー先",
-            "New Text": "I opened my eyes to a presence\nand found Honey-senpai's back\nright in front of me.",
+            "New Text": "Sensing someone, I opened my\neyes. Honey-senpai's back was\nright in front of me.",
             "MT Text": "I opened my eyes when I sensed something and there was Honey right in front of me.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -118,12 +121,12 @@
             "Text Position": 1272,
             "Pointer Position": 554,
             "Original Text": "ハニー先輩が、豪徳寺さんの拳をしっかりと止",
-            "New Text": "Honey-senpai stopped Gotokuji's\nfist solidly!",
+            "New Text": "Honey-senpai was firmly holding\nback Gotokuji-san's fist.",
             "MT Text": "Honey-senpai stopped Goudouji's fist solidly.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -160,11 +163,12 @@
             "Text Position": 1325,
             "Pointer Position": 852,
             "Original Text": "「埴之塚、光邦っ……！」",
-            "New Text": "Hajinozuka, Mitsukuni...!",
+            "New Text": "Haninozuka... Mitsukuni...!",
             "MT Text": "「Hajinozuka, Mitsukuni...!」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -186,12 +190,12 @@
             "Text Position": 1355,
             "Pointer Position": 896,
             "Original Text": "「ハルちゃんは関係ない。こんなことする人は、",
-            "New Text": "Haru-chan's not involved.\nMartial artists who do this are\ndisqualified!",
+            "New Text": "Haru-chan has nothing to do with\nthis. Anyone who does something\nlike this isn't fit to be a martial\nartist.",
             "MT Text": "Haru-chan has nothing to do with this. People who do stuff like this,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -215,12 +219,12 @@
             "Text Position": 1426,
             "Pointer Position": 924,
             "Original Text": "ハニー先輩らしくない怒った声に、自分はもち",
-            "New Text": "Honey-senpai's unusually angry\nvoice surprised both me and\nGotokuji-san.",
+            "New Text": "Honey-senpai's angry voice, so\nunlike him, startled not just me\nbut Gotokuji-san too.",
             "MT Text": "I froze at Honey-senpai's uncharacteristically angry voice.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene QA correction 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -257,11 +261,12 @@
             "Text Position": 1506,
             "Pointer Position": 980,
             "Original Text": "「くッ……、何を甘いことを……ッ！」",
-            "New Text": "Gh... Don't be so naive...!",
+            "New Text": "Ngh... What naive nonsense...!",
             "MT Text": "「Gh... Don’t be so naive...!」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -270,12 +275,12 @@
             "Text Position": 1533,
             "Pointer Position": 996,
             "Original Text": "豪徳寺さんの拳に、ものすごい力がこもってい",
-            "New Text": "I can tell there's tremendous\npower stored in Gotokuji's fist.",
+            "New Text": "I can tell there's tremendous\nforce behind Gotokuji-san's\nfist.",
             "MT Text": "There's an incredible amount of power stored in Gokuraku-ji's fist.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -299,12 +304,12 @@
             "Text Position": 1595,
             "Pointer Position": 1024,
             "Original Text": "けれど、その拳をつかんでいるハニー先輩はび",
-            "New Text": "But the Honey-senpai holding that\nfist didn't budge.",
+            "New Text": "But Honey-senpai, holding that\nfist, didn't budge an inch.",
             "MT Text": "But the Honey-senpai holding that fist is shi",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -341,11 +346,12 @@
             "Text Position": 1655,
             "Pointer Position": 1080,
             "Original Text": "「貴様ッ……！！」",
-            "New Text": "You bastard!!",
+            "New Text": "You...!!",
             "MT Text": "「You bastard!!」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

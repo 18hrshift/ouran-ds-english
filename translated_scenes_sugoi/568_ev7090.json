@@ -32,11 +32,12 @@
             "Text Position": 618,
             "Pointer Position": 230,
             "Original Text": "「藤岡ハルヒ」",
-            "New Text": "Fujio Hirohi",
+            "New Text": "Haruhi Fujioka.",
             "MT Text": "Fujio Hirohi",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -45,12 +46,12 @@
             "Text Position": 630,
             "Pointer Position": 246,
             "Original Text": "お腹にひびくような声で呼ばれ、びくっとして",
-            "New Text": "My stomach echoes with his voice,\nmaking me freeze in place.",
+            "New Text": "He called my name in a voice that\nrumbled in my stomach, and I\nfroze with a start.",
             "MT Text": "Jolted by a voice that echoed in my stomach",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -122,11 +123,12 @@
             "Text Position": 751,
             "Pointer Position": 362,
             "Original Text": "「ホスト部は、活動停止しているな……」",
-            "New Text": "The host club's on hiatus...",
+            "New Text": "The Host Club's activities are\nsuspended...",
             "MT Text": "The host club's on hiatus...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -148,11 +150,12 @@
             "Text Position": 785,
             "Pointer Position": 406,
             "Original Text": "「……どうしてそれを？」",
-            "New Text": "......why that?",
+            "New Text": "...How do you know that?",
             "MT Text": "「......why that?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -174,12 +177,12 @@
             "Text Position": 808,
             "Pointer Position": 450,
             "Original Text": "「すぐに退部届を出せ。そしてホスト部と関係",
-            "New Text": "Hand in your resignation right\nnow. And cut all ties with the Host\nClub.",
+            "New Text": "Submit your resignation from the\nclub right away. And cut all ties\nwith the Host Club.",
             "MT Text": "Hand in your resignation right now. And stay away from the host club.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -216,11 +219,12 @@
             "Text Position": 886,
             "Pointer Position": 506,
             "Original Text": "「理由を……、聞かせてください」",
-            "New Text": "I wanna know... why",
+            "New Text": "Please... tell me why.",
             "MT Text": "I wanna know... why",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -242,11 +246,12 @@
             "Text Position": 913,
             "Pointer Position": 550,
             "Original Text": "「……話はそれだけだ」",
-            "New Text": "...that's all I have to say",
+            "New Text": "...That's all I have to say.",
             "MT Text": "「...that's all I have to say」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

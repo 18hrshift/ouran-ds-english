@@ -19,12 +19,12 @@
             "Text Position": 938,
             "Pointer Position": 364,
             "Original Text": "レオと呼ばれた人は、いきなり環先輩に抱きつ",
-            "New Text": "The guy called Leo suddenly\nhugged Tama-chan!",
+            "New Text": "The person called Leo suddenly\nthrew his arms around\nTamaki-senpai.",
             "MT Text": "The guy called Leo suddenly hugged Senpai Ring",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -61,11 +61,12 @@
             "Text Position": 986,
             "Pointer Position": 476,
             "Original Text": "「会いたかったよ、環！」",
-            "New Text": "I've been wanting to see you,\nMakoto!",
+            "New Text": "I missed you, Tamaki!",
             "MT Text": "I've been wanting to see you, Makoto!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -87,11 +88,12 @@
             "Text Position": 1029,
             "Pointer Position": 576,
             "Original Text": "「お、お、おい……。くすぐったいってレオ」",
-            "New Text": "H-Hey... Leo, you're tickling\nme.",
+            "New Text": "H-H-Hey... That tickles, Leo.",
             "MT Text": "H-Hey... Leo, you're tickling me.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -113,11 +115,12 @@
             "Text Position": 1065,
             "Pointer Position": 762,
             "Original Text": "「……ボクのこと覚えててくれたんだね」",
-            "New Text": "......You still remember me,\nhuh?",
+            "New Text": "...You remembered me.",
             "MT Text": "......You still remember me, huh?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -139,11 +142,12 @@
             "Text Position": 1104,
             "Pointer Position": 806,
             "Original Text": "「ああ、忘れるわけないだろ」",
-            "New Text": "Come on, I could never forget\nsomething like that",
+            "New Text": "Of course. How could I forget?",
             "MT Text": "「Come on, I could never forget something like that」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -178,12 +182,12 @@
             "Text Position": 1165,
             "Pointer Position": 866,
             "Original Text": "環先輩って、外国人の友だちなんていたん",
-            "New Text": "I didn't know Sempai had foreign\nfriends...",
+            "New Text": "I didn't know Tamaki-senpai had\nforeign friends...",
             "MT Text": "Did sempai even have foreign friends?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

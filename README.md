@@ -6,6 +6,19 @@
 
 Use your own unmodified Japanese game dump. The browser patcher processes it locally. For offline patching, download `ouran-english-beta1-20261201-r9.zip`, extract it and follow `START_HERE.txt`. Back up existing saves first.
 
+## Other languages
+
+AI translations made from the English script. No native speaker has reviewed them yet. [How to help](localization/README.md)
+
+| Language | Browser patcher | Offline patch |
+|---|---|---|
+| Spanish | [Patch and play](https://ouran.18hrshift.com/es/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/es-beta1-20261223-r2) |
+| French | [Patch and play](https://ouran.18hrshift.com/fr/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/fr-beta1-20261223-r2) |
+| Italian | [Patch and play](https://ouran.18hrshift.com/it/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/it-beta1-20261223-r2) |
+| Brazilian Portuguese | [Patch and play](https://ouran.18hrshift.com/pt-BR/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/pt-br-beta1-20261223-r2) |
+| German | [Patch and play](https://ouran.18hrshift.com/de/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/de-beta1-20261223-r2) |
+| Hungarian | [Patch and play](https://ouran.18hrshift.com/hu/) | [Download](https://github.com/18hrshift/ouran-ds-english/releases/tag/hu-beta1-20261223-r2) |
+
 ## Help test the beta
 
 The script was translated with machine translation and AI, and the corrections were made with AI too. It has not had a full human check against the Japanese, so please report any line that reads wrong. Most of the English graphics were remade by hand. Testing across routes, endings and hardware is ongoing. Please include your build, device, route and steps when [reporting an issue](https://github.com/18hrshift/ouran-ds-english/issues/new/choose). Keep game files and saves private.

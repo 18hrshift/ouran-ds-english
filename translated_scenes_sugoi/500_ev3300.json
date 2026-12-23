@@ -32,11 +32,12 @@
             "Text Position": 582,
             "Pointer Position": 276,
             "Original Text": "「……そっか。だよな、ハルヒの場合は相手をちゃんと見てから判断するもんな」",
-            "New Text": "......I see. Yeah, Haruhi\nalways takes a good look at\nsomeone before she makes up her\nmind.",
+            "New Text": "...I see. Right, you always look\nat a person properly before you\njudge them.",
             "MT Text": "......I see. Yeah, Haruhi always takes a good look at someone before she makes up her mind.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,11 +59,12 @@
             "Text Position": 679,
             "Pointer Position": 320,
             "Original Text": "「なんかすっきりした。さんきゅーな」",
-            "New Text": "I feel so much better now. Thanks\na lot.",
+            "New Text": "I feel better somehow. Thanks.",
             "MT Text": "I feel so much better now. Thanks a lot.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -84,11 +86,12 @@
             "Text Position": 725,
             "Pointer Position": 364,
             "Original Text": "「ううん。自分もいろいろと話せて楽しかったし」",
-            "New Text": "Nah, I had fun talking too.",
+            "New Text": "No problem. I had fun talking\nabout all sorts of stuff too.",
             "MT Text": "Nah, I had fun talking too.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -110,11 +113,12 @@
             "Text Position": 758,
             "Pointer Position": 408,
             "Original Text": "「ま、今度なんらかの形で礼はするよ。馨と考えておくから楽しみにしとけよー」",
-            "New Text": "I'll thank you somehow next time.\nKaoru and I will think of\nsomething, so look forward to it.",
+            "New Text": "Well, I'll pay you back somehow.\nKaoru and I will think of\nsomething, so look forward to it.",
             "MT Text": "Well, I'll make sure to thank you somehow next time. Kanae and I will think about it, so look forward to it.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -123,11 +127,12 @@
             "Text Position": 851,
             "Pointer Position": 424,
             "Original Text": "ひらひらと手を振って、暗闇に溶け込んでいく。",
-            "New Text": "He waved lightly and disappeared\ninto the dark.",
+            "New Text": "He gave a little wave and melted\ninto the darkness.",
             "MT Text": "She waved her hands flippantly and melted into the darkness.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -136,11 +141,12 @@
             "Text Position": 898,
             "Pointer Position": 440,
             "Original Text": "光と馨の２人が計画するんだからとんでもない騒動だとは思うけど……。",
-            "New Text": "Hikaru and Kaoru planning it\nmeans it will be a huge mess...",
+            "New Text": "With Hikaru and Kaoru planning it,\nI'm sure it'll be a huge commotion,\nbut...",
             "MT Text": "I think it's going to be a huge mess since both Hikari and Kaname are planning it...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -162,12 +168,12 @@
             "Text Position": 964,
             "Pointer Position": 484,
             "Original Text": "（それはそれで楽しいかも）",
-            "New Text": "(That might be fun too.) They're\nwild and chaotic yet thrilling like a\nroller coaster...",
+            "New Text": "(That could be fun too.) They're\nwild and outrageous, but they're\nalso as thrilling as a roller\ncoaster...",
             "MT Text": "(That might be fun too)",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -191,11 +197,12 @@
             "Text Position": 1052,
             "Pointer Position": 516,
             "Original Text": "自分ですら気付かないうちに、笑みを浮かべていた。",
-            "New Text": "I was smiling before I even\nrealized it myself.",
+            "New Text": "Before I even realized it, I was\nsmiling.",
             "MT Text": "I was smiling before I even realized it myself.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

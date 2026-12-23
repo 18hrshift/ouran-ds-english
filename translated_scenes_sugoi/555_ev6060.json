@@ -32,12 +32,12 @@
             "Text Position": 860,
             "Pointer Position": 316,
             "Original Text": "何にもないところで転ぶなんて。それに、どこ",
-            "New Text": "To trip and fall for no reason.\nPlus, she just sits there staring\noff into space.",
+            "New Text": "Tripping over nothing like that.\nAnd he won't even get up, just\nstaring off into the distance.",
             "MT Text": "To trip and fall in nowhere land. And besides, where",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -61,12 +61,12 @@
             "Text Position": 941,
             "Pointer Position": 344,
             "Original Text": "心配してるっていうか、体はここにあるけど、",
-            "New Text": "My body's here, but I feel like my\nheart's always with Honey-senpai!",
+            "New Text": "It's less that he's worried, and\nmore like his body is here but his\nheart is by Honey-senpai's side.",
             "MT Text": "I'm not worried or anything, but my body's here while...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -90,12 +90,12 @@
             "Text Position": 1009,
             "Pointer Position": 428,
             "Original Text": "このままじゃあ、家に帰ることもできなさそう",
-            "New Text": "If this keeps up, I don't think I'll\neven be able to go home...",
+            "New Text": "At this rate, it doesn't look like\nhe'll even make it home...",
             "MT Text": "If this keeps up, I don't think I'll even be able to go home.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -119,11 +119,12 @@
             "Text Position": 1072,
             "Pointer Position": 456,
             "Original Text": "……どうしよう？",
-            "New Text": "...what should I do?",
+            "New Text": "...What should I do?",
             "MT Text": "...what should I do?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -154,11 +155,12 @@
             "Text Position": 1106,
             "Pointer Position": 536,
             "Original Text": "「……ハルヒ？」",
-            "New Text": "......Haruhi?",
+            "New Text": "...Haruhi?",
             "MT Text": "「......Haruhi?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -180,11 +182,12 @@
             "Text Position": 1125,
             "Pointer Position": 580,
             "Original Text": "「ハニー先輩は、大丈夫ですよ」",
-            "New Text": "Honey-senpai's fine",
+            "New Text": "Honey-senpai will be fine.",
             "MT Text": "「Honey-senpai's fine」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29185,
@@ -211,12 +214,12 @@
             "Text Position": 1154,
             "Pointer Position": 648,
             "Original Text": "そう言って声をかけると、モリ先輩は微笑みを",
-            "New Text": "Saying that, I called out to\nMori-senpai, who smiled.",
+            "New Text": "When I said that to him,\nMori-senpai smiled.",
             "MT Text": "Saying that, I called out to her, and Morii-senpai smiled",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -253,12 +256,12 @@
             "Text Position": 1213,
             "Pointer Position": 704,
             "Original Text": "「ああ見えて丈夫そうですし。もしかしたら、",
-            "New Text": "Looks tough on the outside.\nMaybe she's feeling better now\nand can even eat some pudding.",
+            "New Text": "He may not look it, but he's\ntough. Maybe he's already\nfeeling better and eating pudding\nor something.",
             "MT Text": "「Looks tough for all that. Maybe she,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -310,11 +313,12 @@
             "Text Position": 1306,
             "Pointer Position": 772,
             "Original Text": "「………………プリンか」",
-            "New Text": "......custard pudding, huh?",
+            "New Text": "......Pudding, huh.",
             "MT Text": "「......custard pudding, huh?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

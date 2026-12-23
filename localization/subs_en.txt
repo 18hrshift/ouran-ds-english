@@ -1,0 +1,284 @@
+01|cue|0||スキス フォーリン・ローズ|Kiss, kiss, fall in love!
+01|cue|1||気づけば いつでも そばにいるけれど|Before I know it,\nyou're always by my side.
+01|cue|2||本当は 嫌い好|Do I hate you? Do I love you?
+01|cue|3||き 妄想なの|Is it all in my head?
+01|cue|4||自分の気持ちが プリアに見えたら|If I could see\nmy own feelings clearly,
+01|cue|5||レディーでも ポストでも 構わないよ|I wouldn't care\nif you're a lady or a host.
+01|cue|6||好きになってくる理由は|We all have different reasons...
+01|cue|7||みんな違うよねけど|...for falling in love, but...
+01|cue|8||Maybe you're a love|Maybe you're my love.
+01|cue|9||会いたい今 優しい君に|I want to see you now,\nmy gentle love.
+01|cue|10||Sakura kiss トキメイたら|Sakura kiss!\nWhen my heart starts fluttering,
+01|cue|11||戸惑いしよう|let's fall in love!
+01|cue|12|| 未来よりも 今が感じる|This moment matters\nmore than the future.
+01|cue|13||うるわしい春の恋|Love blossoms in the spring...
+01|cue|14||は あなたを求めの魅力|...a maiden's grace in bloom.
+01|cue|15|| Hey! Maybe you're my love|Maybe you're my love.
+02|cue|0||ああああああ 校内オークションの目玉予定だったルネの花瓶が|The René vase!\nOur school auction's main attraction!
+02|cue|1||困ったねーこれ800万|Well, this is a problem.
+02|cue|2||円からふっかけようと思ってたんだよねー|We were going to start the bidding\nat eight million yen.
+02|cue|3||何千円だっけ800万円って何千円|How many thousand yen\nis eight million yen again?
+02|cue|4|| えっと|Um... I can pay you back...
+02|cue|5||あの弁償 できんの指定の|Can you? You can't even afford\nthe school uniform.
+02|cue|6||制服も変えない人がだいたい何なのそのダサい格好|And what's with\nthat awful outfit, anyway?
+02|cue|7||どうするたま|What do we do, Tamaki?
+02|cue|8||き こういうこと技をご存知かな藤岡くん|Do you know this saying,\nFujioka?
+02|cue|9||号に行っては号に従い|When in Rome,\ndo as the Romans do.
+02|cue|10|| 金がなければ体で払え|If you have no money,\nyou'll pay with your body.
+02|cue|11||今日から君は ホスト部の犬だ|Starting today, you're\nthe Host Club's dog!
+02|cue|12||お母さん 自分|Mom...
+02|cue|13||はホスト部とか言うわけのわからん連中に捕まってしまいました|I've been captured by some weirdos\nwho call themselves the Host Club.
+02|cap|0||態度急変|Sudden change in attitude!
+02|cap|1||犬 / いぬ / イヌ|DOG
+03|cue|0||あのー、先輩!|Um, Senpai!
+03|cue|1||おっ、着替えられたかにゃ?|Oh! All changed?
+03|cue|2||この制服、貰っていいんですか?|Can I really keep this uniform?
+03|cue|3||うぅぅぅ、なんて可愛いんだ!|So adorable!
+03|cue|4||まるで女の子じゃないか!|You look just like a girl!
+03|cue|5||春ちゃん可愛い!|Haru-chan, you're so cute!
+03|cue|6||そんな顔してんなら、早く行ってよね|You should've told us\nyou had a face like that.
+03|cue|7||これなら客も着くんじゃないか?|You might get customers\nlooking like this.
+03|cue|8||そう、すべて計算通り|Yes. All according to plan.
+03|cue|9||雑用係は卒業!|You're done being our errand boy!
+03|cue|10||今日から君は、ホスト部の正式部員だ|Today, you become\nan official Host Club member!
+03|cue|11||俺が一流のホストに育ててやる|I'll make you a first-class host!
+03|cue|12||もし100人の使命客を集められたら、|Bring in a hundred\ncustomers who request you,
+03|cue|13||借金の800万はチャラにしてやろう|and we'll cancel\nyour eight-million-yen debt.
+03|cap|0||おきがえ中|Changing
+03|cap|1||制服一式30万円也|Full uniform set: ¥300,000
+03|cap|2||ウソばっか・・・|Total lies...
+04|cue|0||ハルヒー、今学期の選択強化決めたか?|Haruhi, picked your electives\nfor this term yet?
+04|cue|1||フランス語会話なんてどう?|How about French conversation?
+04|cue|2||うーん、そうだな|Hmm, let me think.
+04|cue|3||どうせなら一緒の取ろうぜ|We might as well\ntake the same ones.
+04|cue|4||だってほら、俺たち同じクラスだし|After all, we're\nin the same class.
+04|cue|5||なあ、母さんや|Say, Mother dear...
+04|cue|6||何かな、父さんや|What is it, Father dear?
+04|cue|7||これはあくまでも|This is purely hypothetical...
+04|cue|8||部活の時だけ一緒にいる俺より|I only see Haruhi\nduring club activities.
+04|cue|9||同じクラスにいるヒカルとカオルの方がハルヒと過ごす時間が長くて|Hikaru and Kaoru share her class,\nso they spend more time with her.
+04|cue|10||しかも、より仲良くなるチャンスが多いなんてことは|Surely that doesn't mean they have\nmore chances to get close to her...
+04|cue|11||なんだ、今頃気づいたのか|You only just realized that?
+04|cue|12||1日のうち在庫中の約9時間をあの3人は|Those three spend about\nnine hours a day together
+04|cue|13||共にしているが|while they're at school.
+04|cue|14||お前とハルヒの接触はたかが部活の1、2時間|You only see Haruhi\nfor an hour or two at the club.
+04|cue|15||言い換えればお前がハルヒの人生に関われるのは|In other words, your part\nin Haruhi's life amounts to...
+04|cue|16||たったの3%ポッチという|...a mere three percent.
+04|cue|17||ああ、聞きたくない、聞きたくなーい|I don't want to hear it!\nI don't want to hear it!
+04|cap|0||クラスメイト仲良し3人組み|Classmates: one close-knit trio
+04|cap|1||双子 / 殿 / ハルヒとの接点|Left: Twins   Right: Milord\nPink: time with Haruhi
+05|cue|0||君たちが、羨ましいな|I envy you two.
+05|cue|1||そんな風に支え合える相手がいて|You have someone\nyou can lean on like that.
+05|cue|2||スオー先輩…|Suoh-senpai...
+05|cue|3||でも、スオー先輩は学院のアイドルで|But you're the school's idol!
+05|cue|4||アイドル…|An idol...
+05|cue|5||そんな上辺だけの呼び方でしやほやされるくらいなら|If it means being fawned over\nwith a hollow label like that...
+05|cue|6||きっと、一人の方がマシだ|...I'd rather be alone.
+06|cue|0|Honey|もう逃げられないよ。|You can't escape now.
+06|cue|1|Honey|僕に逆らうとどうなるか、よく覚えておくんだね。|Remember what happens\nwhen you defy me.
+06|cue|2|Mori|よせ、光邦。|Stop, Mitsukuni.
+06|cue|3|Mori|人を傷つけるたび、|When you hurt someone...
+06|cue|4|Mori|傷つき苦しむのは、結局お前自身だ。|...you only end up\nhurting yourself.
+06|cue|5|Honey|僕に意見するな、崇。|Don't question me, Takashi.
+06|cue|6|Honey|またお仕置きされたいのか。|Want to be punished again?
+07|cue|0||今まで本当に見抜いた子は一人もいないからね|No one's ever really been able\nto tell us apart, you know.
+07|cue|1||なんてくだらないゲームだ|What a stupid game.
+07|cue|2||あれ、なんか気に入らない?|Huh? Something bothering you?
+07|cue|3||っていうか、二人の人気がいまいち理解できない|I just don't really get\nwhy you two are so popular.
+07|cue|4||言ってくれるね、どうも春日は|You don't hold back, do you?
+07|cue|5||バスタブにおける双子のメリットを理解していないようだね|Haruhi doesn't seem to understand\nthe appeal of twins in a host club.
+07|cue|6||いいか、美系同士のホモという|Listen. Two handsome guys\nin a gay romance
+07|cue|7||だけでも十分ポイントは高い|already score plenty of points.
+07|cue|8||そして、友情との狭間で揺れる演出も好ましいが|The tension between friendship\nand romance is appealing, too.
+07|cue|9||僕らの場合、双子というこの上ない多分を武器にしているわけ|But we have the ultimate taboo\non our side: being twins.
+08|cue|0||今度の休みさ、お前んち遊びに行ってもいい?|Can we come over to your place\non our next day off?
+08|cue|1||ん?なんでまた?|Huh? Why all of a sudden?
+08|cue|2||すごく興味あるんだけど|We're really curious.
+08|cue|3||ダメ|No.
+08|cue|4||どうしても?|Not even if we insist?
+08|cue|5||ダメ、どうせ馬鹿にするから|No. You'd just make fun of it.
+08|cue|6||どんなに頼んでも?|No matter how much we beg?
+08|cue|7||ダメ|No.
+08|cue|8||それは俺も、金金春日のご家族|I was thinking that I, too,
+08|cue|9||にはご挨拶すねばと思っていたの|should pay my respects\nto Haruhi's family soon.
+08|cue|10||だ絶対ダメ|Absolutely not.
+08|cue|11||じゃあこうしようよ、どっちがヒカルくんでしょうかゲーム|Then let's play\n"Which One Is Hikaru?"
+08|cue|12||で当てられなかったら罰として家に遊びに行く|If you get it wrong, your penalty\nis letting us come over.
+08|cue|13||はい、どっちがヒカルくんでしょうか|Okay! Which one is Hikaru?
+08|cue|14||こっちがカオルで、こっちがヒカル|That's Kaoru, and that's Hikaru.
+08|cue|15||ブブー、外れでーす|Bzzzt! Wrong!
+08|cue|16||外れてないよ、よく似てるけど、やっぱり違う|I'm not wrong. You look alike,\nbut you're still different.
+09|cue|0||ひかちゃんもかおちゃんもケーキを半分子でなかなおり|Hika-chan, Kao-chan! Share a cake\nand make up, okay?
+09|cue|1||ねっ|Okay?
+09|cue|2||ああでも僕も食べたいから三分の一個ずつか|Oh, but I want some too,\nso we'll each get a third.
+09|cue|3||いちごは分けらんないからどうしよう|What do we do about the strawberry?\nWe can't split that.
+09|cue|4||僕もらっていいかなだって|Can I have it?
+09|cue|5||僕いちご好きだからいいよね|I love strawberries,\nso that's okay, right?
+09|cue|6||ああでもひかちゃんもかおちゃんもいちご好き|Oh, but Hika-chan and Kao-chan\nlove strawberries too...
+09|cap|0||うさぎずもう|Bunny Sumo
+10|cue|0||これだけやってもまだ気が済まないのか?|Still not satisfied,\neven after all this?
+10|cue|1||迷惑兄弟よ|You two are a nuisance!
+10|cue|2||迷惑?|A nuisance?
+10|cue|3||迷惑だって!|Us, a nuisance?!
+10|cue|4||冗談じゃない!|Give me a break!
+10|cue|5||迷惑してんな、こっちだよ!|He's the one bothering me!
+10|cue|6||カオルなんかと顔もそっくりでさ|Having the same face as Kaoru...
+10|cue|7||お前に間違われるのもうんざりだし|I'm sick of being mistaken for you!
+10|cue|8||本当は、お前なんか大嫌いなんだ!|The truth is, I hate you!
+10|cue|9||そんなのこっちのセリフだよ|That's my line!
+10|cue|10||見ろ!猫沢先輩から買った呪い人形ベルゼネフだ!|Look! I bought this Beelzenef\ncurse doll from Nekozawa-senpai!
+10|cue|11||この人形の背中にヒカルの名前を書いてやる|I'll write Hikaru's name\non the back of this doll.
+10|cue|12||これからお前は沢山の不幸と悲しみに見舞われるんだ!|From now on, your life will be\nfull of misery and sorrow!
+10|cue|13||いい加減にしろ!|That's enough!
+10|cue|14||ただの喧嘩にこんなもの持ち込むんじゃない!|Don't bring something like this\ninto a petty fight!
+10|cue|15||この喧嘩は二人とも悪いし|You're both at fault here.
+10|cue|16||周りに迷惑かけるのはもっと悪いよ!|And dragging everyone else into it\nis even worse!
+10|cue|17||ちゃんと仲直りしな!|Make up properly!
+10|cue|18||今すぐ仲直りしないと|If you don't make up right now,
+10|cue|19||一生うちになんか遊びに来させないからね!|I'll never let you\ncome over to my house!
+10|cue|20||じゃあ仲直りしたら|So if we make up...
+10|cue|21||春日の家に遊びに行ってもいいんだね?|...we can come over\nto your house, Haruhi?
+10|cue|22||ごめんよカオル|I'm sorry, Kaoru.
+10|cue|23||シナリオ通りとは言えあんなひどいことを言うなんて|Even if it was in the script,\nsaying such awful things...
+10|cue|24||お兄ちゃん失格だな|I'm a failure as a big brother.
+10|cue|25||そんな|Don't say that!
+10|cue|26||僕こそヒカルに怪我でもさせたらどうしようってすごく心配したんだから|I was so worried\nI might actually hurt you, Hikaru!
+10|cue|27||カオル!もう話さない!|Kaoru! I'll never let you go!
+10|cue|28||ヒカル!|Hikaru!
+10|cue|29||だ|We were just bored!
+10|cue|30||や、やられた|Th-they got me...
+10|cue|31||ひ、ひまな双子は|B-bored twins...
+10|cue|32||悪魔だ|...are devils.
+10|cap|0||ハズレ|DUD
+10|cap|1||ハズレ|DUD
+11|cue|0||今日はピンクがカオルで、ブルーがヒカルだよ。|Today, pink is Kaoru\nand blue is Hikaru.
+11|cue|1||色、交換したんだね。|So you switched colors.
+11|cue|2||気づいてるか、ヒカル。|Have you noticed, Hikaru?
+11|cue|3||これまで世界は、僕らと僕ら以外の二つしかなかったけど、|Until now, our world had only\ntwo sides: us and everyone else.
+11|cue|4||初めて本物の侵入者が現れたんだ。|For the first time,\na real intruder has appeared.
+12|cue|0||ガァーっ!俺のクマちゃんがー!|My teddy bear!
+12|cue|1||次は僕らの番だー!|We're next!
+12|cue|2||ガァーッ!うさちゃんが発見されたー!|Usa-chan's been found!
+12|cue|3||僕のうさちゃん、誰が汚したの?|Who got my Usa-chan dirty?
+12|cue|4||た、た、助けて!森先輩!|H-help me, Mori-senpai!
+12|cue|5||うさちゃんが、どうしてもお茶を飲みたいって|Usa-chan said he really wanted\nsome tea.
+12|cue|6||そっか!だからお顔が汚れちゃったんだ|Oh, I see! That's why\nhis face got dirty!
+12|cue|7||ね!あ、ケーキも食べた!食べるかなぁ?|Maybe he'd like some cake, too.
+12|cap|0||表情は御想像におまかせします|We'll leave his expression\nto your imagination.
+12|cap|1||そんなんでいいのか?|Is that really okay?!
+13|cue|0||はい、分かりました|Yes. Understood.
+13|cue|1||ハニー先輩は、虫歯が治るまで甘いものは禁止|Honey-senpai is forbidden sweets\nuntil his cavity is healed.
+13|cue|2||なお、部全体での協力体制としてしばら|And as a show of support\nfrom the whole club,
+13|cue|3||く、部内でのおやつは自粛とします|we'll all refrain from having\nsnacks here for a while.
+13|cue|4||禁止だ|Forbidden.
+14|cue|0||僕、虹は治ったみたい|I think my cavity's all better.
+14|cue|1||そうか|I see.
+14|cue|2||晴れもひいたし|And the swelling's gone down.
+14|cue|3||そうか|I see.
+14|cue|4||ケーキ|Cake!
+14|cue|5||感知は逃走だな|A full recovery is still\na long way off.
+14|cap|0||アイスキャンディー|POPSICLE
+15|cue|0||見苦しいぞ|You're being disgraceful.
+15|cue|1||森先輩ちょっと大丈夫ですか?|Mori-senpai... Are you okay?
+15|cue|2||森先輩大ダメージじゃん|That really hit Mori-senpai hard.
+15|cue|3||けど仕方ないっていうか自爆っていうか|But he had it coming.\nHe did it to himself.
+15|cue|4||なへこむんなら最初からあんな嫌|If it upsets him that much,
+15|cue|5||われるような行動ばっか取らなきゃいいのに|he shouldn't keep doing things\nthat make Honey-senpai hate him.
+15|cue|6||わざと|On purpose...
+15|cue|7||森先輩もしかして|Mori-senpai, could it be...
+15|cue|8||わざとハニー先輩に嫌われようとしてたんじゃないですか?|...you were trying to make\nHoney-senpai hate you?
+15|cue|9||んなわけないじゃん|No way.
+15|cue|10||ハニー先輩に嫌われるなんて森先輩|For Mori-senpai,\nbeing hated by Honey-senpai
+15|cue|11||にとっちゃこの世の終わりみたいなもんなのに|would be like the end of the world.
+15|cue|12||なんでわざわざ|Why would he do that on purpose?
+15|cue|13||だから自分を傷つけるために|That's why. To hurt himself.
+15|cue|14||違いますか?|Am I wrong?
+15|cue|15||聖だからだ|Because it's my fault.
+15|cue|16||三津くんの虫歯は俺の不注意だ|Mitsukuni got that cavity\nbecause I was careless.
+15|cue|17||昼寝の前に歯磨きさせるのを二度ほど忘れてた|Twice, I forgot to make him\nbrush his teeth before his nap.
+15|cue|18||そんなの森先輩の責任じゃないんじゃない?|Surely that isn't\nyour responsibility, Mori-senpai.
+15|cue|19||三津くにがそういればになったりしたら|If Mitsukuni ends up\nwith a mouthful of dentures...
+15|cue|20||俺は俺は|I... I...
+15|cue|21||いやならないならない|No! That won't happen!
+15|cue|22||意外とネガティブなんですね|You're surprisingly pessimistic.
+15|cue|23||三津くにに投げ飛ばされるくらいじゃないと|Unless Mitsukuni\nthrows me across the room...
+15|cue|24||俺の気が済まないんだ|...I can't forgive myself.
+16|cue|0||でも高校生にもなってこんな遊びをするとは思いませんでした|I never thought we'd be playing\nlike this in high school.
+16|cue|1|| 楽しくないか|Isn't it fun?
+16|cue|2||まあ小学校の頃は友達とそれなりにやってましたけど|Well, I did play with my friends\nin elementary school.
+16|cue|3|| ふーんそっか|Oh, I see.
+16|cue|4||俺は 同年代の友達があまりいなかったからな|I didn't have many friends\nmy own age.
+16|cue|5||うちの母が病気がしてね|My mother was often ill.
+16|cue|6|| 俺は心配で表に出られない子供だったんだよ|I worried so much about her\nthat I couldn't go out and play.
+16|cue|7||そして母を元気つけるためにいつもそばでピアノを弾いたりして|I was always by her side,\nplaying piano to cheer her up.
+16|cue|8||た だから今はこうしてみんなと遊ぶのが楽しい|That's why I enjoy getting\nto play with everyone like this.
+16|cue|9||えっ|Huh?
+16|cue|10|| すごく楽しい|It's really fun.
+16|cue|11||またやろうな|Let's do it again sometime.
+16|cue|12|| そうですね|Sure.
+17|cue|0||こんにちは、ハニノスカさんはい。|Hello, Haninozuka-senpai.
+17|cue|1||突然ですが、僕と一緒に武を立ち上げてみませんか?|This is sudden, but would you\nlike to start a club with me?
+17|cue|2||スオ君、だよね。中東部|You're Suoh, right?\nFrom the middle school division?
+17|cue|3||の、武って何の?|What sort of club?
+17|cue|4||よくぞ聞いてくれました、ハニノスカ先輩!|I'm so glad you asked,\nHaninozuka-senpai!
+17|cue|5||あなたはご自分のその用紙を、もっと有効に活かしたいとは思いませんか?|Wouldn't you like to make\nbetter use of your appearance?
+17|cue|6||暇を持て余す乙女たちを、その愛らしさで慰めて差し上げたいとは思いませんか?|To use your charm to comfort\nyoung ladies with time to spare?
+17|cue|7||かわいらしい小者たちや、甘ーいケーキに|To surround yourself\nwith cute things and sweet cakes,
+17|cue|8||囲まれて、僕らと楽しく過ごしてはみませんか?|and enjoy spending time with us?
+17|cue|9||じゃない、お、俺はケーキなど好きではない。|N-no! I don't like cake!
+17|cue|10||かわいいものにも興味なんて。|And I have no interest\nin cute things...
+17|cue|11||ぜ、全然、かわいいものなんて。|N-none at all! Cute things...
+17|cue|12||俺は、武道には詳しくないですが、|I don't know much\nabout martial arts, but...
+17|cue|13||強さとは、真の強さとは、一体何なのですか?|...what is strength?\nWhat does true strength mean?
+17|cue|14||失礼ですが、本当の自分を隠し、見栄を張ることは、俺には逃げに思えます。|Hiding yourself behind a proud front\nseems like running away to me.
+17|cue|15||本当に自分が好きなものを知り、それを認めること、|Knowing what you truly love\nand accepting it...
+17|cue|16||楽しもうとする前向きな力、それこそ|...having the will\nto enjoy those things...
+17|cue|17||が、本当の強さではないんですか?|...isn't that true strength?
+17|cue|18||またお伺いします。ゆっくり考えてみてください。|I'll visit again.\nTake your time and think it over.
+17|cap|0||くぎづけ|Can't take his eyes off it
+18|cue|0||あんたって、理事長の本災の子じゃないんだってね|So, you're not the chairman's son\nby his lawful wife.
+18|cue|1||ごめんね、ちょっと調べちゃってさ|Sorry. We did a little digging.
+18|cue|2||いや、結構かわいそうな追い立ちなんだね|You've had a pretty sad life, huh?
+18|cue|3||このこと、学校の奴らに言いふらされたくないっしょ|You wouldn't want us spreading\nthat around school, would you?
+18|cue|4||しかも、実の母親は今も行方不明|And your real mother's\nstill missing, too.
+18|cue|5||あんたは結局、一人で寂しいだけなんだろ|You're just lonely\nbecause you're all alone, right?
+18|cue|6||だからって、勝手に僕らを仲間にしないでくれる?|But don't go deciding\nwe're your friends.
+18|cue|7||一人のあんたより、二人の僕らの方が、まだマシさ|At least we have each other.\nThat's better than being alone.
+18|cue|8||行こう、ヒカル|Let's go, Hikaru.
+19|cue|0||僕らは常に受け入れてくれる誰かを求めて|We're always looking for someone\nwho will accept us.
+19|cue|1||だけど、こんなひねくれた僕らを受け入れてくれる人なんて|But we're so twisted,\nthere couldn't possibly be anyone...
+19|cue|2||いるはずないから|...who would accept us.
+19|cue|3||ずっと二人きりの世界の中で|So we stay in our world of two.
+19|cue|4||傷つかないで済むように|To keep ourselves from getting hurt,
+19|cue|5||とてもとても頑丈な鍵をかけている|we've locked it up tight.
+20|cue|0||今回ご紹介するのはこちら|Allow me to introduce...
+20|cue|1|| ラブリーアイテムみつくにくんである|...our adorable accessory,\nMitsukuni!
+20|cue|2||確かに森先輩は一見目つきが悪く冷たい印象かもし|At first glance, Mori-senpai\nmay seem cold and intimidating.
+20|cue|3||れん ところがこのみつくに君を肩に乗せればどうだ|But put this Mitsukuni\non his shoulder, and look!
+20|cue|4||まるで小動物に好かれる森のクマさん状態 さら|He's like a friendly forest bear\nthat little animals flock to!
+20|cue|5||にこのアイテムは森先輩の無口キャラをもフォローしてしまう|This accessory even makes up\nfor Mori-senpai's lack of words.
+20|cue|6||何を語らずのハニー先輩を配置するだけ|Just put Honey-senpai beside him,\nwithout saying a word,
+20|cue|7||で人は勝手に 森先輩に包容力を見出し|and people will see Mori-senpai\nas someone warm and accepting.
+20|cue|8||科目な高青年とポジティブ解釈させてしまうという寸法なのだ|They'll interpret him positively,\nas a fine, quiet young man!
+20|cue|9|| ハニー先輩がいて初めて森|It would be no exaggeration to say\nthat Honey-senpai is what brings out
+20|cue|10||先輩の魅力が確立するといっても過言ではないだろう|Mori-senpai's appeal!
+20|cap|0||寸法|That's the plan!
+21|cue|0||どうした何か不満でも|What's wrong?\nIs something bothering you?
+21|cue|1||いつも不思議に思ってたんですけど そ|I've always wondered...
+21|cue|2||もそもこのホスト部って玉木先輩と京谷先輩の2人で立ち上げたんですよね|You and Kyoya-senpai started\nthis Host Club together, right?
+21|cue|3||そうだが|That's right.
+21|cue|4||クールな京谷先輩がどうしてこんなホスト部なんて 突撃しも|But Kyoya-senpai is so coolheaded.
+21|cue|5||ない話に乗ったんですか|Why did he agree to something\nas outlandish as a host club?
+21|cue|6||ん|Hmm...
+21|cue|7|| 突撃しもないからさ|Because it was outlandish.
+22|cue|0||京谷、すごいこと思いついたぞ!|Kyoya! I've had a brilliant idea!
+22|cue|1|| 部を立ち上げよう!|Let's start a club!
+22|cue|2||高等部に入ったら、すぐに活動開始だ!|We'll get started as soon as\nwe enter high school!
+22|cue|3||我々の美貌を生かした! その名もホスト部!|We'll put our good looks to use!\nWe'll call it the Host Club!
+22|cue|4||寝言は寝ていけ!|Dream on.
+22|cue|5||他のメンバーも考えてある!|I've thought of\nthe other members, too!
+22|cue|6||高等部のハニノズカ先輩に、森ノズカ先輩、|Haninozuka-senpai and\nMorinozuka-senpai from high school,
+22|cue|7||それと2年の双子な!|and those second-year twins!
+22|cue|8||聞けば聞くほど、それらはくだらない計画だった。|The more I heard,\nthe more ridiculous his plan sounded.
+22|cue|9||けれど、こいつの世界を共有したら、何か|But I felt that if I shared\nin his world,
+22|cue|10||これまでとは違う風景が、俺にも見えてくるような気がした。|I might see something\nI'd never seen before.

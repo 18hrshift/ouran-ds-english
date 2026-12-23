@@ -32,11 +32,12 @@
             "Text Position": 828,
             "Pointer Position": 286,
             "Original Text": "「ちょっと２人とも！」",
-            "New Text": "Hey you two!",
+            "New Text": "Hey, you two!",
             "MT Text": "Hey you two!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -84,11 +85,12 @@
             "Text Position": 867,
             "Pointer Position": 430,
             "Original Text": "「ハルヒには関係ないだろ。これは馨が――」",
-            "New Text": "This has nothing to do with\nHaruhi. It's about Kaoru--",
+            "New Text": "This has nothing to do with you,\nHaruhi. Kaoru's the one who--",
             "MT Text": "It's got nothing to do with Haruhi. This is about Natsuki--",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -110,11 +112,12 @@
             "Text Position": 926,
             "Pointer Position": 530,
             "Original Text": "「くっ……」",
-            "New Text": "Gah...",
+            "New Text": "Ngh...",
             "MT Text": "「Gah...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -136,12 +139,12 @@
             "Text Position": 938,
             "Pointer Position": 630,
             "Original Text": "「関係なくなんてない！　ちゃんと説明し",
-            "New Text": "It's not irrelevant!! Explain\nproperly!!",
+            "New Text": "Of course it has to do with me!\nExplain yourselves!!",
             "MT Text": "It's not irrelevant! Explain properly!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -165,11 +168,12 @@
             "Text Position": 978,
             "Pointer Position": 658,
             "Original Text": "怒鳴るように言っても、光は馨を離さない。",
-            "New Text": "Even when Kaoru shouts, Hikaru\nwon't let him go.",
+            "New Text": "Even though I practically yelled,\nHikaru didn't let go of Kaoru.",
             "MT Text": "Even if she shouts at him to let go, Hikari doesn't budge from Kaname.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -178,12 +182,12 @@
             "Text Position": 1026,
             "Pointer Position": 674,
             "Original Text": "馨は苦しそうに体を動かしながら、光を押しの",
-            "New Text": "Kaoru looked like he was in pain as\nhe struggled to push Hikaru\naway.",
+            "New Text": "Kaoru squirmed in pain,\nstruggling to push Hikaru away.",
             "MT Text": "Kane looked like he was in pain as he moved his body and pushed the light away.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -220,11 +224,12 @@
             "Text Position": 1105,
             "Pointer Position": 718,
             "Original Text": "……おかしいよ。",
-            "New Text": "...That's weird.",
+            "New Text": "...This is wrong.",
             "MT Text": "...That's weird.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -246,11 +251,12 @@
             "Text Position": 1127,
             "Pointer Position": 762,
             "Original Text": "「やめなって！　光！」",
-            "New Text": "Cut it out, Hikaru!",
+            "New Text": "I said stop! Hikaru!",
             "MT Text": "Stop it! Hikari!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

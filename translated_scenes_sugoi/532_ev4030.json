@@ -32,12 +32,12 @@
             "Text Position": 1156,
             "Pointer Position": 240,
             "Original Text": "「……言えよ。アイツと会ってたって……。僕",
-            "New Text": "... Just say it. You were meeting\nhim... He's who you chose over\nme.",
+            "New Text": "...Just say it. That you were\nmeeting him... That you chose\nhim over me.",
             "MT Text": "...Just say it. That you were meeting him... Me...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -74,11 +74,12 @@
             "Text Position": 1229,
             "Pointer Position": 296,
             "Original Text": "「光……。ちがっ、僕はただ……」",
-            "New Text": "Hikaru... No, wait, I just...",
+            "New Text": "Hikaru... No, I was only...",
             "MT Text": "「Light... No, wait, I'm just...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -100,11 +101,12 @@
             "Text Position": 1264,
             "Pointer Position": 340,
             "Original Text": "「――すれ違う心、届かない言葉……」",
-            "New Text": "--Passing hearts, words that\ndon't reach...",
+            "New Text": "--Hearts that pass each other\nby, words that never reach...",
             "MT Text": "――Passing hearts, words that don't reach...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -126,12 +128,12 @@
             "Text Position": 1313,
             "Pointer Position": 384,
             "Original Text": "「違わないよ馨。おまえはハルヒのことが好き",
-            "New Text": "You're right, Kaoru. You like\nHaruhi more than I do...",
+            "New Text": "Don't deny it, Kaoru. You like\nHaruhi. You like Haruhi more than\nme...",
             "MT Text": "You're not wrong, Kaoru. You like Haruhi.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -168,12 +170,12 @@
             "Text Position": 1372,
             "Pointer Position": 440,
             "Original Text": "「……ハルヒのことが好きなのは、光のほうで",
-            "New Text": "You're the one who likes Haruhi,\nHikaru.",
+            "New Text": "...You're the one who likes\nHaruhi, Hikaru.",
             "MT Text": "......It's Hiyorin that I like, on the light side.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -210,11 +212,12 @@
             "Text Position": 1418,
             "Pointer Position": 496,
             "Original Text": "「――２人の心に浮かぶのは、【彼】の姿」",
-            "New Text": "----The image of him appears in\ntheir minds.",
+            "New Text": "--In both their hearts appears the\nimage of 'him.'",
             "MT Text": "----The image of him appears in their minds.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -236,12 +239,12 @@
             "Text Position": 1468,
             "Pointer Position": 540,
             "Original Text": "「よくそんなことが言えるね……。冗談にして",
-            "New Text": "You really can say things like\nthat... Even as a joke, I can't\nlaugh.",
+            "New Text": "How can you even say that...\nIt's not funny, even as a joke.",
             "MT Text": "You really can say stuff like that... Even as a joke...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -278,11 +281,12 @@
             "Text Position": 1542,
             "Pointer Position": 596,
             "Original Text": "「気づいてよ、光……」",
-            "New Text": "Notice me, Hikaru...",
+            "New Text": "Open your eyes, Hikaru...",
             "MT Text": "Notice me, Hikari...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -304,11 +308,12 @@
             "Text Position": 1568,
             "Pointer Position": 640,
             "Original Text": "「そこへ現れる――」",
-            "New Text": "Enter stage left--",
+            "New Text": "And then, enter--",
             "MT Text": "Enter stage left――",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -330,11 +335,12 @@
             "Text Position": 1592,
             "Pointer Position": 684,
             "Original Text": "「やめてよ２人とも」",
-            "New Text": "Come on, you two, cut it out.",
+            "New Text": "Stop it, you two.",
             "MT Text": "Come on, you two, cut it out.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -417,11 +423,12 @@
             "Text Position": 1696,
             "Pointer Position": 832,
             "Original Text": "「自分のために……、争わないで」",
-            "New Text": "Fight for yourself... don't\nfight for me.",
+            "New Text": "Please... don't fight over me.",
             "MT Text": "Fight for yourself... don't fight for me.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -443,11 +450,12 @@
             "Text Position": 1743,
             "Pointer Position": 876,
             "Original Text": "「誰かー、２人をとめてー」",
-            "New Text": "Hey, someone stop them!",
+            "New Text": "Somebody, stop them.",
             "MT Text": "Hey, someone stop them!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -505,11 +513,12 @@
             "Text Position": 1810,
             "Pointer Position": 1046,
             "Original Text": "#Scale[1.4]「ぎゃははははは！！」",
-            "New Text": "Hahahaha!!",
+            "New Text": "#Scale[1.4]Bwahahahaha!!",
             "MT Text": "Hahahaha!!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -531,11 +540,12 @@
             "Text Position": 1826,
             "Pointer Position": 1090,
             "Original Text": "「２人とも……、笑いすぎ」",
-            "New Text": "Both of you... are laughing too\nmuch.",
+            "New Text": "You two... are laughing way too\nhard.",
             "MT Text": "Both of you... are laughing too much.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

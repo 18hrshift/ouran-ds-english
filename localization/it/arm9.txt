@@ -1,0 +1,177 @@
+11|Rewind|Indietro
+27|Use the bottom screen.|Usa lo schermo inferiore.
+27|Quick load complete.|Caricamento rapido fatto.
+27|No data.|Nessun dato.
+11|What?|Cosa?
+11|Hmm~|Mmm~
+11|Oh?|Oh?
+15|...What?|...Cosa?
+15|Stop it.|Basta.
+15|...Heh.|...Eh.
+15|Don't push!|Non spingere!
+15|Mitsukuni...|Mitsukuni...
+15|Haruhi...|Haruhi...
+15|Hey!|Ehi!
+15|...Hm.|...Mm.
+15|Stop shaking!|Non scuotere!
+15|No, not that!|No, non quello!
+19|...What is it?|...Che c'è?
+19|Not there.|Lì no.
+19|Doing what?|Che fai?
+19|H-Haruhi?|H-Haruhi?
+19|Yeah, I'm fine.|Sì, sto bene.
+19|I have no fever.|Non ho febbre.
+19|...Haruhi?|...Haruhi?
+19|Haru-chan?|Haru-chan?
+19|What's this?|Cos'è?
+19|Ehehehe...|Ehehehe...
+19|No need to worry.|Stai tranquilla.
+19|...No problem.|...Tutto bene.
+19|H-Hey...|E-ehi...
+19|Cute hands.|Che belle mani.
+19|...Doing what?|...Che fai?
+19|I'm fine...|Sto bene...
+19|...What's wrong?|...Che succede?
+19|Haruhi, stop.|Haruhi, basta.
+19|Later, please.|Dopo, grazie.
+19|...Sorry.|...Scusa.
+19|Something on me?|Ho qualcosa?
+19|That tickles!|Che solletico!
+19|Wrong, Haruhi!|Sbagliato!
+19|Hm, what's up?|Mm, che c'è?
+19|What a cute face.|Che bel viso.
+23|More gently...|Con dolcezza...
+23|Just a little more.|Ancora un po'.
+23|I'm ok, I can stand.|Tranquilla, mi alzo.
+23|Don't touch me...|Non toccarmi...
+23|Sorry, just a bit...|Scusa, solo un po'...
+23|Haruhi, what are...|Haruhi, che stai...
+23|Hm? Hard to breathe?|Mm? Ti manca il fiato?
+23|Wanna hold hands?|Ci diamo la mano?
+23|Not there~|Lì no~
+23|...I have no fever.|...Non ho la febbre.
+23|Read the script!|Leggi il copione!
+23|Poor thing...|Poverina...
+23|Hm? What's wrong?|Mm? Che c'è?
+23|Really there?|Proprio lì?
+23|Don't get in the way!|Non darmi fastidio!
+23|Thank you, Haruhi.|Grazie, Haruhi.
+23|Wait a minute...|Aspetta un attimo...
+23|Is something on me?|Ho qualcosa addosso?
+23|I said not there!|Ho detto lì no!
+23|Where to, Haruhi?!|Dove vai, Haruhi?!
+23|...Fine. I can stand.|...Ok. Mi alzo io.
+23|I'm not hurt at all.|Non sono ferito.
+23|Ugh... don't pull.|Ugh... non tirare.
+23|Knock it off, Haruhi.|Smettila, Haruhi.
+23|Don't worry about me.|Non ti preoccupare.
+23|Haha, that tickles.|Ahah, che solletico.
+27|Thanks, Haruhi...|Grazie, Haruhi...
+27|It doesn't... hurt.|Non mi... fa male.
+27|...Leave me alone.|...Lasciami stare.
+27|Ehh~ Not me~|Ehh~ Io no~
+27|Cute, isn't it?|Carino, vero?
+27|I told you, that's wrong!|Ho detto che è sbagliato!
+27|Haruhi, what gives?|Haruhi, che ti prende?
+27|Stop doing stupid things.|Non fare sciocchezze.
+27|Where ya looking, nya?|Dove guardi, miao?
+27|Usa-chan is totally fine.|Usa-chan sta benissimo.
+27|There... I'm okay.|Ecco... sto bene.
+27|Don't look away from me!|Non distogliere gli occhi!
+27|That tickles, Haruhi.|Che solletico, Haruhi.
+27|Yeah, I'll protect you!|Sì, ti proteggerò io!
+27|That's cute too, right~!|Carino anche quello, no~!
+27|Don't worry, Haru-chan.|Tranquilla, Haru-chan.
+27|Don't leave Daddy's side.|Non lasciare papà.
+27|...It only grazed me.|...Mi ha solo sfiorato.
+31|Huh? You're drinking too?!|Eh? Bevi anche tu?!
+31|Hey, stop pushing!|Ehi, non spingere!
+31|It's not like I'm tired.|Non è che sono stanco.
+31|So I'm not good enough...|Non sono abbastanza bravo...
+31|Is there lint on me or what?|Ho della lanugine addosso?
+31|You have to stay still!|Devi stare ferma!
+31|Don't rush me like that.|Non mettermi fretta così.
+31|Will you hold my hand?|Mi tieni la mano?
+31|What are you trying to do?|Che cosa vuoi fare?
+31|There really is something?|Ho davvero qualcosa?
+31|Hey, hey, where ya looking?!|Ehi, ehi, dove guardi?!
+31|Hey, I said that tickles!|Ehi, mi fai il solletico!
+31|...Could you not bother me?|...Puoi non disturbarmi?
+31|That's my ear, not a shell~|È un orecchio, non conchiglia~
+31|Hahaha, don't push so hard.|Ahah, non spingere così.
+31|Relax, I'm all better now.|Tranquilla, ora sto bene.
+31|Ow-ow?! Don't pull!|Ahia! Non tirare!
+35|Is something on my face or what?|Ho qualcosa in faccia o cosa?
+35|Hey, what're you doing, Haruhi?|Ehi, che fai, Haruhi?
+35|Sorry, but don't get in my way.|Scusa, ma non darmi fastidio.
+35|Haru-chan, where ya looking~?|Haru-chan, dove guardi~?
+35|Usa-chan will protect you too!|Anche Usa-chan ti proteggerà!
+35|Bedhead? Is it bedhead?!|Capelli arruffati? Sono quelli?!
+35|Want to touch anywhere else?|Vuoi toccare qualcos'altro?
+35|Oh, looking away from me?|Oh, distogli lo sguardo da me?
+39|If Haruhi's safe,\nthat's enough...|Se Haruhi è al sicuro,\nmi basta...
+39|So you're coming into\nour world...|Entri anche tu\nnel nostro mondo...
+39|I won't let anyone\nhurt you again...|Non lascerò che\nti feriscano più...
+39|His cheek's dirty...\nShould I wipe it?|Ha il viso sporco...\nGlielo pulisco?
+47|If you want more debt,\nI won't stop you.|Se vuoi altro debito,\nnon ti fermerò.
+15|Good result.|Buon risultato.
+19|Keep it up.|Continua così.
+23|Amazing, Haruhi!|Grande, Haruhi!
+23|So-so... I guess.|Così così... credo.
+23|Nice job, Haruhi!|Bel lavoro, Haruhi!
+27|Not doing... so great.|Non stai andando... bene.
+27|Amazing, Haru-chan!|Grande, Haru-chan!
+27|...Is this really fine?|...Va davvero bene così?
+27|You even trying, Haruhi?|Ti ci impegni, Haruhi?
+31|Let's do our best together!|Diamo il massimo insieme!
+31|That's Daddy's girl!|Brava figlia di papà!
+31|Can't you do a bit better?|Non puoi fare di meglio?
+35|Feeling sick or something, nya?|Ti senti male o cosa, miao?
+35|Haruhi, you can still do better.|Haruhi, puoi fare ancora meglio.
+35|Neither good nor bad. Mediocre.|Né bene né male. Mediocre.
+39|...Here, borrow\nUsa-chan, okay?|...Tieni, ti presto\nUsa-chan, ok?
+39|Maybe you should try\na little harder?|Forse dovresti\nimpegnarti di più?
+39|Hmm...\nNot bad, but not great either.|Mmm...\nNé male né benissimo.
+39|If that's your best,\nso be it.|Se è il tuo meglio,\npazienza.
+43|The club's suspended, so\nnothing changed...|Il club è sospeso,\nnulla è cambiato...
+47|...No change, huh.\nWell, that's expected today.|...Nessun cambio, eh.\nOggi è normale.
+51|I messed up...\nGotta be more careful\nday to day.|Ho sbagliato...\nDevo stare attenta\nogni giorno.
+51|That went pretty well.\nLet's keep this pace up.|È andata piuttosto bene.\nTeniamo questo ritmo.
+51|Felt pretty good.\nGlad I got to chat with guests.|È andata bene.\nChe bello parlare con loro.
+59|I messed up...\nEspecially now,\nI need to be careful.|Ho sbagliato...\nProprio ora devo\nstare più attenta.
+59|...Man, that's rough.\nI didn't think it'd go this badly.|...Che disastro.\nNon pensavo andasse così male.
+11|Prologue|Prologo
+7|Ep. 1|Ep. 1
+31|Ep. 1\nLove Production Plan|Ep. 1\nProduzione d'Amore
+7|Ep. 2|Ep. 2
+23|Ep. 2\nCommoner Culture|Ep. 2\nCultura plebea
+27|Ep. 2\nKidnap & Hot Springs|Ep. 2\nRapimento e terme
+7|Ep. 3|Ep. 3
+27|Ep. 3\nThe Blue-Eyed Guest|Ep. 3\nGli occhi azzurri
+7|Ep. 4|Ep. 4
+31|Ep. 4\nSuspend the Club!|Ep. 4\nSospendete il Club!
+7|Ep. 5|Ep. 5
+23|Ep. 5\nBonds Above All|Ep. 5\nLegami su tutto
+23|Always the Two of Us|Sempre noi due
+23|An Ideal Relationship?|La relazione ideale?
+19|Inside the Line|Dentro la linea
+23|Our Sanctuary|Il nostro santuario
+23|A Sweeeet Life|Una dolce vita
+23|Someone on My Mind|Qualcuno speciale
+15|With Dad|Con papà
+27|Kyoya vs.\nNekozawa-senpai|Kyoya vs.\nNekozawa-senpai
+15|Hikaru's Advice|Aiuto di Hikaru
+19|Twins' Service Day|Giorno dei gemelli
+19|Honey's Worries|I dubbi di Honey
+23|Mori & His Fans|Mori e le sue fan
+16|What's the plan?|Che si fa?
+20|...What shall we do?|...Che facciamo?
+20|We've awaited you.|Ti aspettavamo.
+22|What should we do?|Che facciamo oggi?
+24|...Welcome to our club.|...Benvenuta al club.
+26|Hi there! Welcome!|Ciao! Benvenuta!
+28|Welcome to Ouran Host Club!|Benvenuta all'Host Club.
+28|How may I help you today?|Come posso aiutarti oggi?
+32|Welcome! Want some cake?|Benvenuta! Vuoi della torta?
+41|What would you like\non today's menu?|Cosa desidera dal\nmenu di oggi?
+53|Hey, what shall we do today?\nOh, want some milk?|Ehi, che facciamo oggi?\nAh, vuoi del latte?

@@ -19,7 +19,8 @@
             "Text Position": 558,
             "Pointer Position": 244,
             "Original Text": "…………。",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -28,11 +29,12 @@
             "Text Position": 572,
             "Pointer Position": 260,
             "Original Text": "すごい食べ物を完成させてしまった……。",
-            "New Text": "I ended up making some amazing\nfood...",
+            "New Text": "He's created an incredible\ndish...",
             "MT Text": "I ended up making some amazing food...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -54,11 +56,12 @@
             "Text Position": 615,
             "Pointer Position": 304,
             "Original Text": "「ハルちゃん、一緒に食べよ？」",
-            "New Text": "Hey Haru, wanna eat together?",
+            "New Text": "Haru-chan, want to eat it with me?",
             "MT Text": "Hey Haru, wanna eat together?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -80,11 +83,12 @@
             "Text Position": 650,
             "Pointer Position": 348,
             "Original Text": "「……いえ、自分は見てるだけで……」",
-            "New Text": "...No, I'm just watching...",
+            "New Text": "...No, I'm fine just\nwatching...",
             "MT Text": "...No, I’m just watching...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -115,11 +119,12 @@
             "Text Position": 688,
             "Pointer Position": 410,
             "Original Text": "「え、ホントにいいの……？」",
-            "New Text": "Huh? Are you sure it's okay...?",
+            "New Text": "Huh, really? Are you sure...?",
             "MT Text": "「Huh? Are you sure it's okay...?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -167,11 +172,12 @@
             "Text Position": 737,
             "Pointer Position": 498,
             "Original Text": "「わーい、いっただきまーす！」",
-            "New Text": "Yay, here goes nothing!",
+            "New Text": "Yay! Thanks for the fooood!",
             "MT Text": "Yay, here goes nothing!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

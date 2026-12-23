@@ -32,11 +32,12 @@
             "Text Position": 1682,
             "Pointer Position": 338,
             "Original Text": "「光が不安になったときは、そばにいるよ」",
-            "New Text": "When Hikaru feels uneasy, I'll\nstay by his side.",
+            "New Text": "When you feel uneasy, Hikaru,\nI'll be right beside you.",
             "MT Text": "I'll be right here if you ever feel uneasy about the light.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -67,11 +68,12 @@
             "Text Position": 1743,
             "Pointer Position": 512,
             "Original Text": "「……ハルヒ」",
-            "New Text": "...Haruhi",
+            "New Text": "...Haruhi.",
             "MT Text": "「...Haruhi」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -102,12 +104,12 @@
             "Text Position": 1764,
             "Pointer Position": 686,
             "Original Text": "「光は、ひとりじゃないよ。それだったら、怖",
-            "New Text": "You're not alone, Hikaru. So\nthere's nothing to fear, right?",
+            "New Text": "You're not alone, Hikaru. So it's\nnot scary, right?",
             "MT Text": "Light, you're not alone. If that's the case, I'm not scared.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -153,12 +155,12 @@
             "Text Position": 1837,
             "Pointer Position": 872,
             "Original Text": "「じゃあハルヒは、これからもずっと……、",
-            "New Text": "So you'll stay with me...\nforever?",
+            "New Text": "Then, Haruhi, you'll stay...\nwith us from now on?",
             "MT Text": "「So Haruhi will be here forever...,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -204,11 +206,12 @@
             "Text Position": 1883,
             "Pointer Position": 1058,
             "Original Text": "「うん、一緒にいる」",
-            "New Text": "Yeah, I'm with you.",
+            "New Text": "Yeah. I'll stay with you.",
             "MT Text": "Yeah, I'm with you.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -217,12 +220,12 @@
             "Text Position": 1902,
             "Pointer Position": 1314,
             "Original Text": "そう言ってぎゅっと強く手を握ると、震えてい",
-            "New Text": "Saying that, she gripped my hand\ntightly, and the trembling\nstopped.",
+            "New Text": "When I said that and squeezed his\nhand tight, Hikaru's trembling\nstopped.",
             "MT Text": "Saying that, she gripped my hand tightly and started shaking.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -259,11 +262,12 @@
             "Text Position": 1976,
             "Pointer Position": 1468,
             "Original Text": "「………………ありがと」",
-            "New Text": "..................thanks",
+            "New Text": "......Thanks.",
             "MT Text": "「..................thanks」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -272,11 +276,12 @@
             "Text Position": 2000,
             "Pointer Position": 1484,
             "Original Text": "光の素直な言葉が、胸の奥にひびく。",
-            "New Text": "Hikaru's honest words reach\ndeep into my heart.",
+            "New Text": "Hikaru's honest words echoed\ndeep in my heart.",
             "MT Text": "The honest words of light resonate deep in my chest.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -294,12 +299,12 @@
             "Text Position": 2061,
             "Pointer Position": 1532,
             "Original Text": "とりあえず、落ち着いてくれたみたいでほっと",
-            "New Text": "At least he seems to have calmed\ndown, so I'm relieved.",
+            "New Text": "Anyway, I'm relieved he seems to\nhave calmed down.",
             "MT Text": "At least he seems to have calmed down, so I'm relieved.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -323,12 +328,12 @@
             "Text Position": 2116,
             "Pointer Position": 1560,
             "Original Text": "光が何を不安に思っているのか、自分にはまだ",
-            "New Text": "I still don't understand what's\ngot Hikaru so worried.",
+            "New Text": "I still don't really understand\nwhat Hikaru is anxious about.",
             "MT Text": "I still don't know what's got Hikaru so worried,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -352,12 +357,12 @@
             "Text Position": 2170,
             "Pointer Position": 1588,
             "Original Text": "光自身もわかっていないことみたいだから、",
-            "New Text": "It seems even Hikaru himself\ndoesn't know that... I hope we\ncan figure it out together.",
+            "New Text": "It seems even Hikaru doesn't\nknow, so I hope we can figure it\nout together.",
             "MT Text": "It seems even Light himself doesn't know that...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -381,11 +386,12 @@
             "Text Position": 2257,
             "Pointer Position": 1616,
             "Original Text": "これからも、一緒にいられるように――。",
-            "New Text": "So that we can stay together\nfrom now on--.",
+            "New Text": "So that we can stay together\nfrom now on--",
             "MT Text": "So that we can stay together from now on―.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

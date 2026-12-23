@@ -73,12 +73,12 @@
             "Text Position": 35360,
             "Pointer Position": 4508,
             "Original Text": "桜蘭高校の生徒２人が警察に補導された。",
-            "New Text": "Two Ouran High School students\nwere taken in by the police.",
+            "New Text": "Two Ouran students were picked\nup by the police.",
             "MT Text": "Two Ouran High School students\nwere taken in by the police.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -119,12 +119,12 @@
             "Text Position": 35475,
             "Pointer Position": 4576,
             "Original Text": "なぜかホスト部が活動停止するはめに……。",
-            "New Text": "and somehow the Host Club was\nsuspended...",
+            "New Text": "and somehow the Host Club ended\nup suspended...",
             "MT Text": "some reason the Host Club was\nput on hold...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "Context and display repair 2026-09-06"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -142,12 +142,12 @@
             "Text Position": 35523,
             "Pointer Position": 4610,
             "Original Text": "補導された生徒は部員ではないけれど、",
-            "New Text": "The students taken in weren't\nclub members, but",
+            "New Text": "The students weren't club\nmembers, but",
             "MT Text": "The students who were taken into\ncustody aren't club members, but",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "Context and display repair 2026-09-06"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -165,12 +165,12 @@
             "Text Position": 35576,
             "Pointer Position": 4644,
             "Original Text": "ホスト部のせいで学院の風紀が乱れ、",
-            "New Text": "people accused the Host Club of\ndisrupting school discipline",
+            "New Text": "people protested that the Host\nClub had corrupted school morals",
             "MT Text": "there were complaints that the\nHost Club caused a disturbance",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "Context and display repair 2026-09-06"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -188,12 +188,12 @@
             "Text Position": 35642,
             "Pointer Position": 4678,
             "Original Text": "不祥事が起きたと抗議の声がでたせいだった。",
-            "New Text": "and causing the scandal.",
+            "New Text": "and caused the scandal.",
             "MT Text": "It was because people protested\nafter something scandalous happened.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "Context and display repair 2026-09-06"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -248,12 +248,12 @@
             "Text Position": 35761,
             "Pointer Position": 4800,
             "Original Text": "南校舎の最上階。北側廊下のつきあたり。",
-            "New Text": "South building, top floor. End\nof north hallway.",
+            "New Text": "South wing, top floor. The end of\nthe north hallway.",
             "MT Text": "South building's top floor. At the\nend of the north hallway.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -271,12 +271,12 @@
             "Text Position": 35815,
             "Pointer Position": 4834,
             "Original Text": "扉をあけると、そこは豪華絢爛（ごうかけんら",
-            "New Text": "Opening the door should reveal\nthe Host Club in all its splendor,\nbut...",
+            "New Text": "Opening the door should reveal\nthe Host Club in all its dazzling\nsplendor, but...",
             "MT Text": "When I opened the door, it was\nopulent and extravagant.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "Context and display repair 2026-09-06"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -315,12 +315,12 @@
             "Text Position": 35887,
             "Pointer Position": 4874,
             "Original Text": "『いらっしゃいませ』のあいさつも、今日は聞",
-            "New Text": "I didn't even hear \"welcome\"\ntoday.",
+            "New Text": "Today, I didn't even hear a\n'Welcome.'",
             "MT Text": "I didn't even hear a \"welcome\" today",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -345,12 +345,12 @@
             "Text Position": 35922,
             "Pointer Position": 4922,
             "Original Text": "#Color[7]#Scale[1.8]ホスト部、一時活動停止中",
-            "New Text": "#Color[7]#Scale[1.8]Host Club temporarily inactive #Color[7]#Scale[1.8]",
+            "New Text": "#Color[7]#Scale[1.8]Host Club: Suspended",
             "MT Text": "#Color[7]#Scale[1.8]Host Club on temporary hiatus",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -489,12 +489,12 @@
             "Text Position": 36107,
             "Pointer Position": 5304,
             "Original Text": "「な～んだハルヒかあ」",
-            "New Text": "Oh, it's you, Haruhi.",
+            "New Text": "Oh, it's just Haruhi.",
             "MT Text": "Oh, it's Haruhi.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -543,12 +543,12 @@
             "Text Position": 36157,
             "Pointer Position": 5406,
             "Original Text": "「お客さんかと思って」",
-            "New Text": "I thought you were a customer.",
+            "New Text": "We thought you were a guest.",
             "MT Text": "I thought you were a customer.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -597,12 +597,12 @@
             "Text Position": 36213,
             "Pointer Position": 5508,
             "Original Text": "「出迎えて損した」",
-            "New Text": "Losing out by welcoming them.",
+            "New Text": "What a waste of a welcome.",
             "MT Text": "I regret welcoming them.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -715,12 +715,12 @@
             "Text Position": 36339,
             "Pointer Position": 5750,
             "Original Text": "泣きそうなハニー先輩が駆け寄ってきた。さす",
-            "New Text": "Senpai was running over with\ntears in his eyes. He must\nreally be shocked.",
+            "New Text": "Honey-senpai ran over, on the\nverge of tears. He must really be\nshaken.",
             "MT Text": "Honey-senpai came running over\nlooking like she was about to cry.\nSigh",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -757,12 +757,12 @@
             "Text Position": 36419,
             "Pointer Position": 5806,
             "Original Text": "「ハニー先輩、そんなに気を落とさないでくだ",
-            "New Text": "Don't worry so much,\nHoney-senpai.",
+            "New Text": "Honey-senpai, please don't be so\ndown.",
             "MT Text": "Don't worry so much, Honey-senpai.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -862,12 +862,12 @@
             "Text Position": 36536,
             "Pointer Position": 6058,
             "Original Text": "「あのね、お休みだからね、ケーキもない",
-            "New Text": "Hey, it's closed, so there's no\ncake...",
+            "New Text": "Y'know, since we're closed,\nthere's no cake either...",
             "MT Text": "Hey, it's my day off, so there's no\ncake.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -891,12 +891,12 @@
             "Text Position": 36575,
             "Pointer Position": 6086,
             "Original Text": "……ケーキのことでしたか。",
-            "New Text": "...You mean about the cake?",
+            "New Text": "...So it's about the cake.",
             "MT Text": "...You were talking about the cake.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -1071,12 +1071,12 @@
             "Text Position": 36760,
             "Pointer Position": 6474,
             "Original Text": "「……うう～」",
-            "New Text": "...Uu!",
+            "New Text": "...Waaah.",
             "MT Text": "Uuu~",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -1103,12 +1103,12 @@
             "Text Position": 36784,
             "Pointer Position": 6550,
             "Original Text": "ハニー先輩には我慢してもらうとして、気にな",
-            "New Text": "I'll let Honey-senpai handle it,\nbut I'm worried about what\nhappens when we resume--",
+            "New Text": "Honey-senpai will just have to\nbear with it. What I'm worried\nabout is the suspension being\nlifted, and--",
             "MT Text": "I'll let Honey-senpai handle it,\nbut when the break ends is what\nworries me--.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1132,12 +1132,12 @@
             "Text Position": 36868,
             "Pointer Position": 6594,
             "Original Text": "バサ……。",
-            "New Text": "Swish...",
+            "New Text": "*Rustle...*",
             "MT Text": "Swoosh...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -1191,12 +1191,12 @@
             "Text Position": 36915,
             "Pointer Position": 6716,
             "Original Text": "自分の考えをさえぎるように、環先輩が手に持っ",
-            "New Text": "To cut off my thoughts, Senpai\ndropped the newspaper he was\nholding onto the floor.",
+            "New Text": "As if to interrupt my thoughts,\nTamaki-senpai let the newspaper\nin his hand fall to the floor.",
             "MT Text": "Before I could even think, senpai\nhad already taken it in her hand.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1233,12 +1233,12 @@
             "Text Position": 37004,
             "Pointer Position": 6772,
             "Original Text": "「……環先輩？」",
-            "New Text": "...Tama-chan?",
+            "New Text": "...Tamaki-senpai?",
             "MT Text": "......Mikoto-senpai?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -1256,12 +1256,12 @@
             "Text Position": 37025,
             "Pointer Position": 6818,
             "Original Text": "どうしたんだろうと思いながら拾ってみる",
-            "New Text": "Wondering what it was, I picked\nit up... It was the Newspaper\nClub's school paper.",
+            "New Text": "Wondering what was wrong, I\npicked it up... It was the school\npaper put out by the Newspaper\nClub.",
             "MT Text": "Picked it up, wondering what it\nwas... It was the school paper\nby Newspaper Club.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation manual 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1300,12 +1300,12 @@
             "Text Position": 37107,
             "Pointer Position": 6858,
             "Original Text": "『桜スポ』って呼ばれている、いいかげんなス",
-            "New Text": "A gossip paper called \"Sakura\nSports\" that prints nothing but\nhalf-baked scandals.",
+            "New Text": "A gossip rag people call 'Ouran\nSports,' full of sloppy scandal\nstories.",
             "MT Text": "A gossip paper called \"Sakura\nSports\" that prints half-baked\nscandals.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1329,12 +1329,12 @@
             "Text Position": 37189,
             "Pointer Position": 6886,
             "Original Text": "何が載っているのか紙面を見ると、そこに",
-            "New Text": "Looking at the paper, I see that\nit says--.",
+            "New Text": "When I looked to see what was in\nit--",
             "MT Text": "Looking at what's printed on the\npaper, there was",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1358,13 +1358,13 @@
             "Text Position": 37232,
             "Pointer Position": 6914,
             "Original Text": "#Scale[1.4]『ホスト部活動停止！！』",
-            "New Text": "#Scale[1.4]Host Club Suspended!!",
+            "New Text": "#Scale[1.4]'Host Club Suspended!!'",
             "MT Text": "#Scale[1.4]'Host Club Suspended!!'",
             "Status": "ai",
             "Backend": "manual-layout-fix",
             "Model": "human-fix",
             "_flag": "Manual layout/quality fix for overflow QA batch",
-            "Note": "manual QA fix"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1373,12 +1373,12 @@
             "Text Position": 37264,
             "Pointer Position": 6930,
             "Original Text": "#Scale[1.4]『理事長、交代か！？』",
-            "New Text": "#Scale[1.4]'President Stepping Down!?'",
+            "New Text": "#Scale[1.4]'Chairman to Be Replaced?!'",
             "MT Text": "President, you're stepping down!?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "manual QA fix"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1387,12 +1387,12 @@
             "Text Position": 37302,
             "Pointer Position": 6946,
             "Original Text": "という、見出しが大きく書かれていた。",
-            "New Text": "That headline was written in\nlarge letters.",
+            "New Text": "Those were the headlines, in\nhuge letters.",
             "MT Text": "The headline was written in big\nletters like this.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1468,12 +1468,12 @@
             "Text Position": 37404,
             "Pointer Position": 7112,
             "Original Text": "「こんな記事、気にしないでいいですよ。環先",
-            "New Text": "Don't worry about this article,\nTama-chan.",
+            "New Text": "Don't let an article like this\nbother you, Tamaki-senpai.",
             "MT Text": "Don't worry about this kind of\narticle, Kan-sen.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1497,12 +1497,12 @@
             "Text Position": 37446,
             "Pointer Position": 7140,
             "Original Text": "実際にホスト部の活動停止は解けるわけだし、",
-            "New Text": "The Host Club's suspension isn't\nreal anyway. You're full of\nlies.",
+            "New Text": "The Host Club's suspension is\nactually being lifted, so it's all\nlies.",
             "MT Text": "The Host Club's suspension isn't\neven real anyway. You're full of\nlies.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1602,12 +1602,12 @@
             "Text Position": 37585,
             "Pointer Position": 7372,
             "Original Text": "「ハルヒ～」",
-            "New Text": "Haruhi!",
+            "New Text": "Haruhiii...",
             "MT Text": "Haruhi~",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -1629,12 +1629,12 @@
             "Text Position": 37598,
             "Pointer Position": 7416,
             "Original Text": "「どさくさにまぎれて抱きつこうとしないでく",
-            "New Text": "Don't try to sneak in a hug.",
+            "New Text": "Don't try to sneak a hug in the\nconfusion.",
             "MT Text": "Don't try to hug me while I'm\ndistracted.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1712,12 +1712,12 @@
             "Text Position": 37684,
             "Pointer Position": 7580,
             "Original Text": "環先輩を押し返していると、悲しそうな顔でハ",
-            "New Text": "As I push Tamaki-senpai away,\nHoney-senpai mutters sadly.",
+            "New Text": "While I was pushing Tamaki-senpai\naway, Honey-senpai murmured\nsadly.",
             "MT Text": "As I push Senpai away,\nHoney-senpai mutters with a sad\nface.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1790,12 +1790,12 @@
             "Text Position": 37779,
             "Pointer Position": 7754,
             "Original Text": "「でもね……、ぜーんぶウソってワケでもない",
-            "New Text": "But you know... it's not all\nlies.",
+            "New Text": "But y'know... it's not aaall lies.",
             "MT Text": "But you know... it's not all lies.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1832,12 +1832,12 @@
             "Text Position": 37819,
             "Pointer Position": 7810,
             "Original Text": "「そんな……。じゃあやっぱり、理事長は本当",
-            "New Text": "That can't be... So the board of\ndirectors really is changing?",
+            "New Text": "No way... So the chairman really\nis being replaced?",
             "MT Text": "Oh my god... So you're saying that\nthe principal is really...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1929,12 +1929,12 @@
             "Text Position": 37945,
             "Pointer Position": 8002,
             "Original Text": "「完全に決まったわけじゃない。ただそういう",
-            "New Text": "It's not set in stone, but that\nidea has been brought up.",
+            "New Text": "It's not completely decided. But\nit's a fact that the idea has come\nup.",
             "MT Text": "It's not set in stone yet. I'm just\nsaying that",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1971,13 +1971,13 @@
             "Text Position": 38008,
             "Pointer Position": 8058,
             "Original Text": "「……もしかして、環先輩がホスト部の部長で、",
-            "New Text": "...Is it because you're the host\nclub president and the\nchairman's son?",
+            "New Text": "...Is it because Tamaki-senpai is\nthe Host Club's president and the\nchairman's son?",
             "MT Text": "\"...I'm the manager of Host\nClub, Is it because he's the\npresident's son?",
             "Status": "ai",
             "Backend": "argos-fallback",
             "Model": "argos-ja-en",
             "_flag": "Sergio blank; filled from Argos baseline for playable build",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2068,12 +2068,12 @@
             "Text Position": 38145,
             "Pointer Position": 8250,
             "Original Text": "「察しがいいな。ま、須王グループにダメージ",
-            "New Text": "You're perceptive. Well, this\nwill be great news for those who\nwish to harm the Suoh Group.",
+            "New Text": "Sharp of you. Well, it's good\nnews for anyone who wants to\nhurt the Suoh Group.",
             "MT Text": "You're perceptive. Well, this\nwill be good news for those who\nwant to damage the Suou Group.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2097,12 +2097,12 @@
             "Text Position": 38236,
             "Pointer Position": 8278,
             "Original Text": "言いながら、鏡夜先輩がメガネを押し上げる。",
-            "New Text": "As he spoke, Kyoya-senpai\npushed up his glasses.",
+            "New Text": "Kyoya-senpai pushed up his\nglasses as he said it.",
             "MT Text": "As she spoke, Mirror Night pushed\nher glasses up.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2120,12 +2120,12 @@
             "Text Position": 38298,
             "Pointer Position": 8310,
             "Original Text": "そんなことを本気で考えて、騒ぎにする人たち",
-            "New Text": "I can't believe people actually\ntake that seriously and make a\nfuss about it...",
+            "New Text": "To think there are people who'd\nseriously think that way and stir\nup trouble...",
             "MT Text": "people who seriously think about\nsuch things and make a fuss over\nthem",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2216,12 +2216,12 @@
             "Text Position": 38442,
             "Pointer Position": 8502,
             "Original Text": "「説明する必要もなさそうだが、ホスト部の問",
-            "New Text": "It seems like Host Club issues\nled to talk of a new board\npresident.",
+            "New Text": "I hardly need to explain, but it\nseems the Host Club problem has\nspread into talk of replacing the\nchairman.",
             "MT Text": "Host Club issues led to talk\nabout new prez.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2259,12 +2259,12 @@
             "Text Position": 38516,
             "Pointer Position": 8558,
             "Original Text": "「じゃあ活動停止が解けるっていうのは？」",
-            "New Text": "So what does it mean to be\nallowed to resume activities?",
+            "New Text": "Then what about the suspension\nbeing lifted?",
             "MT Text": "So what's this about the activity\nsuspension being lifted?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -2313,12 +2313,12 @@
             "Text Position": 38606,
             "Pointer Position": 8660,
             "Original Text": "「理事長の交代と引き換えだ。理事長が代われ",
-            "New Text": "I'll change presidents for a\nprice. That way, it won't be\nprivatized.",
+            "New Text": "It's in exchange for the chairman\nstepping down. If the chairman\nchanges, no one can say the\nschool is his private property.",
             "MT Text": "Change president for my price.\nWon't privatize then.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2342,12 +2342,12 @@
             "Text Position": 38675,
             "Pointer Position": 8688,
             "Original Text": "そんなことって……。",
-            "New Text": "There's no way...",
+            "New Text": "That's just...",
             "MT Text": "There's no way that could happen...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -2374,12 +2374,12 @@
             "Text Position": 38717,
             "Pointer Position": 8750,
             "Original Text": "……環先輩、大丈夫かな。",
-            "New Text": "...Is Tamaki-senpai okay?",
+            "New Text": "...I wonder if Tamaki-senpai is\nokay.",
             "MT Text": "...Is Tamaki-senpai okay?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -2433,12 +2433,12 @@
             "Text Position": 38779,
             "Pointer Position": 8900,
             "Original Text": "そう思いながら視線を向けると、悲しそうな目",
-            "New Text": "As I thought that, my eyes met\nwith Tama-chan's sad gaze.",
+            "New Text": "When I glanced over with that\nthought, my eyes met\nTamaki-senpai's sad ones.",
             "MT Text": "As I thought that, my eyes met\nwith Tama-kun's sad gaze.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2529,12 +2529,12 @@
             "Text Position": 38901,
             "Pointer Position": 9092,
             "Original Text": "「すまない、ハルヒ。……すべては俺が招いた",
-            "New Text": "I'm sorry, Haruhi. ...It's all\nmy fault.",
+            "New Text": "I'm sorry, Haruhi. ...I brought\nall of this on.",
             "MT Text": "I'm sorry, Haruhiko... It's all my\nfault.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2571,12 +2571,12 @@
             "Text Position": 38947,
             "Pointer Position": 9148,
             "Original Text": "「そんなことないですよ」",
-            "New Text": "It's not like that.",
+            "New Text": "That's not true.",
             "MT Text": "It's not like that at all.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -2634,12 +2634,12 @@
             "Text Position": 39009,
             "Pointer Position": 9290,
             "Original Text": "「俺のせいで、計画中だった庶民イベントが、",
-            "New Text": "It's my fault... The commoner\nevent we were planning couldn't\nbe held...",
+            "New Text": "Because of me, the commoner\nevent we were planning can't be\nheld...",
             "MT Text": "Because of me, the commoner event\nthat was planned is now canceled,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2676,12 +2676,12 @@
             "Text Position": 39087,
             "Pointer Position": 9346,
             "Original Text": "「……またそんなこと考えてたんですか」",
-            "New Text": "...Were you thinking that again?",
+            "New Text": "...That's what you were thinking\nabout again?",
             "MT Text": "...You were thinking about that\nagain?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -2802,12 +2802,12 @@
             "Text Position": 39218,
             "Pointer Position": 9632,
             "Original Text": "「あーあ、楽しみにしてたのにねー。庶民イベ",
-            "New Text": "Aww, what a drag. It's just a\ncommoner event.",
+            "New Text": "Aww, and we were looking forward\nto it, too. The commoner event.",
             "MT Text": "Aww, man, I was looking forward to\nit. The commoner event.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -2961,12 +2961,12 @@
             "Text Position": 39377,
             "Pointer Position": 10020,
             "Original Text": "「残念だねえ、崇……」",
-            "New Text": "What a pity, Takashi...",
+            "New Text": "It's too bad, huh, Takashi...",
             "MT Text": "Aww, that's too bad, Takumi...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -3078,12 +3078,12 @@
             "Text Position": 39473,
             "Pointer Position": 10274,
             "Original Text": "「すみません、ハニー先輩、モリ先輩」",
-            "New Text": "Sorry, Honey-senpai,\nMori-senpai.",
+            "New Text": "I'm sorry, Honey-senpai,\nMori-senpai.",
             "MT Text": "Sorry, Honeysenpai, Morisenpai.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -3132,12 +3132,12 @@
             "Text Position": 39535,
             "Pointer Position": 10376,
             "Original Text": "「みんなにも……、迷惑をかけるな」",
-            "New Text": "Don't cause trouble for\neveryone else...",
+            "New Text": "And everyone... I've caused you\ntrouble.",
             "MT Text": "Don't cause trouble for everyone\nelse...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3146,12 +3146,12 @@
             "Text Position": 39575,
             "Pointer Position": 10392,
             "Original Text": "申し訳なさそうに、頭をさげる環先輩。",
-            "New Text": "Tama-chan bows apologetically.",
+            "New Text": "Tamaki-senpai bowed his head\napologetically.",
             "MT Text": "Senpai hangs her head\napologetically.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -3178,12 +3178,12 @@
             "Text Position": 39627,
             "Pointer Position": 10454,
             "Original Text": "企画のことは、別にどうでもいいけど……。",
-            "New Text": "I don't really care about the\nplan...",
+            "New Text": "I don't really care about the\nevent, but...",
             "MT Text": "I don't really care about the\nproject anyway...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -3205,12 +3205,12 @@
             "Text Position": 39670,
             "Pointer Position": 10514,
             "Original Text": "「やっぱりこんな理不尽なこと、自分は納得で",
-            "New Text": "I can't accept something so\nunreasonable.",
+            "New Text": "I just can't accept something this\nunreasonable.",
             "MT Text": "I guess I can't accept something\nthis unfair.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3292,12 +3292,12 @@
             "Text Position": 39765,
             "Pointer Position": 10676,
             "Original Text": "「おまえが納得できるかは別問題だ。今回は、",
-            "New Text": "It's another matter whether\nyou'll be satisfied. This time,\nthere's nothing we can do.",
+            "New Text": "Whether you accept it is another\nmatter. This time, there's\nnothing we can do.",
             "MT Text": "It's a different story whether\nyou'll be convinced or not. This\ntime,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3361,12 +3361,12 @@
             "Text Position": 39885,
             "Pointer Position": 10790,
             "Original Text": "「状況から考えれば、活動停止のまま大人しく",
-            "New Text": "It's smarter to stay put and be\nquiet.",
+            "New Text": "Given the situation, it's wiser to\nstay suspended and keep quiet.",
             "MT Text": "Considering the situation, it'd be\nbest to just sit tight and stay\ninactive.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3403,12 +3403,12 @@
             "Text Position": 39929,
             "Pointer Position": 10846,
             "Original Text": "「どうにかできないんですか？　鏡夜先輩」",
-            "New Text": "Can't you do something,\nKyoya-senpai?",
+            "New Text": "Isn't there anything you can do,\nKyoya-senpai?",
             "MT Text": "Can't you do something about it,\nKeiichi?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -3484,12 +3484,12 @@
             "Text Position": 40031,
             "Pointer Position": 11026,
             "Original Text": "「俺を買ってくれているのはうれしいが、俺も",
-            "New Text": "I'm happy you're supporting me,\nbut I'm just an ordinary high\nschool student.",
+            "New Text": "I'm flattered you think so highly\nof me, but I'm just an ordinary\nhigh school student.",
             "MT Text": "I'm glad you're buying me, but\nI'm just a high school student.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3513,12 +3513,12 @@
             "Text Position": 40108,
             "Pointer Position": 11054,
             "Original Text": "そうかなあ。こんなときこそ、鏡夜先輩の出番",
-            "New Text": "I see... But I think this is\nKyoya-senpai's moment to shine!",
+            "New Text": "I wonder... I'd have thought this\nis exactly when Kyoya-senpai\nsteps in--",
             "MT Text": "I see... I think this is\nKyoya-senpai's chance to shine.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3582,12 +3582,12 @@
             "Text Position": 40202,
             "Pointer Position": 11168,
             "Original Text": "「不満そうだな」",
-            "New Text": "You seem unhappy.",
+            "New Text": "You look dissatisfied.",
             "MT Text": "You sound pissed off.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -3609,12 +3609,12 @@
             "Text Position": 40225,
             "Pointer Position": 11212,
             "Original Text": "「いえ、そういう訳じゃ……」",
-            "New Text": "No, that's not it...",
+            "New Text": "No, it's not that...",
             "MT Text": "No, that's not it...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3623,12 +3623,12 @@
             "Text Position": 40245,
             "Pointer Position": 11228,
             "Original Text": "おかしい……、いつもの鏡夜先輩じゃない気が",
-            "New Text": "Something's off... This doesn't\nfeel like my usual Kyoya-senpai.",
+            "New Text": "Something's strange... This\ndoesn't feel like the usual\nKyoya-senpai.",
             "MT Text": "Something's off... I don't think\nthis is the usual Kyoya-senpai.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3675,12 +3675,12 @@
             "Text Position": 40326,
             "Pointer Position": 11314,
             "Original Text": "「でも、いつもみたいにいろいろ考えればいい",
-            "New Text": "But you can just think about\neverything like usual, right?",
+            "New Text": "But you could just come up with\nsomething like you always do,\nright?",
             "MT Text": "But think about everything like you\nalways do.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3762,12 +3762,12 @@
             "Text Position": 40441,
             "Pointer Position": 11504,
             "Original Text": "「ハルヒ、そこまでホスト部のことを考えてく",
-            "New Text": "Haruhi, you actually care this\nmuch about the Host Club!?",
+            "New Text": "Haruhi, you care that much about\nthe Host Club?!",
             "MT Text": "Haruhi, you actually care this\nmuch about the Host Club!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3801,12 +3801,12 @@
             "Text Position": 40504,
             "Pointer Position": 11592,
             "Original Text": "環先輩が、涙を浮かべながら手を握ってくる。",
-            "New Text": "Tama-chan comes over with tears\nin his eyes and grabs my hand.",
+            "New Text": "Tamaki-senpai grabbed my hands,\ntears welling in his eyes.",
             "MT Text": "Senpai grabs my hand while tears are\nwelling up in her eyes.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3815,12 +3815,12 @@
             "Text Position": 40566,
             "Pointer Position": 11604,
             "Original Text": "そこまで感動することは言ってないと思うけ",
-            "New Text": "I didn't say it was that\ntouching...",
+            "New Text": "I don't think I said anything that\nmoving...",
             "MT Text": "I don't think I said it was that\nmoving...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -3911,12 +3911,12 @@
             "Text Position": 40670,
             "Pointer Position": 11796,
             "Original Text": "「まあ、ホスト部が活動停止のままだと、俺に",
-            "New Text": "Well, if the Host Club stays\nclosed, I won't get to see you\nas much.",
+            "New Text": "Well, if the Host Club stays\nsuspended, you'll have less time\nto see me, after all.",
             "MT Text": "Well, if the Host Club stays\nshut down, I'll have less time\nto see you.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -4052,12 +4052,12 @@
             "Text Position": 40835,
             "Pointer Position": 12122,
             "Original Text": "「僕らは同じクラスだからいいけどねー」",
-            "New Text": "We're in the same class, so it's\nfine!",
+            "New Text": "Well, we're in the same class, so\nwe're fine!",
             "MT Text": "We're in the same class so it's all\ngood though.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -4151,12 +4151,12 @@
             "Text Position": 40951,
             "Pointer Position": 12372,
             "Original Text": "「な――！」",
-            "New Text": "Wah--!",
+            "New Text": "Wha--!",
             "MT Text": "Wha--!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -4174,12 +4174,12 @@
             "Text Position": 40968,
             "Pointer Position": 12418,
             "Original Text": "……はあ、またこの人たちは毎度毎度。",
-            "New Text": "...Sigh, every single time.",
+            "New Text": "...Sigh, these people, every\nsingle time.",
             "MT Text": "...ugh, these guys again.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 26880,
@@ -4197,12 +4197,12 @@
             "Text Position": 40997,
             "Pointer Position": 12450,
             "Original Text": "本当、成長しないよね。",
-            "New Text": "You really haven't grown up at\nall.",
+            "New Text": "They really never grow up.",
             "MT Text": "Seriously, you're not growing at\nall.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -4269,12 +4269,12 @@
             "Text Position": 41071,
             "Pointer Position": 12600,
             "Original Text": "「そんな顔するくらいなら」",
-            "New Text": "Don't make that face.",
+            "New Text": "If it bugs you that much,",
             "MT Text": "Instead of making that face,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -4341,12 +4341,12 @@
             "Text Position": 41136,
             "Pointer Position": 12750,
             "Original Text": "「今から留年すればいいじゃん」",
-            "New Text": "Spend another year here then.",
+            "New Text": "just get held back a year.",
             "MT Text": "Then just fail out now, duh.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -4440,12 +4440,12 @@
             "Text Position": 41233,
             "Pointer Position": 13000,
             "Original Text": "「…………なるほど」",
-            "New Text": "...I see.",
+            "New Text": "......I see.",
             "MT Text": "......I see.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -4467,12 +4467,12 @@
             "Text Position": 41248,
             "Pointer Position": 13044,
             "Original Text": "「本気で考えないでください」",
-            "New Text": "Don't take it seriously.",
+            "New Text": "Please don't actually consider\nit.",
             "MT Text": "Don't even think about it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -4490,12 +4490,12 @@
             "Text Position": 41280,
             "Pointer Position": 13090,
             "Original Text": "でも、言われてみれば……。",
-            "New Text": "Now that you mention it...",
+            "New Text": "But now that they mention it...",
             "MT Text": "Now that you mention it...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -4504,12 +4504,12 @@
             "Text Position": 41306,
             "Pointer Position": 13106,
             "Original Text": "ホスト部が活動停止のままだと、先輩たちに会",
-            "New Text": "If the Host Club stays closed,\nI'll have less chances to meet\nthe senpais.",
+            "New Text": "If the Host Club stays\nsuspended, I'll have fewer\nchances to see the senpai.",
             "MT Text": "If the Host Club stays shut\ndown, I won't get to see the\nsenpais much.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -4533,12 +4533,12 @@
             "Text Position": 41380,
             "Pointer Position": 13134,
             "Original Text": "言われるまで、ぜんぜん気がつかなかった。",
-            "New Text": "I didn't notice until you said\nsomething.",
+            "New Text": "I didn't realize that at all until\nthey said it.",
             "MT Text": "I didn't even realize it until\nsomeone told me.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -4605,12 +4605,12 @@
             "Text Position": 41478,
             "Pointer Position": 13284,
             "Original Text": "「ハルヒが寂しがるのもムリはない」",
-            "New Text": "It's not surprising Haruhi feels\nlonely.",
+            "New Text": "It's no wonder Haruhi feels\nlonely.",
             "MT Text": "It's not surprising Haruhi feels\nlonely.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -4695,12 +4695,12 @@
             "Text Position": 41588,
             "Pointer Position": 13504,
             "Original Text": "「こんな麗しい先輩と一緒にいられる部活は、",
-            "New Text": "There's no club where I can be\nwith such a beautiful senpai!",
+            "New Text": "There's no other club where you\ncan be with such a beautiful\nsenpai.",
             "MT Text": "There's nowhere else I can be\nwith such a beautiful senpai.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -4733,12 +4733,12 @@
             "Text Position": 41659,
             "Pointer Position": 13562,
             "Original Text": "まったく……。この人は、こんなときにもマイ",
-            "New Text": "Honestly... Even at times like\nthis, he's still so laid-back.",
+            "New Text": "Honestly... Even at a time like\nthis, he's in his own little world.",
             "MT Text": "Man... Even at a time like this,\nhe's still being so self-centered...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -4771,12 +4771,12 @@
             "Text Position": 41726,
             "Pointer Position": 13650,
             "Original Text": "あのときだって……。",
-            "New Text": "Even back then...",
+            "New Text": "Like that time, too...",
             "MT Text": "Even back then...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 26880,
@@ -4794,12 +4794,12 @@
             "Text Position": 41745,
             "Pointer Position": 13682,
             "Original Text": "……自分に酔うって、ああいうことを言うんだ",
-            "New Text": "...That's what he means by\ngetting drunk on himself.",
+            "New Text": "...That's what they mean by\nbeing in love with yourself.",
             "MT Text": "...Getting drunk on yourself means\nsaying stuff like that",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -4882,12 +4882,12 @@
             "Text Position": 41841,
             "Pointer Position": 13860,
             "Original Text": "「特に、環先輩と離れるはイヤですという、ハ",
-            "New Text": "I can hear Haruhi's voice saying\nshe doesn't want to be separated\nfrom Tama-chan!",
+            "New Text": "I can hear Haruhi's voice saying,\n'I especially don't want to be\napart from Tamaki-senpai!'",
             "MT Text": "I can hear Haruhi's voice saying\nshe doesn't want to be separated\nfrom me!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -5032,12 +5032,12 @@
             "Text Position": 42015,
             "Pointer Position": 14198,
             "Original Text": "「どこどこー」",
-            "New Text": "Where is it?",
+            "New Text": "Where, where?",
             "MT Text": "Where where-",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -5068,12 +5068,12 @@
             "Text Position": 42037,
             "Pointer Position": 14278,
             "Original Text": "「聞こえなーい」",
-            "New Text": "Can't hear you!",
+            "New Text": "I can't hear it!",
             "MT Text": "Can't hear you!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -5167,12 +5167,12 @@
             "Text Position": 42129,
             "Pointer Position": 14528,
             "Original Text": "「そんなことないよねっ、ハルヒ」",
-            "New Text": "It's not like that, Haruhi.",
+            "New Text": "That's how you feel, isn't it,\nHaruhi?",
             "MT Text": "Come on, that's not true, Haruhi!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -5194,12 +5194,12 @@
             "Text Position": 42162,
             "Pointer Position": 14572,
             "Original Text": "「幻聴じゃないんですか」",
-            "New Text": "Isn't it just an auditory\nhallucination?",
+            "New Text": "Isn't that just in your head?",
             "MT Text": "Are you sure it's not just an\nauditory hallucination?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -5284,12 +5284,12 @@
             "Text Position": 42275,
             "Pointer Position": 14792,
             "Original Text": "「な――！？」",
-            "New Text": "Wha--!?",
+            "New Text": "Wha--?!",
             "MT Text": "Wh-what!?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -5334,12 +5334,12 @@
             "Text Position": 42315,
             "Pointer Position": 14900,
             "Original Text": "#Scale[1.4]ガーン！",
-            "New Text": "#Scale[1.4]Gah!",
+            "New Text": "#Scale[1.4]*SHOCK!*",
             "MT Text": "#Scale[1.4]Dang it!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -5375,12 +5375,12 @@
             "Text Position": 42355,
             "Pointer Position": 15004,
             "Original Text": "あ、環先輩が部屋の隅に……。",
-            "New Text": "Oh, Tama-chan's in the\ncorner...!",
+            "New Text": "Oh, Tamaki-senpai's gone to the\ncorner...",
             "MT Text": "Oh, Senpai's in the corner of the\nroom...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -5456,12 +5456,12 @@
             "Text Position": 42446,
             "Pointer Position": 15210,
             "Original Text": "「ハルヒが部の心配をするようになったことは",
-            "New Text": "I'm glad to see you've started\nworrying about the club...\nbut...",
+            "New Text": "I'm glad Haruhi has started\nworrying about the club, but...",
             "MT Text": "I'm glad Haruhi's started\nworrying about the club...\nbut...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -5485,12 +5485,12 @@
             "Text Position": 42510,
             "Pointer Position": 15238,
             "Original Text": "鏡夜先輩のメガネがキラリと光る。",
-            "New Text": "Kyoya-senpai's glasses sparkle.",
+            "New Text": "Kyoya-senpai's glasses glinted.",
             "MT Text": "Kyouya-senpai's glasses sparkle.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -5539,12 +5539,12 @@
             "Text Position": 42574,
             "Pointer Position": 15340,
             "Original Text": "「今動くと、廃部になりかねない」",
-            "New Text": "Moving now could lead to our\nclub being disbanded.",
+            "New Text": "If we make a move now, the club\ncould be shut down.",
             "MT Text": "Moving now could get us disbanded.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -5589,12 +5589,12 @@
             "Text Position": 42651,
             "Pointer Position": 15430,
             "Original Text": "こんなことで廃部になるなんて……。",
-            "New Text": "We're going to get disbanded\nover something like this...?",
+            "New Text": "The club getting shut down over\nsomething like this...",
             "MT Text": "We're getting disbanded over\nsomething like this...?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -5706,12 +5706,12 @@
             "Text Position": 42799,
             "Pointer Position": 15686,
             "Original Text": "「廃部なんてイヤだよう～。崇～」",
-            "New Text": "I don't wanna disband, Takashi!",
+            "New Text": "I don't want the club shut down!\nTakashiii!",
             "MT Text": "I don't wanna get disbanded ~Sooou~",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13568,
@@ -5729,12 +5729,12 @@
             "Text Position": 42840,
             "Pointer Position": 15738,
             "Original Text": "ハニー先輩が、モリ先輩に泣きつく。",
-            "New Text": "Honey-senpai whines to\nMori-senpai.",
+            "New Text": "Honey-senpai clung to Mori-senpai\nin tears.",
             "MT Text": "Honey-senpai whines to\nMori-senpai.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -5783,12 +5783,12 @@
             "Text Position": 42904,
             "Pointer Position": 15840,
             "Original Text": "「……ああ、困る」",
-            "New Text": "...Man, this is troublesome.",
+            "New Text": "...Yeah. That would be bad.",
             "MT Text": "...Oh man, this is bad.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -5873,12 +5873,12 @@
             "Text Position": 43007,
             "Pointer Position": 16050,
             "Original Text": "「特にハルヒ、おまえには何の力もないことを",
-            "New Text": "Especially you, Haruhi. Be aware\nthat you have no power.",
+            "New Text": "Especially you, Haruhi. Be aware\nthat you have no power here.",
             "MT Text": "Especially you, Haruhiko, I want to\nmake sure that you have no power.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -5916,12 +5916,12 @@
             "Text Position": 43069,
             "Pointer Position": 16106,
             "Original Text": "「それは……、どういうことですか？」",
-            "New Text": "What does that mean?",
+            "New Text": "What... do you mean by that?",
             "MT Text": "What's that supposed to mean?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29952,
@@ -6006,12 +6006,12 @@
             "Text Position": 43162,
             "Pointer Position": 16346,
             "Original Text": "「特待生は生活態度も大事だろう。うかつに動",
-            "New Text": "Scholarship students must\nbehave well. Recklessness risks\nexpulsion.",
+            "New Text": "For a scholarship student,\nconduct matters. If you act\ncarelessly, you could be pushed\ninto expulsion.",
             "MT Text": "Scholarship students behave\nwell. Recklessness risks\nexpulsion.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -6035,12 +6035,12 @@
             "Text Position": 43230,
             "Pointer Position": 16374,
             "Original Text": "#Scale[1.4]た、退学！？",
-            "New Text": "#Scale[1.4]T-Take leave!?",
+            "New Text": "#Scale[1.4]E-Expulsion?!",
             "MT Text": "T-the expulsion!?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -6062,7 +6062,8 @@
             "Text Position": 43261,
             "Pointer Position": 16418,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -6372,12 +6373,12 @@
             "Text Position": 43538,
             "Pointer Position": 17122,
             "Original Text": "「こりゃあ、大人しく」",
-            "New Text": "Behave yourself.",
+            "New Text": "Guess we've got no choice",
             "MT Text": "Hey, keep it down.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -6426,12 +6427,12 @@
             "Text Position": 43581,
             "Pointer Position": 17224,
             "Original Text": "「するしかないね」",
-            "New Text": "We have no choice.",
+            "New Text": "but to behave ourselves.",
             "MT Text": "We gotta do it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -6494,12 +6495,12 @@
             "Text Position": 43643,
             "Pointer Position": 17356,
             "Original Text": "光と馨は、肩をすくめる。",
-            "New Text": "Hikaru and Kaoru shrug.",
+            "New Text": "Hikaru and Kaoru shrugged.",
             "MT Text": "Hikaru and Kaoru shrug.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -6526,12 +6527,12 @@
             "Text Position": 43681,
             "Pointer Position": 17432,
             "Original Text": "……本当にお手上げ状態かもしれない。",
-            "New Text": "...I might really be in over my\nhead.",
+            "New Text": "...Maybe there really is nothing\nwe can do.",
             "MT Text": "...I might really be up shit's creek\nwithout a paddle.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -6607,12 +6608,12 @@
             "Text Position": 43776,
             "Pointer Position": 17598,
             "Original Text": "「現状は、理解してもらえたと思う」",
-            "New Text": "I think you understand the\ncurrent situation.",
+            "New Text": "I think you all understand the\ncurrent situation.",
             "MT Text": "I think you understand the situation\nnow.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -6621,12 +6622,12 @@
             "Text Position": 43821,
             "Pointer Position": 17614,
             "Original Text": "いつの間にか立ち直っていた環先輩が、静かに",
-            "New Text": "Before I knew it, Senpai had\nrecovered, and he quietly said.",
+            "New Text": "Tamaki-senpai, who had\nrecovered at some point, spoke\nquietly.",
             "MT Text": "Before I knew it, Senpai had\nmoved on, and he quietly said.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -6690,12 +6691,12 @@
             "Text Position": 43909,
             "Pointer Position": 17728,
             "Original Text": "「すべてが解決するまで、ホスト部は再開でき",
-            "New Text": "The Host Club won't resume until\neverything is settled... That's\nall.",
+            "New Text": "Until everything is resolved, the\nHost Club cannot reopen.\n...That is all.",
             "MT Text": "The Host Club won't reopen until\neverything's resolved... That's\nall.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -6732,12 +6733,12 @@
             "Text Position": 43984,
             "Pointer Position": 17784,
             "Original Text": "「……環先輩らしくありません」",
-            "New Text": "You're not acting like yourself,\nTamaki-senpai.",
+            "New Text": "...That's not like you,\nTamaki-senpai.",
             "MT Text": "...That's not like you, Senpai.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -6813,12 +6814,12 @@
             "Text Position": 44096,
             "Pointer Position": 17964,
             "Original Text": "「ハルヒ。残念だけどこうするしかないんだ。",
-            "New Text": "Haruhi. Sorry, but there's no\nother way.",
+            "New Text": "Haruhi. I'm sorry, but this is the\nonly way.",
             "MT Text": "Haruhi, I'm sorry, but there's no\nother way.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -6827,12 +6828,12 @@
             "Text Position": 44136,
             "Pointer Position": 17976,
             "Original Text": "ふがいないお父さんを許しておくれ」",
-            "New Text": "Forgive your unworthy father.",
+            "New Text": "Please forgive your useless\ndaddy.",
             "MT Text": "Please forgive your lousy old man.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -6841,12 +6842,12 @@
             "Text Position": 44165,
             "Pointer Position": 17992,
             "Original Text": "環先輩の言葉に、みんな何も言わない。",
-            "New Text": "Everyone stays silent at\nTamaki-senpai's words.",
+            "New Text": "No one said anything after\nTamaki-senpai's words.",
             "MT Text": "Everyone stays silent at\nTamaki-senpai's words.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -6873,12 +6874,12 @@
             "Text Position": 44237,
             "Pointer Position": 18064,
             "Original Text": "しんと静まり返った部室で、最初に口を開いた",
-            "New Text": "In the quiet club room, Hikaru\nand Kaoru spoke up first.",
+            "New Text": "In the silent clubroom, Hikaru and\nKaoru were the first to speak.",
             "MT Text": "Hikaru and Kaoru were the first\nto speak up in the silent club\nroom.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -7005,12 +7006,12 @@
             "Text Position": 44369,
             "Pointer Position": 18348,
             "Original Text": "「じゃあ、僕らは帰るね。お客も来ないんじゃ",
-            "New Text": "Well, let's go home then.\nThere's no point staying if no\ncustomers are coming.",
+            "New Text": "Well, we're going home. There's\nno point staying if no guests are\ncoming.",
             "MT Text": "Alright then, we'll head back. Since\nthere's no customers coming anyway.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -7074,12 +7075,12 @@
             "Text Position": 44474,
             "Pointer Position": 18462,
             "Original Text": "「そうだね。……あ、ねえ光」",
-            "New Text": "Yeah, that's right. Oh, Hikaru.",
+            "New Text": "Yeah. ...Oh, hey, Hikaru.",
             "MT Text": "Yeah, that's right... Oh, hey\nHikaru.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29952,
@@ -7137,12 +7138,12 @@
             "Text Position": 44541,
             "Pointer Position": 18624,
             "Original Text": "「ん、何？」",
-            "New Text": "Hm? What's up?",
+            "New Text": "Hm, what?",
             "MT Text": "Hmm? What?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -7191,12 +7192,12 @@
             "Text Position": 44580,
             "Pointer Position": 18726,
             "Original Text": "「これからハルヒの家に遊びに行かない？」",
-            "New Text": "Want to go play at Haruhi's\nhouse?",
+            "New Text": "Why don't we go hang out at\nHaruhi's place?",
             "MT Text": "Want to go play at Haruhi's\nhouse?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -7218,12 +7219,12 @@
             "Text Position": 44620,
             "Pointer Position": 18770,
             "Original Text": "「絶対にダメ。……こんなときに」",
-            "New Text": "No way. ...Not at a time like\nthis.",
+            "New Text": "Absolutely not. ...Not at a time\nlike this.",
             "MT Text": "No way. ......Not at a time like\nthis.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -7272,12 +7273,12 @@
             "Text Position": 44684,
             "Pointer Position": 18872,
             "Original Text": "「ちぇっ、つまんねーの」",
-            "New Text": "Tch, boring.",
+            "New Text": "Tch, how boring.",
             "MT Text": "Cheh, boring.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -7326,12 +7327,12 @@
             "Text Position": 44720,
             "Pointer Position": 18974,
             "Original Text": "「帰ろ、帰ろ」",
-            "New Text": "Let's go home.",
+            "New Text": "Let's go home, let's go home.",
             "MT Text": "Let's go home, let's go home.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -7358,12 +7359,12 @@
             "Text Position": 44749,
             "Pointer Position": 19050,
             "Original Text": "光と馨は、そう言いながら部室を出て行った。",
-            "New Text": "Hikaru and Kaoru said so and\nleft the clubroom.",
+            "New Text": "Saying that, Hikaru and Kaoru\nleft the clubroom.",
             "MT Text": "Hikaru and Kaoru said so and\nleft the clubroom.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -7372,12 +7373,12 @@
             "Text Position": 44796,
             "Pointer Position": 19082,
             "Original Text": "くう～……。",
-            "New Text": "Uu...",
+            "New Text": "*Grrrumble...*",
             "MT Text": "Aww...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -7386,12 +7387,12 @@
             "Text Position": 44801,
             "Pointer Position": 19098,
             "Original Text": "ハニー先輩のおなかから、かわいい音が鳴る。",
-            "New Text": "Cute noises come from\nHoney-senpai's tummy.",
+            "New Text": "A cute sound came from\nHoney-senpai's tummy.",
             "MT Text": "Cute noises come from\nHoney-senpai's tummy.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -7503,12 +7504,12 @@
             "Text Position": 44936,
             "Pointer Position": 19354,
             "Original Text": "「……光邦」",
-            "New Text": "Honey...",
+            "New Text": "...Mitsukuni.",
             "MT Text": "......Hikokuni",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -7530,12 +7531,12 @@
             "Text Position": 44949,
             "Pointer Position": 19398,
             "Original Text": "「あのね崇、僕、お腹がすいてきちゃった」",
-            "New Text": "Takashi, I'm getting hungry.",
+            "New Text": "Y'know, Takashi, I'm getting\nhungry.",
             "MT Text": "Hey Takashi, I'm getting hungry.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -7598,12 +7599,12 @@
             "Text Position": 45018,
             "Pointer Position": 19558,
             "Original Text": "モリ先輩はハニー先輩を抱き上げると、２人で",
-            "New Text": "Mori-senpai picked up\nHoney-senpai and left the\nclubroom with him.",
+            "New Text": "Mori-senpai picked Honey-senpai\nup, and the two of them left the\nclubroom.",
             "MT Text": "Mori-senpai picked up\nHoney-senpai and left the\nclubroom with him.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -7627,12 +7628,12 @@
             "Text Position": 45084,
             "Pointer Position": 19586,
             "Original Text": "いつものことだけど、あれだけのやりとりで意",
-            "New Text": "As usual, our minds connect even\nwith just that little\nexchange...",
+            "New Text": "As usual, they understand each\nother with just that little\nexchange...",
             "MT Text": "Like always, after all that back and\nforth, you still don't get it, do\nya?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -7714,12 +7715,12 @@
             "Text Position": 45193,
             "Pointer Position": 19748,
             "Original Text": "「俺も帰る」",
-            "New Text": "Me too.",
+            "New Text": "I'm going home too.",
             "MT Text": "I'm heading home too.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -7795,12 +7796,12 @@
             "Text Position": 45263,
             "Pointer Position": 19928,
             "Original Text": "「環せんぱ――」",
-            "New Text": "Tamaki-senpai--",
+            "New Text": "Tamaki-senpa--",
             "MT Text": "Mikoto-senpai----",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -7903,12 +7904,12 @@
             "Text Position": 45396,
             "Pointer Position": 20152,
             "Original Text": "「自分はいいです」",
-            "New Text": "I'm good.",
+            "New Text": "I'm fine.",
             "MT Text": "I'm good.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -7980,12 +7981,12 @@
             "Text Position": 45473,
             "Pointer Position": 20344,
             "Original Text": "何かできることがあるはずなのに……。どうし",
-            "New Text": "There's got to be something I\ncan do... But why are they all\ngoing home?",
+            "New Text": "There must be something I can\ndo... I don't understand why\neveryone's just going home.",
             "MT Text": "There's gotta be something I can\ndo... But why are everyone going\nhome?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8076,12 +8077,12 @@
             "Text Position": 45601,
             "Pointer Position": 20536,
             "Original Text": "「こんな情けないお父さんとは、一緒に帰りた",
-            "New Text": "Don't you want to go home with\nsuch an embarrassing\nfather...?",
+            "New Text": "You don't want to go home with\nsuch a pathetic daddy...",
             "MT Text": "I don't wanna go home with such a\npathetic dad.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8114,12 +8115,12 @@
             "Text Position": 45671,
             "Pointer Position": 20594,
             "Original Text": "環先輩はがっくりと肩を落とすと、そのまま部",
-            "New Text": "Tamaki-senpai slumped his\nshoulders and left the\nclubroom...",
+            "New Text": "Tamaki-senpai's shoulders\nslumped, and he left the\nclubroom just like that...",
             "MT Text": "Senpai slumped his shoulders and\njust left the club room.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8152,12 +8153,12 @@
             "Text Position": 45737,
             "Pointer Position": 20682,
             "Original Text": "みんなが部室から出て行くと、ちょっと寂しい",
-            "New Text": "I feel a little lonely when\neveryone leaves the clubroom.",
+            "New Text": "With everyone gone from the\nclubroom, I feel a little lonely.",
             "MT Text": "I feel a little lonely when everyone\nleaves the clubroom.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8181,12 +8182,12 @@
             "Text Position": 45794,
             "Pointer Position": 20710,
             "Original Text": "家族がバラバラになっていくみたいだ。",
-            "New Text": "It feels like my family is\nfalling apart.",
+            "New Text": "It's like a family falling apart.",
             "MT Text": "It feels like our family is falling\napart.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8195,12 +8196,12 @@
             "Text Position": 45835,
             "Pointer Position": 20726,
             "Original Text": "……この考え方って、環先輩みたいだな……。",
-            "New Text": "...This way of thinking is just\nlike Senpai...",
+            "New Text": "...That's a very Tamaki-senpai\nway of thinking...",
             "MT Text": "...This way of thinking is just\nlike Senpai...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8209,12 +8210,12 @@
             "Text Position": 45881,
             "Pointer Position": 20742,
             "Original Text": "実は、影響されてるのかもしれない。",
-            "New Text": "Actually, I might be influenced\nby them.",
+            "New Text": "Maybe he's actually rubbing off\non me.",
             "MT Text": "Actually, I might be influenced by\nit.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -8281,12 +8282,12 @@
             "Text Position": 45975,
             "Pointer Position": 20892,
             "Original Text": "「どうした？　そんな顔をして」",
-            "New Text": "What's wrong? You look so\nserious.",
+            "New Text": "What's wrong? Why the face?",
             "MT Text": "What's up? Why that face?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -8308,12 +8309,12 @@
             "Text Position": 46015,
             "Pointer Position": 20936,
             "Original Text": "「自分はここにいます」",
-            "New Text": "I'm right here.",
+            "New Text": "I'm staying here.",
             "MT Text": "I'm right here.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -8371,12 +8372,12 @@
             "Text Position": 46070,
             "Pointer Position": 21078,
             "Original Text": "「……ほう、そこまでホスト部に愛着を持って",
-            "New Text": "... So you actually care about\nthe Host Club that much? I never\nwould've guessed.",
+            "New Text": "...Oh? I didn't expect you to be\nso attached to the Host Club.",
             "MT Text": "... So you actually care about\nthe Host Club that much? I\ndidn't expect that.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8467,12 +8468,12 @@
             "Text Position": 46222,
             "Pointer Position": 21236,
             "Original Text": "「おまえに何ができる」",
-            "New Text": "What can you do?",
+            "New Text": "What could you do?",
             "MT Text": "What can you do for me?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -8494,12 +8495,12 @@
             "Text Position": 46244,
             "Pointer Position": 21280,
             "Original Text": "「……それは――」",
-            "New Text": "That's...",
+            "New Text": "...That's--",
             "MT Text": "......that's----",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -8517,12 +8518,12 @@
             "Text Position": 46264,
             "Pointer Position": 21326,
             "Original Text": "鏡夜先輩の言う通りで、自分には何もできない",
-            "New Text": "Just like you said,\nKyoya-senpai... I know there's\nnothing I can do about it--.",
+            "New Text": "Kyoya-senpai's right. I know\nthere's nothing I can do, but--",
             "MT Text": "I know I can't do anything about\nit, as you said, Kyoya-senpai--.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8546,12 +8547,12 @@
             "Text Position": 46343,
             "Pointer Position": 21354,
             "Original Text": "このままなんて……。",
-            "New Text": "I can't just leave it like\nthis...",
+            "New Text": "Leaving things like this...",
             "MT Text": "I can't just let things stay this\nway...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8569,12 +8570,12 @@
             "Text Position": 46391,
             "Pointer Position": 21386,
             "Original Text": "納得はできないけど、今の自分には何の考えも",
-            "New Text": "I don't agree, but nothing's\ncoming to me right now.",
+            "New Text": "I can't accept it, but no ideas are\ncoming to me right now.",
             "MT Text": "I can't agree with it, but I\ndon't have any ideas right now.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8611,12 +8612,12 @@
             "Text Position": 46449,
             "Pointer Position": 21442,
             "Original Text": "「…………帰ります」",
-            "New Text": "......I'm going home",
+            "New Text": "......I'm going home.",
             "MT Text": "......I'm going home",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8625,12 +8626,12 @@
             "Text Position": 46469,
             "Pointer Position": 21458,
             "Original Text": "そう答えて部室を出ようとすると……。",
-            "New Text": "As I tried to answer like that\nand leave the clubroom...",
+            "New Text": "I answered that and started to\nleave the clubroom...",
             "MT Text": "As I tried to answer like that\nand leave the clubroom...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -8666,12 +8667,12 @@
             "Text Position": 46537,
             "Pointer Position": 21518,
             "Original Text": "鏡夜先輩の声が、優しく背中に届いた。",
-            "New Text": "Kyoya-senpai's voice reached my\nback gently.",
+            "New Text": "Kyoya-senpai's voice reached my\nback, gently.",
             "MT Text": "Kyouya-senpai's voice reached my\nback gently.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 6144,
@@ -8792,12 +8793,12 @@
             "Text Position": 46662,
             "Pointer Position": 21798,
             "Original Text": "「……いや、気をつけてな」",
-            "New Text": "...No, be careful.",
+            "New Text": "...Nothing. Take care.",
             "MT Text": "...nah, be careful out there.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29952,
@@ -8833,12 +8834,12 @@
             "Text Position": 46700,
             "Pointer Position": 21984,
             "Original Text": "――結局、部室から追い出されてしまった気が",
-            "New Text": "--I feel like I got thrown out\nof the club room.",
+            "New Text": "--I feel like I ended up getting\npushed out of the clubroom.",
             "MT Text": "--I feel like I got kicked out\nof the club room.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8872,12 +8873,12 @@
             "Text Position": 46762,
             "Pointer Position": 22028,
             "Original Text": "本当にこのまま、何もせずに見ているだけしか",
-            "New Text": "Is this really all I can do?\nJust sit here and watch?",
+            "New Text": "Can I really do nothing but stand\nby and watch?",
             "MT Text": "Is this really all I can do...\njust watch?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8901,12 +8902,12 @@
             "Text Position": 46815,
             "Pointer Position": 22056,
             "Original Text": "そう考えると、少し胸の奥が苦しくなる……。",
-            "New Text": "Thinking about it makes my chest\nfeel tight...",
+            "New Text": "Thinking about it makes my chest\ntighten a little...",
             "MT Text": "Thinking about it makes my chest\nfeel a little tight...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -8924,12 +8925,12 @@
             "Text Position": 46865,
             "Pointer Position": 22090,
             "Original Text": "天国のお母さん、ホスト部が最大のピンチを迎",
-            "New Text": "Heavenly Mother, the Host Club\nmight be in its biggest crisis!",
+            "New Text": "Mom in heaven, the Host Club may\nbe facing its biggest crisis ever.",
             "MT Text": "Heavenly mother, the Host Club\nmay be facing its greatest\ncrisis.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8954,12 +8955,12 @@
             "Text Position": 46927,
             "Pointer Position": 22118,
             "Original Text": "お母さんみたいに優秀な弁護士だったら、いろ",
-            "New Text": "If only I were a brilliant lawyer like\nMom, I might've devised some\ncountermeasures...",
+            "New Text": "If I were a brilliant lawyer like\nyou, Mom, I might have been able\nto come up with something...",
             "MT Text": "If you were mom's lawyer, we'd\nbe fine...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation manual 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -8983,12 +8984,12 @@
             "Text Position": 47013,
             "Pointer Position": 22146,
             "Original Text": "ふう……。ため息ばかりが出てくるなあ。",
-            "New Text": "Phew... I can only sigh.",
+            "New Text": "Phew... All I can do is sigh.",
             "MT Text": "Phew... I can't help but sigh.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -9006,12 +9007,12 @@
             "Text Position": 47043,
             "Pointer Position": 22180,
             "Original Text": "……このまま帰ろうかな。",
-            "New Text": "...I guess I'll head home.",
+            "New Text": "......Should I just go home?",
             "MT Text": "...I guess I'll head home.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9029,12 +9030,12 @@
             "Text Position": 47083,
             "Pointer Position": 22212,
             "Original Text": "少しだけ図書室に寄ってからにしよう。１人で",
-            "New Text": "Let's stop by the library first.\nBeing alone makes me think of\nboring stuff.",
+            "New Text": "I'll stop by the library for a bit\nfirst. If I'm alone, I'll just end up\nthinking about pointless things.",
             "MT Text": "Let's hit the library first.\nAlone, I'll just brood.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9117,12 +9118,12 @@
             "Text Position": 47217,
             "Pointer Position": 22506,
             "Original Text": "相変わらず図書室には――。",
-            "New Text": "The library is still empty...",
+            "New Text": "As usual, the library is full of--",
             "MT Text": "The library is still empty as\never--.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9131,12 +9132,12 @@
             "Text Position": 47246,
             "Pointer Position": 22522,
             "Original Text": "勉強をするでもなく、本を読むでもない人たち",
-            "New Text": "There are only people who don't\nstudy or read books.",
+            "New Text": "people who aren't studying or\nreading.",
             "MT Text": "People who neither study nor read\nbooks",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9161,12 +9162,12 @@
             "Text Position": 47298,
             "Pointer Position": 22550,
             "Original Text": "とりあえず、棚から参考書を抜き出してパラパ",
-            "New Text": "First, take out some reference\nbooks from the shelf and skim\nthrough them.",
+            "New Text": "For now, I pulled a reference\nbook from the shelf and flipped\nthrough it.",
             "MT Text": "For now, take out some reference\nbooks from the shelf and flip\nthrough them.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9190,12 +9191,12 @@
             "Text Position": 47372,
             "Pointer Position": 22578,
             "Original Text": "……そういえば、ここで勉強できないからって",
-            "New Text": "I was looking for a quiet place\nto study when I stumbled upon\nthe Host Club.",
+            "New Text": "...Come to think of it, I couldn't\nstudy here, so I went looking for\na quiet place and wandered into\nthe Host Club.",
             "MT Text": "Looking for quiet spot to study,\nI wandered into Host Club.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9234,12 +9235,12 @@
             "Text Position": 47448,
             "Pointer Position": 22618,
             "Original Text": "今思えば、あれが不幸の始まりだった……。と",
-            "New Text": "Looking back, that's where my\nproblems started... But I've\ngotten used to it now.",
+            "New Text": "Looking back, that was the start\nof my misfortune... Though by\nnow I've gotten completely used\nto it.",
             "MT Text": "Thinking back, that was where my\ntroubles began... But now I'm\nused to it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9278,12 +9279,12 @@
             "Text Position": 47529,
             "Pointer Position": 22658,
             "Original Text": "毎日ホスト部に出てたから、こうやって活動停",
-            "New Text": "I've been here daily, so now\nwe're on hiatus, I don't know\nhow to spend my time...",
+            "New Text": "I've been going to the Host Club\nevery day, so with it suspended,\nI don't know what to do with my\ntime...",
             "MT Text": "Host Club was daily, now I'm\nlost...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9307,12 +9308,12 @@
             "Text Position": 47611,
             "Pointer Position": 22686,
             "Original Text": "いや、勉強できるからいいのかな。",
-            "New Text": "No, maybe it's fine since I can\nstudy.",
+            "New Text": "No, maybe it's good, since I can\nstudy.",
             "MT Text": "No, maybe it's fine since I can\nstudy.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9321,12 +9322,12 @@
             "Text Position": 47649,
             "Pointer Position": 22702,
             "Original Text": "ずっと、こうしたいって思ってたんだし……。",
-            "New Text": "I've always wanted it to be like\nthis...",
+            "New Text": "That's what I always wanted,\nafter all...",
             "MT Text": "I've always wanted it to be like\nthis...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -9344,12 +9345,12 @@
             "Text Position": 47693,
             "Pointer Position": 22746,
             "Original Text": "……ダメだ。",
-            "New Text": "...No way.",
+            "New Text": "...It's no good.",
             "MT Text": "...No way.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9358,12 +9359,12 @@
             "Text Position": 47703,
             "Pointer Position": 22762,
             "Original Text": "考えないようにしようとすると、余計に集中で",
-            "New Text": "The more I try not to think\nabout it, the less I can focus\non anything.",
+            "New Text": "The harder I try not to think\nabout it, the less I can focus,\nand nothing sinks in.",
             "MT Text": "The more I try not to think\nabout it, the more I can't\nconcentrate on anything.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9687,12 +9688,12 @@
             "Text Position": 47902,
             "Pointer Position": 23420,
             "Original Text": "「ハルヒ君、大丈夫ですか？」",
-            "New Text": "Are you okay, Haruhi?",
+            "New Text": "Haruhi-kun, are you all right?",
             "MT Text": "Haruhi, are you okay?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 19968,
@@ -9755,12 +9756,12 @@
             "Text Position": 47978,
             "Pointer Position": 23622,
             "Original Text": "顔を上げると、いつの間にか倉賀野さんがそば",
-            "New Text": "Looking up, I saw that Sensei\nhad been standing next to me the\nwhole time.",
+            "New Text": "When I looked up, Kurakano-san\nwas standing beside me.",
             "MT Text": "Looking up, I noticed\nKurakano-sensei had been\nstanding beside me all along.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9824,12 +9825,12 @@
             "Text Position": 48087,
             "Pointer Position": 23736,
             "Original Text": "「聞きましたわ……。ホスト部はしばらく活動",
-            "New Text": "I heard... The Host Club will be\non hiatus for a while.",
+            "New Text": "I heard... The Host Club is\nsuspended for a while, isn't it?",
             "MT Text": "I see... The Host Club will be\non hiatus for a while.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -9866,12 +9867,12 @@
             "Text Position": 48148,
             "Pointer Position": 23792,
             "Original Text": "「……はい。桜スポにもあんなに大きく……」",
-            "New Text": "...Yes. Even on the sakura\nsports team...",
+            "New Text": "...Yes. And Ouran Sports made\nsuch a big deal of it...",
             "MT Text": "...Yeah. Even on the sakura sports\nsite it was that big...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -9920,12 +9921,12 @@
             "Text Position": 48225,
             "Pointer Position": 23894,
             "Original Text": "「桜スポの記事なんて気にしなくていいですよ」",
-            "New Text": "Don't worry about the Shuzenji\nnewspaper article.",
+            "New Text": "You don't need to worry about an\nOuran Sports article.",
             "MT Text": "Don't worry about the Shuzenji\nnewspaper article.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -9974,12 +9975,12 @@
             "Text Position": 48310,
             "Pointer Position": 23996,
             "Original Text": "「環様や理事長がホスト部を私物化しているな",
-            "New Text": "Calling President Suoh and\nTamaki-senpai self-centered is\nterrible.",
+            "New Text": "Writing that Tamaki-sama and the\nchairman treat the Host Club as\ntheir private property... It's\nterrible.",
             "MT Text": "It's awful to call them selfish.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10016,12 +10017,12 @@
             "Text Position": 48383,
             "Pointer Position": 24052,
             "Original Text": "「ありがとう、倉賀野さん」",
-            "New Text": "Thanks, Kurakano-san",
+            "New Text": "Thank you, Kurakano-san.",
             "MT Text": "Thanks, Kurasano-san",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -10070,12 +10071,12 @@
             "Text Position": 48439,
             "Pointer Position": 24154,
             "Original Text": "「ホスト部が女性の夢を叶えるところだという",
-            "New Text": "We know best that the Host Club\nfulfills women's dreams.",
+            "New Text": "We know better than anyone that\nthe Host Club is a place that\nmakes girls' dreams come true.",
             "MT Text": "The Host Club fulfills women's\ndreams, and we know that better\nthan anyone.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10099,12 +10100,12 @@
             "Text Position": 48495,
             "Pointer Position": 24182,
             "Original Text": "――そっか。見てくれている人は、ちゃんと見",
-            "New Text": "--I see. The people watching are\nreally paying attention.",
+            "New Text": "--I see. The people who've been\nwatching really do understand.",
             "MT Text": "--Oh, I see. The people watching\nshould really be paying attention.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10128,12 +10129,12 @@
             "Text Position": 48552,
             "Pointer Position": 24210,
             "Original Text": "『ホスト部は女の子のしあわせのために存在す",
-            "New Text": "I'm sure that Tama-chan's\nfeelings come across: The Host\nClub exists to make girls happy!",
+            "New Text": "Tamaki-senpai's belief that 'the\nHost Club exists for girls'\nhappiness' really has gotten\nthrough to them.",
             "MT Text": "I'm sure Senpai's feelings show:\nThe Host Club makes girls happy!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10222,12 +10223,12 @@
             "Text Position": 48686,
             "Pointer Position": 24376,
             "Original Text": "「……せっかく、れんげさんとホスト部……、",
-            "New Text": "...We put so much effort into\nmaking the doujinshi with\nRenge-san and the Host Club...",
+            "New Text": "...And just when Renge-san and\nthe Host Club... the doujinshi\nwe were making...",
             "MT Text": "...We worked so hard on the\ndoujinshi with Renge-san and the\nHost Club...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10251,12 +10252,12 @@
             "Text Position": 48772,
             "Pointer Position": 24414,
             "Original Text": "#Color[7]#Scale[1.8]オタク伝染中……",
-            "New Text": "#Color[7]#Scale[1.8]Otaku infection active...",
+            "New Text": "#Color[7]#Scale[1.8]Otaku infection spreading...",
             "MT Text": "#Color[7]#Scale[1.8]Otaku contagion in progress...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -10278,12 +10279,12 @@
             "Text Position": 48823,
             "Pointer Position": 24476,
             "Original Text": "「同人誌？」",
-            "New Text": "Fanzine?",
+            "New Text": "Doujinshi?",
             "MT Text": "Fanzine?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -10341,12 +10342,12 @@
             "Text Position": 48875,
             "Pointer Position": 24618,
             "Original Text": "「あ！　いえっ、な、何でもないです」",
-            "New Text": "Ah! N-nothing!",
+            "New Text": "Ah! N-No, i-it's nothing!",
             "MT Text": "Oh! No, it's nothing.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -10368,12 +10369,12 @@
             "Text Position": 48895,
             "Pointer Position": 24662,
             "Original Text": "「……はあ」",
-            "New Text": "... Haa",
+            "New Text": "...Okay.",
             "MT Text": "...uh-huh",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -10422,12 +10423,12 @@
             "Text Position": 48938,
             "Pointer Position": 24764,
             "Original Text": "「あまり気にしないでくださいね。あんなウワ",
-            "New Text": "Don't worry about it too much.\nRumors like that fade away\nquickly.",
+            "New Text": "Please don't worry too much.\nRumors like that will disappear\nsoon.",
             "MT Text": "Don't worry too much about it. That\nkind of bullshit",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10464,12 +10465,12 @@
             "Text Position": 49010,
             "Pointer Position": 24820,
             "Original Text": "「そうですね……」",
-            "New Text": "That's right...",
+            "New Text": "I suppose...",
             "MT Text": "Yeah, you're right...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -10532,12 +10533,12 @@
             "Text Position": 49073,
             "Pointer Position": 24954,
             "Original Text": "自分の元気のない答えに、倉賀野さんの表情ま",
-            "New Text": "My gloomy answer made\nKurakano-sensei's expression\ndarken too.",
+            "New Text": "My gloomy answer made\nKurakano-san's expression\ndarken too.",
             "MT Text": "My gloomy answer even darkened\nKurakano-sensei's expression.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10561,12 +10562,12 @@
             "Text Position": 49135,
             "Pointer Position": 24982,
             "Original Text": "……せっかくはげましてくれているのに。これ",
-            "New Text": "...You're trying to cheer me up,\nbut this makes me fail as a\nfriend--I mean, as a host.",
+            "New Text": "...She's trying so hard to cheer\nme up. At this rate I'm a failure as\na host-- no, as a friend.",
             "MT Text": "...even though you're trying to\ncheer me up. This sucks.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10627,12 +10628,12 @@
             "Text Position": 49234,
             "Pointer Position": 25110,
             "Original Text": "「……大丈夫、すぐに再開します」",
-            "New Text": "...It's okay, we'll start again\nright away.",
+            "New Text": "...It'll be okay. We'll be open\nagain soon.",
             "MT Text": "...It's okay, we'll get back to it\nright away.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -10668,12 +10669,12 @@
             "Text Position": 49304,
             "Pointer Position": 25184,
             "Original Text": "そうなればとの思いを込めて言うと、倉賀野さ",
-            "New Text": "With that thought in mind,\nKurakano-san's expression\nreturned to its usual smile.",
+            "New Text": "When I said it, hoping it would come\ntrue, Kurakano-san smiled\nagain.",
             "MT Text": "Saying that with the hope that it'll\nbe so, Kura-ko",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10710,12 +10711,12 @@
             "Text Position": 49391,
             "Pointer Position": 25240,
             "Original Text": "「ホスト部の営業が始まったら、遊びに来てく",
-            "New Text": "Come play when our business\nstarts, okay?",
+            "New Text": "When the Host Club opens again,\nplease come visit.",
             "MT Text": "I'll come check out the Host Club\nonce they start their thing.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10766,12 +10767,12 @@
             "Text Position": 49460,
             "Pointer Position": 25326,
             "Original Text": "倉賀野さんは、微笑んでうなずく。",
-            "New Text": "Kurakano smiles and nods.",
+            "New Text": "Kurakano-san smiled and nodded.",
             "MT Text": "Kurakano smiles and nods.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -10889,12 +10890,12 @@
             "Text Position": 49605,
             "Pointer Position": 25562,
             "Original Text": "「はい、また明日」",
-            "New Text": "See you tomorrow.",
+            "New Text": "Yes, see you tomorrow.",
             "MT Text": "Yeah, see you tomorrow",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -10921,12 +10922,12 @@
             "Text Position": 49644,
             "Pointer Position": 25624,
             "Original Text": "笑顔の戻った倉賀野さんを見送ったあと、参考",
-            "New Text": "After seeing Kurakano-san off\nwith a smile, I opened my\ntextbook... but...",
+            "New Text": "After seeing Kurakano-san off\nwith her smile back, I tried\nopening my reference book,\nbut...",
             "MT Text": "After seeing Kurakano-san off\nwith a smile, I tried opening my\ntextbook...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10950,12 +10951,12 @@
             "Text Position": 49718,
             "Pointer Position": 25652,
             "Original Text": "やっぱり頭に入らなかった。",
-            "New Text": "Guess it didn't sink in.",
+            "New Text": "Nothing sank in after all.",
             "MT Text": "Guess it didn't sink in after all.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10964,12 +10965,12 @@
             "Text Position": 49742,
             "Pointer Position": 25668,
             "Original Text": "先輩たちの顔が浮かんでは――、消える。",
-            "New Text": "The faces of my seniors appear\nand disappear.",
+            "New Text": "The senpai's faces kept\nappearing-- and fading away.",
             "MT Text": "Senpai's faces pop up and disappear.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -10987,12 +10988,12 @@
             "Text Position": 49801,
             "Pointer Position": 25700,
             "Original Text": "これじゃあ勉強にならないし、帰ろう。",
-            "New Text": "This isn't productive, let's go\nhome.",
+            "New Text": "I'm not getting any studying done\nlike this. I'll go home.",
             "MT Text": "This isn't getting us anywhere,\nlet's go home.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 19968,
@@ -11010,12 +11011,12 @@
             "Text Position": 49844,
             "Pointer Position": 25780,
             "Original Text": "ぜんぜん勉強をしないまま、図書室から出てき",
-            "New Text": "You left the library without\nstudying at all...",
+            "New Text": "I left the library without studying\nat all...",
             "MT Text": "don't even bother studying and get\nout of the library",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11039,12 +11040,12 @@
             "Text Position": 49891,
             "Pointer Position": 25808,
             "Original Text": "でも、こんなふうにホスト部のことを心配する",
-            "New Text": "But I never imagined there'd be\na time when I'd worry about the\nHost Club...",
+            "New Text": "But I never imagined there'd be a\nday when I'd worry about the Host\nClub like this.",
             "MT Text": "But I never thought there'd be a\ntime when I'd worry about the\nHost Club like this...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11131,12 +11132,12 @@
             "Text Position": 50007,
             "Pointer Position": 26054,
             "Original Text": "「ホスト部、活動停止なんですってね……」",
-            "New Text": "The Host Club's activities have\nbeen suspended...",
+            "New Text": "I hear the Host Club has been\nsuspended...",
             "MT Text": "The Host Club's activities have\nbeen suspended...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 19968,
@@ -11199,12 +11200,12 @@
             "Text Position": 50111,
             "Pointer Position": 26256,
             "Original Text": "顔を上げると、心配そうな顔をした桜塚さんが",
-            "New Text": "Looking up, I see Sakurazuka-san\nstanding there with a worried\nlook.",
+            "New Text": "When I looked up,\nSakurazuka-san was standing\nthere, looking worried.",
             "MT Text": "Looking up, I saw Sakurazaka-san\nstanding there with a worried\nexpression.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11295,12 +11296,12 @@
             "Text Position": 50232,
             "Pointer Position": 26414,
             "Original Text": "「ハルヒ君、大丈夫？　落ち込んだりしていな",
-            "New Text": "Haruhi, are you okay? You're not\ndepressed or anything, right?",
+            "New Text": "Haruhi-kun, are you all right?\nYou're not feeling down?",
             "MT Text": "Haruhi, are you okay? Don't tell me\nyou're feeling down.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11337,12 +11338,12 @@
             "Text Position": 50300,
             "Pointer Position": 26470,
             "Original Text": "「落ち込んではいないけど、寂しいね。こうし",
-            "New Text": "I'm not depressed but lonely.\nFewer chances to talk to you,\nSakurazuka-san.",
+            "New Text": "I'm not down, but it's lonely. I'll\nhave fewer chances to talk with\nyou like this, Sakurazuka-san.",
             "MT Text": "I'm not sad, but I feel lonely.\nLess time with you,\nSakuraizuka-san.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11415,12 +11416,12 @@
             "Text Position": 50419,
             "Pointer Position": 26624,
             "Original Text": "「……ハルヒ君……」",
-            "New Text": "...Haruhi...",
+            "New Text": "...Haruhi-kun...",
             "MT Text": "......Haruhiko......",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11519,12 +11520,12 @@
             "Text Position": 50521,
             "Pointer Position": 26826,
             "Original Text": "「……いえ、何でも……。あの、わたしもホス",
-            "New Text": "...No, it's nothing... I'm\nlooking forward to the Host Club\nreopening too!",
+            "New Text": "...N-No, it's nothing... Um, I'm\nwaiting for the Host Club to\nreopen too.",
             "MT Text": "...No, it's nothing... I'm\nlooking forward to the Host Club\nreopening too.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11561,12 +11562,12 @@
             "Text Position": 50601,
             "Pointer Position": 26882,
             "Original Text": "「……はい」",
-            "New Text": "...Yes.",
+            "New Text": "...Okay.",
             "MT Text": "...okay",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -11615,12 +11616,12 @@
             "Text Position": 50645,
             "Pointer Position": 26984,
             "Original Text": "「お役に立てることがあったら、何でもいって",
-            "New Text": "Feel free to ask if you need any\nhelp. We talked about doing that\ntogether.",
+            "New Text": "If there's anything we can do to\nhelp, just say so. We've all\ntalked about it.",
             "MT Text": "Let me know if there's anything\nI can do for you. We all agreed\nto help.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11657,12 +11658,12 @@
             "Text Position": 50726,
             "Pointer Position": 27040,
             "Original Text": "「ありがとう。何かあったときはお願いするね」",
-            "New Text": "Thanks. I'll ask you for help if\nanything comes up.",
+            "New Text": "Thank you. If anything comes up,\nI'll ask.",
             "MT Text": "Thanks. I'll ask for your help if\nanything comes up.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -11711,12 +11712,12 @@
             "Text Position": 50814,
             "Pointer Position": 27142,
             "Original Text": "「きっとよ、ハルヒ君。それじゃあ、また明日」",
-            "New Text": "Sure will, Haruhi. See you\ntomorrow.",
+            "New Text": "Promise, Haruhi-kun. Well then,\nsee you tomorrow.",
             "MT Text": "Sure will, Haruhikun. See you\ntomorrow.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -11738,12 +11739,12 @@
             "Text Position": 50856,
             "Pointer Position": 27186,
             "Original Text": "「はい、また明日」",
-            "New Text": "See you tomorrow.",
+            "New Text": "Yes, see you tomorrow.",
             "MT Text": "Yeah, see you tomorrow",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -11761,12 +11762,12 @@
             "Text Position": 50884,
             "Pointer Position": 27232,
             "Original Text": "桜塚さんは、微笑みを残して図書室を出て行っ",
-            "New Text": "Sakurazaka left with a smile.",
+            "New Text": "Sakurazuka-san smiled and left\nthe library.",
             "MT Text": "Sakurazuka left the library with a\nsmile.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11800,12 +11801,12 @@
             "Text Position": 50927,
             "Pointer Position": 27276,
             "Original Text": "桜塚さんを見送ったあと、参考書を開いてはみ",
-            "New Text": "After seeing Sakurazuka-san\noff, I tried opening my reference\nbooks...",
+            "New Text": "After seeing Sakurazuka-san\noff, I tried opening my reference\nbook, but...",
             "MT Text": "After seeing Sakuraizuka-san\noff, I tried opening my\nreference books...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11829,12 +11830,12 @@
             "Text Position": 50997,
             "Pointer Position": 27304,
             "Original Text": "やっぱり頭に入らなかった。",
-            "New Text": "Guess it didn't sink in.",
+            "New Text": "Nothing sank in after all.",
             "MT Text": "Guess it didn't sink in after all.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11843,12 +11844,12 @@
             "Text Position": 51021,
             "Pointer Position": 27320,
             "Original Text": "先輩たちの顔が浮かんでは――、消える。",
-            "New Text": "The faces of my seniors appear\nand disappear.",
+            "New Text": "The senpai's faces kept\nappearing-- and fading away.",
             "MT Text": "Senpai's faces pop up and disappear.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11875,12 +11876,12 @@
             "Text Position": 51086,
             "Pointer Position": 27412,
             "Original Text": "これじゃあ勉強にならないし、帰ろう。",
-            "New Text": "This isn't productive, let's go\nhome.",
+            "New Text": "I'm not getting any studying done\nlike this. I'll go home.",
             "MT Text": "This isn't getting us anywhere,\nlet's go home.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 19968,
@@ -11898,12 +11899,12 @@
             "Text Position": 51129,
             "Pointer Position": 27492,
             "Original Text": "ぜんぜん勉強をしないまま、図書室から出てき",
-            "New Text": "You left the library without\nstudying at all...",
+            "New Text": "I left the library without studying\nat all...",
             "MT Text": "don't even bother studying and get\nout of the library",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -11927,12 +11928,12 @@
             "Text Position": 51176,
             "Pointer Position": 27520,
             "Original Text": "でも、こんなふうにホスト部のことを心配する",
-            "New Text": "But I never imagined there'd be\na time when I'd worry about the\nHost Club...",
+            "New Text": "But I never imagined there'd be a\nday when I'd worry about the Host\nClub like this.",
             "MT Text": "But I never thought there'd be a\ntime when I'd worry about the\nHost Club like this...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12019,12 +12020,12 @@
             "Text Position": 51290,
             "Pointer Position": 27766,
             "Original Text": "「ホスト部、お休みですって？」",
-            "New Text": "The Host Club's closed?",
+            "New Text": "I hear the Host Club is closed?",
             "MT Text": "The Host Club's closed?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 19968,
@@ -12087,12 +12088,12 @@
             "Text Position": 51368,
             "Pointer Position": 27968,
             "Original Text": "顔を上げると、悲しそうな顔をした上賀茂さん",
-            "New Text": "Looking up, I saw Kamikamo-san\nstanding there with a sorrowful\nexpression.",
+            "New Text": "When I looked up, Kamikamo-san\nwas standing there, looking sad.",
             "MT Text": "Looking up, I saw Kamikamo-san\nstanding there with a sad face.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12129,12 +12130,12 @@
             "Text Position": 51448,
             "Pointer Position": 28024,
             "Original Text": "「すみません、ご迷惑をかけます……」",
-            "New Text": "I'm sorry to trouble you...",
+            "New Text": "I'm sorry for the\ninconvenience...",
             "MT Text": "Sorry to bother you...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -12183,12 +12184,12 @@
             "Text Position": 51512,
             "Pointer Position": 28126,
             "Original Text": "「ご迷惑なんて、そんな……」",
-            "New Text": "It's not like it's any\ntrouble...",
+            "New Text": "Inconvenience? Not at all...",
             "MT Text": "It's not like I'm causing you any\ntrouble or anything...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -12210,12 +12211,12 @@
             "Text Position": 51553,
             "Pointer Position": 28170,
             "Original Text": "「ねえハルヒくん。環様……、落ち込んでいらっ",
-            "New Text": "Hey Haruhi. Do you think\nTama-chan... is feeling down?",
+            "New Text": "Say, Haruhi-kun.\nTamaki-sama... he isn't feeling\ndown, is he?",
             "MT Text": "Hey Haruhi. Do you think\nTamaki-senpai... is feeling\ndown?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12253,12 +12254,12 @@
             "Text Position": 51613,
             "Pointer Position": 28226,
             "Original Text": "「……ものすごく責任を感じているみたいです」",
-            "New Text": "...He seems to feel very\nresponsible.",
+            "New Text": "...He seems to feel extremely\nresponsible.",
             "MT Text": "...She seems to feel really\nresponsible.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -12307,12 +12308,12 @@
             "Text Position": 51685,
             "Pointer Position": 28328,
             "Original Text": "「ああ……、なぐさめてさしあげたいですわ」",
-            "New Text": "Oh... I want to comfort you.",
+            "New Text": "Oh... How I wish I could comfort\nhim.",
             "MT Text": "Oh... I wanna comfort you.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -12334,12 +12335,12 @@
             "Text Position": 51719,
             "Pointer Position": 28372,
             "Original Text": "「行ってあげてください。環先輩、喜びますよ」",
-            "New Text": "Please go for me. Tama-chan will\nbe happy.",
+            "New Text": "Please go see him. Tamaki-senpai\nwould be happy.",
             "MT Text": "Please go tell her. Kan-senpai will\nbe happy.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -12388,12 +12389,12 @@
             "Text Position": 51798,
             "Pointer Position": 28474,
             "Original Text": "「……ダメですわ、ハルヒくん。ホスト部とい",
-            "New Text": "...No way, Haruhi. It's because\nof the Host Club that Tama-chan\nand I can be alone together...",
+            "New Text": "...I couldn't, Haruhi-kun. It's\nonly because the Host Club exists\nthat I can create a world for just\nTamaki-sama and me...",
             "MT Text": "Can't let you, Haruhi. Host Club\nlets us be alone...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12432,12 +12433,12 @@
             "Text Position": 51892,
             "Pointer Position": 28514,
             "Original Text": "そういうものですか……。",
-            "New Text": "Is that how it is...?",
+            "New Text": "Is that how it works...?",
             "MT Text": "Is that how it is...?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12446,12 +12447,12 @@
             "Text Position": 51913,
             "Pointer Position": 28530,
             "Original Text": "でも、上賀茂さんにとってホスト部は、環先輩",
-            "New Text": "But for Kamikamo-san, the Host\nClub was an important bond with\nTama-chan!",
+            "New Text": "But for Kamikamo-san, the Host\nClub was an important bond with\nTamaki-senpai.",
             "MT Text": "But for Kamikamo-san, the Host\nClub was an important bond with\nSenpai.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12515,12 +12516,12 @@
             "Text Position": 52021,
             "Pointer Position": 28644,
             "Original Text": "「……ねえ、ハルヒくん。こんなときにこそ、",
-            "New Text": "...Hey, Haruhi. Isn't this the\ntime to unite everyone's\nstrength?",
+            "New Text": "...Say, Haruhi-kun. Isn't a time\nlike this exactly when everyone\nshould join forces?",
             "MT Text": "...Hey, Haruhikun. Now's the time to\nbe a real man and...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12557,12 +12558,12 @@
             "Text Position": 52092,
             "Pointer Position": 28700,
             "Original Text": "「はい、自分もそう思います」",
-            "New Text": "Yeah, I think so too.",
+            "New Text": "Yes, I think so too.",
             "MT Text": "Yeah, I think so too",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -12611,12 +12612,12 @@
             "Text Position": 52149,
             "Pointer Position": 28802,
             "Original Text": "「わたくしもお手伝いしますわ」",
-            "New Text": "I'll help too.",
+            "New Text": "I'll help as well.",
             "MT Text": "I'll help too.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12625,12 +12626,12 @@
             "Text Position": 52163,
             "Pointer Position": 28818,
             "Original Text": "宣言するように、上賀茂さんは力強く言う。",
-            "New Text": "Kamikamo says firmly as if\ndeclaring something.",
+            "New Text": "Kamikamo-san said it firmly, like a\ndeclaration.",
             "MT Text": "Uga-mo-san declares firmly.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -12652,12 +12653,12 @@
             "Text Position": 52216,
             "Pointer Position": 28862,
             "Original Text": "「ありがとうございます。でも、そのお気持ち",
-            "New Text": "Thank you. But your feelings\nalone are enough--",
+            "New Text": "Thank you. But just the thought\nis enough--",
             "MT Text": "\"Thanks a lot. But your\nintentions...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12722,12 +12723,12 @@
             "Text Position": 52298,
             "Pointer Position": 28976,
             "Original Text": "「……そう、ですか。では、わたくし……。再開",
-            "New Text": "...Is that so? Then, I... will\npray for your return.",
+            "New Text": "...I... see. Then I shall pray\nthat you can reopen.",
             "MT Text": "...Is that so? Then, I'll...\nrestart.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12760,12 +12761,12 @@
             "Text Position": 52361,
             "Pointer Position": 29034,
             "Original Text": "何か言いたそうだったけど、上賀茂さんは寂し",
-            "New Text": "Kamikamo-san seemed ready to\nspeak, but bowed sadly and\nquietly left the library.",
+            "New Text": "She looked like she wanted to say\nsomething, but Kamikamo-san\nbowed sadly and quietly left the\nlibrary.",
             "MT Text": "Kamikamo-san waved sadly then\nleft.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation QA correction 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12814,12 +12815,12 @@
             "Text Position": 52456,
             "Pointer Position": 29090,
             "Original Text": "協力してくれる気持ちはうれしいけど。",
-            "New Text": "I'm happy you want to help,\nbut...",
+            "New Text": "I'm happy she wants to help,\nbut...",
             "MT Text": "I'm happy you want to help,\nbut...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29952,
@@ -12837,12 +12838,12 @@
             "Text Position": 52496,
             "Pointer Position": 29166,
             "Original Text": "ヘタに動かないほうが利口だって、鏡夜先輩も",
-            "New Text": "Kyoya-senpai also said it's\nsmart not to move too much...",
+            "New Text": "Kyoya-senpai did say it's smarter\nnot to do anything careless...",
             "MT Text": "It's smarter not to move too much,\neven Mirror Night-sempai says so.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12866,12 +12867,12 @@
             "Text Position": 52553,
             "Pointer Position": 29194,
             "Original Text": "納得はできないけど、今は本当にそうすること",
-            "New Text": "I don't agree, but maybe this\nreally is for the best right\nnow.",
+            "New Text": "I can't accept it, but I also think\nmaybe that really is best right\nnow.",
             "MT Text": "I don't buy it, but I really need to\ndo this now",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12895,12 +12896,12 @@
             "Text Position": 52616,
             "Pointer Position": 29222,
             "Original Text": "同時に、先輩たちの顔が浮かんでは消える。",
-            "New Text": "At the same time, the faces of my\nseniors appear and disappear.",
+            "New Text": "At the same time, the senpai's\nfaces kept appearing and fading\naway.",
             "MT Text": "At the same time, my seniors' faces\nkeep flashing before my eyes and\ndisappearing.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12918,12 +12919,12 @@
             "Text Position": 52693,
             "Pointer Position": 29254,
             "Original Text": "これじゃあ勉強にならないし、帰ろう。",
-            "New Text": "This isn't productive, let's go\nhome.",
+            "New Text": "I'm not getting any studying done\nlike this. I'll go home.",
             "MT Text": "This isn't getting us anywhere,\nlet's go home.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 19968,
@@ -12941,12 +12942,12 @@
             "Text Position": 52736,
             "Pointer Position": 29334,
             "Original Text": "ぜんぜん勉強をしないまま、図書室から出てき",
-            "New Text": "You left the library without\nstudying at all...",
+            "New Text": "I left the library without studying\nat all...",
             "MT Text": "don't even bother studying and get\nout of the library",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -12970,12 +12971,12 @@
             "Text Position": 52783,
             "Pointer Position": 29362,
             "Original Text": "でも、こんなふうにホスト部のことを心配する",
-            "New Text": "But I never imagined there'd\ncome a day when I'd worry about\nthe Host Club...",
+            "New Text": "But I never imagined there'd be a\nday when I'd worry about the Host\nClub like this.",
             "MT Text": "But I never thought there'd be a\ntime when I'd worry about the\nHost Club like this...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13048,12 +13049,12 @@
             "Text Position": 52884,
             "Pointer Position": 29590,
             "Original Text": "「ハルちゃん、ホスト部って活動停止のままな",
-            "New Text": "Haru-chan, is the Host Club\nstill inactive?",
+            "New Text": "Haru-chan, is the Host Club still\nsuspended?",
             "MT Text": "Haru-chan, is the Host Club\nstill on hold?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13131,12 +13132,12 @@
             "Text Position": 52982,
             "Pointer Position": 29804,
             "Original Text": "顔を上げると、いつの間にか小百合の姿があっ",
-            "New Text": "Looking up, there she\nwas--Sayuri had been there all\nalong.",
+            "New Text": "When I looked up, Sayuri was\nthere.",
             "MT Text": "Looking up, I found Sayuri there\nwithout realizing it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13174,12 +13175,12 @@
             "Text Position": 53047,
             "Pointer Position": 29860,
             "Original Text": "「……うん、そうなんだ」",
-            "New Text": "... Yeah, I see.",
+            "New Text": "...Yeah, it is.",
             "MT Text": "...yeah, that's right",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -13255,12 +13256,12 @@
             "Text Position": 53129,
             "Pointer Position": 30040,
             "Original Text": "「ふうん。……ハルちゃん、ぜんぜん納得して",
-            "New Text": "Hmm... Haru-chan, you look\ntotally unconvinced.",
+            "New Text": "Hmm. ...Haru-chan, you look\nlike you can't accept it at all.",
             "MT Text": "Hmm... Haru-chan, you're not at all\nconvinced, are you?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13297,12 +13298,12 @@
             "Text Position": 53182,
             "Pointer Position": 30096,
             "Original Text": "「わかるの？」",
-            "New Text": "Get it?",
+            "New Text": "You can tell?",
             "MT Text": "Get it?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -13351,12 +13352,12 @@
             "Text Position": 53222,
             "Pointer Position": 30198,
             "Original Text": "「鏡を見てみたら？　納得いかないって顔に書",
-            "New Text": "Check the mirror? Your face says\nyou're not convinced.",
+            "New Text": "Why don't you look in a mirror? 'I\ncan't accept this' is written all\nover your face.",
             "MT Text": "Check out your reflection? You've\ngot a face that says you're not\nconvinced.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13394,12 +13395,12 @@
             "Text Position": 53282,
             "Pointer Position": 30254,
             "Original Text": "「ふふ……。ありがと、小百合」",
-            "New Text": "Hmm... Thanks, Sayuri.",
+            "New Text": "Heh... Thanks, Sayuri.",
             "MT Text": "Heh heh... Thanks, Sayuri.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -13475,12 +13476,12 @@
             "Text Position": 53370,
             "Pointer Position": 30434,
             "Original Text": "「悪いウワサも流れているけど、私はわかって",
-            "New Text": "Even though there are bad\nrumors, I understand what I'm\ndoing.",
+            "New Text": "There are nasty rumors going\naround, but I know the truth,\nokay?",
             "MT Text": "I know what I'm doing, even if\nothers don't.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13572,12 +13573,12 @@
             "Text Position": 53477,
             "Pointer Position": 30592,
             "Original Text": "「ホスト部はいい部活よ、私が保障する」",
-            "New Text": "I guarantee you, the Host Club\nis a great club.",
+            "New Text": "The Host Club is a good club. I\nguarantee it.",
             "MT Text": "I guarantee you, the Host Club\nis a great club.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -13599,12 +13600,12 @@
             "Text Position": 53530,
             "Pointer Position": 30636,
             "Original Text": "「真嶋くんとのことだって、ホスト部のみんな",
-            "New Text": "I don't think I could have\npulled it off without the Host\nClub guys.",
+            "New Text": "Things with Majima-kun wouldn't\nhave worked out without\neveryone in the Host Club,\neither.",
             "MT Text": "I don't think I could've done it\nwithout the Host Club guys.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13668,12 +13669,12 @@
             "Text Position": 53632,
             "Pointer Position": 30750,
             "Original Text": "「いい？　負けないでよ」",
-            "New Text": "Don't lose, okay?",
+            "New Text": "Okay? Don't let them beat you.",
             "MT Text": "Got it? Don't lose, okay?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -13695,12 +13696,12 @@
             "Text Position": 53655,
             "Pointer Position": 30794,
             "Original Text": "「うん、大丈夫」",
-            "New Text": "Yeah, I'm fine",
+            "New Text": "Yeah, I'll be fine.",
             "MT Text": "Yeah, I'm fine",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -13718,12 +13719,12 @@
             "Text Position": 53680,
             "Pointer Position": 30840,
             "Original Text": "小百合の言葉にうなずきながら、そんなことも",
-            "New Text": "Nodding along with Sayuri's\nwords, I recall that as well.",
+            "New Text": "As I nodded at Sayuri's words, I\nremembered how all that had\nhappened.",
             "MT Text": "While nodding at Sayuri's words,\nI remember that too.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13747,12 +13748,12 @@
             "Text Position": 53737,
             "Pointer Position": 30868,
             "Original Text": "最近のことなのに、なんだかすごくなつかしい",
-            "New Text": "Even though it was recent, I\nfeel incredibly nostalgic...",
+            "New Text": "It wasn't that long ago, but\nsomehow it feels so nostalgic...",
             "MT Text": "Even though it was recently, I feel\nreally nostalgic about it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13790,12 +13791,12 @@
             "Text Position": 53800,
             "Pointer Position": 30912,
             "Original Text": "庶民ラーメンの研究とか、庶民の駄菓子フェア",
-            "New Text": "Studying common ramen or hosting\na cheap candy fair!",
+            "New Text": "Researching commoner ramen,\nthe commoner candy fair...",
             "MT Text": "studies on common folk ramen and a\ncheap candy fair for the masses",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13819,12 +13820,12 @@
             "Text Position": 53852,
             "Pointer Position": 30940,
             "Original Text": "いろいろあったなあ……。",
-            "New Text": "It's been quite a ride...",
+            "New Text": "So much has happened...",
             "MT Text": "Man, there were a lot of things that\nhappened...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13833,12 +13834,12 @@
             "Text Position": 53877,
             "Pointer Position": 30956,
             "Original Text": "おかしなこともたくさんしてきたけど、女の子",
-            "New Text": "I've done plenty of weird stuff,\nbut I've always tried to make\ngirls happy--",
+            "New Text": "We've done plenty of weird\nthings, but everything we did to\nmake girls happy--",
             "MT Text": "I've done plenty of strange\nthings, but I've always tried to\nmake girls happy--.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13862,12 +13863,12 @@
             "Text Position": 53953,
             "Pointer Position": 30984,
             "Original Text": "まちがってないんだ、きっと。",
-            "New Text": "I'm sure I'm not wrong.",
+            "New Text": "wasn't wrong. I'm sure of it.",
             "MT Text": "I'm sure I'm not wrong.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -13952,12 +13953,12 @@
             "Text Position": 54052,
             "Pointer Position": 31210,
             "Original Text": "「すぐに再開できるって」",
-            "New Text": "Let's start over right away.",
+            "New Text": "I bet it'll reopen soon.",
             "MT Text": "Like we can pick up right where we\nleft off.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -13979,12 +13980,12 @@
             "Text Position": 54086,
             "Pointer Position": 31254,
             "Original Text": "「うん、……そうなるといいね」",
-            "New Text": "Yeah, ...I hope so.",
+            "New Text": "Yeah... I hope so.",
             "MT Text": "Yeah, ...I hope that's how it turns\nout",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -14042,12 +14043,12 @@
             "Text Position": 54144,
             "Pointer Position": 31396,
             "Original Text": "「そうなるとじゃなくて、そうするの！　ハル",
-            "New Text": "Not 'if it happens'--we'll make it\nhappen! You need to pull yourself\ntogether, Haru-chan!",
+            "New Text": "Not 'hope so'--make it happen!\nWhat are you doing, Haru-chan?\nYou need to be strong.",
             "MT Text": "It's not gonna be that way, it's\ngonna be this way! Haru!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "Context and display repair 2026-09-06"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14138,12 +14139,12 @@
             "Text Position": 54300,
             "Pointer Position": 31588,
             "Original Text": "「応援している人はたくさんいるんだから、ね」",
-            "New Text": "There are lots of people\ncheering for you!",
+            "New Text": "There are lots of people rooting\nfor you, you know.",
             "MT Text": "There are a lot of people cheering\nfor you, okay?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14152,12 +14153,12 @@
             "Text Position": 54342,
             "Pointer Position": 31604,
             "Original Text": "その言葉に笑顔でうなずくと、小百合も安心し",
-            "New Text": "Sayuri smiled and nodded with\nrelief.",
+            "New Text": "When I nodded with a smile, Sayuri\nsmiled back, relieved.",
             "MT Text": "She nodded with a smile at those\nwords, and Sayuri relaxed as well.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14230,12 +14231,12 @@
             "Text Position": 54421,
             "Pointer Position": 31758,
             "Original Text": "「そ、それじゃあ私、帰るね」",
-            "New Text": "S-So I'll be going now.",
+            "New Text": "W-Well, I'm going home now.",
             "MT Text": "「S-So I'll be going now.」",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -14253,12 +14254,12 @@
             "Text Position": 54455,
             "Pointer Position": 31804,
             "Original Text": "そう言うと、小百合はあっという間に図書室か",
-            "New Text": "Sayuri left the library in an\ninstant after saying that.",
+            "New Text": "With that, Sayuri hurried out of\nthe library in no time.",
             "MT Text": "Saying that, Sayuri quickly headed\nto the library...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14282,12 +14283,12 @@
             "Text Position": 54511,
             "Pointer Position": 31832,
             "Original Text": "……どうしたんだろ？",
-            "New Text": "...What was that?",
+            "New Text": "...What was that about?",
             "MT Text": "...what's up?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14305,12 +14306,12 @@
             "Text Position": 54542,
             "Pointer Position": 31864,
             "Original Text": "……しまった。",
-            "New Text": "...Dang it.",
+            "New Text": "...Oops.",
             "MT Text": "...crap.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14319,12 +14320,12 @@
             "Text Position": 54553,
             "Pointer Position": 31880,
             "Original Text": "残された自分に、冷たいが視線が注がれている",
-            "New Text": "I notice that cold eyes are\nfixed on me.",
+            "New Text": "Left behind, I realized cold\nstares were pointed my way.",
             "MT Text": "The cold gaze is fixed on me, the\none left behind.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14357,12 +14358,12 @@
             "Text Position": 54607,
             "Pointer Position": 31924,
             "Original Text": "き、今日はもう帰ろう……。",
-            "New Text": "L-Let's go home today...",
+            "New Text": "I-I'll just go home for today...",
             "MT Text": "L-Let's go home today...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29696,
@@ -14429,12 +14430,12 @@
             "Text Position": 54661,
             "Pointer Position": 32220,
             "Original Text": "「あれ……、もう夕方になってる」",
-            "New Text": "Oh... It's already evening.",
+            "New Text": "Huh... it's already evening.",
             "MT Text": "Oh... It's already evening.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14443,12 +14444,12 @@
             "Text Position": 54688,
             "Pointer Position": 32236,
             "Original Text": "西日に照らされて、初めて日が暮れかけている",
-            "New Text": "I realized it was getting late\nas the sun set in the west.",
+            "New Text": "Only when the setting sun lit the\nroom did I realize it was getting\ndark.",
             "MT Text": "The sun was starting to set,\nilluminated by the western light.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14472,12 +14473,12 @@
             "Text Position": 54746,
             "Pointer Position": 32264,
             "Original Text": "図書室でまともに勉強ができたわけでもないの",
-            "New Text": "So much time has passed... I\nhaven't even studied\nproperly...",
+            "New Text": "I didn't even study properly in the\nlibrary, and yet this much time\nhas gone by...",
             "MT Text": "So much time's passed? No proper\nstudying...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14501,12 +14502,12 @@
             "Text Position": 54807,
             "Pointer Position": 32292,
             "Original Text": "それだけ、ずっと考えていたんだなあ。",
-            "New Text": "That's all you've been thinking\nabout, huh?",
+            "New Text": "I must have been thinking about it\nthe whole time.",
             "MT Text": "That's all you've been thinking\nabout, huh?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14524,12 +14525,12 @@
             "Text Position": 54864,
             "Pointer Position": 32324,
             "Original Text": "ホスト部での時間がムダみたいに思ってたけど、",
-            "New Text": "I thought my time in the Host\nClub was a waste, but maybe it\nwasn't?",
+            "New Text": "I thought my time in the Host Club\nwas a waste, but maybe it was\nactually fulfilling?",
             "MT Text": "I thought my time in the Host\nClub was wasted, but maybe it\nwasn't?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14567,12 +14568,12 @@
             "Text Position": 54939,
             "Pointer Position": 32368,
             "Original Text": "まさか自分が、こんなことを考えるなんて……。",
-            "New Text": "I never thought I'd think like\nthis...",
+            "New Text": "To think I'd ever think something\nlike this...",
             "MT Text": "I never thought I'd think like\nthis...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14581,12 +14582,12 @@
             "Text Position": 54977,
             "Pointer Position": 32384,
             "Original Text": "ホスト部に入部した――、じゃなくてさせられ",
-            "New Text": "Thinking about when I joined--or\nrather, was forced to join--the\nHost Club...",
+            "New Text": "When I remember how I joined the\nHost Club-- no, how I was made to\njoin...",
             "MT Text": "Thinking about when I joined--or\nrather was forced into--the Host\nClub...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14633,12 +14634,12 @@
             "Text Position": 55089,
             "Pointer Position": 32444,
             "Original Text": "このまま本当に廃部になったりすることはない",
-            "New Text": "I don't think we'll really get\ndisbanded... but I wonder\nwhat's going to happen from now\non.",
+            "New Text": "I don't think it'll actually be shut\ndown, but what's going to happen\nnow...",
             "MT Text": "I don't think we'll actually get\ndisbanded... but I wonder what\nwill happen from now on.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14662,12 +14663,12 @@
             "Text Position": 55181,
             "Pointer Position": 32472,
             "Original Text": "何か起こりそうなのに起こらない。",
-            "New Text": "Something's about to happen but\nit doesn't.",
+            "New Text": "It feels like something's about to\nhappen, but nothing does.",
             "MT Text": "Something's about to happen but\nit doesn't.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14676,12 +14677,12 @@
             "Text Position": 55224,
             "Pointer Position": 32488,
             "Original Text": "こういう状況、なんていうんだっけ……？",
-            "New Text": "What's this situation called\nagain...?",
+            "New Text": "What do you call a situation like\nthis again...?",
             "MT Text": "What do you call a situation like\nthis again...?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14731,12 +14732,12 @@
             "Text Position": 55280,
             "Pointer Position": 32580,
             "Original Text": "「嵐の前の静けさ」",
-            "New Text": "Calm before the storm",
+            "New Text": "The calm before the storm.",
             "MT Text": "the calm before the storm",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14777,12 +14778,12 @@
             "Text Position": 55350,
             "Pointer Position": 32688,
             "Original Text": "自分の言葉で、苦手なカミナリを思い出してし",
-            "New Text": "I shiver recalling my weakness\nfor thunder in my own words.",
+            "New Text": "My own words reminded me of\nthunder, which I hate, and I\nshivered.",
             "MT Text": "Shivering as I recall my\nweakness for thunder in my own\nwords.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14815,12 +14816,12 @@
             "Text Position": 55423,
             "Pointer Position": 32732,
             "Original Text": "……帰ろう。",
-            "New Text": "...Let's go home.",
+            "New Text": "...I'll go home.",
             "MT Text": "...Let's go home.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29696,
@@ -14874,12 +14875,12 @@
             "Text Position": 55464,
             "Pointer Position": 33000,
             "Original Text": "どう考えてみても……。",
-            "New Text": "No matter how I think about\nit...",
+            "New Text": "No matter how I look at it...",
             "MT Text": "No matter how I think about\nit...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14888,12 +14889,12 @@
             "Text Position": 55497,
             "Pointer Position": 33016,
             "Original Text": "ホスト部が活動停止になることや、理事長が交",
-            "New Text": "I don't think the Host Club\nshutting down or the board\nchanging would be right.",
+            "New Text": "It's wrong for the Host Club to be\nsuspended, or for there to be\ntalk of replacing the chairman.",
             "MT Text": "Host Club closing? Board\nchanging? Wrong.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14917,12 +14918,12 @@
             "Text Position": 55576,
             "Pointer Position": 33044,
             "Original Text": "家で勉強をしていても、考えるのはホスト部の",
-            "New Text": "Even when I studied at home, all\nI could think about was the Host\nClub.",
+            "New Text": "Even studying at home, all I could\nthink about was the Host Club.",
             "MT Text": "Even when I studied at home, I\ncould only think about the Host\nClub.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14946,12 +14947,12 @@
             "Text Position": 55647,
             "Pointer Position": 33072,
             "Original Text": "結局、図書室にいたときと同じで――。",
-            "New Text": "In the end, it's just like when\nI was in the library--.",
+            "New Text": "In the end, it was the same as in\nthe library--",
             "MT Text": "In the end, it's just like when\nI was in the library--.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14960,12 +14961,12 @@
             "Text Position": 55702,
             "Pointer Position": 33088,
             "Original Text": "『何かできることは？』",
-            "New Text": "Can I do anything?",
+            "New Text": "'Isn't there something I can do?'",
             "MT Text": "Can I do anything?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "auto-fit rewrap"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14974,12 +14975,12 @@
             "Text Position": 55720,
             "Pointer Position": 33104,
             "Original Text": "という思いが、頭のなかをぐるぐる回っている。",
-            "New Text": "Those thoughts are spinning\naround in my head.",
+            "New Text": "That thought kept going around\nand around in my head.",
             "MT Text": "Those thoughts are spinning\naround in my head.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -14988,12 +14989,12 @@
             "Text Position": 55766,
             "Pointer Position": 33120,
             "Original Text": "……はあ。ため息をついて目を閉じる。",
-            "New Text": "... Sigh. Close my eyes.",
+            "New Text": "...Sigh. I sighed and closed my\neyes.",
             "MT Text": "...sigh. He closed his eyes and let\nout a sigh.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -15069,12 +15070,12 @@
             "Text Position": 55838,
             "Pointer Position": 33298,
             "Original Text": "「特待生は生活態度も大事だろう。うかつに動",
-            "New Text": "Scholarship students must\nbehave well. Recklessness risks\nexpulsion!",
+            "New Text": "For a scholarship student,\nconduct matters. If you act\ncarelessly, you could be pushed\ninto expulsion.",
             "MT Text": "Scholarship students behave\nwell. Reckless actions may lead\nto expulsion.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15210,12 +15211,12 @@
             "Text Position": 55993,
             "Pointer Position": 33596,
             "Original Text": "「こりゃあ、大人しく」",
-            "New Text": "You better behave.",
+            "New Text": "Guess we've got no choice",
             "MT Text": "Hey, keep it down.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -15264,12 +15265,12 @@
             "Text Position": 56038,
             "Pointer Position": 33698,
             "Original Text": "「するしかないね」",
-            "New Text": "Guess we have to do it.",
+            "New Text": "but to behave ourselves.",
             "MT Text": "We gotta do it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -15399,12 +15400,12 @@
             "Text Position": 56167,
             "Pointer Position": 34014,
             "Original Text": "「廃部なんてイヤだよう～。崇～」",
-            "New Text": "I don't wanna disband,\nTakashi!",
+            "New Text": "I don't want the club shut down!\nTakashiii!",
             "MT Text": "I don't wanna get disbanded ~Sooou~",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 12544,
@@ -15453,12 +15454,12 @@
             "Text Position": 56227,
             "Pointer Position": 34116,
             "Original Text": "「……ああ、困る」",
-            "New Text": "...Man, this is annoying.",
+            "New Text": "...Yeah. That would be bad.",
             "MT Text": "...Oh man, this is bad.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 13312,
@@ -15543,12 +15544,12 @@
             "Text Position": 56315,
             "Pointer Position": 34326,
             "Original Text": "「すべてが解決するまで、ホスト部は再開でき",
-            "New Text": "The Host Club won't resume until\neverything's settled... That's\nall.",
+            "New Text": "Until everything is resolved, the\nHost Club cannot reopen.\n...That is all.",
             "MT Text": "The Host Club won't reopen until\neverything's resolved... That's\nall.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15599,12 +15600,12 @@
             "Text Position": 56411,
             "Pointer Position": 34428,
             "Original Text": "……みんな、いつもと違う気がする。でも、何",
-            "New Text": "...Everyone feels off today.\nBut I can't pinpoint why.",
+            "New Text": "...Everyone seems different\nfrom usual. But I can't tell\nwhat's different.",
             "MT Text": "...Everyone seems different\ntoday. But I can't put my finger\non why.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15628,12 +15629,12 @@
             "Text Position": 56465,
             "Pointer Position": 34456,
             "Original Text": "それに、みんなが何を考えているかもわからな",
-            "New Text": "And besides, I have no idea what\neveryone else is thinking.",
+            "New Text": "And I don't know what anyone is\nthinking, either.",
             "MT Text": "And I don't know what everyone\nelse is thinking.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15657,12 +15658,12 @@
             "Text Position": 56524,
             "Pointer Position": 34484,
             "Original Text": "自分で動いてみようとも思うけど……。",
-            "New Text": "I want to try moving on my\nown... but...",
+            "New Text": "I've thought about trying to do\nsomething myself, but...",
             "MT Text": "I want to try moving on my own\ntoo... but...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -15684,12 +15685,12 @@
             "Text Position": 56569,
             "Pointer Position": 34588,
             "Original Text": "「今動くと、廃部になりかねない」",
-            "New Text": "Moving now could lead to our\nclub being disbanded.",
+            "New Text": "If we make a move now, the club\ncould be shut down.",
             "MT Text": "If we move now, we might get\ndisbanded.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15698,12 +15699,12 @@
             "Text Position": 56619,
             "Pointer Position": 34642,
             "Original Text": "鏡夜先輩の言葉が、その考えを否定する。",
-            "New Text": "Kyoya-senpai's words reject\nthat idea.",
+            "New Text": "Kyoya-senpai's words shoot that\nidea down.",
             "MT Text": "Kyouya-senpai's words reject that\nidea.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15741,12 +15742,12 @@
             "Text Position": 56705,
             "Pointer Position": 34686,
             "Original Text": "そう考えると、もう少しだけ待ってみたほうが",
-            "New Text": "Thinking about it, maybe I\nshould wait a bit longer.",
+            "New Text": "When I think that, maybe I should\nwait just a little longer.",
             "MT Text": "Thinking about it that way,\nmaybe I should wait just a\nlittle longer.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation 2026-07-15"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15779,12 +15780,12 @@
             "Text Position": 56763,
             "Pointer Position": 34774,
             "Original Text": "……待ってるだけというのが、こんなに苦しい",
-            "New Text": "...I didn't know waiting could\nbe so painful.",
+            "New Text": "...I never knew just waiting\ncould be so painful.",
             "MT Text": "...waiting around can be so fucking\nhard",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15817,12 +15818,12 @@
             "Text Position": 56822,
             "Pointer Position": 34818,
             "Original Text": "やめよう。同じことを考えてばかりいてもしか",
-            "New Text": "Let's stop. It's pointless to\njust think about the same thing\nover and over.",
+            "New Text": "I'll stop. Thinking the same thing\nover and over won't help.",
             "MT Text": "Let's stop. Thinking about the same\nthing over and over isn't getting us\nanywhere.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15874,12 +15875,12 @@
             "Text Position": 56920,
             "Pointer Position": 34882,
             "Original Text": "パソコンを確認したら、今日はもう寝よう。",
-            "New Text": "Check your computer and go to\nbed.",
+            "New Text": "I'll check the computer and then\ngo to bed.",
             "MT Text": "I checked my computer and decided to\nhit the hay for tonight.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -15888,12 +15889,12 @@
             "Text Position": 56954,
             "Pointer Position": 34912,
             "Original Text": "これから……、どうなっちゃうのかな……。",
-            "New Text": "What's going to happen from now\non...?",
+            "New Text": "What's going to... happen from\nhere on...?",
             "MT Text": "What's gonna happen from now on...?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "retranslation pass"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Chapter name",
@@ -15902,12 +15903,13 @@
             "Text Position": 56992,
             "Pointer Position": 34928,
             "Original Text": "第５話　絆は何よりも強く",
-            "New Text": "Ep. 5: Bonds Stronger Than All",
+            "New Text": "Ep. 5: Bonds Above All",
             "MT Text": "Ep. 5: Stronger Than Anything",
             "Status": "mt",
             "Backend": "manual-layout-fix",
             "Model": "human-fix",
-            "_flag": "Manual layout/quality fix for overflow QA batch"
+            "_flag": "Manual layout/quality fix for overflow QA batch",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 19968,

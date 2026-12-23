@@ -32,12 +32,12 @@
             "Text Position": 851,
             "Pointer Position": 272,
             "Original Text": "「僕らの考え方は、やっぱり他人には理解でき",
-            "New Text": "That's why our way of thinking is\nimpossible for others to\nunderstand.",
+            "New Text": "Our way of thinking really is\nimpossible for other people to\nunderstand.",
             "MT Text": "Our way of thinking is just too hard for others to understand.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -74,11 +74,12 @@
             "Text Position": 927,
             "Pointer Position": 328,
             "Original Text": "「大丈夫だよ、馨。僕がいるだろ……」",
-            "New Text": "It's okay, Masato. I'm here...",
+            "New Text": "It's okay, Kaoru. I'm here...",
             "MT Text": "It's okay, Masato. I'm here...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -142,11 +143,12 @@
             "Text Position": 1039,
             "Pointer Position": 428,
             "Original Text": "「僕もだよ、馨」",
-            "New Text": "I do too, Kaoru.",
+            "New Text": "Same here, Kaoru.",
             "MT Text": "I do too, Kaneyuki.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -155,12 +157,12 @@
             "Text Position": 1055,
             "Pointer Position": 444,
             "Original Text": "……禁断の兄弟愛なのはいいけど、自分の前で",
-            "New Text": "...I'm fine with forbidden\nbrotherly love, but I don't want\nto see it up close.",
+            "New Text": "...I don't mind the forbidden\nbrotherly love act, but I wish\nthey wouldn't do it right in front\nof me.",
             "MT Text": "...I'm all for forbidden brotherly love, but not in front of me",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -184,12 +186,12 @@
             "Text Position": 1134,
             "Pointer Position": 472,
             "Original Text": "もう少しやわらかく否定すれば良かったか",
-            "New Text": "Maybe I should've been\nsofter... But if I don't back you\nup now, things will never change.",
+            "New Text": "Maybe I should've turned them\ndown more gently... For now I'd\nbetter smooth things over, or\nthis'll go on forever.",
             "MT Text": "Maybe I should have been a bit softer when I said no.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -241,11 +243,12 @@
             "Text Position": 1238,
             "Pointer Position": 540,
             "Original Text": "「僕らのなかへ入ってくるんだね……」",
-            "New Text": "You're coming inside us...",
+            "New Text": "So you're coming into our\nworld...",
             "MT Text": "You're coming inside us...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29185,
@@ -285,11 +288,12 @@
             "Text Position": 1280,
             "Pointer Position": 620,
             "Original Text": "「三角関係の設定はイヤだけど……、ごめんね。",
-            "New Text": "I don't like love triangles... but\nsorry.",
+            "New Text": "I don't want to do the\nlove-triangle setup... but I'm\nsorry",
             "MT Text": "I don't like love triangles... but sorry.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -298,11 +302,12 @@
             "Text Position": 1321,
             "Pointer Position": 632,
             "Original Text": "さっきは」",
-            "New Text": "Just now",
+            "New Text": "about earlier.",
             "MT Text": "Just now」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -350,12 +355,12 @@
             "Text Position": 1364,
             "Pointer Position": 720,
             "Original Text": "「２人とも一生懸命考えてくれた案なのに、",
-            "New Text": "Both of you came up with such\nthoughtful ideas, but I just kept\nturning them down...",
+            "New Text": "You both worked hard to come up\nwith ideas, and all I did was shoot\nthem down.",
             "MT Text": "It's a shame that both of you put so much thought into your ideas, but still,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

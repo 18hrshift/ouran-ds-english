@@ -32,11 +32,12 @@
             "Text Position": 1480,
             "Pointer Position": 264,
             "Original Text": "「……あれ？」",
-            "New Text": "......huh?",
+            "New Text": "......Huh?",
             "MT Text": "「......huh?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -45,12 +46,12 @@
             "Text Position": 1490,
             "Pointer Position": 394,
             "Original Text": "目を開けると、目の前にモリ先輩の背中が見え",
-            "New Text": "I opened my eyes to Mori-senpai's\nback as he stood blocking\nGotokuji-san's fist.",
+            "New Text": "When I opened my eyes,\nMori-senpai's back was in front of\nme. He had caught Gotokuji-san's\nfist.",
             "MT Text": "When I opened my eyes, Mori-senpai's back was right in front of me.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene manual 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -87,11 +88,12 @@
             "Text Position": 1574,
             "Pointer Position": 592,
             "Original Text": "「ケガはないな？」",
-            "New Text": "You weren't hurt, right?",
+            "New Text": "You're not hurt?",
             "MT Text": "You weren't hurt, right?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -100,12 +102,12 @@
             "Text Position": 1598,
             "Pointer Position": 608,
             "Original Text": "豪徳寺さんの拳をつかんだまま、ふり返らずに",
-            "New Text": "Holding Gotokuji's fist, I ask\nwithout turning around.",
+            "New Text": "Still gripping Gotokuji-san's\nfist, he asks without turning\naround.",
             "MT Text": "Holding Gokuraku-ji's fist, without turning around",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -142,11 +144,12 @@
             "Text Position": 1658,
             "Pointer Position": 664,
             "Original Text": "「はい……。おかげさまで」",
-            "New Text": "Yeah... Thanks to you, I am.",
+            "New Text": "No... thanks to you.",
             "MT Text": "「Yeah... Thanks to you, I am.」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -168,11 +171,12 @@
             "Text Position": 1690,
             "Pointer Position": 708,
             "Original Text": "「……良かった」",
-            "New Text": "......good.",
+            "New Text": "......Good.",
             "MT Text": "......good.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -207,11 +211,12 @@
             "Text Position": 1735,
             "Pointer Position": 950,
             "Original Text": "「銛之塚……、崇ッ！！」",
-            "New Text": "Spear Tomb...! Ju!!",
+            "New Text": "Morinozuka... Takashi!!",
             "MT Text": "Spear Tomb...! Ju!!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -220,12 +225,12 @@
             "Text Position": 1754,
             "Pointer Position": 966,
             "Original Text": "豪徳寺さんがモリ先輩につかまれた腕に力を込",
-            "New Text": "Gotokuji-san strains against\nMori-senpai's grip, but can't\nmove an inch.",
+            "New Text": "Gotokuji-san strains against\nMori-senpai's grip, but it doesn't\nbudge.",
             "MT Text": "Godo-ji-san squeezed the arm Mori-senpai was gripping",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene QA correction 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -275,11 +280,12 @@
             "Text Position": 1840,
             "Pointer Position": 1038,
             "Original Text": "逆に、豪徳寺さんの方が苦しげに顔をゆがめた。",
-            "New Text": "On the contrary, Gokuraku-ji\nlooked pained as he twisted his\nface.",
+            "New Text": "Instead, it's Gotokuji-san whose\nface twists in pain.",
             "MT Text": "On the contrary, Gokuraku-ji looked pained as he twisted his face.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -288,12 +294,12 @@
             "Text Position": 1906,
             "Pointer Position": 1136,
             "Original Text": "モリ先輩が、豪徳寺さんの拳を強く握りしめて",
-            "New Text": "Apparently, Mori-senpai is\ngripping Gotokuji-san's fist\ntightly.",
+            "New Text": "It seems Mori-senpai is squeezing\nGotokuji-san's fist hard.",
             "MT Text": "Mori-senpai gripped Goudokutsu-san's fist tightly",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -330,11 +336,12 @@
             "Text Position": 1974,
             "Pointer Position": 1192,
             "Original Text": "「いい加減にしろ」",
-            "New Text": "Cut the crap.",
+            "New Text": "That's enough.",
             "MT Text": "Cut the crap.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -343,12 +350,12 @@
             "Text Position": 1987,
             "Pointer Position": 1390,
             "Original Text": "拳のきしむ音が聞こえてきそうだった。豪徳寺",
-            "New Text": "I could almost hear his fist\ncreak. Gotokuji-san grimaced\nand dropped to one knee.",
+            "New Text": "It's as if I can hear his knuckles\ncreak. Gotokuji-san's face\ntwists further, and finally he\ndrops to one knee.",
             "MT Text": "I could almost hear the sound of knuckles cracking. Koudoku-ji",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene QA correction 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

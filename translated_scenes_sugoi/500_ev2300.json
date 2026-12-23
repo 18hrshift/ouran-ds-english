@@ -32,11 +32,12 @@
             "Text Position": 802,
             "Pointer Position": 276,
             "Original Text": "「……あの、聞いてもいいですか？」",
-            "New Text": "Um... can I ask you something?",
+            "New Text": "...Um, can I ask you something?",
             "MT Text": "Um... can I ask you something?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -84,11 +85,12 @@
             "Text Position": 853,
             "Pointer Position": 364,
             "Original Text": "「これももしかして計算尽くだったりするんですか……？」",
-            "New Text": "Could it be that this was all\nplanned out too...?",
+            "New Text": "Was this all calculated too...?",
             "MT Text": "Could it be that this was all planned out too...?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -110,11 +112,12 @@
             "Text Position": 907,
             "Pointer Position": 408,
             "Original Text": "「もちろんある程度のメリットは計算していた。が、最終的には環のあおりを受けた部分が大きい」",
-            "New Text": "I expected some benefit. But\nTamaki's provocation was the\nbigger factor.",
+            "New Text": "Of course I calculated some\nbenefit. But in the end, a large\npart of it was getting swept up by\nTamaki.",
             "MT Text": "Of course I expected some benefits, but in the end, a lot of it was thanks to Kan.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -136,11 +139,12 @@
             "Text Position": 984,
             "Pointer Position": 452,
             "Original Text": "「魔術の信憑性についての勝負など、そこまでメリットにもならないからな。時間の無駄だったというわけだ」",
-            "New Text": "The bet about the credibility of\nmagic wasn't worth it anyway, so\nit was a waste of time.",
+            "New Text": "A contest over the credibility of\nmagic isn't worth much. It was a\nwaste of time.",
             "MT Text": "The bet about the credibility of magic wasn't worth it anyway, so it was a waste of time.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -162,11 +166,12 @@
             "Text Position": 1079,
             "Pointer Position": 496,
             "Original Text": "「はあ……そうですか」",
-            "New Text": "Oh... really?",
+            "New Text": "Uh-huh... I see.",
             "MT Text": "「Oh... really?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -175,11 +180,12 @@
             "Text Position": 1092,
             "Pointer Position": 512,
             "Original Text": "黒魔術部員全員を１週間こき使って、ホスト部の新企画『予言の館』まで実施するのに時間の無駄だとおっしゃるのか……。",
-            "New Text": "He gets a week's work from the\nentire Black Magic Club, plus our\nHouse of Prophecy, and calls it a\nwaste?",
+            "New Text": "He worked the Black Magic Club\nfor a week, got the 'House of\nProphecy' out of it, and calls it a\nwaste of time...",
             "MT Text": "Are you saying it's a waste of time to use all the Black Magic Club members for a week and carry out Host Club's new project 'The House of Prophecy'?...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -201,11 +207,12 @@
             "Text Position": 1203,
             "Pointer Position": 556,
             "Original Text": "「だけど……鏡夜先輩も楽しそうでしたよね？後半は結構意地になって――」",
-            "New Text": "But... you seemed to enjoy it,\nKyoya-senpai. You got rather\nstubborn near the end--",
+            "New Text": "But... you looked like you were\nhaving fun too, Kyoya-senpai.\nToward the end you got pretty\nstubborn--",
             "MT Text": "But... didn't Kazuya-senpai look like he was having fun too? He got pretty stubborn towards the end--",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -240,11 +247,12 @@
             "Text Position": 1306,
             "Pointer Position": 616,
             "Original Text": "強い口調で否定をする鏡夜先輩の目元が微妙に赤く染まっているからか、そんな口調もどこか厳しさとは違ったものに聞こえる。",
-            "New Text": "Kyoya-senpai denies it sharply,\nbut the faint blush around his\neyes softens his words.",
+            "New Text": "He denied it firmly, but maybe\nbecause the corners of his eyes\nwere faintly red, it didn't sound\nstern at all.",
             "MT Text": "The way Mirror Night-senpai denies it in such a strong tone, and the fact that her eyes are slightly red, makes her words sound different from just being strict.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -266,11 +274,12 @@
             "Text Position": 1398,
             "Pointer Position": 660,
             "Original Text": "「そうですか。……自分は楽しかったですよ？」",
-            "New Text": "Oh really? ...I had fun, you\nknow?",
+            "New Text": "I see. ...I had fun, though.",
             "MT Text": "Oh really? ...I had fun, you know?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -292,11 +301,12 @@
             "Text Position": 1437,
             "Pointer Position": 704,
             "Original Text": "「……さっさと行くぞ。他の部員に手伝ってもらうことなど山のようにあるんだからな」",
-            "New Text": "Come on, let's get going. There\nare mountains of things we need\nthe other members to help us\nwith.",
+            "New Text": "...Let's go. There's a mountain\nof work to get the other members'\nhelp with.",
             "MT Text": "Come on, let's get going. There are mountains of things we need the other members to help us with.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -305,11 +315,12 @@
             "Text Position": 1535,
             "Pointer Position": 720,
             "Original Text": "ふいと逸らされた視線がいつもより柔らか味を帯びていた気がして。",
-            "New Text": "I felt like his gaze had a softer\ntouch than usual when he\nsuddenly looked away.",
+            "New Text": "His eyes, as he looked away,\nseemed softer than usual.",
             "MT Text": "I felt like his gaze had a softer touch than usual when he suddenly looked away.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -318,11 +329,12 @@
             "Text Position": 1615,
             "Pointer Position": 736,
             "Original Text": "なんだか鏡夜先輩のことが可愛らしいと思ってしまった。",
-            "New Text": "For some reason, Kyoya-senpai\nseemed kind of cute.",
+            "New Text": "Somehow, I found myself thinking\nKyoya-senpai was cute.",
             "MT Text": "I ended up thinking that Mirror Night-senpai is kind of cute.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

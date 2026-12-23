@@ -32,12 +32,12 @@
             "Text Position": 650,
             "Pointer Position": 360,
             "Original Text": "それから少しして、環先輩が自分を助けてくれ",
-            "New Text": "Then after a while, I realized that\nSenpai had been helping me all\nalong.",
+            "New Text": "A moment later, I understood that\nTamaki-senpai had saved me.",
             "MT Text": "Then after a while, senpai came to help me out",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -74,11 +74,12 @@
             "Text Position": 729,
             "Pointer Position": 416,
             "Original Text": "「……環……、先輩？」",
-            "New Text": "......Mikoto... senpai?",
+            "New Text": "......Tamaki... senpai?",
             "MT Text": "「......Mikoto... senpai?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -100,11 +101,12 @@
             "Text Position": 758,
             "Pointer Position": 460,
             "Original Text": "「大丈夫か、ハルヒ！」",
-            "New Text": "You okay, Haruhi!",
+            "New Text": "Are you all right, Haruhi?!",
             "MT Text": "「You okay, Haruhi!」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -126,11 +128,12 @@
             "Text Position": 781,
             "Pointer Position": 504,
             "Original Text": "「……ちょっと痛いです」",
-            "New Text": "Ow, that hurts a little.",
+            "New Text": "......It hurts a little.",
             "MT Text": "Ow, that hurts a little.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",

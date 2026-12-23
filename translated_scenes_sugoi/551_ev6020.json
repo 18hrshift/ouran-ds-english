@@ -19,12 +19,12 @@
             "Text Position": 818,
             "Pointer Position": 198,
             "Original Text": "次に、真顔でたぬきそばのてんぷらを最初から",
-            "New Text": "Next, seriously try eating the\ntempura from the tanuki soba\nright away.",
+            "New Text": "Next, with a straight face, he\ntried to put the tanuki soba's\ntempura in from the start.",
             "MT Text": "Next, seriously, eat the tempura on the tanukisoba from the start",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -70,11 +70,12 @@
             "Text Position": 905,
             "Pointer Position": 290,
             "Original Text": "「あ、それはあとからのせるんです」",
-            "New Text": "Oh, I'll put that on later.",
+            "New Text": "Oh, that goes on afterward.",
             "MT Text": "Oh, I'll put that on later.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -105,11 +106,12 @@
             "Text Position": 946,
             "Pointer Position": 370,
             "Original Text": "「なるほど……」",
-            "New Text": "Oh, I see...",
+            "New Text": "I see...",
             "MT Text": "Oh, I see...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -118,12 +120,12 @@
             "Text Position": 958,
             "Pointer Position": 386,
             "Original Text": "そう言って、今度はきつねそばの乾燥あげに視",
-            "New Text": "Saying that, she pointed at the\ndried tempura from the fox\nnoodles.",
+            "New Text": "With that, he turned his gaze to\nthe dried fried tofu for the\nkitsune soba.",
             "MT Text": "Saying that, she looked at the dried tempura from the fox noodles this time.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -169,11 +171,12 @@
             "Text Position": 1041,
             "Pointer Position": 478,
             "Original Text": "「それは、最初から入れたままでいいんです」",
-            "New Text": "That's fine, just leave it in there\nfrom the start.",
+            "New Text": "That one, you leave in from the\nstart.",
             "MT Text": "That's fine, just leave it in there from the start.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -239,12 +242,12 @@
             "Text Position": 1139,
             "Pointer Position": 638,
             "Original Text": "「そうですか？　でもあとはお湯を入れて終わ",
-            "New Text": "Oh really? All you have to do is\nadd hot water and it's done.",
+            "New Text": "Is it? But all that's left is adding\nhot water.",
             "MT Text": "Oh really? But all you have to do is add hot water and it's done.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -290,11 +293,12 @@
             "Text Position": 1214,
             "Pointer Position": 730,
             "Original Text": "「そうか」",
-            "New Text": "Oh, really?",
+            "New Text": "I see.",
             "MT Text": "Oh, really?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -303,12 +307,12 @@
             "Text Position": 1225,
             "Pointer Position": 746,
             "Original Text": "ちょっと残念そうに、モリ先輩はもそもそとエ",
-            "New Text": "Mori-sempai looks a bit\ndisappointed as he fidgets and\ntakes off his apron.",
+            "New Text": "Looking a little disappointed,\nMori-senpai slowly took off his\napron.",
             "MT Text": "Morisei looked a little disappointed as he fidgeted and e",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

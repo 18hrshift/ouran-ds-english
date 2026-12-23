@@ -41,11 +41,12 @@
             "Text Position": 783,
             "Pointer Position": 312,
             "Original Text": "「ちょ、ちょっとハルヒっ」",
-            "New Text": "Hey, hold on Haruhi.",
+            "New Text": "H-Hey, Haruhi!",
             "MT Text": "Hey, hold on Haruhi.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29185,
@@ -76,11 +77,12 @@
             "Text Position": 815,
             "Pointer Position": 374,
             "Original Text": "「少しだけ背中、貸してて」",
-            "New Text": "Can I borrow your back for a sec?",
+            "New Text": "Let me borrow your back for a\nlittle bit.",
             "MT Text": "Can I borrow your back for a sec?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -102,7 +104,8 @@
             "Text Position": 853,
             "Pointer Position": 418,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -124,11 +127,12 @@
             "Text Position": 875,
             "Pointer Position": 462,
             "Original Text": "「水着だからどこにも寄りかかれないし……」",
-            "New Text": "I can't lean on anything since I'm\nin a swimsuit...",
+            "New Text": "I'm in a swimsuit, so I can't lean on\nanything...",
             "MT Text": "I can't lean on anything since I'm in a swimsuit...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -179,11 +183,12 @@
             "Text Position": 993,
             "Pointer Position": 534,
             "Original Text": "「……別にいいけど、【貸し】だからね」",
-            "New Text": "Whatever, but this is a favor,\nokay?",
+            "New Text": "...Fine, but you owe me one.",
             "MT Text": "Whatever, but this is a favor, okay?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -231,11 +236,12 @@
             "Text Position": 1081,
             "Pointer Position": 622,
             "Original Text": "「……そうだね」",
-            "New Text": "...yeah, you're right",
+            "New Text": "...I guess so.",
             "MT Text": "「...yeah, you're right」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -244,11 +250,12 @@
             "Text Position": 1102,
             "Pointer Position": 664,
             "Original Text": "突然、目の前の茂みが揺れた。何だろう？",
-            "New Text": "Suddenly, the bushes in front of\nme started shaking. What could it\nbe?",
+            "New Text": "Suddenly, the bushes in front of\nus rustled. What was that?",
             "MT Text": "Suddenly, the bushes in front of me started shaking. What could it be?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",

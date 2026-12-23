@@ -32,11 +32,12 @@
             "Text Position": 517,
             "Pointer Position": 276,
             "Original Text": "「わあ！　すっごくおいしい！？」",
-            "New Text": "Wow! This is super delicious!?",
+            "New Text": "Wow! It's super yummy?!",
             "MT Text": "Wow! This is super delicious!?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,11 +59,12 @@
             "Text Position": 553,
             "Pointer Position": 320,
             "Original Text": "「なっ……あれだけ人参に抵抗のあったハニー先輩が！？」",
-            "New Text": "Wh-...Honey-senpai who was so\nresistant to carrots!?",
+            "New Text": "Wha... Honey-senpai, who\nresisted carrots so much?!",
             "MT Text": "Wh-...Honey-senpai who was so resistant to carrots!?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -84,11 +86,12 @@
             "Text Position": 619,
             "Pointer Position": 364,
             "Original Text": "「全然、余裕で食べてるじゃん……」",
-            "New Text": "You're totally eating it with room\nto spare...",
+            "New Text": "He's eating it with no trouble at\nall...",
             "MT Text": "You're totally eating it with room to spare...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -110,11 +113,12 @@
             "Text Position": 669,
             "Pointer Position": 408,
             "Original Text": "「み、光邦……」",
-            "New Text": "M-Mitsu-kuni...",
+            "New Text": "M-Mitsukuni...",
             "MT Text": "「M-Mitsu-kuni...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -136,11 +140,12 @@
             "Text Position": 690,
             "Pointer Position": 452,
             "Original Text": "「えっと……これって？」",
-            "New Text": "Um... what's this?",
+            "New Text": "Um... what is this?",
             "MT Text": "「Um... what's this?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

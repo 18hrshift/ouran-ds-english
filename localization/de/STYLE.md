@@ -1,0 +1,11 @@
+# German (standard, informal "du")
+- Keep Senpai, -san, -kun, -chan, -sama, "Kyaa", Usa-chan, Host Club. Honey = Honey-senpai.
+- Students say "du" to each other (Haruhi to the senpai too). Groups: "ihr". Staff, servants, parents, strangers, and formal speech (Kyoya, Wang, Tamaki to Ranka): "Sie".
+- Haruhi narrates in first person. Characters who think Haruhi is a boy use masculine pronouns/nouns, and Haruhi refers to herself as a boy with guests; the hosts and Ranka, who know, use feminine in private.
+- Tamaki calls himself "Papa", Haruhi "Tochter", Kyoya "Mama"; guests are "Prinzessin". Twins call Tamaki "Milord".
+- Punctuation: standard German (no space before ! ? : ;). Quotes "..." in plain ASCII. Ellipsis "...".
+- commoner = Bürgerlicher/Bürgerliche (or "gemeiner Pöbel" for comedic Tamaki lines), commoner coffee = Bürgerlichen-Kaffee, debt = Schulden, host = Host, guest = Kundin/Gast, request = Anfrage, errands = Besorgungen, club room = Clubzimmer.
+- suspended = suspendiert, chairman = der Schulleiter, contest = Wettbewerb, Black Magic Club = Club für Schwarze Magie, products fair = Produktmesse, Kenran = Kenran-Akademie.
+- Supported special chars: ä ö ü ß Ä Ö Ü « » (all supported in dialogue_accents.NFTR).
+- Max 128 characters per line (4 rows of 32); aim under 110. Choices up to 30, speakers up to 16.
+- Format codes (`#Pos`, `#Scale`, etc.) and `\n` inside format-code lines must be preserved verbatim.

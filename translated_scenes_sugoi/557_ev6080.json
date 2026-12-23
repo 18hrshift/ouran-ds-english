@@ -32,11 +32,12 @@
             "Text Position": 870,
             "Pointer Position": 296,
             "Original Text": "「モリ先輩、大丈夫ですか！？」",
-            "New Text": "Are you okay, Mori-senpai!?",
+            "New Text": "Mori-senpai, are you all right?!",
             "MT Text": "Are you okay, Mori-senpai!?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,11 +59,12 @@
             "Text Position": 901,
             "Pointer Position": 340,
             "Original Text": "「…………ハルヒ、ケガはないのか」",
-            "New Text": "......Haruhi, are you hurt?",
+            "New Text": "......Haruhi, you're not hurt?",
             "MT Text": "......Haruhi, are you hurt?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -84,12 +86,12 @@
             "Text Position": 934,
             "Pointer Position": 384,
             "Original Text": "「ありません。あのナイフはおもちゃだったん",
-            "New Text": "Nope. That knife was just a toy.",
+            "New Text": "I'm not. That knife was a toy.",
             "MT Text": "Nope. That knife was just a toy.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -126,11 +128,12 @@
             "Text Position": 970,
             "Pointer Position": 440,
             "Original Text": "「……そうか」",
-            "New Text": "...oh, really?",
+            "New Text": "...I see.",
             "MT Text": "「...oh, really?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -152,11 +155,12 @@
             "Text Position": 990,
             "Pointer Position": 484,
             "Original Text": "「それより……、そのケガ……」",
-            "New Text": "More importantly... that\ninjury...",
+            "New Text": "More importantly... your\ninjury...",
             "MT Text": "More importantly... that injury...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -191,11 +195,12 @@
             "Text Position": 1039,
             "Pointer Position": 544,
             "Original Text": "モリ先輩は……、笑ってる。",
-            "New Text": "Mori-senpai is... laughing.",
+            "New Text": "Mori-senpai is... smiling.",
             "MT Text": "Mori-senpai is... laughing.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -204,12 +209,12 @@
             "Text Position": 1066,
             "Pointer Position": 560,
             "Original Text": "自分を安心させるために、無理に笑ってくれて",
-            "New Text": "You're forcing a smile to calm\nyourself down... I get it.",
+            "New Text": "He's forcing himself to smile to\nreassure me...",
             "MT Text": "Thanks for forcing a smile to make yourself feel better.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -246,11 +251,12 @@
             "Text Position": 1127,
             "Pointer Position": 616,
             "Original Text": "「ハルヒが無事なら、それでいい……」",
-            "New Text": "As long as Haruhi's okay, that's\nall that matters...",
+            "New Text": "As long as you're safe, Haruhi,\nthat's enough...",
             "MT Text": "「As long as Haruhi's okay, that's all that matters...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -268,12 +274,12 @@
             "Text Position": 1185,
             "Pointer Position": 664,
             "Original Text": "肩にそっと触れると……、モリ先輩の表情が優",
-            "New Text": "When I touched his shoulder...\nMori-senpai smiled gently.",
+            "New Text": "When I gently touched his\nshoulder... Mori-senpai's\nexpression softened into a\ngentle smile.",
             "MT Text": "When I gently touched his shoulder... Mori-senpai's expression softened",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -310,11 +316,12 @@
             "Text Position": 1246,
             "Pointer Position": 720,
             "Original Text": "「……ハルヒは、悪くない」",
-            "New Text": "......Haruhi's not so bad.",
+            "New Text": "...It's not your fault, Haruhi.",
             "MT Text": "......Haruhi's not so bad.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -349,11 +356,12 @@
             "Text Position": 1292,
             "Pointer Position": 780,
             "Original Text": "どうしてこの人は、こんなに優しいのかな。",
-            "New Text": "Why is this person so nice?",
+            "New Text": "Why is he so kind?",
             "MT Text": "Why is this person so nice?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -362,12 +370,12 @@
             "Text Position": 1319,
             "Pointer Position": 792,
             "Original Text": "自分がだまされて、人質にとられたせいで怪",
-            "New Text": "Even though I got tricked into\nbeing taken hostage and got\nhurt...",
+            "New Text": "Even though he got hurt because I\nwas tricked and taken\nhostage...",
             "MT Text": "I got played and taken hostage, so I'm pissed.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

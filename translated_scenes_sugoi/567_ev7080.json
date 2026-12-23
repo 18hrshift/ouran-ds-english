@@ -19,11 +19,12 @@
             "Text Position": 662,
             "Pointer Position": 218,
             "Original Text": "王",
-            "New Text": "Ou",
+            "New Text": "Wang",
             "MT Text": "Ou",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -32,11 +33,12 @@
             "Text Position": 664,
             "Pointer Position": 230,
             "Original Text": "「こんにちは、藤岡くん」",
-            "New Text": "Hey there, Fujio-kun.",
+            "New Text": "Hello, Fujioka-kun.",
             "MT Text": "Hey there, Fujio-kun.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -45,11 +47,12 @@
             "Text Position": 685,
             "Pointer Position": 246,
             "Original Text": "優しい口調だけど、どこか冷たい感じがする。",
-            "New Text": "She speaks softly, but there's\nsomething cold about her tone.",
+            "New Text": "His tone is gentle, but somehow\ncold.",
             "MT Text": "She speaks softly, but there's something cold about her tone.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,11 +61,12 @@
             "Text Position": 746,
             "Pointer Position": 278,
             "Original Text": "王",
-            "New Text": "Ou",
+            "New Text": "Wang",
             "MT Text": "Ou",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -71,12 +75,12 @@
             "Text Position": 748,
             "Pointer Position": 290,
             "Original Text": "「ずいぶんと早いお帰りですね。ホスト部はど",
-            "New Text": "You're back pretty early. What\nhappened with the Host Club?",
+            "New Text": "You're leaving quite early. What\nhappened to the Host Club?",
             "MT Text": "You're back pretty early. The host club is doin' what now?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -113,11 +117,12 @@
             "Text Position": 813,
             "Pointer Position": 346,
             "Original Text": "「いろいろあって……。今は活動停止中です」",
-            "New Text": "Things happened... We're on\nhiatus right now",
+            "New Text": "A lot happened... It's\nsuspended right now.",
             "MT Text": "「Things happened... We're on hiatus right now」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -126,11 +131,12 @@
             "Text Position": 857,
             "Pointer Position": 378,
             "Original Text": "王",
-            "New Text": "Ou",
+            "New Text": "Wang",
             "MT Text": "Ou",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -139,11 +145,12 @@
             "Text Position": 859,
             "Pointer Position": 390,
             "Original Text": "「……そんなことに。それは災難でしたね」",
-            "New Text": "......That was a real pain in the\nass.",
+            "New Text": "...I see. That's unfortunate.",
             "MT Text": "......That was a real pain in the ass.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -152,11 +159,12 @@
             "Text Position": 897,
             "Pointer Position": 422,
             "Original Text": "王",
-            "New Text": "Ou",
+            "New Text": "Wang",
             "MT Text": "Ou",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -165,12 +173,12 @@
             "Text Position": 899,
             "Pointer Position": 434,
             "Original Text": "「しかし、残念です。ホスト部運営について、",
-            "New Text": "However, that's too bad. I\nwanted to hear about how you\nmanage the Host Club...",
+            "New Text": "But what a shame. I was hoping to\nhear about how the Host Club is\nrun...",
             "MT Text": "However, it's a shame. About managing the Host Club,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -207,11 +215,12 @@
             "Text Position": 984,
             "Pointer Position": 490,
             "Original Text": "「すみません、せっかく来ていただいたのに」",
-            "New Text": "Sorry to bother you, even\nthough you came all this way.",
+            "New Text": "I'm sorry, after you came all this\nway.",
             "MT Text": "Sorry to bother you, even though you came all this way.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -220,11 +229,12 @@
             "Text Position": 1039,
             "Pointer Position": 522,
             "Original Text": "王",
-            "New Text": "Ou",
+            "New Text": "Wang",
             "MT Text": "Ou",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -233,12 +243,12 @@
             "Text Position": 1041,
             "Pointer Position": 534,
             "Original Text": "「いえ、アポイントメントもなく伺った私の不",
-            "New Text": "No, it's my mistake for coming\nwithout an appointment.",
+            "New Text": "No, it's my own mistake for coming\nwithout an appointment.",
             "MT Text": "No, I came without an appointment, so it's my fault.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -262,11 +272,12 @@
             "Text Position": 1095,
             "Pointer Position": 578,
             "Original Text": "王",
-            "New Text": "Ou",
+            "New Text": "Wang",
             "MT Text": "Ou",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -275,12 +286,12 @@
             "Text Position": 1097,
             "Pointer Position": 590,
             "Original Text": "「……今日は、先生がたにごあいさつをして戻",
-            "New Text": "...Then let's head back after\nsaying hello to the teachers.",
+            "New Text": "...Today, I'll just pay my\nrespects to the teachers and go\nback.",
             "MT Text": "...Today, I have to go back after greeting the teachers.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

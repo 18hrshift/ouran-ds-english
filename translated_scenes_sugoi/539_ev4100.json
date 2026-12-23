@@ -19,12 +19,12 @@
             "Text Position": 1026,
             "Pointer Position": 258,
             "Original Text": "みんなで一緒に物陰へ隠れたとき、環先輩の声",
-            "New Text": "When we all hid behind something\ntogether, I heard Senpai's\nvoice.",
+            "New Text": "Just as we all hid behind\nsomething together, we heard\nTamaki-senpai's voice.",
             "MT Text": "When we all hid behind something together, Senpai's voice",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -61,11 +61,12 @@
             "Text Position": 1098,
             "Pointer Position": 314,
             "Original Text": "「おーい、どこに隠れているのだー」",
-            "New Text": "Hey, where are you hiding?",
+            "New Text": "Heeey, where are you hiiiding?",
             "MT Text": "Hey, where are you hiding?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -87,11 +88,12 @@
             "Text Position": 1130,
             "Pointer Position": 358,
             "Original Text": "「ハルヒー、きょーーーやーーーー……」",
-            "New Text": "Haruhi, wha-what happened\ntoday...",
+            "New Text": "Haruhiii, Kyooooyaaaa...",
             "MT Text": "「Haruhi, wha-what happened today...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -100,12 +102,12 @@
             "Text Position": 1164,
             "Pointer Position": 374,
             "Original Text": "かくれんぼなんだから、誰も答えるわけがない",
-            "New Text": "It's hide-and-seek, so nobody's\ngoing to answer...",
+            "New Text": "It's hide-and-seek, so obviously\nno one's going to answer...",
             "MT Text": "It's hide and seek, so nobody's gonna answer.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -195,11 +197,12 @@
             "Text Position": 1261,
             "Pointer Position": 638,
             "Original Text": "「ぷっ、くくくく……」",
-            "New Text": "Ha, hehehe...",
+            "New Text": "Pfft, hehehe...",
             "MT Text": "Ha, hehehe...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -230,11 +233,12 @@
             "Text Position": 1287,
             "Pointer Position": 756,
             "Original Text": "「くっ、はは……」",
-            "New Text": "Kuh, hah...",
+            "New Text": "Heh, haha...",
             "MT Text": "Kuh, hah...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -243,11 +247,12 @@
             "Text Position": 1298,
             "Pointer Position": 772,
             "Original Text": "つい笑ってしまう。",
-            "New Text": "I can't help but laugh.",
+            "New Text": "I couldn't help laughing.",
             "MT Text": "I can't help but laugh.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -278,11 +283,12 @@
             "Text Position": 1332,
             "Pointer Position": 850,
             "Original Text": "「これからもさ、ずっと一緒にいようよ」",
-            "New Text": "Let's stay together from now on,\nokay?",
+            "New Text": "From now on too, let's always\nstay together.",
             "MT Text": "Let's stay together from now on, okay?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -304,12 +310,12 @@
             "Text Position": 1376,
             "Pointer Position": 894,
             "Original Text": "「なに言ってんの馨？　そんなの当たり前じゃ",
-            "New Text": "What are you saying, Kaoru? Of\ncourse it is. H-Haruhi?",
+            "New Text": "What are you saying, Kaoru? That\ngoes without saying. Right,\nHaruhi?",
             "MT Text": "What are you talking about, Kaoru? That's a given.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -346,11 +352,12 @@
             "Text Position": 1436,
             "Pointer Position": 950,
             "Original Text": "「うん、そうだね」",
-            "New Text": "Yeah, that's right",
+            "New Text": "Yeah, that's right.",
             "MT Text": "Yeah, that's right",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -359,11 +366,12 @@
             "Text Position": 1454,
             "Pointer Position": 966,
             "Original Text": "これからもずっと一緒に――。",
-            "New Text": "I want to be with you forever--.",
+            "New Text": "From now on, always together--",
             "MT Text": "I want to be with you forever――.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

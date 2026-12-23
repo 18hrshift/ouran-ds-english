@@ -32,11 +32,12 @@
             "Text Position": 797,
             "Pointer Position": 278,
             "Original Text": "「そういうこと、するんだ……」",
-            "New Text": "That's what you're gonna do...",
+            "New Text": "So that's how you're going to play\nit...",
             "MT Text": "That's what you're gonna do...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -45,12 +46,12 @@
             "Text Position": 827,
             "Pointer Position": 294,
             "Original Text": "馨は低い声でつぶやきながら、右手でネクタイ",
-            "New Text": "Kaoru mutters under his breath\nas he loosens his tie with his right\nhand.",
+            "New Text": "Kaoru muttered in a low voice and\nloosened his tie with his right\nhand.",
             "MT Text": "Kane muttered in a low voice while tugging at his tie with his right hand.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -113,12 +114,12 @@
             "Text Position": 933,
             "Pointer Position": 394,
             "Original Text": "「反抗的だねえ常陸院くんは。……いいよ、順",
-            "New Text": "You're so rebellious,\nHitachiin-kun... Fine, it's just\nmy turn now.",
+            "New Text": "Defiant, aren't you,\nHitachiin-kun. ...Fine, we'll\njust change the order.",
             "MT Text": "「You're so rebellious, Hitachiin-kun... Fine, whatever, go ahead and do it your way, Jun.」",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -155,11 +156,12 @@
             "Text Position": 1014,
             "Pointer Position": 450,
             "Original Text": "「顔は……」",
-            "New Text": "My face is...",
+            "New Text": "Not the face...",
             "MT Text": "My face is...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -181,11 +183,12 @@
             "Text Position": 1041,
             "Pointer Position": 494,
             "Original Text": "「殴らないように、でしょ」",
-            "New Text": "Don't hit me, okay?",
+            "New Text": "Don't hit it, right?",
             "MT Text": "Don't hit me, okay?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -194,11 +197,12 @@
             "Text Position": 1060,
             "Pointer Position": 510,
             "Original Text": "そう言って、２人がニヤっと笑う。",
-            "New Text": "Saying that, the two of them\ngrin.",
+            "New Text": "The two of them said that with a\nsmirk.",
             "MT Text": "Saying that, the two of them grin.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -220,11 +224,12 @@
             "Text Position": 1099,
             "Pointer Position": 554,
             "Original Text": "「ハルヒはさがってて」",
-            "New Text": "Haruhi's looking for it.",
+            "New Text": "Stay back, Haruhi.",
             "MT Text": "Haruhi's looking for it.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -259,11 +264,12 @@
             "Text Position": 1133,
             "Pointer Position": 614,
             "Original Text": "このままじゃ馨があぶない。",
-            "New Text": "Kaoru will be in trouble if this\nkeeps up.",
+            "New Text": "Kaoru's in danger like this.",
             "MT Text": "Kane will be in trouble if this keeps up.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -272,11 +278,12 @@
             "Text Position": 1175,
             "Pointer Position": 640,
             "Original Text": "そう思った瞬間――。",
-            "New Text": "The moment I thought that--.",
+            "New Text": "The moment I thought that--",
             "MT Text": "The moment I thought that--.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29952,
@@ -316,12 +323,12 @@
             "Text Position": 1219,
             "Pointer Position": 720,
             "Original Text": "「そこまでだ！　うちの部員に手を出すのはや",
-            "New Text": "That's enough! Don't you dare lay\na hand on our club members!",
+            "New Text": "That's enough! I'll have you stop\nlaying hands on our club\nmembers.",
             "MT Text": "That's enough! Don't you dare lay a hand on our club members!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

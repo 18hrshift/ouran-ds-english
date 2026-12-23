@@ -41,11 +41,12 @@
             "Text Position": 646,
             "Pointer Position": 258,
             "Original Text": "「…………これを」",
-            "New Text": ".........this",
+            "New Text": "......Here.",
             "MT Text": "「.........this」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -54,11 +55,12 @@
             "Text Position": 659,
             "Pointer Position": 274,
             "Original Text": "モリ先輩は、すっと赤いバラを差し出す。",
-            "New Text": "Mori-senpai smoothly extends a\nred rose.",
+            "New Text": "Mori-senpai quietly held out a red\nrose.",
             "MT Text": "Mori-senpai smoothly extends a red rose.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -80,11 +82,12 @@
             "Text Position": 705,
             "Pointer Position": 318,
             "Original Text": "「自分にですか？」",
-            "New Text": "Are you talking about yourself?",
+            "New Text": "For me?",
             "MT Text": "Are you talking about yourself?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -106,11 +109,12 @@
             "Text Position": 740,
             "Pointer Position": 362,
             "Original Text": "「……ああ」",
-            "New Text": "...yeah",
+            "New Text": "...Yeah.",
             "MT Text": "「...yeah」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -119,12 +123,12 @@
             "Text Position": 747,
             "Pointer Position": 378,
             "Original Text": "どうしてバラをプレゼントしてくれるのかよく",
-            "New Text": "I don't understand why you keep\ngiving me roses...",
+            "New Text": "I don't really get why he's giving\nme a rose...",
             "MT Text": "I wonder why you keep giving me roses...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -170,11 +174,12 @@
             "Text Position": 815,
             "Pointer Position": 450,
             "Original Text": "「努力は、人を裏切らない……」",
-            "New Text": "Effort never fails you...",
+            "New Text": "Hard work never betrays you...",
             "MT Text": "Effort never fails you...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -183,12 +188,12 @@
             "Text Position": 840,
             "Pointer Position": 466,
             "Original Text": "……あ。もしかして、自分で考えるって言った",
-            "New Text": "...Oh. Maybe this is my reward\nfor telling you to think for\nyourself.",
+            "New Text": "...Oh. Maybe it's a reward for\nsaying I'd figure it out myself.",
             "MT Text": "...Oh. Maybe I told you to think for yourself.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -225,12 +230,12 @@
             "Text Position": 913,
             "Pointer Position": 522,
             "Original Text": "「……役に立てないかもしれないが、何かあれ",
-            "New Text": "... I might not be much help, but\nif you need anything, let me\nknow.",
+            "New Text": "...I might not be much help, but\nif you need anything, let me\nknow.",
             "MT Text": "...I might not be much help, but there's something about that.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -267,11 +272,12 @@
             "Text Position": 987,
             "Pointer Position": 578,
             "Original Text": "「モリ先輩……、ありがとうございます」",
-            "New Text": "Mori-senpai... thanks a lot",
+            "New Text": "Mori-senpai... thank you.",
             "MT Text": "「Mori-senpai... thanks a lot」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

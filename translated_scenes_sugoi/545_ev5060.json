@@ -32,11 +32,12 @@
             "Text Position": 797,
             "Pointer Position": 376,
             "Original Text": "「ハルちゃーーーーーーーん！」",
-            "New Text": "Haaru-chaaaaaaaaaaaaaan!",
+            "New Text": "Haru-chaaaaaan!",
             "MT Text": "Haaru-chaaaaaaaaaaaaaan!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -45,12 +46,12 @@
             "Text Position": 821,
             "Pointer Position": 392,
             "Original Text": "自分の姿を見つけると、ハニー先輩は小犬みた",
-            "New Text": "When she spotted herself,\nHoney-senpai ran over like a little\npuppy and hugged me!",
+            "New Text": "As soon as he saw me,\nHoney-senpai ran over like a\npuppy and hugged me.",
             "MT Text": "When she saw herself, Honey-senpai looked like a little puppy.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -87,12 +88,12 @@
             "Text Position": 909,
             "Pointer Position": 448,
             "Original Text": "「だから離れちゃダメだって、あれだけ言った",
-            "New Text": "That's why I said a million\ntimes not to leave!",
+            "New Text": "I told you over and over not to\nwander off, didn't I?",
             "MT Text": "I told you a million times not to go",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -129,11 +130,12 @@
             "Text Position": 961,
             "Pointer Position": 560,
             "Original Text": "「ごめんねハルちゃん。ぼく、僕……」",
-            "New Text": "Sorry, Haru-chan. I... I...",
+            "New Text": "I'm sorry, Haru-chan. I, I...",
             "MT Text": "Sorry, Haru-chan. I... I...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -155,12 +157,12 @@
             "Text Position": 994,
             "Pointer Position": 604,
             "Original Text": "「もういいですよ。今度からは気をつけてくだ",
-            "New Text": "That's enough. Please be more\ncareful next time.",
+            "New Text": "It's okay now. Just be careful\nfrom now on.",
             "MT Text": "Okay, that's enough. Please be more careful next time.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -197,11 +199,12 @@
             "Text Position": 1047,
             "Pointer Position": 660,
             "Original Text": "「……うん、わかった」",
-            "New Text": "...okay, got it",
+            "New Text": "...Okay, I will.",
             "MT Text": "「...okay, got it」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -210,11 +213,12 @@
             "Text Position": 1062,
             "Pointer Position": 732,
             "Original Text": "とにかく、無事に見つかって良かった。",
-            "New Text": "Glad we found you safe and\nsound.",
+            "New Text": "Anyway, I'm just glad I found him\nsafe.",
             "MT Text": "Glad we found you safe and sound.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

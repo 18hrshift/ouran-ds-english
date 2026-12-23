@@ -5,8 +5,9 @@ It contains the verified patch, layout conversion patch, Python patcher,
 manifest/checksums, instructions, test checklist and credits. No ROM is included.
 The original dialogue font is used. Old narrow-font patches are historical.
 
-Current source includes 144 main/event JSON scripts matching the revision 5
-candidate manifest, subtitle cues, tools, tests, and refreshed review files.
+Current source includes the 144 main/event JSON scripts used in Beta 1 revision
+9.1, six AI translations of them (see localization/README.md), subtitle cues,
+tools and tests. The review files still show the revision 5 text.
 The reviewer CSV contains 22,330 dialogue, choice and chapter-name rows.
 
 ROMs, saves, extracted fonts, game artwork, local builds and dependencies are

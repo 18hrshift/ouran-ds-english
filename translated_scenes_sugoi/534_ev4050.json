@@ -19,12 +19,12 @@
             "Text Position": 758,
             "Pointer Position": 244,
             "Original Text": "馨は、男の子がお兄ちゃんに抱きついて泣いて",
-            "New Text": "Kaoru was staring intently at the\nscene of the boy hugging his\nbrother and crying.",
+            "New Text": "Kaoru watched intently as the\nboy hugged his brother and\ncried.",
             "MT Text": "Kane was upset because the boy hugged his brother and cried",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -61,11 +61,12 @@
             "Text Position": 845,
             "Pointer Position": 300,
             "Original Text": "「兄弟はやっぱり、一緒じゃないとね」",
-            "New Text": "Brothers are just not the same\nwithout each other.",
+            "New Text": "Brothers really should stay\ntogether, huh.",
             "MT Text": "Brothers are just not the same without each other.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -74,12 +75,12 @@
             "Text Position": 895,
             "Pointer Position": 316,
             "Original Text": "そうつぶやく馨の目には、うっすらと涙が浮か",
-            "New Text": "A faint tear glistened in Kaoru's\neyes as he muttered that.",
+            "New Text": "As he murmured that, Kaoru's\neyes were faintly wet with tears.",
             "MT Text": "A faint tear glistened in Kanade's eyes as she muttered that.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -156,12 +157,12 @@
             "Text Position": 1000,
             "Pointer Position": 444,
             "Original Text": "ハンカチでそっと涙をふくと、馨は恥ずかしそ",
-            "New Text": "Kaoru wiped his tears gently with\na handkerchief and smiled\nbashfully.",
+            "New Text": "Kaoru gently wiped his tears with\na handkerchief and smiled\nbashfully.",
             "MT Text": "Kanei wiped his tears gently with a handkerchief and felt embarrassed as hell.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -198,11 +199,12 @@
             "Text Position": 1075,
             "Pointer Position": 500,
             "Original Text": "「……変なとこ、見られちゃったね」",
-            "New Text": "...You got a peek at some weird\nstuff, huh?",
+            "New Text": "...You saw something\nembarrassing, huh.",
             "MT Text": "...You got a peek at some weird stuff, huh?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -224,12 +226,12 @@
             "Text Position": 1124,
             "Pointer Position": 544,
             "Original Text": "「そんなことないよ。馨が意外と面倒見がいいっ",
-            "New Text": "That's not true! I found out Kaoru\ncan be pretty caring after all!",
+            "New Text": "Not at all. I found out you're\nsurprisingly good at looking\nafter people.",
             "MT Text": "It's not like that. Kaneyasu is surprisingly considerate.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -266,11 +268,12 @@
             "Text Position": 1195,
             "Pointer Position": 600,
             "Original Text": "「そんなこと……」",
-            "New Text": "I can't believe that...",
+            "New Text": "That's not...",
             "MT Text": "「I can't believe that...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -292,11 +295,12 @@
             "Text Position": 1224,
             "Pointer Position": 644,
             "Original Text": "「あの子たち、２人とも会えて良かったね」",
-            "New Text": "It's great we got to meet both of\nthem.",
+            "New Text": "I'm glad those two found each\nother.",
             "MT Text": "It's great we got to meet both of them.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -318,11 +322,12 @@
             "Text Position": 1268,
             "Pointer Position": 688,
             "Original Text": "「……うん」",
-            "New Text": "...yeah",
+            "New Text": "...Yeah.",
             "MT Text": "「...yeah」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

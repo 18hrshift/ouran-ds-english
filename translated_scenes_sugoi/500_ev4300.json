@@ -32,11 +32,12 @@
             "Text Position": 1126,
             "Pointer Position": 276,
             "Original Text": "「だから……自分はここに座らせてもらうね」",
-            "New Text": "So... I'll go ahead and sit here,\nthen.",
+            "New Text": "So... I'll sit right here.",
             "MT Text": "So... I'll go ahead and sit here, then.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -45,11 +46,12 @@
             "Text Position": 1165,
             "Pointer Position": 292,
             "Original Text": "馨を座らせてから、真ん中に自分が座る。",
-            "New Text": "I seat Kaoru, then sit between\nthem.",
+            "New Text": "I had Kaoru sit down, then sat\nbetween them.",
             "MT Text": "I make Kanae sit down and then take a seat in the middle.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -58,11 +60,12 @@
             "Text Position": 1201,
             "Pointer Position": 308,
             "Original Text": "目の前には微笑ましい光景を見るように、にこにこと笑っているお客様たち。",
-            "New Text": "In front of me were customers\nsmiling sweetly, grinning from ear\nto ear at the heartwarming\nscene.",
+            "New Text": "In front of us, the guests were\nbeaming, as if watching a\nheartwarming scene.",
             "MT Text": "In front of me were customers smiling sweetly, grinning from ear to ear at the heartwarming scene.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -84,11 +87,12 @@
             "Text Position": 1306,
             "Pointer Position": 352,
             "Original Text": "「ハルヒくんと馨くん、光くんは仲がよろしいのね」",
-            "New Text": "Haruhi-kun, Kaoru-kun, and\nHikaru-kun are close, aren't\nthey?",
+            "New Text": "Haruhi-kun, Kaoru-kun, and\nHikaru-kun are such good\nfriends.",
             "MT Text": "Haruhikun and Kaoru-kun are pretty close with Hikarukun, huh?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -97,11 +101,12 @@
             "Text Position": 1367,
             "Pointer Position": 384,
             "Original Text": "お客様Ｂ",
-            "New Text": "Customer B",
+            "New Text": "Guest B",
             "MT Text": "Customer B",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -110,11 +115,12 @@
             "Text Position": 1377,
             "Pointer Position": 396,
             "Original Text": "「クラスも一緒でしたわよね？　確かお席も近かったような……」",
-            "New Text": "We were also in the same class,\nright? I think our seats were\nclose too...",
+            "New Text": "You're in the same class too,\naren't you? And I think your seats\nare close together...",
             "MT Text": "We were also in the same class, right? I think our seats were close too...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -136,11 +142,12 @@
             "Text Position": 1457,
             "Pointer Position": 440,
             "Original Text": "「そうだね。今座ってるみたいな感じかな」",
-            "New Text": "Yeah, I guess it's like I'm sitting\nthere.",
+            "New Text": "That's right. Kind of like how\nwe're sitting now.",
             "MT Text": "Yeah, I guess it's like I'm sitting there.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -149,11 +156,12 @@
             "Text Position": 1499,
             "Pointer Position": 456,
             "Original Text": "お客様Ｃ",
-            "New Text": "Customer C",
+            "New Text": "Guest C",
             "MT Text": "Customer C",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -162,11 +170,12 @@
             "Text Position": 1509,
             "Pointer Position": 484,
             "Original Text": "「まあ！　本当に仲がよろしいのね」",
-            "New Text": "Oh! You guys really are close,\nhuh?",
+            "New Text": "Oh my! You really are close.",
             "MT Text": "Oh! You guys really are close, huh?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -227,11 +236,12 @@
             "Text Position": 1585,
             "Pointer Position": 604,
             "Original Text": "お客様Ｂ",
-            "New Text": "Customer B",
+            "New Text": "Guest B",
             "MT Text": "Customer B",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -240,11 +250,12 @@
             "Text Position": 1595,
             "Pointer Position": 616,
             "Original Text": "「私たちは光くんと馨くんの素晴らしきシンメトリーの世界には恐れ多くて入れませんもの」",
-            "New Text": "We're too scared to enter the\nwonderful symmetrical world of\nHikaru-kun and Kaoru-kun.",
+            "New Text": "We would never dare enter\nHikaru-kun and Kaoru-kun's\nwonderful world of symmetry.",
             "MT Text": "We're too scared to enter the wonderful symmetrical world of Hikaru-kun and Kaoru-kun.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -253,11 +264,12 @@
             "Text Position": 1681,
             "Pointer Position": 632,
             "Original Text": "お客様Ｃ",
-            "New Text": "Customer C",
+            "New Text": "Guest C",
             "MT Text": "Customer C",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -266,11 +278,12 @@
             "Text Position": 1691,
             "Pointer Position": 660,
             "Original Text": "「ええ、ハルヒくんだからこそ入れるのかもしれませんわね」",
-            "New Text": "Yeah, maybe it's because it's\nHaruhiku.",
+            "New Text": "Yes, perhaps only Haruhi-kun\ncould get in.",
             "MT Text": "Yeah, maybe it's because it's Haruhiku.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -279,11 +292,12 @@
             "Text Position": 1730,
             "Pointer Position": 676,
             "Original Text": "うーん、確かにガードは固そうだけど……結構単純だけどね、光と馨って。",
-            "New Text": "They seem guarded, but Hikaru\nand Kaoru are pretty simple.",
+            "New Text": "Hmm, their guard does look\ntight... but Hikaru and Kaoru\nare actually pretty simple.",
             "MT Text": "Hmm, yeah, their defense is solid... but they're pretty simple, Hikaru and Kaname.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -305,11 +319,12 @@
             "Text Position": 1794,
             "Pointer Position": 720,
             "Original Text": "「まあ、こいつは特別だからね～」",
-            "New Text": "Well, he's special, you know?",
+            "New Text": "Well, this one's special!",
             "MT Text": "Well, he's special, you know?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -331,11 +346,12 @@
             "Text Position": 1828,
             "Pointer Position": 764,
             "Original Text": "「そうそう」",
-            "New Text": "Yeah, that's right",
+            "New Text": "That's right.",
             "MT Text": "Yeah, that's right",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -357,11 +373,12 @@
             "Text Position": 1860,
             "Pointer Position": 808,
             "Original Text": "「だってハルヒはうちの養子だもんね、養子」",
-            "New Text": "Cause Haruhi's my adopted\ndaughter, right, adoption?",
+            "New Text": "'Cause Haruhi is our adopted kid.\nAdopted.",
             "MT Text": "Cause Haruhi's my adopted daughter, right, adoption?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -383,11 +400,12 @@
             "Text Position": 1918,
             "Pointer Position": 852,
             "Original Text": "「はあ……でも実の父が１人いるんですけど」",
-            "New Text": "Ha... but I do have one real dad.",
+            "New Text": "Sigh... But I do have an actual\nfather.",
             "MT Text": "Ha... but I do have one real dad.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -409,11 +427,12 @@
             "Text Position": 1965,
             "Pointer Position": 896,
             "Original Text": "「ならハルヒのパパさんも含めて常陸院がバックアップすれば良いじゃん」",
-            "New Text": "Then just have Haruhiko's dad\nback up the Hitachiin too",
+            "New Text": "Then the Hitachiin family can just\nback everyone up, Haruhi's dad\nincluded.",
             "MT Text": "「Then just have Haruhiko's dad back up the Hitachiin too」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -422,11 +441,12 @@
             "Text Position": 2020,
             "Pointer Position": 912,
             "Original Text": "そうゆう問題でもないと思うんだけど……。でも、２人があんまり真剣だから否定するのも忍びなくて。",
-            "New Text": "I don't see a problem... but\nthey're so serious about it, I\nfeel bad just brushing them off.",
+            "New Text": "I don't think that's the point...\nbut they were so serious, I didn't\nhave the heart to say no.",
             "MT Text": "I don't really think it's a problem... but since they're both so serious about it, I feel weird just brushing them off.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -461,11 +481,12 @@
             "Text Position": 2142,
             "Pointer Position": 972,
             "Original Text": "「……それも良いかもね」",
-            "New Text": "......that might be good too",
+            "New Text": "...That might be nice.",
             "MT Text": "「......that might be good too」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -491,7 +512,8 @@
             "MT Text": "!!??",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -513,11 +535,12 @@
             "Text Position": 2194,
             "Pointer Position": 1060,
             "Original Text": "「なーんて、冗談だよ。冗談」",
-            "New Text": "Jeez, just kidding. Just\nkidding.",
+            "New Text": "Just kidding. Kidding.",
             "MT Text": "Jeez, just kidding. Just kidding.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

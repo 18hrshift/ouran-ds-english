@@ -58,12 +58,12 @@
             "Text Position": 1919,
             "Pointer Position": 316,
             "Original Text": "「口には合わないが、食べられないこともない",
-            "New Text": "It doesn't taste great, but I\nguess it's not bad.",
+            "New Text": "It's not to my taste, but it isn't\ninedible.",
             "MT Text": "It doesn't taste great, but it's not bad either.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -87,12 +87,12 @@
             "Text Position": 1968,
             "Pointer Position": 344,
             "Original Text": "あ、やっぱり……。でも食べられるならいいよ",
-            "New Text": "Ah, I knew it... But if they're\nedible, that's okay, right?",
+            "New Text": "Ah, I figured... But as long as\nhe can eat it, that's fine.",
             "MT Text": "Ah, I knew it... But if you can eat them, that's fine.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -129,11 +129,12 @@
             "Text Position": 2032,
             "Pointer Position": 400,
             "Original Text": "「おまえは、そのサラダだけで足りるのか？」",
-            "New Text": "Are you gonna be okay on just\nthat salad?",
+            "New Text": "Is that salad enough for you?",
             "MT Text": "Are you gonna be okay on just that salad?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -155,11 +156,12 @@
             "Text Position": 2079,
             "Pointer Position": 444,
             "Original Text": "「はい、自分は食べてきてますから」",
-            "New Text": "Yeah, I've already eaten.",
+            "New Text": "Yes, I already ate before I came.",
             "MT Text": "Yeah, I've already eaten.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -168,12 +170,12 @@
             "Text Position": 2104,
             "Pointer Position": 460,
             "Original Text": "そういう訳で、新発売のサラダを選んだんだけ",
-            "New Text": "I picked the new salad... Turns\nout teriyaki chicken goes\nsurprisingly well with it!",
+            "New Text": "That's why I picked the new\nsalad... and it's really good.\nTeriyaki chicken and salad go\nsurprisingly well together.",
             "MT Text": "That's why I picked the new salad.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -212,12 +214,12 @@
             "Text Position": 2188,
             "Pointer Position": 500,
             "Original Text": "簡単そうだから、今度お父さんにも作ってあげ",
-            "New Text": "It looks easy, so maybe I'll make\nsome for Dad next time!",
+            "New Text": "It looks easy, so maybe I'll make it\nfor Dad sometime.",
             "MT Text": "It looks easy, so next time I'll make some for dad too.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -254,7 +256,8 @@
             "Text Position": 2250,
             "Pointer Position": 556,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -263,11 +266,12 @@
             "Text Position": 2266,
             "Pointer Position": 572,
             "Original Text": "あれ？　……鏡夜先輩がじっと見てる？",
-            "New Text": "Huh? ...Is Kyoya-senpai staring\nat me?",
+            "New Text": "Huh? ...Is Kyoya-senpai\nstaring?",
             "MT Text": "Huh? ...Is Kyouya-senpai staring at me?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -276,12 +280,12 @@
             "Text Position": 2304,
             "Pointer Position": 588,
             "Original Text": "視線の先は……、サラダ。たった今チキンとサ",
-            "New Text": "He's eyeing the salad... or my\nfork, which just speared chicken\nand vegetables...",
+            "New Text": "He's looking at... the salad. Or\nmaybe at my fork, which just\nspeared some chicken and\nsalad...",
             "MT Text": "His gaze was fixed on... a salad. Just now, chicken and sa",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene manual 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -351,11 +355,12 @@
             "Text Position": 2406,
             "Pointer Position": 710,
             "Original Text": "「お、おい……」",
-            "New Text": "Oi... hey...",
+            "New Text": "H-Hey...",
             "MT Text": "Oi... hey...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -390,12 +395,12 @@
             "Text Position": 2434,
             "Pointer Position": 770,
             "Original Text": "チキンとサラダを突き刺したフォークを、先輩",
-            "New Text": "I aim the fork with chicken and\nsalad at Senior's mouth.",
+            "New Text": "I held my fork with the chicken and\nsalad up to his mouth.",
             "MT Text": "Senior, here's a fork with chicken and salad on it.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -432,7 +437,8 @@
             "Text Position": 2495,
             "Pointer Position": 826,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -441,11 +447,12 @@
             "Text Position": 2511,
             "Pointer Position": 842,
             "Original Text": "あれ、いらないのかな？",
-            "New Text": "Oh, do you not need that?",
+            "New Text": "Huh, he doesn't want it?",
             "MT Text": "Oh, do you not need that?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -454,12 +461,12 @@
             "Text Position": 2536,
             "Pointer Position": 858,
             "Original Text": "あ、そうか……。こういうのは、別のお皿に取",
-            "New Text": "Oh, I see... You're supposed to\nput this on a different plate.",
+            "New Text": "Oh, right... With this sort of\nthing, you have to put it on a\nseparate plate.",
             "MT Text": "Oh, I see... You're supposed to put this on a different plate.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -496,11 +503,12 @@
             "Text Position": 2604,
             "Pointer Position": 914,
             "Original Text": "「すみません、つい」",
-            "New Text": "Sorry, I couldn't help myself.",
+            "New Text": "Sorry, I didn't think.",
             "MT Text": "Sorry, I couldn't help myself.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -531,7 +539,8 @@
             "Text Position": 2645,
             "Pointer Position": 1030,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -540,12 +549,12 @@
             "Text Position": 2661,
             "Pointer Position": 1074,
             "Original Text": "手を引こうとしたとき、鏡夜先輩が食べてくれ",
-            "New Text": "When I reached for your hand,\nKyoya-senpai ate it instead!",
+            "New Text": "Just as I started to pull my hand\nback, Kyoya-senpai ate it.",
             "MT Text": "When I tried to hold her hand, Kyouno-senpai ate it instead.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -591,12 +600,12 @@
             "Text Position": 2734,
             "Pointer Position": 1166,
             "Original Text": "「なんだ？　こんなところで周りの目を気にし",
-            "New Text": "What's up? Worrying about what\nothers think here doesn't make\nsense.",
+            "New Text": "What? There's no point worrying\nabout what people think in a place\nlike this.",
             "MT Text": "What's up? Worrying about other people's eyes here?",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -642,12 +651,12 @@
             "Text Position": 2810,
             "Pointer Position": 1258,
             "Original Text": "「……まあ、いきなりフォークを突き出された",
-            "New Text": "Well, to be honest, I was a bit\nstartled when he suddenly thrust\na fork at me.",
+            "New Text": "...Though I was a little\nsurprised when you suddenly\nstuck a fork in my face.",
             "MT Text": "Well, I mean, he just suddenly thrust a fork at me.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -684,12 +693,12 @@
             "Text Position": 2894,
             "Pointer Position": 1314,
             "Original Text": "「お行儀が悪くてすみませんね。サラダを見て",
-            "New Text": "Sorry for my bad manners. I\nthought you wanted the salad\nsince you were looking at it.",
+            "New Text": "Sorry for my bad manners. You\nwere looking at the salad, so I\nthought you wanted some.",
             "MT Text": "Sorry for being so rude. Look at the salad.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -726,12 +735,12 @@
             "Text Position": 2985,
             "Pointer Position": 1370,
             "Original Text": "「いや……、おまえ、サラダにドレッシングを",
-            "New Text": "No... You put dressing on your\nsalad...",
+            "New Text": "No... You put dressing on your\nsalad, didn't you?",
             "MT Text": "No... you put dressing on your salad...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -768,11 +777,12 @@
             "Text Position": 3030,
             "Pointer Position": 1426,
             "Original Text": "「かけましたけど？」",
-            "New Text": "Did I call you?",
+            "New Text": "I did. Why?",
             "MT Text": "Did I call you?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -781,12 +791,12 @@
             "Text Position": 3045,
             "Pointer Position": 1442,
             "Original Text": "サラダについてきたし。そういうものだと思っ",
-            "New Text": "I got a salad too. I thought that\nwas how it would be...",
+            "New Text": "It came with the salad. I thought\nthat's what you're supposed to\ndo...",
             "MT Text": "I got a salad too. I guess that's how it goes.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -823,12 +833,12 @@
             "Text Position": 3106,
             "Pointer Position": 1498,
             "Original Text": "「フレンチドレッシングをかけたサラダに、和",
-            "New Text": "How about salad with French\ndressing and Japanese-style\ngrilled teriyaki chicken?",
+            "New Text": "I was only wondering how\nJapanese-style teriyaki chicken\nwould go with a salad in French\ndressing.",
             "MT Text": "Salad with French dressing, and Japanese-style",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -867,12 +877,12 @@
             "Text Position": 3187,
             "Pointer Position": 1538,
             "Original Text": "…………そんなことを考えてたんですか。それ",
-            "New Text": "...You were thinking that? You\ncould've asked. But I got to eat\nit, so it's good.",
+            "New Text": "......That's what he was\nthinking? He could have just\nasked. But he got to eat it in the\nend, so it worked out.",
             "MT Text": "...That's what you were thinking about? That",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -924,11 +934,12 @@
             "Text Position": 3274,
             "Pointer Position": 1606,
             "Original Text": "「どうでした？　お味は」",
-            "New Text": "How was it? How did it taste?",
+            "New Text": "So? How did it taste?",
             "MT Text": "How was it? How did it taste?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -950,12 +961,12 @@
             "Text Position": 3308,
             "Pointer Position": 1650,
             "Original Text": "「ドレッシングとのバランスが悪いな、かけす",
-            "New Text": "The dressing's out of balance.\nToo much. But the combination\nisn't bad.",
+            "New Text": "The dressing is out of balance.\nToo much of it. But as a\ncombination, it's not bad.",
             "MT Text": "The dressing's off, man.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -992,11 +1003,12 @@
             "Text Position": 3385,
             "Pointer Position": 1706,
             "Original Text": "「そうですか」",
-            "New Text": "Oh, really?",
+            "New Text": "I see.",
             "MT Text": "Oh, really?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -1018,12 +1030,12 @@
             "Text Position": 3401,
             "Pointer Position": 1750,
             "Original Text": "「……笑うところか？　……おい、そろそろ行",
-            "New Text": "...Is this something to laugh\nabout? ...Come on, we should\nget going.",
+            "New Text": "...Is that funny? ...Hey, it's\ntime to go.",
             "MT Text": "...You think this is funny? ...Hey, come on, let's go.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1060,11 +1072,12 @@
             "Text Position": 3476,
             "Pointer Position": 1806,
             "Original Text": "「はい、わかってます」",
-            "New Text": "Yeah, I get it.",
+            "New Text": "Yes, I know.",
             "MT Text": "Yeah, I get it.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -1073,12 +1086,12 @@
             "Text Position": 3491,
             "Pointer Position": 1822,
             "Original Text": "残りのサラダを口に運びながら、いつも通りの",
-            "New Text": "Shoveling the rest of my salad, I\nkept my usual posture as I stared\nat Kyo-senpai's face.",
+            "New Text": "Eating the rest of my salad, I\nlooked at Kyoya-senpai's face,\ncomposed as always.",
             "MT Text": "While shoveling the rest of the salad into my mouth as usual,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

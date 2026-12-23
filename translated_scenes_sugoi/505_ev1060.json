@@ -32,12 +32,12 @@
             "Text Position": 1330,
             "Pointer Position": 330,
             "Original Text": "「ハルヒハルヒ！　ここにある品物はすべて１",
-            "New Text": "Haruhi Haruhi! Everything here is\njust 100 yen!!",
+            "New Text": "Haruhi, Haruhi! Everything here\nis 100 yen!!",
             "MT Text": "Haruhiharui! Everything here is 1 dollar!",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -83,12 +83,12 @@
             "Text Position": 1394,
             "Pointer Position": 422,
             "Original Text": "「そうだ、今日の記念にお父さんが何か買って",
-            "New Text": "Hey, since today's special, I'll\nbuy my princess a gift! Pick\nanything you like!!!",
+            "New Text": "I know! To celebrate today, Daddy\nwill buy you something! Go on, pick\nanything you like!!",
             "MT Text": "Hey, since today's a special day, maybe dad can buy something...",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -149,11 +149,12 @@
             "Text Position": 1485,
             "Pointer Position": 526,
             "Original Text": "「……結構です」",
-            "New Text": "...That's fine.",
+            "New Text": "...No thanks.",
             "MT Text": "...That's fine.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -162,12 +163,12 @@
             "Text Position": 1500,
             "Pointer Position": 542,
             "Original Text": "そんなことより、黙って歩いてくれた方がどれ",
-            "New Text": "I'd rather you just walk in\nsilence. I'm grateful for even\nthat.",
+            "New Text": "I'd be much more grateful if he'd\njust walk quietly.",
             "MT Text": "Instead of that, it'd be better if you just walked in silence.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -191,12 +192,12 @@
             "Text Position": 1564,
             "Pointer Position": 570,
             "Original Text": "しょうがない。このまま放っておいて、迷子に",
-            "New Text": "Can't help it. If I leave him alone,\nhe might get lost... That'd be\ntroublesome...",
+            "New Text": "It can't be helped. If I leave him\nbe and he gets lost, it'll be a\npain...",
             "MT Text": "can't help it. I'll just leave him be and let him get lost",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -242,11 +243,12 @@
             "Text Position": 1662,
             "Pointer Position": 662,
             "Original Text": "「手をつないでくれるのか？」",
-            "New Text": "Are you gonna hold my hand?",
+            "New Text": "You'll hold my hand?",
             "MT Text": "Are you gonna hold my hand?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 29185,
@@ -286,12 +288,12 @@
             "Text Position": 1705,
             "Pointer Position": 742,
             "Original Text": "「迷子になったら困るでしょう？　少しだけ、",
-            "New Text": "Getting lost would be a problem,\nwouldn't it? Just hold on for a\nbit, okay?",
+            "New Text": "It'd be a problem if you got lost,\nright? Please put up with it for a\nlittle while.",
             "MT Text": "Getting lost would be a problem, wouldn't it? Just for a little while,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -337,11 +339,12 @@
             "Text Position": 1793,
             "Pointer Position": 834,
             "Original Text": "「ガ、ガ、ガ、ガマンだなんて……。俺は……」",
-            "New Text": "G-, G-, G-, I can't hold it in... I\nam...",
+            "New Text": "P-P-P-Put up with it? I...",
             "MT Text": "G-, G-, G-, I can't hold it in... I am...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -350,11 +353,12 @@
             "Text Position": 1834,
             "Pointer Position": 850,
             "Original Text": "環先輩は、顔を赤くしながら――。",
-            "New Text": "Senpai's face turned red as he--.",
+            "New Text": "Tamaki-senpai's face turned\nred--",
             "MT Text": "Senpai's face turned red as he--.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -376,11 +380,12 @@
             "Text Position": 1873,
             "Pointer Position": 894,
             "Original Text": "「お……」",
-            "New Text": "O...",
+            "New Text": "D...",
             "MT Text": "「O...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -389,11 +394,12 @@
             "Text Position": 1877,
             "Pointer Position": 910,
             "Original Text": "…………お？",
-            "New Text": "...Huh?",
+            "New Text": "......D?",
             "MT Text": "...Huh?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -415,12 +421,12 @@
             "Text Position": 1890,
             "Pointer Position": 964,
             "Original Text": "「お父さんが一緒だから、迷子になんてならな",
-            "New Text": "Dad's here, so we won't get lost!\nYou can relax!!",
+            "New Text": "Daddy's with you, so you won't\nget lost! You can rest easy!!",
             "MT Text": "Dad's here, so you won't get lost.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -444,11 +450,12 @@
             "Text Position": 1939,
             "Pointer Position": 992,
             "Original Text": "そう言いながら手を引くけど――。",
-            "New Text": "Saying that, he takes my hand--.",
+            "New Text": "Saying that, he tugged me along\nby the hand--",
             "MT Text": "Saying that, he takes my hand--.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -470,11 +477,12 @@
             "Text Position": 1977,
             "Pointer Position": 1036,
             "Original Text": "「先輩、そっちはトイレですよ」",
-            "New Text": "Hey, that way's the bathroom.",
+            "New Text": "Senpai, that's the way to the\nrestrooms.",
             "MT Text": "「Hey, that way's the bathroom.」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -505,11 +513,12 @@
             "Text Position": 2018,
             "Pointer Position": 1116,
             "Original Text": "「へ……！？」",
-            "New Text": "Huh...!?",
+            "New Text": "Huh...?!",
             "MT Text": "「Huh...! ?」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -518,11 +527,12 @@
             "Text Position": 2026,
             "Pointer Position": 1132,
             "Original Text": "ぜんぜん安心できないんですけど……。",
-            "New Text": "I can't relax at all...",
+            "New Text": "I can't rest easy at all...",
             "MT Text": "I can't relax at all...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -544,11 +554,12 @@
             "Text Position": 2055,
             "Pointer Position": 1176,
             "Original Text": "「さ、行きましょう」",
-            "New Text": "Let's go.",
+            "New Text": "Come on, let's go.",
             "MT Text": "Let's go.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -570,11 +581,12 @@
             "Text Position": 2070,
             "Pointer Position": 1220,
             "Original Text": "「…………うん」",
-            "New Text": "......yeah",
+            "New Text": "......Okay.",
             "MT Text": "「......yeah」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -583,12 +595,12 @@
             "Text Position": 2080,
             "Pointer Position": 1236,
             "Original Text": "手をぎゅっと握りなおすと、環先輩は恥ずかし",
-            "New Text": "I squeezed his hand.\nEmbarrassed, Tamaki-senpai\nnodded slightly.",
+            "New Text": "When I squeezed his hand again,\nTamaki-senpai looked\nembarrassed, but gave a small\nnod.",
             "MT Text": "when I grip her hand tightly, kan-senpai gets embarrassed",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene QA correction 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

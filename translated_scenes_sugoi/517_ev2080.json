@@ -19,12 +19,12 @@
             "Text Position": 772,
             "Pointer Position": 268,
             "Original Text": "コーヒーカップを手にした鏡夜先輩が隣に腰を",
-            "New Text": "Kyoya-senpai sat down next to me\nwith a coffee cup in hand.",
+            "New Text": "Kyoya-senpai sat down beside me,\nholding a coffee cup.",
             "MT Text": "Senpai Mirya sat down next to me holding a coffee cup.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -61,11 +61,12 @@
             "Text Position": 836,
             "Pointer Position": 324,
             "Original Text": "「砂糖とミルクを多めに入れておいた」",
-            "New Text": "I put extra sugar and milk in it.",
+            "New Text": "I put in extra sugar and milk.",
             "MT Text": "I put extra sugar and milk in it.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -87,11 +88,12 @@
             "Text Position": 875,
             "Pointer Position": 368,
             "Original Text": "「……ありがとう、ございます」",
-            "New Text": "...thanks a lot",
+            "New Text": "...Thank... you.",
             "MT Text": "「...thanks a lot」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -100,12 +102,12 @@
             "Text Position": 890,
             "Pointer Position": 384,
             "Original Text": "鏡夜先輩が、自分にコーヒーを用意してくれる",
-            "New Text": "It's unbelievable that Senior\nKyoya would even make coffee\nfor me!",
+            "New Text": "Kyoya-senpai, making coffee for\nme?",
             "MT Text": "Senpai Mirror Night will make coffee for me.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -129,12 +131,12 @@
             "Text Position": 956,
             "Pointer Position": 412,
             "Original Text": "しかもインスタントじゃない。ちゃんと豆から",
-            "New Text": "And it's not instant! I grind it\nmyself from the beans... Would\nyou like to try some?",
+            "New Text": "And it's not instant. It's the real\nthing, ground from beans.\n...I'm allowed to drink this,\nright?",
             "MT Text": "And it's not instant. It's real deal, from the beans.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -186,11 +188,12 @@
             "Text Position": 1046,
             "Pointer Position": 480,
             "Original Text": "「飲まないのなら下げるが？」",
-            "New Text": "Want me to lower it if you're not\ngonna drink?",
+            "New Text": "If you're not going to drink it, I'll\ntake it back.",
             "MT Text": "Want me to lower it if you're not gonna drink?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -212,12 +215,12 @@
             "Text Position": 1098,
             "Pointer Position": 524,
             "Original Text": "「いえ、いただきます。でも、自分にコーヒー",
-            "New Text": "No, thank you. But is there any\npoint in me getting my own coffee?",
+            "New Text": "No, I'll have it. But is there any\nmerit for you in making me coffee?",
             "MT Text": "No, I'll take it. But I'll get my own coffee.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -263,11 +266,12 @@
             "Text Position": 1173,
             "Pointer Position": 598,
             "Original Text": "「一緒にいる時間くらいは作れるだろう」",
-            "New Text": "We can at least make time to be\ntogether.",
+            "New Text": "It at least buys me some time to sit\nwith you.",
             "MT Text": "We can at least make time to be together.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -315,11 +319,12 @@
             "Text Position": 1258,
             "Pointer Position": 686,
             "Original Text": "「そうだな」",
-            "New Text": "Yeah, right.",
+            "New Text": "Isn't it.",
             "MT Text": "Yeah, right.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -328,11 +333,12 @@
             "Text Position": 1270,
             "Pointer Position": 702,
             "Original Text": "つぶやきながら、鏡夜先輩は立ち上がった。",
-            "New Text": "Muttering to herself, Senpai got\nup.",
+            "New Text": "Murmuring that, Kyoya-senpai\nstood up.",
             "MT Text": "Muttering to herself, Senpai got up.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

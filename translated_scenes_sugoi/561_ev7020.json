@@ -32,11 +32,12 @@
             "Text Position": 1042,
             "Pointer Position": 376,
             "Original Text": "「ハルちゃーーーーん！！」",
-            "New Text": "Haaaaruuuu-chaaaaaaan!!",
+            "New Text": "Haruuu-chaaaan!!",
             "MT Text": "Haaaaruuuu-chaaaaaaan!!",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -58,11 +59,12 @@
             "Text Position": 1071,
             "Pointer Position": 420,
             "Original Text": "「さ、小百合！？」",
-            "New Text": "Sa, Sayuri!?",
+            "New Text": "S-Sayuri?!",
             "MT Text": "Sa, Sayuri!?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -71,12 +73,12 @@
             "Text Position": 1083,
             "Pointer Position": 436,
             "Original Text": "はいって返事をすると思った小百合なのに、い",
-            "New Text": "I thought Sayuri would just\nanswer, but she suddenly hugged\nme!",
+            "New Text": "I thought Sayuri would answer\n'yes,' but instead she suddenly\nthrew her arms around me.",
             "MT Text": "I thought Sayuri would come in and answer, but she didn't",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -139,11 +141,12 @@
             "Text Position": 1171,
             "Pointer Position": 536,
             "Original Text": "「何でだろ？」",
-            "New Text": "Why not?",
+            "New Text": "Who knows?",
             "MT Text": "Why not?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -165,11 +168,12 @@
             "Text Position": 1184,
             "Pointer Position": 580,
             "Original Text": "「乙女心は複雑だねえ」",
-            "New Text": "Geez, maiden hearts are\ncomplicated.",
+            "New Text": "A maiden's heart is complicated,\nhuh.",
             "MT Text": "Geez, maiden hearts are complicated.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -213,11 +217,12 @@
             "Text Position": 1281,
             "Pointer Position": 658,
             "Original Text": "「ありがとうハルちゃん！！」",
-            "New Text": "Thanks a lot, Haru-chan!!",
+            "New Text": "Thank you, Haru-chan!!",
             "MT Text": "「Thanks a lot, Haru-chan!!」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -239,11 +244,12 @@
             "Text Position": 1312,
             "Pointer Position": 702,
             "Original Text": "「じ、自分はなんにも……」",
-            "New Text": "J-Just leave me alone... I didn't\ndo anything...",
+            "New Text": "I-I didn't do anything...",
             "MT Text": "J-Just leave me alone... I didn't do anything...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -252,11 +258,12 @@
             "Text Position": 1360,
             "Pointer Position": 718,
             "Original Text": "なんだか真嶋君の視線が気になるなあ。",
-            "New Text": "I feel like Mashima-kun's gaze is\nbothering me.",
+            "New Text": "Somehow Majima-kun's gaze\nbothers me.",
             "MT Text": "I feel like Mashima-kun's gaze is bothering me.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -304,11 +311,12 @@
             "Text Position": 1443,
             "Pointer Position": 816,
             "Original Text": "「あのね、ハルちゃんは特別なの」",
-            "New Text": "Hey, Haru-chan's special.",
+            "New Text": "Y'see, Haru-chan is special.",
             "MT Text": "Hey, Haru-chan's special.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -330,11 +338,12 @@
             "Text Position": 1474,
             "Pointer Position": 860,
             "Original Text": "「大丈夫だって」",
-            "New Text": "I'm fine",
+            "New Text": "It's fine.",
             "MT Text": "I'm fine",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -356,11 +365,12 @@
             "Text Position": 1487,
             "Pointer Position": 904,
             "Original Text": "「ただの幼なじみだから」",
-            "New Text": "I'm just childhood friends with\nhim.",
+            "New Text": "They're just childhood friends.",
             "MT Text": "I'm just childhood friends with him.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -382,12 +392,12 @@
             "Text Position": 1529,
             "Pointer Position": 948,
             "Original Text": "「……そうなんですか。それならしかたない、",
-            "New Text": "...Is that so? Well, I guess\nthere's nothing I can do about it,\nhuh?",
+            "New Text": "...Is that so? Then I guess it\ncan't be helped?",
             "MT Text": "...Is that so? Well, I guess there's nothing I can do about it then,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -411,11 +421,12 @@
             "Text Position": 1597,
             "Pointer Position": 976,
             "Original Text": "それで納得できちゃうんだ……。",
-            "New Text": "That's enough to convince me...",
+            "New Text": "He's convinced by that...",
             "MT Text": "That's enough to convince me...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

@@ -19,11 +19,12 @@
             "Text Position": 1068,
             "Pointer Position": 244,
             "Original Text": "鏡夜先輩が広げるタオルに飛び込んだ。",
-            "New Text": "I jumped into the towel\nKyoya-senpai held out.",
+            "New Text": "--and leapt into the towel\nKyoya-senpai held open.",
             "MT Text": "I jumped into the towel that Mirror Night-senpai spread out.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -67,11 +68,12 @@
             "Text Position": 1144,
             "Pointer Position": 454,
             "Original Text": "にゃー。",
-            "New Text": "meow.",
+            "New Text": "*Meow.*",
             "MT Text": "meow.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -80,12 +82,12 @@
             "Text Position": 1149,
             "Pointer Position": 470,
             "Original Text": "とろんとした目つきになったネコを、鏡夜先輩",
-            "New Text": "Kyoya-senpai gently wrapped the\ndazed cat in a towel.",
+            "New Text": "Kyoya-senpai gently wrapped the\nnow-sleepy-eyed cat in the towel.",
             "MT Text": "Mirror Night-senpai looked at the cat whose eyes had glazed over",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -122,11 +124,12 @@
             "Text Position": 1205,
             "Pointer Position": 526,
             "Original Text": "「うわー……」",
-            "New Text": "Oh my god...",
+            "New Text": "Wowww...",
             "MT Text": "「Oh my god...」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -135,12 +138,12 @@
             "Text Position": 1217,
             "Pointer Position": 542,
             "Original Text": "追いついてきたレオさんが、鏡夜先輩の姿を見",
-            "New Text": "Leo caught up and his eyes went\nwide at the sight of\nKyoya-senpai.",
+            "New Text": "Leo-san, catching up with us,\nstared wide-eyed at\nKyoya-senpai.",
             "MT Text": "Leo caught up and saw Mirror Night-senpai",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -164,11 +167,12 @@
             "Text Position": 1283,
             "Pointer Position": 570,
             "Original Text": "驚きの顔は、じきにやわらかい笑みに変わった。",
-            "New Text": "His surprised face soon softened\ninto a gentle smile.",
+            "New Text": "His surprise soon softened into a\ngentle smile.",
             "MT Text": "His surprised face soon softened into a gentle smile.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -190,11 +194,12 @@
             "Text Position": 1339,
             "Pointer Position": 670,
             "Original Text": "「あれが有名なネコ耳……。初めて見た……」",
-            "New Text": "That's the famous cat ears...\nThis is my first time seeing\nthem...",
+            "New Text": "So those are the famous cat\nears... First time I've seen\nthem...",
             "MT Text": "That's the famous cat ears... This is my first time seeing them...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22528,
@@ -225,7 +230,8 @@
             "Text Position": 1413,
             "Pointer Position": 810,
             "Original Text": "「…………」",
-            "New Text": ""
+            "New Text": "......",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -234,12 +240,12 @@
             "Text Position": 1429,
             "Pointer Position": 826,
             "Original Text": "鏡夜先輩は、あいまいな微笑みを浮かべながら、",
-            "New Text": "Kyoya-senpai gave me an\nambiguous smile as he looked at\nme.",
+            "New Text": "Kyoya-senpai looked at me with a\nvague smile.",
             "MT Text": "Senpai gave me an ambiguous smile while saying,",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -276,11 +282,12 @@
             "Text Position": 1493,
             "Pointer Position": 882,
             "Original Text": "「ネコ耳をつける必要はあったのか？」",
-            "New Text": "Did I really need to wear cat ears?",
+            "New Text": "Was it really necessary for me to\nwear cat ears?",
             "MT Text": "Did I really need to wear cat ears?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -302,11 +309,12 @@
             "Text Position": 1534,
             "Pointer Position": 926,
             "Original Text": "「……万全を尽くすということで」",
-            "New Text": "......to do everything we can.",
+            "New Text": "...We were leaving nothing to\nchance.",
             "MT Text": "......to do everything we can.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -315,12 +323,12 @@
             "Text Position": 1564,
             "Pointer Position": 942,
             "Original Text": "ネコの警戒心が解けると思ったアイテムがそれ",
-            "New Text": "That's the item I thought would\nbreak her guard down, isn't\nit...?",
+            "New Text": "That was the item I thought would\nget the cat to let its guard\ndown...",
             "MT Text": "That's the item I thought would break her guard down",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -357,12 +365,12 @@
             "Text Position": 1635,
             "Pointer Position": 998,
             "Original Text": "「そうか……、まあいい。これで俺たちの勝ち",
-            "New Text": "Oh well... this is our victory\nthen.",
+            "New Text": "I see... Well, fine. This means\nwe win.",
             "MT Text": "Oh well... never mind. This is our win anyway.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",

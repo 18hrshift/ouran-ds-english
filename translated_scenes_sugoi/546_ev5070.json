@@ -28,11 +28,12 @@
             "Text Position": 688,
             "Pointer Position": 220,
             "Original Text": "ハニー先輩は、自分の服をきゅっとつかんだ。",
-            "New Text": "Honey-senpai grabbed her own\nclothes tightly.",
+            "New Text": "Honey-senpai grabbed hold of my\nclothes.",
             "MT Text": "Honey-senpai grabbed her own clothes tightly.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -80,11 +81,12 @@
             "Text Position": 768,
             "Pointer Position": 308,
             "Original Text": "「自分だけだと、危ないからですか」",
-            "New Text": "Is it because you think it's\ndangerous for me to go alone?",
+            "New Text": "Because it's dangerous if I'm on\nmy own?",
             "MT Text": "Is it because you think it's dangerous for me to go alone?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -106,12 +108,12 @@
             "Text Position": 831,
             "Pointer Position": 352,
             "Original Text": "「う～ん……。半分くらいそうだけど、もう半",
-            "New Text": "Hmm... It's partly true, but also\npartly false.",
+            "New Text": "Hmmm... That's about half of it,\nbut the other half is different.",
             "MT Text": "Hmm... Well, it's kind of true, but not entirely.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -135,11 +137,12 @@
             "Text Position": 878,
             "Pointer Position": 380,
             "Original Text": "…………？",
-            "New Text": "............?",
+            "New Text": "......?",
             "MT Text": "............?",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -148,11 +151,12 @@
             "Text Position": 891,
             "Pointer Position": 396,
             "Original Text": "よくわからないけど……。",
-            "New Text": "I don't really get it...",
+            "New Text": "I don't really get it, but...",
             "MT Text": "I don't really get it...",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -174,11 +178,12 @@
             "Text Position": 920,
             "Pointer Position": 440,
             "Original Text": "「安心してね、ハルちゃん」",
-            "New Text": "Relax, Haru-chan.",
+            "New Text": "Don't worry, Haru-chan.",
             "MT Text": "Relax, Haru-chan.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 22272,
@@ -196,11 +201,12 @@
             "Text Position": 943,
             "Pointer Position": 508,
             "Original Text": "手に触れると、ハニー先輩はにっこりと笑った。",
-            "New Text": "When I touched her, Senpai Honey\nsmiled sweetly.",
+            "New Text": "When I touched his hand,\nHoney-senpai smiled sweetly.",
             "MT Text": "When I touched her, Senpai Honey smiled sweetly.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -222,11 +228,12 @@
             "Text Position": 996,
             "Pointer Position": 552,
             "Original Text": "「大丈夫。ハルちゃんは僕が守るからね」",
-            "New Text": "Don't worry. I'll protect\nHaru-chan.",
+            "New Text": "It's okay. I'll protect you,\nHaru-chan.",
             "MT Text": "Don't worry. I'll protect Haru-chan.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -235,12 +242,12 @@
             "Text Position": 1032,
             "Pointer Position": 568,
             "Original Text": "いったい何がそんなに危ないのか、自分にはハッ",
-            "New Text": "I have no clue what's so damn\ndangerous about it...",
+            "New Text": "I'm still not clear on what exactly\nis so dangerous, but...",
             "MT Text": "I wonder what's so damn dangerous about it, I don't get it at all.",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -277,11 +284,12 @@
             "Text Position": 1089,
             "Pointer Position": 624,
             "Original Text": "「……わかりました。お願いします」",
-            "New Text": "......Got it. Thanks.",
+            "New Text": "...All right. I'm counting on\nyou.",
             "MT Text": "......Got it. Thanks.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": 8195,

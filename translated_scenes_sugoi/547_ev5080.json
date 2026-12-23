@@ -28,12 +28,12 @@
             "Text Position": 658,
             "Pointer Position": 266,
             "Original Text": "その背中がなんだかかわいくて、思わず抱きし",
-            "New Text": "Your back is so cute that I\ncouldn't help hugging it.",
+            "New Text": "His back looked so adorable that I\nhugged him without thinking.",
             "MT Text": "That back of yours is so cute I couldn't help but hug it",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -96,11 +96,12 @@
             "Text Position": 726,
             "Pointer Position": 366,
             "Original Text": "「ちゃんと助けてくれたじゃないですか」",
-            "New Text": "You did help me out after all.",
+            "New Text": "You did save me, didn't you?",
             "MT Text": "You did help me out after all.",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -122,11 +123,12 @@
             "Text Position": 761,
             "Pointer Position": 410,
             "Original Text": "「……ハルちゃん」",
-            "New Text": "...Haru-chan",
+            "New Text": "...Haru-chan.",
             "MT Text": "「...Haru-chan」",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Speaker",
@@ -148,12 +150,12 @@
             "Text Position": 779,
             "Pointer Position": 454,
             "Original Text": "「それに、ハニー先輩が助けに来てくれるって、",
-            "New Text": "Besides, I believed Honey-senpai\nwould come save me, so I wasn't\nscared at all!",
+            "New Text": "Besides, I believed you'd come to\nsave me, Honey-senpai, so I\nwasn't scared at all.",
             "MT Text": "「Besides, senpai said he'd come to save me,」",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene QA correction 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -231,11 +233,12 @@
             "Text Position": 876,
             "Pointer Position": 566,
             "Original Text": "「はい、そうですよ」",
-            "New Text": "Yeah, that's right",
+            "New Text": "Yes, really.",
             "MT Text": "Yeah, that's right",
             "Status": "mt",
             "Backend": "sugoi-api",
-            "Model": "sugoi-14b"
+            "Model": "sugoi-14b",
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
@@ -244,12 +247,12 @@
             "Text Position": 894,
             "Pointer Position": 582,
             "Original Text": "ハニー先輩もかわいいだけじゃなくて、ちゃん",
-            "New Text": "Honey-senpai isn't just cute; he\nreally is a proper boy, huh? Just\nas I thought that--",
+            "New Text": "As I was thinking that\nHoney-senpai isn't just cute, he\nreally is a guy too--",
             "MT Text": "Honey-senpai isn't just cute, she's also totally",
             "Status": "ai",
             "Backend": "sugoi-api",
             "Model": "sugoi-14b",
-            "Note": "joined legacy retranslation scene 2026-07-19"
+            "Note": "r6 consistency fix"
         },
         {
             "Type": "Dialog",
